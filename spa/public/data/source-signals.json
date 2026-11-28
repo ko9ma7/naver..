@@ -8,141 +8,17 @@
         {
           "id": "naver-1",
           "rank": 1,
-          "keyword": "서울 4-1 우승 대관식",
-          "title": "서울 4-1 우승 대관식",
-          "rawKeyword": "서울 4-1 우승 대관식",
+          "keyword": "이재명 대통령 방문",
+          "title": "이재명 대통령 방문",
+          "rawKeyword": "이재명 대통령 방문",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 100,
           "source": "naver",
           "expansions": [
-            "fc서울 대관식",
-            "서울 날씨",
-            "오늘 서울 날씨",
-            "서울마이소울 조은영입니다",
-            "서울 가볼만한곳",
-            "서울 놀거리",
-            "서울 팝업",
-            "서울 맛집"
-          ],
-          "expansionSeed": "서울",
-          "insight": {
-            "titles": {
-              "seo": "서울 4-1 우승 대관식 최신 이슈와 핵심 내용 정리",
-              "home": "서울 4-1 우승 대관식, 'K리그1 챔피언' 서울, 대전 4-1 꺾고 완벽한 '우승 대관식' 관련 확인할 점",
-              "topic": "서울 4-1 우승 대관식",
-              "topicGroup": "네이버 실시간 검색어"
-            },
-            "facts": [
-              {
-                "text": "완벽한 우승 대관식 을 펼쳤다. 김기동 감독이 지휘하는 서울 은 28일 서울 월드컵경기장에서 열린 하나은행 K리그1 2026 37라운드 홈 경기에서 황선홍 감독이 이끄는 대전하나시티즌을 4-1 로 완파했다.",
-                "sourceIndex": 0
-              },
-              {
-                "text": "대전하나시티즌을 4-1 로 격파했다. 이미 K리그 1 우승 을 확정한 서울 은 22승7무8패 승점 73점을 기록했다.",
-                "sourceIndex": 1
-              }
-            ],
-            "links": [
-              {
-                "url": "https://www.newsis.com/view/NISX20261128_0003887129",
-                "press": "뉴시스"
-              },
-              {
-                "url": "https://www.nocutnews.co.kr/news/6614049?utm_source=naver&utm_medium=article&utm_campaign=20261128164551",
-                "press": "노컷뉴스"
-              }
-            ],
-            "images": [
-              "https://img1.newsis.com/2026/11/28/NISI20261128_0002305005_web.jpg"
-            ],
-            "press": [
-              "뉴시스",
-              "노컷뉴스"
-            ],
-            "headlines": [
-              "'K리그1 챔피언' 서울, 대전 4-1 꺾고 완벽한 '우승 대관식'",
-              "'10년 만의 우승 ' 서울 , 4-1 승리로 화려한 대관식"
-            ],
-            "extraction": "playwright",
-            "collectedAt": "2026-11-28T09:30:27.302Z"
-          }
-        },
-        {
-          "id": "naver-2",
-          "rank": 2,
-          "keyword": "영국 미공군기지 드론",
-          "title": "영국 미공군기지 드론",
-          "rawKeyword": "영국 미공군기지 드론",
-          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 99,
-          "source": "naver",
-          "expansions": [
-            "영국 시간",
-            "영국구글",
-            "영국 환율",
-            "영국 여행",
-            "구글영국",
-            "명예영국인",
-            "영국 전쟁",
-            "영국 수도"
-          ],
-          "expansionSeed": "영국",
-          "insight": {
-            "titles": {
-              "seo": "영국 미공군기지 드론 최신 이슈와 핵심 내용 정리",
-              "home": "영국 미공군기지 드론, \"영국 기지에 미 전투기 노린 드론 출몰\"…배후는 어디? 관련 확인할 점",
-              "topic": "영국 미공군기지 드론",
-              "topicGroup": "네이버 실시간 검색어"
-            },
-            "facts": [
-              {
-                "text": "\"영국 기지에 미 전투기 노린 드론 출몰\"…배후는 어디? 이강 기자 Seoul 작성 2026.11.28 15:48 수정 2026.11.28 16:07 조회 조회수 ▲ 영국 레이큰히스 왕립공군기지 미군이 이달 초 영국 내 공군 기지에 출현한 드론들을 격퇴했다고 영국 일간 파이낸셜타임스(FT)가 사안에 정통한 소식통들을 인용해 현지시간 28일 보도했습니다. 지난 13일 미군이 사용하는 영국 서퍽주 레이큰히스 왕립공군(RAF) 기지 주변을 비행하는 드론이 6대가량 포착됐습니다.",
-                "sourceIndex": 0
-              },
-              {
-                "text": "이사 공군기지 의 미군 레이더 시스템을 드론 으로 공격했다고 밝혔다. 혁명수비대는 “미국 군용 드론 의 반복적인 이란 영공 침범”에 대응해 “정밀 작전”을 벌였다고 주장했다.",
-                "sourceIndex": 1
-              }
-            ],
-            "links": [
-              {
-                "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008867906&plink=ORI&cooper=NAVER",
-                "press": "SBS"
-              },
-              {
-                "url": "https://www.hani.co.kr/arti/international/international_general/1287951.html",
-                "press": "한겨레"
-              }
-            ],
-            "images": [
-              "https://img.sbs.co.kr/newimg/news/20261128/202245146_1280.jpg"
-            ],
-            "press": [
-              "SBS",
-              "한겨레"
-            ],
-            "headlines": [
-              "\"영국 기지에 미 전투기 노린 드론 출몰\"…배후는 어디?",
-              "이란, 경제 봉쇄 풀고자 확전하나…바레인 미군 기지 잇단 공습"
-            ],
-            "extraction": "playwright",
-            "collectedAt": "2026-11-28T09:30:27.302Z"
-          }
-        },
-        {
-          "id": "naver-3",
-          "rank": 3,
-          "keyword": "이재명 강릉 바이오",
-          "title": "이재명 강릉 바이오",
-          "rawKeyword": "이재명 강릉 바이오",
-          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 98,
-          "source": "naver",
-          "expansions": [
+            "이재명 대통령",
             "이재명 지지율",
             "이재명 임기",
             "이재명 탄핵",
-            "이재명 대통령",
             "이재명 재판",
             "이재명 주식",
             "이재명 북한",
@@ -151,54 +27,116 @@
           "expansionSeed": "이재명",
           "insight": {
             "titles": {
-              "seo": "이재명 강릉 바이오 최신 이슈와 핵심 내용 정리",
-              "home": "이재명 강릉 바이오, KIST 강릉 천연물 바이오 연구소 방문한 이재명 대통령 관련 확인할 점",
-              "topic": "이재명 강릉 바이오",
+              "seo": "이재명 대통령 방문 최신 이슈와 핵심 내용 정리",
+              "home": "이재명 대통령 방문, 이 대통령, 강릉 지하수저류댐 현장 방문…추가 취수원 확보 등 확인 관련 확인할 점",
+              "topic": "이재명 대통령 방문",
               "topicGroup": "네이버 실시간 검색어"
             },
             "facts": [
               {
-                "text": "이재명 대통령이 28일 강원특별자치도 강릉 시에 위치한 한국과학기술연구원(KIST) 분원인 천연물 바이오 연구소를 방문해 ' 강릉 천연물 바이오 연구와 산업을 잇다'를 주제로 간담회를 하고 있다.",
+                "text": "이재명 대통령이 28일 오후 강릉시 연곡면 지하수저류댐 공사 현장을 방문했다. 전예현 청와대 부대변인은 이날 오후 서면브리핑을 통해 \"강릉 천연물 바이오 연구소 방문을 마친 이재명 대통령은 곧바로 강릉시 연곡면에 위치한 지하수저류댐 공사 현장을 찾아 사업 추진 현황을 점검했다\"고 밝혔다. 현장에는 우상호 강원도지사와 김중남 강릉시장이 동행했다.",
                 "sourceIndex": 0
               },
               {
-                "text": "이재명 대통령은 28일 한국과학기술연구원(KIST) 강릉 분원인 ' 강릉 천연물 바이오 연구소'를 방문해 \"지역이 설계하고 과학기술이 이끄는 지방 주도 성장으로의 대전환을 위해서 정부 차원의 지원을 아끼지 않겠다\"고 말했다.",
+                "text": "현장을 방문 한 이재명 대통령 은 \"인공지능 경쟁에서 우리가 선도국가로 자리 잡도록 정부의 모든 역량을 동원하겠다\"고 강조했습니다. ◀ 리포트 ▶ \"하나, 둘, 셋, 올려주십시오!\" 이재명 대통령 과 참석자들이 GPU 모델이 든 큐브를 올려놓습니다.",
                 "sourceIndex": 1
               }
             ],
             "links": [
               {
-                "url": "https://www.yna.co.kr/view/PYH20261128030900013?input=1196m",
-                "press": "연합뉴스"
+                "url": "https://www.newsis.com/view/NISX20261128_0003887268",
+                "press": "뉴시스"
               },
               {
-                "url": "https://www.newsis.com/view/NISX20261128_0003887226",
-                "press": "뉴시스"
+                "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/6869346_37004.html",
+                "press": "MBC"
               }
             ],
             "images": [
-              "https://img7.yna.co.kr/photo/yna/YH/2026/11/28/PYH2026112803090001300_P4.jpg"
+              "https://img1.newsis.com/2026/11/28/NISI20261128_0021548351_web.jpg"
             ],
             "press": [
-              "연합뉴스",
-              "뉴시스"
+              "뉴시스",
+              "MBC"
             ],
             "headlines": [
-              "KIST 강릉 천연물 바이오 연구소 방문한 이재명 대통령",
-              "李대통령 \"'첨단 바이오 거점' 거듭난 강릉 , 지방주도성장 모범사례 되길..."
+              "이 대통령, 강릉 지하수저류댐 현장 방문…추가 취수원 확보 등 확인",
+              "동해서 'AI 데이터센터' 착공‥이 대통령 \"거대한 전환점\""
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-11-28T09:30:27.302Z"
+            "collectedAt": "2026-11-28T17:46:57.625Z"
           }
         },
         {
-          "id": "naver-4",
-          "rank": 4,
+          "id": "naver-2",
+          "rank": 2,
+          "keyword": "신지아 시니어 첫 금메달",
+          "title": "신지아 시니어 첫 금메달",
+          "rawKeyword": "신지아 시니어 첫 금메달",
+          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
+          "priority": 99,
+          "source": "naver",
+          "expansions": [
+            "피겨 신지아",
+            "신지아 나무위키",
+            "신지아 바이올린",
+            "신지아로카",
+            "신지아로카원산지",
+            "금메달추어탕",
+            "금메달 연금",
+            "금메달식당"
+          ],
+          "expansionSeed": "신지아",
+          "insight": {
+            "titles": {
+              "seo": "신지아 시니어 첫 금메달 최신 이슈와 핵심 내용 정리",
+              "home": "신지아 시니어 첫 금메달, '인생 연기' 신지아, 시니어 그랑프리서 첫 금메달 관련 확인할 점",
+              "topic": "신지아 시니어 첫 금메달",
+              "topicGroup": "네이버 실시간 검색어"
+            },
+            "facts": [
+              {
+                "text": "'인생 연기' 신지아, 시니어 그랑프리서 첫 금메달 김형열 기자 Seoul 작성 2026.11.28 20:58 조회 조회수 ▲ 왼쪽부터 은메달을 딴 지바 모네(일본), 금메달을 딴 신지아, 동메달을 딴 유영 한국 여자 피겨의 간판 신지아가 인생 최고의 연기를 펼치며 생애 첫 시니어 그랑프리 정상에 올랐습니다. 신지아는 일본 도쿄에서 열린 국제빙상경기연맹(ISU) 시니어 그랑프리 6차 대회 NHK 트로피 여자 싱글 프리스케이팅에서 영화 '화양연화'의 선율에 맞춰 빼어난 연기를 펼쳤습니다. 첫 점프인 트리플 살코부터 가볍게 날아오른 신지아는 트리플 러츠와 트리플 토루프를 잇는 3회전 연속 점프에 이어 트리플 루프까지 깔끔하게 성공했습니다.",
+                "sourceIndex": 0
+              },
+              {
+                "text": "여자 피겨 스케이팅의 간판 신지아 (세화여고)가 커리어 첫 시니어 그랑프리 금메달 을 목에 걸었다.",
+                "sourceIndex": 1
+              }
+            ],
+            "links": [
+              {
+                "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008868103&plink=ORI&cooper=NAVER",
+                "press": "SBS"
+              },
+              {
+                "url": "https://www.sportsseoul.com/news/read/1652872?ref=naver",
+                "press": "스포츠서울"
+              }
+            ],
+            "images": [
+              "https://img.sbs.co.kr/newimg/news/20261128/202245201_1280.jpg"
+            ],
+            "press": [
+              "SBS",
+              "스포츠서울"
+            ],
+            "headlines": [
+              "'인생 연기' 신지아, 시니어 그랑프리서 첫 금메달",
+              "김연아→김예림 이어 韓피겨 역대 세 번째 쾌거!… 신지아 커리어 첫 시..."
+            ],
+            "extraction": "playwright",
+            "collectedAt": "2026-11-28T17:46:57.625Z"
+          }
+        },
+        {
+          "id": "naver-3",
+          "rank": 3,
           "keyword": "포스코 임금교섭 타결",
           "title": "포스코 임금교섭 타결",
           "rawKeyword": "포스코 임금교섭 타결",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 97,
+          "priority": 98,
           "source": "naver",
           "expansions": [
             "포스코퓨처엠",
@@ -224,7 +162,7 @@
                 "sourceIndex": 0
               },
               {
-                "text": "포스코 노사의 올해 임금 및 단체협약(임단협) 교섭 이 타결 됐다. 28일 포스코 에 따르면 이날 노동조합이 실시한 임단협 2차 잠정합의안에 대한 조합원 찬반투표에서 찬성률 66%로 임단협 합의안이 가결됐다.",
+                "text": "포스코 노사의 임금 협상이 5개월여 만에 최종 타결 됐다. 1968년 창사 이래 첫 파업에 이어 1차 잠정 합의안마저 부결되는 등 진통을 겪었던 노사 갈등이 일단락됐다.",
                 "sourceIndex": 1
               }
             ],
@@ -234,8 +172,8 @@
                 "press": "연합뉴스"
               },
               {
-                "url": "https://www.edaily.co.kr/News/Read?newsId=01722006645650312&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-                "press": "이데일리"
+                "url": "https://www.hankookilbo.com/news/article/A2026112818330002659?did=NA",
+                "press": "한국일보"
               }
             ],
             "images": [
@@ -243,386 +181,448 @@
             ],
             "press": [
               "연합뉴스",
-              "이데일리"
+              "한국일보"
             ],
             "headlines": [
               "포스코 노사 임금교섭 진통 끝에 최종 타결…노조원 65% 찬성",
-              "[속보] 포스코 노조, 임단협 2차 잠정합의안 가결"
+              "'창사 이래 첫 파업' 포스코 , 임금 교섭 타결 … 기본급 2.6% 인상"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-11-28T09:30:27.302Z"
+            "collectedAt": "2026-11-28T17:46:57.625Z"
+          }
+        },
+        {
+          "id": "naver-4",
+          "rank": 4,
+          "keyword": "수지 제니 와인 데이트",
+          "title": "수지 제니 와인 데이트",
+          "rawKeyword": "수지 제니 와인 데이트",
+          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
+          "priority": 97,
+          "source": "naver",
+          "expansions": [
+            "수지 패딩",
+            "수지 나무위키",
+            "수지 드라마",
+            "수지 맛집",
+            "수지 롯데몰",
+            "수지구청",
+            "롯데몰 수지점",
+            "데이트 코스"
+          ],
+          "expansionSeed": "수지",
+          "insight": {
+            "titles": {
+              "seo": "수지 제니 와인 데이트 최신 이슈와 핵심 내용 정리",
+              "home": "수지 제니 와인 데이트, “둘이 이렇게 친했어?” 수지·제니, 운동부터 와인 데이트까지…역대급 투샷 관련 확인할 점",
+              "topic": "수지 제니 와인 데이트",
+              "topicGroup": "네이버 실시간 검색어"
+            },
+            "facts": [
+              {
+                "text": "[스포츠서울 | 윤동언 기자] 가수 겸 배우 수지와 그룹 블랙핑크 제니의 의외의 친분이 공개돼 화제를 모으고 있다. 함께 운동을 즐기는 것은 물론 와인까지 마시며 여유로운 시간을 보내는 두 사람의 모습에 팬들의 관심이 쏠렸다.",
+                "sourceIndex": 0
+              },
+              {
+                "text": "배우 배 수지 와 그룹 블랙핑크 멤버 제니 , 와인 데이트 인증. 가수 겸 배우 수지 가 그룹 블랙핑크(BLACKPINK) 제니 와의 친분을 드러냈다.",
+                "sourceIndex": 1
+              }
+            ],
+            "links": [
+              {
+                "url": "https://www.sportsseoul.com/news/read/1652866?ref=naver",
+                "press": "스포츠서울"
+              },
+              {
+                "url": "https://www.topstarnews.net/news/articleView.html?idxno=16288620",
+                "press": "톱스타뉴스"
+              }
+            ],
+            "images": [
+              "https://file.sportsseoul.com/news/cms/2026/11/28/news-p.v1.20261128.8592e760ec604ced860a6f7853671939_T1.png"
+            ],
+            "press": [
+              "스포츠서울",
+              "톱스타뉴스"
+            ],
+            "headlines": [
+              "“둘이 이렇게 친했어?” 수지·제니, 운동부터 와인 데이트까지…역대급 투샷",
+              "수지 - 제니 , 와인 데이트 인증"
+            ],
+            "extraction": "playwright",
+            "collectedAt": "2026-11-28T17:46:57.625Z"
           }
         },
         {
           "id": "naver-5",
           "rank": 5,
-          "keyword": "아일릿 모카 활동 재개",
-          "title": "아일릿 모카 활동 재개",
-          "rawKeyword": "아일릿 모카 활동 재개",
+          "keyword": "비정규직",
+          "title": "비정규직",
+          "rawKeyword": "비정규직",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 96,
           "source": "naver",
           "expansions": [
-            "아일릿 모카",
-            "모카 아일릿",
-            "아일릿 모카 병명",
-            "아일릿 원희",
-            "아일릿 4명",
-            "아일릿 체포하겠어",
-            "아일릿 민주",
-            "아일릿 나무위키"
+            "학교 비정규직 파업",
+            "학교비정규직",
+            "비정규직 공정수당",
+            "비정규직 파업",
+            "전국학교비정규직",
+            "정규직 비정규직",
+            "학교비정규직노조",
+            "공공부문 비정규직"
           ],
-          "expansionSeed": "아일릿",
+          "expansionSeed": "비정규직",
           "insight": {
             "titles": {
-              "seo": "아일릿 모카 활동 재개 최신 이슈와 핵심 내용 정리",
-              "home": "아일릿 모카 활동 재개, '건강 적신호' 아일릿 모카 , 활동 재개 “일부 일정 참여” 관련 확인할 점",
-              "topic": "아일릿 모카 활동 재개",
+              "seo": "비정규직 최신 이슈와 핵심 내용 정리",
+              "home": "비정규직, 학교 비정규직 오늘 총파업…전국 학교 급식·돌봄 차질 예상 관련 확인할 점",
+              "topic": "비정규직",
               "topicGroup": "네이버 실시간 검색어"
             },
             "facts": [
               {
-                "text": "건강 문제로 활동 을 중단했던 그룹 아일릿 (ILLIT) 멤버 모카 가 활동 을 재개 한다. 소속사 빌리프랩은 28일 팬 플랫폼 위버스에 ' 아일릿 모카 컨디션 및 향후 스케줄 관련 안내'라는 제목의 글을 업로드 했다.",
+                "text": "(서울=연합뉴스) 노재현 기자 = 전국 학교 비정규직 노동자들이 27일 하루 총파업에 나서면서 학교 급식, 돌봄 등에서 차질이 예상된다.",
                 "sourceIndex": 0
               },
               {
-                "text": "걸그룹 아일릿 (윤아, 민주, 모카 , 원희, 이로하)의 모카 가 활동 재개 를 예고했다. 아일릿 모카 가 위버스에 올린 근황 사진(사진=빌리프랩) 아일릿 '브레이크 이븐' 콘셉트 포토(사진=빌리프랩) 모카 는 27일 팬 플랫폼 위버스에 올린 게시물에 “그동안 저를 기다려준 ‘글릿’(팬덤명)분들께 감사드린다.",
+                "text": "전국 학교 비정규직 노동자 2만3000여명이 총파업에 나서면서 학교 4000여곳의 급식이 중단됐다. 교육당국은 급식이 멈춘 학교에 빵과 우유 등 대체식을 제공하도록 했다.",
                 "sourceIndex": 1
               }
             ],
             "links": [
               {
-                "url": "https://news.jtbc.co.kr/article/NB12330322?influxDiv=NAVER",
-                "press": "JTBC"
+                "url": "https://www.yna.co.kr/view/AKR20261127028100530?input=1195m",
+                "press": "연합뉴스"
               },
               {
-                "url": "https://www.edaily.co.kr/News/Read?newsId=02568246645649984&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-                "press": "이데일리"
+                "url": "https://www.sidae.com/article/2026112717284966214",
+                "press": "동행미디어 시대"
               }
             ],
             "images": [
-              "https://search.pstatic.net/common/?src=https%3A%2F%2Fimgnews.pstatic.net%2Fimage%2Forigin%2F437%2F2026%2F11%2F28%2F522928.jpg&type=fface200_200&expire=2&refresh=true"
+              "https://img3.yna.co.kr/etc/inner/KR/2026/11/27/AKR20261127028100530_01_i_P4.jpg"
             ],
             "press": [
-              "JTBC",
-              "이데일리"
+              "연합뉴스",
+              "동행미디어 시대"
             ],
             "headlines": [
-              "'건강 적신호' 아일릿 모카 , 활동 재개 “일부 일정 참여”",
-              "' 활동 중단' 아일릿 모카 , 5개월 만에 복귀 예고"
+              "학교 비정규직 오늘 총파업…전국 학교 급식·돌봄 차질 예상",
+              "학교 비정규직 총파업…학교 4014곳 급식 중단"
             ],
-            "extraction": "search-card",
-            "collectedAt": "2026-11-28T09:30:27.302Z"
+            "extraction": "playwright",
+            "collectedAt": "2026-11-28T17:46:57.625Z"
           }
         },
         {
           "id": "naver-6",
           "rank": 6,
-          "keyword": "이상이 배우 복귀",
-          "title": "이상이 배우 복귀",
-          "rawKeyword": "이상이 배우 복귀",
+          "keyword": "인터넷우체국 개인정보 유출",
+          "title": "인터넷우체국 개인정보 유출",
+          "rawKeyword": "인터넷우체국 개인정보 유출",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 95,
           "source": "naver",
           "expansions": [
-            "이상이",
-            "배우 김혜숙 별세",
-            "배우김성환별세",
-            "배우 박진영",
-            "이동연 배우",
-            "배우 차정원",
-            "고 김현이 배우",
-            "배우 이동연"
+            "개인정보유출",
+            "인터넷우체국택배",
+            "인터넷우체국 내용증명",
+            "인터넷우체국 주소변경",
+            "인터넷우체국 고객센터",
+            "유출 뜻",
+            "기무세딘 유출",
+            "정보유출"
           ],
-          "expansionSeed": "이상",
+          "expansionSeed": "인터넷우체국",
           "insight": {
             "titles": {
-              "seo": "이상이 배우 복귀 최신 이슈와 핵심 내용 정리",
-              "home": "이상이 배우 복귀, 故 박동빈 떠난지 7개월…아내 이상이, 배우 복귀한다 관련 확인할 점",
-              "topic": "이상이 배우 복귀",
+              "seo": "인터넷우체국 개인정보 유출 최신 이슈와 핵심 내용 정리",
+              "home": "인터넷우체국 개인정보 유출, 인터넷우체국 해킹으로 개인정보 유출…하루치만 11만3천여명 관련 확인할 점",
+              "topic": "인터넷우체국 개인정보 유출",
               "topicGroup": "네이버 실시간 검색어"
             },
             "facts": [
               {
-                "text": "배우 이상이가 남편 고 박동빈이 떠난지 7개월 만에 배우로 복귀한다. 사진=SNSMK스포츠는 28일 이상이가 ‘왼손 피아니스트’에 출연한다고 보도했다. ‘왼손 피아니스트’는 오는 30일 개봉한다.",
+                "text": "우본은 지난 25일 오전 10시 30분께 해킹에 의한 유출 정황을 인지했으며 개인정보 보호위원회에 개인정보 유출 사실을 신고하고 경찰에 수사를 의뢰했다.",
                 "sourceIndex": 0
               },
               {
-                "text": "故 박동빈 아내 이상이 , 스크린 복귀 . 배우 故 박동빈의 아내인 배우 이상이 가 남편과 생전에 나눴던 약속을 지키며 본격적인 연기 활동에 나선다.",
+                "text": "▲ 서울중앙 우체국 인터넷우체국 이 해킹 공격을 받아 등기 우편 이용 고객 11만여 명의 개인정보 가 유출 됐습니다.",
                 "sourceIndex": 1
               }
             ],
             "links": [
               {
-                "url": "https://www.edaily.co.kr/News/Read?newsId=01702326645650312&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-                "press": "이데일리"
+                "url": "https://www.yna.co.kr/view/AKR20261128000900017?input=1195m",
+                "press": "연합뉴스"
               },
               {
-                "url": "https://www.topstarnews.net/news/articleView.html?idxno=16288356",
-                "press": "톱스타뉴스"
+                "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008867741&plink=ORI&cooper=NAVER",
+                "press": "SBS"
               }
             ],
             "images": [
-              "https://image.edaily.co.kr/images/Photo/files/NP/S/2026/11/PS26112800302.jpg"
+              "https://img1.yna.co.kr/photo/cms/2025/12/03/41/PCM20251203000141990_P4.jpg"
             ],
             "press": [
-              "이데일리",
-              "톱스타뉴스"
+              "연합뉴스",
+              "SBS"
             ],
             "headlines": [
-              "故 박동빈 떠난지 7개월…아내 이상이, 배우 복귀한다",
-              "故 박동빈 아내 이상이 , 스크린 복귀"
+              "인터넷우체국 해킹으로 개인정보 유출…하루치만 11만3천여명",
+              "인터넷우체국 개인정보 유출 …하루치만 11만 3천여 명"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-11-28T09:30:27.302Z"
+            "collectedAt": "2026-11-28T17:46:57.625Z"
           }
         },
         {
           "id": "naver-7",
           "rank": 7,
-          "keyword": "이해욱 회장 질책과 갑질 논란",
-          "title": "이해욱 회장 질책과 갑질 논란",
-          "rawKeyword": "이해욱 회장 질책과 갑질 논란",
+          "keyword": "맨유 경기",
+          "title": "맨유 경기",
+          "rawKeyword": "맨유 경기",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 94,
           "source": "naver",
           "expansions": [
-            "갑질 뜻",
-            "직장내 갑질",
-            "직장갑질119",
-            "갑질아파트",
-            "갑질신고",
-            "직장내 갑질 신고",
-            "공무원 갑질신고",
-            "호카 갑질"
+            "맨유 경기일정",
+            "맨유 경기 결과",
+            "맨유 경기장",
+            "맨유 경기 티켓",
+            "맨유 경기일정 10월",
+            "맨유 경기 티켓 가격",
+            "맨유 경기 예매",
+            "맨유 경기 보는법"
           ],
-          "expansionSeed": "갑질",
+          "expansionSeed": "맨유 경기",
           "insight": {
             "titles": {
-              "seo": "이해욱 회장 질책과 갑질 논란 최신 이슈와 핵심 내용 정리",
-              "home": "이해욱 회장 질책과 갑질 논란, DL그룹 회장, 질책하다 '논란의 한밤중 수백명 호출' 관련 확인할 점",
-              "topic": "이해욱 회장 질책과 갑질 논란",
+              "seo": "맨유 경기 최신 이슈와 핵심 내용 정리",
+              "home": "맨유 경기, '박살, 박살, 대박살' 맨유, 브렌트포드에 0-4 완패...10경기 무승→19위→이제 꼴찌 추락 위기 관련 확인할 점",
+              "topic": "맨유 경기",
               "topicGroup": "네이버 실시간 검색어"
             },
             "facts": [
               {
-                "text": "이해욱 DL그룹 회장이 실적 부진의 부서 직원 400명을 한밤중에 호출한 사건으로 물의를 빚고 있다.",
+                "text": "맨체스터 유나이티드가 감독을 바꾸고도 처참하게 무너졌다.",
                 "sourceIndex": 0
               },
               {
-                "text": "이해욱 DL그룹 회장 이 계열사 경영진과의 회의에서 실적 부진 등을 질책 하다 밤 10시쯤 해당 부서 전 직원에게 출근을 지시한 것으로 확인됐다.",
+                "text": "맨유 부임 후 공식전 2 경기 에서 1무 1패다. 맨유 는 전반 33분 스포르팅의 루이스 수아레스에게 페널티킥 선제골을 내주며 끌려갔다.",
                 "sourceIndex": 1
               }
             ],
             "links": [
               {
-                "url": "https://economist.co.kr/article/view/ecn202611280006",
-                "press": "이코노미스트"
+                "url": "http://www.osen.co.kr/article/G1112916450",
+                "press": "OSEN"
               },
               {
-                "url": "https://www.seoul.co.kr/news/society/2026/11/28/20261128500018?wlog_tag3=naver",
-                "press": "서울신문"
+                "url": "https://www.newsis.com/view/NISX20261126_0003883659",
+                "press": "뉴시스"
               }
             ],
             "images": [
-              "https://economist.co.kr/data/ecn/image/2025/05/28/ecn20250528000090.800x.0.jpg"
+              "http://file.osen.co.kr/article_thumb/2026/11/29/202611290211775651_6b0b0c5867bdf_300x.jpg"
             ],
             "press": [
-              "이코노미스트",
-              "서울신문"
+              "OSEN",
+              "뉴시스"
             ],
             "headlines": [
-              "DL그룹 회장, 질책하다 '논란의 한밤중 수백명 호출'",
-              "DL그룹 회장 , 밤 10시 직원 400여명 호출…새벽 귀가시켜"
+              "'박살, 박살, 대박살' 맨유, 브렌트포드에 0-4 완패...10경기 무승→19위→이제 꼴찌 추락 위기",
+              "포체티노의 맨유 또 승리 실패…스포르팅과 2-2 무승부"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-11-28T09:30:27.302Z"
+            "collectedAt": "2026-11-28T17:46:57.625Z"
           }
         },
         {
           "id": "naver-8",
           "rank": 8,
-          "keyword": "밤 10시 직원 호출",
-          "title": "밤 10시 직원 호출",
-          "rawKeyword": "밤 10시 직원 호출",
+          "keyword": "굿파트너 2",
+          "title": "굿파트너 2",
+          "rawKeyword": "굿파트너 2",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 93,
           "source": "naver",
           "expansions": [
-            "10시출근제",
-            "10시 10분",
-            "10시 출근",
-            "10시간 수면",
-            "10시58분",
-            "수능날 출근 10시",
-            "호출벨",
-            "호출벨진동벨"
+            "굿파트너 2화",
+            "굿파트너 2화 줄거리",
+            "굿파트너 2회",
+            "굿파트너 2화 등장인물",
+            "드라마 굿파트너 2",
+            "굿파트너 2 시간",
+            "굿파트너 2회 줄거리",
+            "굿파트너 2회 등장인물"
           ],
-          "expansionSeed": "10시",
+          "expansionSeed": "굿파트너 2",
           "insight": {
             "titles": {
-              "seo": "밤 10시 직원 호출 최신 이슈와 핵심 내용 정리",
-              "home": "밤 10시 직원 호출, [속보]밤 10시에 직원 400명 호출한 DL 회장…귀가했던 직원들까지 새벽에야 퇴근 관련 확인할 점",
-              "topic": "밤 10시 직원 호출",
+              "seo": "굿파트너 2 최신 이슈와 핵심 내용 정리",
+              "home": "굿파트너 2, '굿파트너2' 장나라 vs 박해진, '이혼 테크' 사건 두고 법정공방 '팽팽' 관련 확인할 점",
+              "topic": "굿파트너 2",
               "topicGroup": "네이버 실시간 검색어"
             },
             "facts": [
               {
-                "text": "이해욱 DL그룹 회장이 계열사 경영진과 실적 부진 문제를 논의하던 중 한밤중에 해당 부서 전 직원에게 출근을 지시한 것으로 확인돼 논란이 일고 있다. 28일 관련 업계에 따르면 이 회장은 전날 오후부터 계열사인 DL이앤씨의 플랜트 부문 설계실 회의를 주재했다.",
+                "text": "'굿파트너2' 장나라 vs 박해진, '이혼 테크' 사건 두고 법정공방 '팽팽'2026.11.28 오후 05:54구글에서 뉴스1 즐겨찾기AI 요약 정보‘굿파트너2’ 차은경·박태수, 이혼 테크 법정 공방재산분할 목적 결혼…리봄·태수 법정 대결차은경, 눈물 훔치는 딸 재희 보며 분노구글에서 뉴스1 즐겨찾기SBSSBSSBSSBSSBS관련 키워드굿파트너2장나라김혜윤'배성재♥' 김다영, 12월 출산 앞두고 2세 성별 공개…\"늠름한 아들\"'임신' 박하나, 만석 지하철서 비어있는 임산부석에 감동…\"감사합니다\"주요 기사'홍민기와 사생활 의혹 대립' 전 연인 실종…마포대교 마지막 신호임찬규♥손새은 12월 결혼…'처형' 손나은까지 '스타 가족' 탄생LJ, 이선정과 초고속 파경 14년만에 심경…\"이혼했을 때도 사랑\"\"얼굴이 왜 이래?\" S.E.S.",
                 "sourceIndex": 0
               },
               {
-                "text": "밤 10시 쯤 플랜트 설계실 전 직원 을 회사로 호출 한 것으로 전해졌습니다. 당초 회의에는 이 회장과 경영진, 팀장급 보직자들만 참석했지만, 이 회장은 회의에서 올해 플랜트 부문에서 발생한 사망사고와 일부 프로젝트의 적자 문제를 지적하다",
+                "text": "' 굿파트너2 ' 시청률 11.1% (제공: SBS) ' 굿파트너2 ' 김혜윤이 첫 이혼 사건을 통해 장나라만의 특별한 승소 전략을 깨달았다. 지난 27일 방송된 SBS 금토드라마 ' 굿파트너2 ' 3회에서는 '법무법인 리봄'에서 첫 이혼 사건을 맡은 강혜성(김혜윤 분)의 고군분투가 그려졌다.",
                 "sourceIndex": 1
               }
             ],
             "links": [
               {
-                "url": "https://www.munhwa.com/article/11634754?ref=naver",
-                "press": "문화일보"
+                "url": "https://www.news1.kr/entertain/broadcast-tv/6369203",
+                "press": "뉴스1"
               },
               {
-                "url": "https://imnews.imbc.com/news/2026/econo/article/6869300_36932.html",
-                "press": "MBC"
+                "url": "https://www.bntnews.co.kr/article/view/bnt202611280011",
+                "press": "bnt뉴스"
               }
             ],
             "images": [
-              "https://wimg.munhwa.com/news/cms/2026/11/28/news-p.v1.20261128.491f618d392e4de9b14b363eac0e2e68_R.jpg"
+              "https://i3n.news1.kr/system/photos/2026/11/28/8237674/high.jpg"
             ],
             "press": [
-              "문화일보",
-              "MBC"
+              "뉴스1",
+              "bnt뉴스"
             ],
             "headlines": [
-              "[속보]밤 10시에 직원 400명 호출한 DL 회장…귀가했던 직원들까지 새벽에야 퇴근",
-              "DL그룹 회장, 실적 부진 부서 직원 수백명 한밤 호출"
+              "'굿파트너2' 장나라 vs 박해진, '이혼 테크' 사건 두고 법정공방 '팽팽'",
+              "' 굿파트너2 ' 시청률 11.1%"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-11-28T09:30:27.302Z"
+            "collectedAt": "2026-11-28T17:46:57.625Z"
           }
         },
         {
           "id": "naver-9",
           "rank": 9,
-          "keyword": "이자계산기",
-          "title": "이자",
-          "rawKeyword": "이자",
+          "keyword": "김용준 전 헌법재판소장 별세",
+          "title": "김용준 전 헌법재판소장 별세",
+          "rawKeyword": "김용준 전 헌법재판소장 별세",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 92,
           "source": "naver",
           "expansions": [
-            "이자계산기",
-            "대출이자계산기",
-            "예금이자계산기",
-            "이자카야",
-            "이자 뜻",
-            "이자반",
-            "이장원",
-            "이장우"
+            "sg워너비 김용준",
+            "김용준 교수",
+            "김용준 나무위키",
+            "김용준 결혼했나요",
+            "김용준 와이프",
+            "별세 뜻",
+            "배우 김혜숙 별세",
+            "김혜자 별세"
           ],
-          "expansionSeed": "이자",
+          "expansionSeed": "김용준",
           "insight": {
             "titles": {
-              "seo": "이자계산기 최신 이슈와 핵심 내용 정리",
-              "home": "이자계산기, 기업은행 '매월 이자주는 통장' 선봬 관련 확인할 점",
-              "topic": "이자계산기",
+              "seo": "김용준 전 헌법재판소장 별세 최신 이슈와 핵심 내용 정리",
+              "home": "김용준 전 헌법재판소장 별세, 김용준 전 헌법재판소장 별세…지체장애인으로 첫 대법관 지내 관련 확인할 점",
+              "topic": "김용준 전 헌법재판소장 별세",
               "topicGroup": "네이버 실시간 검색어"
             },
             "facts": [
               {
-                "text": "[데일리한국 임유진 기자] IBK기업은행이 매달 이자를 지급하는 방식의 중소기업금융채권(이표채) 상품 ‘매월 이자주는 통장’을 출시했다고 밝혔다.16일 기업은행에 따르면 지난 12일부터 개인 고객을 대상으로 해당 상품의 판매를 시작했다. 만기는 1년, 2년, 3년 가운데 선택 가능하며 최소 가입 금액은 10만 원이다. 가입은 영업점 창구 외에 모바일뱅킹 앱(i-ONE Bank)과 IBK모바일브랜치를 통해 비대면으로도 진행된다.적용 금리는 이날 기준 1년 만기 세전 연 3.85% 수준이다.",
+                "text": "(서울=연합뉴스) 이미령 기자 = 김용준 전 헌법재판소장이 27일 오후 7시 5분 별세했다.",
                 "sourceIndex": 0
               },
               {
-                "text": "계약 당시 건물주가 됐다는 기쁨도 컸지만 이자 부담에 밤새 계산기 를 두드렸다고 털어놨다. 더 큰 이자 …공실에 흔들린 건물주 건물을 매입한 이후에는 예상하지 못한 문제가 잇따랐다.",
+                "text": "재임 중 과외금지·동성동본 혼인금지 위헌결정 김용준 전 (前) 헌법재판소장 이 27일 오후 7시 5분 별세 했다. 1938년 서울에서 태어난 고인은 세 살 때 소아마비를 앓아 지체장애 2급을 판정받았다.",
                 "sourceIndex": 1
               }
             ],
             "links": [
               {
-                "url": "https://daily.hankooki.com/news/articleView.html?idxno=1425487",
-                "press": "데일리한국"
+                "url": "https://www.yna.co.kr/view/AKR20261128047900004?input=1195m",
+                "press": "연합뉴스"
               },
               {
-                "url": "https://realty.chosun.com/site/data/html_dir/2026/11/23/2026112301639.html",
-                "press": "땅집고"
+                "url": "https://biz.chosun.com/topics/topics_social/2026/11/28/3IHVAEXDVRAZDET2C7556Q3ZWM/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+                "press": "조선비즈"
               }
             ],
             "images": [
-              "https://cdn.daily.hankooki.com/news/thumbnail/202611/1425487_1603853_1531_v150.jpg"
+              "https://img8.yna.co.kr/etc/inner/KR/2026/11/28/AKR20261128047900004_01_i_P4.jpg"
             ],
             "press": [
-              "데일리한국",
-              "땅집고"
+              "연합뉴스",
+              "조선비즈"
             ],
             "headlines": [
-              "기업은행 '매월 이자주는 통장' 선봬",
-              "건물주 꿈 이뤄도 알바까지 알아본 여배우 \"월 이자 만 1300만원\""
+              "김용준 전 헌법재판소장 별세…지체장애인으로 첫 대법관 지내",
+              "김용준 전 헌법재판소장 별세 …향년 87세"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-11-28T09:30:27.302Z"
+            "collectedAt": "2026-11-28T17:46:57.625Z"
           }
         },
         {
           "id": "naver-10",
           "rank": 10,
-          "keyword": "KB BNK 꺾고 3연승",
-          "title": "KB BNK 꺾고 3연승",
-          "rawKeyword": "KB BNK 꺾고 3연승",
+          "keyword": "강금실 무보수 명예직",
+          "title": "강금실 무보수 명예직",
+          "rawKeyword": "강금실 무보수 명예직",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 91,
           "source": "naver",
           "expansions": [
-            "KB 자동차보험",
-            "3연승 뜻",
-            "3연승 3연패 뜻",
-            "BNK 썸",
-            "BNK금융지주",
-            "BNK 피어엑스",
-            "kb손해보험",
-            "kb차차차"
+            "강금실 나무위키",
+            "강금실프로필",
+            "강금실 국정원장",
+            "강금실고향",
+            "강금실 자녀",
+            "강금실장관",
+            "강금실 학력",
+            "강금실 중국"
           ],
-          "expansionSeed": "KB",
+          "expansionSeed": "강금실",
           "insight": {
             "titles": {
-              "seo": "KB BNK 꺾고 3연승 최신 이슈와 핵심 내용 정리",
-              "home": "KB BNK 꺾고 3연승, 여자농구 박지수, 통산 160경기 더블더블…KB, BNK 꺾고 3연승 관련 확인할 점",
-              "topic": "KB BNK 꺾고 3연승",
+              "seo": "강금실 무보수 명예직 최신 이슈와 핵심 내용 정리",
+              "home": "강금실 무보수 명예직, 강금실 \"中특별고문, 박근혜 정부 시기 친선차원 무보수 명예직\" 관련 확인할 점",
+              "topic": "강금실 무보수 명예직",
               "topicGroup": "네이버 실시간 검색어"
             },
             "facts": [
               {
-                "text": "(서울=연합뉴스) 최태용 기자 = 여자프로농구 박지수가 역대 최다 더블더블 기록을 160경기로 늘리며 청주 KB의 3연승을 이끌었다.",
+                "text": "",
                 "sourceIndex": 0
               },
               {
-                "text": "여자프로농구 선두 인천 신한은행이 노구치 사쿠라의 맹활약에 힘입어 4 연승 을 내달렸다.",
+                "text": "강금실 국가정보원장 후보자는 28일 중국 지방정부의 특별고문 이력에 대해 \"박근혜 정부 시기 친선 차원의 무보수 명예직 에 위촉된 것\"이라고 밝혔다.",
                 "sourceIndex": 1
               }
             ],
             "links": [
               {
-                "url": "https://www.yna.co.kr/view/AKR20261128038500007?input=1195m",
+                "url": "https://www.yna.co.kr/view/AKR20261128043100504?input=1195m",
                 "press": "연합뉴스"
               },
               {
-                "url": "https://www.newsis.com/view/NISX20261123_0003880016",
-                "press": "뉴시스"
+                "url": "https://www.jasm.co.kr/news/view/326783/?sc=Naver",
+                "press": "중앙신문"
               }
             ],
             "images": [
-              "https://img5.yna.co.kr/etc/inner/KR/2026/11/28/AKR20261128038500007_01_i_P4.jpg"
+              "https://img5.yna.co.kr/photo/yna/YH/2026/10/28/PYH2026102805690001300_P4.jpg"
             ],
             "press": [
               "연합뉴스",
-              "뉴시스"
+              "중앙신문"
             ],
             "headlines": [
-              "여자농구 박지수, 통산 160경기 더블더블…KB, BNK 꺾고 3연승",
-              "'사쿠라 22점 폭발' 선두 신한은행, 진안 복귀한 하나은행 꺾고 4 연승 질..."
+              "강금실 \"中특별고문, 박근혜 정부 시기 친선차원 무보수 명예직\"",
+              "강금실 \"中특별고문, 박근혜정부 때 친선 차원 무보수 명예직 \""
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-11-28T09:30:27.302Z"
+            "collectedAt": "2026-11-28T17:46:57.625Z"
           }
         }
       ]
@@ -634,615 +634,584 @@
         {
           "id": "daum-1",
           "rank": 1,
-          "keyword": "dl 이앤씨",
-          "title": "dl 이앤씨",
-          "rawKeyword": "dl 이앤씨",
+          "keyword": "조은희셰프",
+          "title": "조은희셰프",
+          "rawKeyword": "조은희셰프",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
           "priority": 100,
           "source": "daum",
-          "expansions": [
-            "dl 이앤씨 인원",
-            "dl이앤씨",
-            "dl이앤씨 주가",
-            "dl이앤씨 아파트",
-            "dl이앤씨 연봉",
-            "dl이앤씨 채용",
-            "dl이앤씨 본사",
-            "dl이앤씨 중대재해"
-          ],
-          "expansionSeed": "dl 이앤씨",
+          "expansions": [],
           "insight": {
             "titles": {
-              "seo": "dl 이앤씨 최신 이슈와 핵심 내용 정리",
-              "home": "dl 이앤씨, DL그룹 회장, 실적 부진 부서직원 수백명 한밤 호출 '물의' 관련 확인할 점",
-              "topic": "dl 이앤씨",
+              "seo": "조은희셰프 최신 이슈와 핵심 내용 정리",
+              "home": "조은희셰프, Attention Required! 관련 확인할 점",
+              "topic": "조은희셰프",
               "topicGroup": "다음 실시간 검색어"
             },
             "facts": [
               {
-                "text": "(서울=연합뉴스) 임기창 기자 = 이해욱 DL그룹 회장이 계열사 보직자 회의에서 실적 부진 문제를 지적하다",
+                "text": "'아시아 최고 여성 셰프'로 선정된 조은희 셰프 는 자신의 소울푸드인 '팥칼국수'를 직접 선보인다. 믹서기 대신 손으로 팥을 일일이 으깨 정성껏 완성한 진한 팥 국물에 이영자와 붐 모두 감탄을 금치 못했다는 후문.",
                 "sourceIndex": 0
               },
               {
-                "text": "28일 관련 업계에 따르면 이 회장은 전날 오후부터 계열사인 DL이앤씨 의 플랜트 부문 설계실 회의를 주재했다. 당초 회의 참석 대상은 이 회장과 경영진, 팀장급 보직자들이었다.",
+                "text": "'아시아 최고 여성 셰프상'을 수상한 조은희 셰프 부터 국내 유일의 미슐랭 3스타 셰프 강민구까지 현역 요리사들이 주축을 이루는 자리다. 요리사나 외식업 전문가가 아닌 이영자는 방송 촬영을 계기로 170번째 난로회에 입성하게 됐다.",
                 "sourceIndex": 1
               }
             ],
             "links": [
               {
-                "url": "https://www.yna.co.kr/view/AKR20261128027900003?input=1195m",
-                "press": "연합뉴스"
+                "url": "https://www.bntnews.co.kr/article/view/bnt202611280085",
+                "press": "bnt뉴스"
               },
               {
-                "url": "https://www.munhwa.com/article/11634754?ref=naver",
-                "press": "문화일보"
+                "url": "https://www.tenasia.co.kr/article/2026112738204",
+                "press": "텐아시아"
               }
             ],
             "images": [
-              "https://img3.yna.co.kr/photo/cms/2021/04/08/69/PCM20210408000169990_P4.jpg"
+              "https://search.pstatic.net/common/?src=https%3A%2F%2Fimgnews.pstatic.net%2Fimage%2Forigin%2F5191%2F2026%2F11%2F28%2F537730.jpg&type=fface200_200&expire=2&refresh=true"
             ],
             "press": [
-              "연합뉴스",
-              "문화일보"
+              "bnt뉴스",
+              "텐아시아"
             ],
             "headlines": [
-              "DL그룹 회장, 실적 부진 부서직원 수백명 한밤 호출 '물의'",
-              "[속보]밤 10시에 직원 400명 호출한 DL 회장…귀가했던 직원들까지 새벽..."
+              "Attention Required!",
+              "연예인 특혜인가…이영자, 톱 셰프 모임에 명함까지 돌리며 영업 ('전참..."
             ],
-            "extraction": "playwright",
-            "collectedAt": "2026-11-28T09:30:27.302Z"
+            "extraction": "search-card",
+            "collectedAt": "2026-11-28T17:46:57.625Z"
           }
         },
         {
           "id": "daum-2",
           "rank": 2,
-          "keyword": "유리 백덤블링 4회 연속 성공",
-          "title": "유리 백덤블링 4회 연속 성공",
-          "rawKeyword": "유리 백덤블링 4회 연속 성공",
+          "keyword": "신지아 그랑프리 첫 우승",
+          "title": "신지아 그랑프리 첫 우승",
+          "rawKeyword": "신지아 그랑프리 첫 우승",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
           "priority": 99,
           "source": "daum",
           "expansions": [
-            "유리사",
-            "유리 소녀시대",
-            "소녀시대 유리",
-            "유리 버리는법",
-            "유리사 학력",
-            "유리사 나무위키",
-            "유리아크림",
-            "성공회대학교"
+            "피겨 신지아",
+            "신지아 나무위키",
+            "신지아 바이올린",
+            "신지아로카",
+            "신지아로카원산지",
+            "그랑프리 신림",
+            "f1 그랑프리",
+            "피겨 그랑프리"
           ],
-          "expansionSeed": "유리",
+          "expansionSeed": "신지아",
           "insight": {
             "titles": {
-              "seo": "유리 백덤블링 4회 연속 성공 최신 이슈와 핵심 내용 정리",
-              "home": "유리 백덤블링 4회 연속 성공, 유리, 백 덤블링 4회 연속 성공! '까만콩' 과거 사진 대공개 (나혼산) 관련 확인할 점",
-              "topic": "유리 백덤블링 4회 연속 성공",
+              "seo": "신지아 그랑프리 첫 우승 최신 이슈와 핵심 내용 정리",
+              "home": "신지아 그랑프리 첫 우승, 1.81점 뒤집었다…‘인간 토끼’ 신지아 , 시니어 그랑프리 첫 우승 관련 확인할 점",
+              "topic": "신지아 그랑프리 첫 우승",
               "topicGroup": "다음 실시간 검색어"
             },
             "facts": [
               {
-                "text": "소녀시대 유리가 ‘액션 꿈나무’ 면모를 드러냈다. 11월 27일 방송된 MBC ‘나 혼자 산다’(연출 허항, 강지희, 김진경, 문기영, 정지운, 김규리)에서는 김대호가 던의 집에 처음 방문하는 모습과 소녀시대 유리가 제주도가 아닌 서울에서 보내는 일상이 공개됐다.",
+                "text": "신지아 는 28일 일본 도쿄 게이오 아레나에서 막을 내린 2026~2027 국제빙상경기연맹(ISU) 피겨스케이팅 그랑프리 시리즈 제6차 대회 ‘NHK 트로피’ 여자 싱글에서 총점 220.84점을 받아 우승 을 차지했다.",
                 "sourceIndex": 0
               },
               {
-                "text": "소녀시대 유리 가 서울에서 도파민이 폭발해 못 하던 연속 백덤블링 까지 해냈다. 이에 선생님이 뒷스완 두 개를 제안하자 긴장한 채로 도전한 유리 는 두 번은 물론이고 연속 네 바퀴에 성공 해 놀라움을 자아냈다.",
+                "text": "AFP | 서울=한스경제 신희재 기자 | 피겨스케이팅 여자 싱글 신지아 (18·세화여고)가 생애 첫 시니어 그랑프리 정상에 올랐다. 2위였던 신지아 는 총점 220.84로 214.57의 지바 모네(일본)를 제치고 금메달을 목에 걸었다.",
                 "sourceIndex": 1
               }
             ],
             "links": [
               {
-                "url": "http://enews.imbc.com/News/RetrieveNewsInfo/526307",
-                "press": "MBC연예"
+                "url": "https://www.donga.com/news/Sports/article/all/20261128/135107941/1",
+                "press": "동아일보"
               },
               {
-                "url": "https://www.newsen.com/news_view.php?uid=202611272239516110",
-                "press": "뉴스엔"
+                "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=888295",
+                "press": "한스경제"
               }
             ],
             "images": [
-              "https://talkimg.imbc.com/TVianUpload/tvian/TViews/image/2026/11/28/d02f3926-4a1b-4d39-a609-0196fb16d5ff.jpg"
+              "https://search.pstatic.net/common/?src=https%3A%2F%2Fimgnews.pstatic.net%2Fimage%2Forigin%2F020%2F2026%2F11%2F28%2F3765923.jpg&type=fface200_200&expire=2&refresh=true"
             ],
             "press": [
-              "MBC연예",
-              "뉴스엔"
+              "동아일보",
+              "한스경제"
             ],
             "headlines": [
-              "유리, 백 덤블링 4회 연속 성공! '까만콩' 과거 사진 대공개 (나혼산)",
-              "유리 , 제주 좋다더니 서울 올라와 도파민 폭발‥ 백덤블링 연속 4회 성공 ..."
+              "1.81점 뒤집었다…‘인간 토끼’ 신지아 , 시니어 그랑프리 첫 우승",
+              "피겨 신지아 , 시니어 그랑프리 첫 우승 … 유영 3위"
             ],
-            "extraction": "playwright",
-            "collectedAt": "2026-11-28T09:30:27.302Z"
+            "extraction": "search-card",
+            "collectedAt": "2026-11-28T17:46:57.625Z"
           }
         },
         {
           "id": "daum-3",
           "rank": 3,
-          "keyword": "포스코 노사 임금교섭 타결",
-          "title": "포스코 노사 임금교섭 타결",
-          "rawKeyword": "포스코 노사 임금교섭 타결",
+          "keyword": "유지애 결혼식",
+          "title": "유지애 결혼식",
+          "rawKeyword": "유지애 결혼식",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
           "priority": 98,
           "source": "daum",
           "expansions": [
-            "포스코퓨처엠",
-            "포스코홀딩스",
-            "포스코dx",
-            "포스코 임금협상",
-            "포스코 채용",
-            "포스코인터내셔널",
-            "포스코엠텍",
-            "포스코 노조"
+            "유지애 곽시양",
+            "러블리즈 유지애",
+            "곽시양 유지애",
+            "결혼식 하객룩",
+            "결혼식 축의금",
+            "결혼식 복장",
+            "결혼식 답례품",
+            "결혼식 비용"
           ],
-          "expansionSeed": "포스코",
+          "expansionSeed": "유지애",
           "insight": {
             "titles": {
-              "seo": "포스코 노사 임금교섭 타결 최신 이슈와 핵심 내용 정리",
-              "home": "포스코 노사 임금교섭 타결, 포스코 노사 임금교섭 진통 끝에 최종 타결…노조원 65% 찬성 관련 확인할 점",
-              "topic": "포스코 노사 임금교섭 타결",
+              "seo": "유지애 결혼식 최신 이슈와 핵심 내용 정리",
+              "home": "유지애 결혼식, 곽시양♥유지애, 결혼 당일 나란히 큰절…\"행복하게 살게요\" [N샷] 관련 확인할 점",
+              "topic": "유지애 결혼식",
               "topicGroup": "다음 실시간 검색어"
             },
             "facts": [
               {
-                "text": "(포항=연합뉴스) 손대성 기자 = 포스코 노사의 임금 교섭이 최종 타결됐다.",
+                "text": "한편 곽시양과 유지애 는 이날 모처에서 결혼식 을 올리고 부부의 연을 맺는다. 결혼식 은 양가 가족과 친인척, 가까운 지인들이 참석한 가운데 비공개로 진행된다.",
                 "sourceIndex": 0
               },
               {
-                "text": "포스코 노사 의 올해 임금 및 단체협약(임단협) 교섭 이 타결 됐다. 28일 포스코 에 따르면 이날 노동조합이 실시한 임단협 2차 잠정합의안에 대한 조합원 찬반투표에서 찬성률 66%로 임단협 합의안이 가결됐다.",
+                "text": "유지애 행복해\"라는 글과 함께 곽시양, 유지애 의 결혼식 현장이 담긴 사진을 공개했다. 화이트 슈트를 입은 곽시양과 꽃 장식이 돋보이는 드레스를 입은 유지애 의 모습이 눈길을 끈다.",
                 "sourceIndex": 1
               }
             ],
             "links": [
               {
-                "url": "https://www.yna.co.kr/view/AKR20261128041800053?input=1195m",
-                "press": "연합뉴스"
+                "url": "https://www.news1.kr/entertain/celebrity-topic/6369227",
+                "press": "뉴스1"
               },
               {
-                "url": "https://www.edaily.co.kr/News/Read?newsId=01722006645650312&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-                "press": "이데일리"
+                "url": "https://www.starnewskorea.com/star/2026/11/28/2026112820321042654",
+                "press": "스타뉴스"
               }
             ],
             "images": [
-              "https://img4.yna.co.kr/photo/cms/2026/09/21/01/PCM20260921000001990_P4.jpg"
+              "https://i3n.news1.kr/system/photos/2026/11/28/8237724/high.jpg"
             ],
             "press": [
-              "연합뉴스",
-              "이데일리"
+              "뉴스1",
+              "스타뉴스"
             ],
             "headlines": [
-              "포스코 노사 임금교섭 진통 끝에 최종 타결…노조원 65% 찬성",
-              "[속보] 포스코 노조, 임단협 2차 잠정합의안 가결"
+              "곽시양♥유지애, 결혼 당일 나란히 큰절…\"행복하게 살게요\" [N샷]",
+              "곽시양♥ 유지애 , 결혼식 현장 포착..러블리즈도 울고 웃었다 \"잘가\"[스타..."
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-11-28T09:30:27.302Z"
+            "collectedAt": "2026-11-28T17:46:57.625Z"
           }
         },
         {
           "id": "daum-4",
           "rank": 4,
-          "keyword": "그냥 사람 친구",
-          "title": "그냥 사람 친구",
-          "rawKeyword": "그냥 사람 친구",
+          "keyword": "정수빈 당구선수",
+          "title": "정수빈 당구선수",
+          "rawKeyword": "정수빈 당구선수",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
           "priority": 97,
           "source": "daum",
           "expansions": [
-            "그냥 사람 친구 촬영 장소",
-            "그냥 사람 친구 몇부작",
-            "그냥 사람 친구 나무위키",
-            "그냥 사람 친구 편성표",
-            "그냥 사람 친구 넷플릭스",
-            "그냥 사람 친구 재방송",
-            "그냥 사람 친구 정연",
-            "그냥 사람 친구 출연진"
+            "정수빈 당구선수 인스타",
+            "정수빈 당구선수 나무위키"
           ],
-          "expansionSeed": "그냥 사람 친구",
+          "expansionSeed": "정수빈 당구선수",
           "insight": {
             "titles": {
-              "seo": "그냥 사람 친구 최신 이슈와 핵심 내용 정리",
-              "home": "그냥 사람 친구, Attention Required! 관련 확인할 점",
-              "topic": "그냥 사람 친구",
+              "seo": "정수빈 당구선수 최신 이슈와 핵심 내용 정리",
+              "home": "정수빈 당구선수, '여제' 김가영 vs '신성' 정수빈…여자 프로당구 LPBA 결승 '빅뱅' 관련 확인할 점",
+              "topic": "정수빈 당구선수",
               "topicGroup": "다음 실시간 검색어"
             },
             "facts": [
               {
-                "text": "그냥사람친구 ' 그냥사람친구 '가 최고 시청률 6.5%를 기록하며 순조로운 출발을 알렸다. 이서진, 한지민, 김용건, 박정수, 몬스타엑스 주헌, 트와이스 정연이 네덜란드 암스테르담에서 특별한 우정 여행을 시작했다.",
+                "text": "' 당구 여제' 김가영(하나카드)과 '신성' 정수빈 (NH농협카드)의 결승 맞대결이 성사됐다. 누적 상금 9억 7600만 원을 기록한 김가영은 우승 시 상금 4000만 원을 받아 LPBA 선수 최초로 누적 상금 10억 원을 돌파하게 된다.",
                 "sourceIndex": 0
               },
               {
-                "text": "지난 27일 방송된 tvN 예능 프로그램 ‘ 그냥사람친구 ’에서는 이서진, 한지민, 김용건, 박정수, 몬스타엑스 주헌, 트와이스 정연 등 6명의 출연진이 여행을 앞두고 사전 모임을 갖는 모습이 그려졌다.",
+                "text": "'휴온스 PBA-LPBA 챔피언십' 여자부 결승에 진출한 김가영 당구선수와 정수빈 당구선수 . 김가영 당구선수와 정수빈 당구선수 가 여자 프로당구(LPBA) 우승컵을 놓고 맞붙는다.",
                 "sourceIndex": 1
               }
             ],
             "links": [
               {
-                "url": "https://www.bntnews.co.kr/article/view/bnt202611280050",
-                "press": "bnt뉴스"
+                "url": "https://www.news1.kr/sports/general-sport/6369052",
+                "press": "뉴스1"
               },
               {
-                "url": "https://www.mk.co.kr/article/12220635",
-                "press": "매일경제"
+                "url": "https://www.cbci.co.kr/news/articleView.html?idxno=631660",
+                "press": "CBC뉴스"
               }
             ],
             "images": [
-              "https://search.pstatic.net/common/?src=https%3A%2F%2Fimgnews.pstatic.net%2Fimage%2Forigin%2F5191%2F2026%2F11%2F28%2F537689.jpg&type=fface200_200&expire=2&refresh=true"
+              "https://i3n.news1.kr/system/photos/2026/11/28/8237393/high.jpg"
             ],
             "press": [
-              "bnt뉴스",
-              "매일경제"
+              "뉴스1",
+              "CBC뉴스"
             ],
             "headlines": [
-              "Attention Required!",
-              "“팬티만 빼고 다 벗어야 한다”…박정수 돌발발언에 한지민의 반응"
+              "'여제' 김가영 vs '신성' 정수빈…여자 프로당구 LPBA 결승 '빅뱅'",
+              "김가영 당구선수, 정수빈 당구선수 와 결승 격돌…통산 20승·상금 10억원..."
             ],
-            "extraction": "search-card",
-            "collectedAt": "2026-11-28T09:30:27.302Z"
+            "extraction": "playwright",
+            "collectedAt": "2026-11-28T17:46:57.625Z"
           }
         },
         {
           "id": "daum-5",
           "rank": 5,
-          "keyword": "홍민기 전 연인 실종",
-          "title": "홍민기 전 연인 실종",
-          "rawKeyword": "홍민기 전 연인 실종",
+          "keyword": "1252회 로또 당첨 번호",
+          "title": "1252회 로또 당첨 번호",
+          "rawKeyword": "1252회 로또 당첨 번호",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
           "priority": 96,
           "source": "daum",
           "expansions": [
-            "배우 홍민기",
-            "홍민기 나무위키",
-            "롯데 홍민기",
-            "홍민기목사",
-            "홍민기 배우",
-            "홍민기 폭로",
-            "트리거 홍민기",
-            "홍민기 트리거"
+            "1252회 로또당첨번호",
+            "1252회 로또당첨번호조회"
           ],
-          "expansionSeed": "홍민기",
+          "expansionSeed": "1252회 로또 당첨 번호",
           "insight": {
             "titles": {
-              "seo": "홍민기 전 연인 실종 최신 이슈와 핵심 내용 정리",
-              "home": "홍민기 전 연인 실종, 마포대교 일대서 마지막 신호…홍민기 전 연인 ‘실종’, 경찰 수사 - 매일경제 관련 확인할 점",
-              "topic": "홍민기 전 연인 실종",
+              "seo": "1252회 로또 당첨 번호 최신 이슈와 핵심 내용 정리",
+              "home": "1252회 로또 당첨 번호, 403 Forbidden 관련 확인할 점",
+              "topic": "1252회 로또 당첨 번호",
               "topicGroup": "다음 실시간 검색어"
             },
             "facts": [
               {
-                "text": "배우 홍민기와 사생활 논란을 두고 진실공방을 벌여온 전 연인 A씨가 실종돼 경찰이 수색에 나선 것으로 알려졌다. 27일 파이낸셜뉴스에 따르면 이날 오전 A씨 가족은 경찰에 실종 신고를 접수했다.",
+                "text": "제 1252회 로또 복권 1등 당첨번호 는 ‘9, 19, 23, 28, 33, 44’로 정해졌다. 28일 로또 복권 운영사 동행복권에 따르면 6개 번호 를 모두 맞힌 1등은 16명으로 각각 17억5909만9758원을 받는다.",
                 "sourceIndex": 0
               },
               {
-                "text": "배우 홍민기 와 사생활 의혹을 두고 진실공방을 벌여온 전 연인 A씨가 실종 돼 경찰이 수색에 나섰다. 27일 파이낸셜뉴스에 따르면 이날 오전 A씨 가족은 경찰에 실종 신고를 접수했다.",
+                "text": "로또 1252회 당첨번호 4개를 맞힌 4등은 16만6907게임으로 고정 당첨 금 5만원을 받게 된다. 고정 당첨 금 5000원을 받는 로또 1252회 당첨번호 3개가 일치한 5등은 269만2452게임이다.",
                 "sourceIndex": 1
               }
             ],
             "links": [
               {
-                "url": "https://www.mk.co.kr/article/12220631",
-                "press": "매일경제"
+                "url": "https://www.khan.co.kr/article/202611282047001",
+                "press": "경향신문"
               },
               {
-                "url": "https://www.newsis.com/view/NISX20261127_0003886886",
-                "press": "뉴시스"
+                "url": "https://news.tf.co.kr/read/economy/2394579.htm",
+                "press": "더팩트"
               }
             ],
             "images": [
-              "https://pimg.mk.co.kr/news/cms/202611/28/news-p.v1.20261128.aeae4e36795d41109ba25b48d8a90b2d_R.png"
+              "https://search.pstatic.net/common/?src=https%3A%2F%2Fimgnews.pstatic.net%2Fimage%2Forigin%2F032%2F2026%2F11%2F28%2F3485628.jpg&type=fface200_200&expire=2&refresh=true"
             ],
             "press": [
-              "매일경제",
-              "뉴시스"
+              "경향신문",
+              "더팩트"
             ],
             "headlines": [
-              "마포대교 일대서 마지막 신호…홍민기 전 연인 ‘실종’, 경찰 수사 - 매일경제",
-              "홍민기 전 연인 실종 …마포대교서 마지막 휴대전화 신호"
+              "403 Forbidden",
+              "로또 1252회 당첨번호 조회···'1등 자동은 7명'"
             ],
-            "extraction": "playwright",
-            "collectedAt": "2026-11-28T09:30:27.302Z"
+            "extraction": "search-card",
+            "collectedAt": "2026-11-28T17:46:57.625Z"
           }
         },
         {
           "id": "daum-6",
           "rank": 6,
-          "keyword": "김용건 나이",
-          "title": "김용건 나이",
-          "rawKeyword": "김용건 나이",
+          "keyword": "전지적 참견 시점",
+          "title": "전지적 참견 시점",
+          "rawKeyword": "전지적 참견 시점",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
           "priority": 95,
           "source": "daum",
           "expansions": [
-            "김용건 와이프",
-            "김용건 늦둥이",
-            "김용건 족보",
-            "김용건 전와이프",
-            "김용건 하정우",
-            "배우 김용건",
-            "김용건 황보라",
-            "김용건 박정수"
+            "전지적 참견 시점 재방송",
+            "전지적 참견 시점 회차정보",
+            "전지적 참견 시점 예고",
+            "전지적 참견 시점 집착",
+            "전지적 참견 시점 편성표",
+            "전지적 참견 시점 ott",
+            "전지적 참견 시점 리센느",
+            "전지적 참견 시점 425회"
           ],
-          "expansionSeed": "김용건",
+          "expansionSeed": "전지적 참견 시점",
           "insight": {
             "titles": {
-              "seo": "김용건 나이 최신 이슈와 핵심 내용 정리",
-              "home": "김용건 나이, 도합 85년 우정 여행…한지민 \"나이·성별 떠나 친구 됐죠\" 관련 확인할 점",
-              "topic": "김용건 나이",
+              "seo": "전지적 참견 시점 최신 이슈와 핵심 내용 정리",
+              "home": "전지적 참견 시점, Attention Required! 관련 확인할 점",
+              "topic": "전지적 참견 시점",
               "topicGroup": "다음 실시간 검색어"
             },
             "facts": [
               {
-                "text": "(서울=연합뉴스) 김선우 기자 = \"여행은 가족, 친구랑 가도 의견이 엇갈릴 수 있고 다툴 수도 있잖아요.",
+                "text": "소녀시대 활동 당시 룸메이트였던 두 사람의 추억과 폭로전도 공개된다. 전지적 참견 시점 (전참시)' 전지적 참견 시점 '에서 소녀시대 효연과 서현이 극과 극 매력을 보여준다.",
                 "sourceIndex": 0
               },
               {
-                "text": "필요한 나이 다\"라고 말해 웃음을 자아냈다. 이어 \"다행히 이번에 젊은 친구들이 좋은 짐꾼으로 활약을 해줘서 난 특별히 한 게 없다\"면서 \"노하우는 없다.",
+                "text": "' 전지적 참견 시점 '(전참시)' 전지적 참견 시점 ' 소녀시대 효연이 현모양처를 꿈꿔왔다고 고백한다. 오랜 시간을 함께한 스태프들과 강원도 평창 김장 축제를 찾아 유쾌한 김장 도전기를 펼친다.",
                 "sourceIndex": 1
               }
             ],
             "links": [
               {
-                "url": "https://www.yna.co.kr/view/AKR20261126143000005?input=1195m",
-                "press": "연합뉴스"
+                "url": "https://www.bntnews.co.kr/article/view/bnt202611280039",
+                "press": "bnt뉴스"
               },
               {
-                "url": "https://www.hankyung.com/article/202611262194H",
-                "press": "한국경제"
+                "url": "https://www.bntnews.co.kr/article/view/bnt202611260105",
+                "press": "bnt뉴스"
               }
             ],
             "images": [
-              "https://img6.yna.co.kr/photo/yna/YH/2026/11/26/PYH2026112616440001300_P4.jpg"
+              "https://search.pstatic.net/common/?src=https%3A%2F%2Fimgnews.pstatic.net%2Fimage%2Forigin%2F5191%2F2026%2F11%2F28%2F537678.jpg&type=fface200_200&expire=2&refresh=true"
             ],
             "press": [
-              "연합뉴스",
-              "한국경제"
+              "bnt뉴스"
             ],
             "headlines": [
-              "도합 85년 우정 여행…한지민 \"나이·성별 떠나 친구 됐죠\"",
-              "'그사친' 이서진 \"짐꾼 할 나이 지나\"… 김용건 \"팔짱 많이 끼더라\""
+              "Attention Required!",
+              "전참시 효연의 평창 김장 축제"
             ],
-            "extraction": "playwright",
-            "collectedAt": "2026-11-28T09:30:27.302Z"
+            "extraction": "search-card",
+            "collectedAt": "2026-11-28T17:46:57.625Z"
           }
         },
         {
           "id": "daum-7",
           "rank": 7,
-          "keyword": "나인 투 식스",
-          "title": "나인 투 식스",
-          "rawKeyword": "나인 투 식스",
+          "keyword": "박정수 배우",
+          "title": "박정수 배우",
+          "rawKeyword": "박정수 배우",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
           "priority": 94,
           "source": "daum",
           "expansions": [
-            "나인 투 식스 드라마",
-            "나인 투 식스 ott",
-            "나인 투 식스 재방송시간",
-            "나인 투 식스 편성표",
-            "나인 투 식스 인물관계도",
-            "나인 투 식스 몇부작",
-            "드라마 나인 투 식스",
-            "나인 투 식스 제목의 뜻"
+            "박정수 배우자"
           ],
-          "expansionSeed": "나인 투 식스",
+          "expansionSeed": "박정수 배우",
           "insight": {
             "titles": {
-              "seo": "나인 투 식스 최신 이슈와 핵심 내용 정리",
-              "home": "나인 투 식스, Attention Required! 관련 확인할 점",
-              "topic": "나인 투 식스",
+              "seo": "박정수 배우 최신 이슈와 핵심 내용 정리",
+              "home": "박정수 배우, “팬티만 빼고 다 벗어야 한다”…박정수 돌발발언에 한지민의 반응 - 매일경제 관련 확인할 점",
+              "topic": "박정수 배우",
               "topicGroup": "다음 실시간 검색어"
             },
             "facts": [
               {
-                "text": "나인투식스 _2화 리뷰' 나인 투 식스 ' 박민영이 갑질 논란에 휘말려 법무팀에서 경영지원팀으로 좌천됐다. 육성재는 박민영을 따라 부서 이동까지 신청하며 본격적인 오피스 로맨스의 시작을 알렸다.",
+                "text": "배우 박정수가 새 예능 프로그램 촬영을 앞두고 거침없는 발언으로 후배 출연진을 당황하게 했다. 지난 27일 방송된 tvN 예능 프로그램 ‘그냥사람친구’에서는 이서진, 한지민, 김용건, 박정수, 몬스타엑스 주헌, 트와이스 정연 등 6명의 출연진이 여행을 앞두고 사전 모임을 갖는 모습이 그려졌다.",
                 "sourceIndex": 0
               },
               {
-                "text": "김미경, ' 나인 투 식스 '서 현실 엄마 열연. 김미경이 ' 나인 투 식스 '에서 현실적인 엄마 연기를 선보였다.",
+                "text": "배우 이서진이 배우 김용건, 박정수 의 등장에 당황했다. 55년 지기 김용건과 박정수 , 20년 지기 이서진과 한지민, 10년 지기 몬스타엑스 주헌과 트와이스 정연이 함께 여행을 떠났다.",
                 "sourceIndex": 1
               }
             ],
             "links": [
               {
-                "url": "https://www.bntnews.co.kr/article/view/bnt202611270031",
-                "press": "bnt뉴스"
+                "url": "https://www.mk.co.kr/article/12220635",
+                "press": "매일경제"
               },
               {
-                "url": "https://www.topstarnews.net/news/articleView.html?idxno=16287497",
-                "press": "톱스타뉴스"
+                "url": "https://www.news1.kr/entertain/broadcast-tv/6368914",
+                "press": "뉴스1"
               }
             ],
             "images": [
-              "https://search.pstatic.net/common/?src=https%3A%2F%2Fimgnews.pstatic.net%2Fimage%2Forigin%2F5191%2F2026%2F11%2F27%2F537407.jpg&type=fface200_200&expire=2&refresh=true"
+              "https://pimg.mk.co.kr/news/cms/202611/28/news-p.v1.20261128.6c14a51ffd9c4af481c3e516f4830ccc_R.jpg"
             ],
             "press": [
-              "bnt뉴스",
-              "톱스타뉴스"
+              "매일경제",
+              "뉴스1"
             ],
             "headlines": [
-              "Attention Required!",
-              "김미경, ' 나인 투 식스 '서 현실 엄마 열연"
+              "“팬티만 빼고 다 벗어야 한다”…박정수 돌발발언에 한지민의 반응 - 매일경제",
+              "이서진, 김용건x 박정수 등장에 당황…\"안 좋은 기억들이\""
             ],
-            "extraction": "search-card",
-            "collectedAt": "2026-11-28T09:30:27.302Z"
+            "extraction": "playwright",
+            "collectedAt": "2026-11-28T17:46:57.625Z"
           }
         },
         {
           "id": "daum-8",
           "rank": 8,
-          "keyword": "정관장",
-          "title": "정관장",
-          "rawKeyword": "정관장",
+          "keyword": "서현 효연 숙소 생활 폭로",
+          "title": "서현 효연 숙소 생활 폭로",
+          "rawKeyword": "서현 효연 숙소 생활 폭로",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
           "priority": 93,
           "source": "daum",
           "expansions": [
-            "정관장 배구단",
-            "정관장 에브리타임",
-            "정관장 홍삼",
-            "정관장 활기력",
-            "정관장 홍삼정",
-            "정관장 농구",
-            "정관장 화애락",
-            "정관장 종휘"
+            "서현진",
+            "서현 맛집",
+            "서현 cgv",
+            "서현 ak",
+            "서현철",
+            "서현우",
+            "서현왁싱",
+            "서현역 맛집"
           ],
-          "expansionSeed": "정관장",
+          "expansionSeed": "서현",
           "insight": {
             "titles": {
-              "seo": "정관장 최신 이슈와 핵심 내용 정리",
-              "home": "정관장, OK저축은행, 5연패 탈출…IBK기업은행은 정관장 제압(종합) 관련 확인할 점",
-              "topic": "정관장",
+              "seo": "서현 효연 숙소 생활 폭로 최신 이슈와 핵심 내용 정리",
+              "home": "서현 효연 숙소 생활 폭로, '전참시' 소녀시대 서현, 과거 룸메이트 효연 숙소 생활 폭로 관련 확인할 점",
+              "topic": "서현 효연 숙소 생활 폭로",
               "topicGroup": "다음 실시간 검색어"
             },
             "facts": [
               {
-                "text": "'러셀 36점' OK저축은행, 한국전력 3-1 격파 정관장, 역대 한세트 최다",
+                "text": "그룹 소녀시대의 멤버 서현이 과거 한방을 쓰던 룸메이트 효연의 자유분방했던 숙소 시절 일화를 거침없이 폭로하며 유쾌한 웃음을 선사한다.28일 밤 11시 10분 방송되는 MBC 예능 프로그램 '전지적 참견 시점' 426회에서는 절친한 동료 효연의 보금자리를 직접 찾아간 서현의 하루가 공개된다.평소 현모양처가 장래 희망이라고 밝혀왔던 효연의 집은 기대와 달리 각종 컵밥과 컵라면 등 간편식으로 빼곡히 채워져 있어 시작부터 반전을 안긴다. 반면에 서현은 방문과 동시에 개인 조리도구는 물론 냄비 받침과 두 사람이 나란히 착용할 커플 앞치마까",
                 "sourceIndex": 0
               },
               {
-                "text": "28일 대전 충무체육관에서 'HK흥국금융 2026~2027 V리그' 여자부 정관장 과 IBK기업은행의 경기가 열렸다. 이날 경기는 방문팀 IBK기업은행이 세트스코어 3-0(25-23 25-18 25-5)로 승리하며 연패 탈출에 성공했다.",
+                "text": "그룹 소녀시대 서현 이 과거 숙소 생활 비화를 전한다. 28일 방송되는 MBC '전지적 참견 시점'에서는 소녀시대 효연 의 다채로운 일상과 함께 그녀의 집을 찾아온 서현 과의 유쾌한 회동이 그려진다.",
                 "sourceIndex": 1
               }
             ],
             "links": [
               {
-                "url": "https://www.newsis.com/view/NISX20261128_0003887195",
-                "press": "뉴시스"
+                "url": "https://www.gukjenews.com/news/articleView.html?idxno=3766177",
+                "press": "국제뉴스"
               },
               {
-                "url": "http://www.osen.co.kr/article/G1112916353",
-                "press": "OSEN"
+                "url": "https://www.newsis.com/view/NISX20261128_0003887192",
+                "press": "뉴시스"
               }
             ],
             "images": [
-              "https://img1.newsis.com/2026/11/28/NISI20261128_0002305017_web.jpg"
+              "https://cdn.gukjenews.com/news/thumbnail/202611/3766177_3950733_833_v150.jpg"
             ],
             "press": [
-              "뉴시스",
-              "OSEN"
+              "국제뉴스",
+              "뉴시스"
             ],
             "headlines": [
-              "OK저축은행, 5연패 탈출…IBK기업은행은 정관장 제압(종합)",
-              "[사진]3세트 5-25로 내준 정관장"
+              "'전참시' 소녀시대 서현, 과거 룸메이트 효연 숙소 생활 폭로",
+              "서현 , 효연 과거 폭로 \"불금 마다 외출 막느라 진땀\""
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-11-28T09:30:27.302Z"
+            "collectedAt": "2026-11-28T17:46:57.625Z"
           }
         },
         {
           "id": "daum-9",
           "rank": 9,
-          "keyword": "이상이 본가 규모",
-          "title": "이상이 본가 규모",
-          "rawKeyword": "이상이 본가 규모",
+          "keyword": "보검 매직컬 시즌2",
+          "title": "보검 매직컬 시즌2",
+          "rawKeyword": "보검 매직컬 시즌2",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
           "priority": 92,
           "source": "daum",
           "expansions": [
-            "이상이",
-            "규모의 경제",
-            "규모 뜻",
-            "증안펀드 규모",
-            "규모의 경제 뜻",
-            "규모 3.7",
-            "쿄세라돔 규모",
-            "국민주택규모"
+            "보검매직컬 시즌2 통영"
           ],
-          "expansionSeed": "이상",
+          "expansionSeed": "보검 매직컬 시즌2",
           "insight": {
             "titles": {
-              "seo": "이상이 본가 규모 최신 이슈와 핵심 내용 정리",
-              "home": "이상이 본가 규모, 유재석, 어마어마한 이상이 본가 규모에 깜짝…“너 보령 왕자야?” - 스타투데이 관련 확인할 점",
-              "topic": "이상이 본가 규모",
+              "seo": "보검 매직컬 시즌2 최신 이슈와 핵심 내용 정리",
+              "home": "보검 매직컬 시즌2, '보검 매직컬2' 하이라이트 보니…음주운전 고경표도 싹둑싹둑 관련 확인할 점",
+              "topic": "보검 매직컬 시즌2",
               "topicGroup": "다음 실시간 검색어"
             },
             "facts": [
               {
-                "text": "방송인 유재석이 배우 이상이 의 본가 규모 에 깜짝 놀라는 모습을 보였다. 28일 유튜브 채널 ‘뜬뜬’에는 ‘보령 F4와 꽃을 든 박사님의 만남 전격 공개…｜깡촌캉스2 EP.2’라는 제목의 영상이 공개됐다.",
+                "text": "'보검 매직컬2'가 출연자 고경표를 하이라이트 영상에서 말끔히 지웠다. 25일 tvN은 예능 '보검 매직컬2'(연출 손수정) 하이라이트 영상을 공개했다. '보검 매직컬2'는 박보검과 그의 찐친 이상이가 경상남도 통영의 바다",
                 "sourceIndex": 0
               },
               {
-                "text": "28일 유튜브 채널 '뜬뜬'에 공개된 '핑계고' 스핀오프 예능 '깡촌캉스2' 2회에서는 유재석, 이동욱, 남창희, 이상이 가 보령 오천항에서 조개구이용 해산물을 구매한 뒤 이상이 의 아버지가 거주하는 본가 로 향하는 모습이 그려졌다.",
+                "text": "오는 29일 첫 방송을 앞둔 tvN 예능 프로그램 ' 보검 매직컬 2 '는 머리도 마음도 새로 단장해 주는 정 많은 형제들의 헤어샵 운영기를 그린다. 지난 1월부터 4월까지 방영된 시즌 1에 이은 새로운 시즌 이다.",
                 "sourceIndex": 1
               }
             ],
             "links": [
               {
-                "url": "https://www.mk.co.kr/article/12220734",
-                "press": "매일경제"
+                "url": "http://enews.imbc.com/News/RetrieveNewsInfo/525968",
+                "press": "MBC연예"
               },
               {
-                "url": "https://www.sportschosun.com/entertainment/2026-11-28/202611280100175070016245",
-                "press": "스포츠조선"
+                "url": "https://www.starnewskorea.com/broadcast-show/2026/11/28/2026112622202147141",
+                "press": "스타뉴스"
               }
             ],
             "images": [
-              "https://pimg.mk.co.kr/news/cms/202611/28/news-p.v1.20261128.dc4c8bb34fdc4de9b37330ae353c52e0_R.jpg"
+              "https://talkimg.imbc.com/TVianUpload/tvian/TViews/image/2026/11/25/22db8354-f4c2-4224-bafb-4003445f5d3a.jpg"
             ],
             "press": [
-              "매일경제",
-              "스포츠조선"
+              "MBC연예",
+              "스타뉴스"
             ],
             "headlines": [
-              "유재석, 어마어마한 이상이 본가 규모에 깜짝…“너 보령 왕자야?” - 스타투데이",
-              "이상이 , 부친 소유 산·테라스 대저택 공개→유재석 \"형!\" 급태세전환"
+              "'보검 매직컬2' 하이라이트 보니…음주운전 고경표도 싹둑싹둑",
+              "'음주운전' 고경표 흔적 없애기..' 보검매직컬 2' 악재 딛고 첫방 D-1[스타..."
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-11-28T09:30:27.302Z"
+            "collectedAt": "2026-11-28T17:46:57.625Z"
           }
         },
         {
           "id": "daum-10",
           "rank": 10,
-          "keyword": "한지민 이서진",
-          "title": "한지민 이서진",
-          "rawKeyword": "한지민 이서진",
+          "keyword": "헝거게임",
+          "title": "헝거게임",
+          "rawKeyword": "헝거게임",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
           "priority": 91,
           "source": "daum",
           "expansions": [
-            "한지민 이서진 드라마",
-            "한지민 이서진 예능"
+            "헝거게임 50번째",
+            "헝거게임1",
+            "헝거게임 순서",
+            "헝거게임 ott",
+            "헝거게임 시리즈",
+            "헝거게임 50번째 쿠키",
+            "헝거게임 쿠키",
+            "헝거게임2"
           ],
-          "expansionSeed": "한지민 이서진",
+          "expansionSeed": "헝거게임",
           "insight": {
             "titles": {
-              "seo": "한지민 이서진 최신 이슈와 핵심 내용 정리",
-              "home": "한지민 이서진, 농담이라지만… 이서진 “ 한지민 갱년기 앓는 듯” 발언 시끌 관련 확인할 점",
-              "topic": "한지민 이서진",
+              "seo": "헝거게임 최신 이슈와 핵심 내용 정리",
+              "home": "헝거게임, [Opinion] 조작인가 스토리텔링인가, ' 헝거게임 50번째 추첨의 날' [영화... 관련 확인할 점",
+              "topic": "헝거게임",
               "topicGroup": "다음 실시간 검색어"
             },
             "facts": [
               {
-                "text": "온라인에도 공식 석상에서 동료 배우에게 하기에는 부적절한 발언이었다는 비판이 나왔다. 이서진 과 한지민 이 이미 잘 알려진 매우 친한 사이임을 감안하더라도 공개석상에서 할 발언은 아니었다는 뜻이다.",
+                "text": "* 본 글은 영화 스포일러를 포함하고 있습니다. 우리가 보는 미디어는 진실에 얼마나 가까울까?",
                 "sourceIndex": 0
               },
               {
-                "text": "지난 27일 방송된 tvN 예능 프로그램 ‘그냥사람친구’에서는 이서진 , 한지민 , 김용건, 박정수, 몬스타엑스 주헌, 트와이스 정연 등 6명의 출연진이 여행을 앞두고 사전 모임을 갖는 모습이 그려졌다.",
+                "text": "헝거게임 50번째 추첨의 날, 아레나 비하인드. 영화 ' 헝거게임 50번째 추첨의 날'이 경기장과 캐피톨의 제작 비하인드를 공개했다.",
                 "sourceIndex": 1
               }
             ],
             "links": [
               {
-                "url": "https://www.donga.com/news/Culture/article/all/20261127/135106157/2",
-                "press": "동아일보"
+                "url": "https://www.artinsight.co.kr/news/view.php?no=83429",
+                "press": "아트인사이트"
               },
               {
-                "url": "https://www.mk.co.kr/article/12220635",
-                "press": "매일경제"
+                "url": "https://www.topstarnews.net/news/articleView.html?idxno=16286598",
+                "press": "톱스타뉴스"
               }
             ],
             "images": [
-              "https://search.pstatic.net/common/?src=https%3A%2F%2Fimgnews.pstatic.net%2Fimage%2Forigin%2F020%2F2026%2F11%2F27%2F3765811.jpg&type=fface200_200&expire=2&refresh=true"
+              "https://search.pstatic.net/common/?src=https%3A%2F%2Fimgnews.pstatic.net%2Fimage%2Forigin%2F5726%2F2026%2F11%2F28%2F35840.jpg&type=fface200_200&expire=2&refresh=true"
             ],
             "press": [
-              "동아일보",
-              "매일경제"
+              "아트인사이트",
+              "톱스타뉴스"
             ],
             "headlines": [
-              "농담이라지만… 이서진 “ 한지민 갱년기 앓는 듯” 발언 시끌",
-              "“팬티만 빼고 다 벗어야 한다”…박정수 돌발발언에 한지민 의 반응"
+              "[Opinion] 조작인가 스토리텔링인가, ' 헝거게임 50번째 추첨의 날' [영화...",
+              "헝거게임 50번째 추첨의 날, 아레나 비하인드"
             ],
             "extraction": "search-card",
-            "collectedAt": "2026-11-28T09:30:27.302Z"
+            "collectedAt": "2026-11-28T17:46:57.625Z"
           }
         }
       ]
@@ -1254,307 +1223,311 @@
         {
           "id": "nate-1",
           "rank": 1,
-          "keyword": "한복 대여점 한복인",
-          "title": "한복 대여점 한복인",
-          "rawKeyword": "한복 대여점 한복인",
+          "keyword": "김용준 전 헌법재판소장 별세",
+          "title": "김용준 전 헌법재판소장 별세",
+          "rawKeyword": "김용준 전 헌법재판소장 별세",
           "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
           "priority": 100,
           "source": "nate",
           "expansions": [
-            "한복인형",
-            "한복대여점",
-            "베틀한복 인천",
-            "테힐라한복 인천",
-            "한복이네",
-            "한복 인형 옷",
-            "한빔한복 인천",
-            "한복 인형 diy"
+            "sg워너비 김용준",
+            "김용준 교수",
+            "김용준 나무위키",
+            "김용준 결혼했나요",
+            "김용준 와이프",
+            "별세 뜻",
+            "배우 김혜숙 별세",
+            "김혜자 별세"
           ],
-          "expansionSeed": "한복인",
+          "expansionSeed": "김용준",
           "insight": {
             "titles": {
-              "seo": "한복 대여점 한복인 최신 이슈와 핵심 내용 정리",
-              "home": "한복 대여점 한복인, “엉터리 옷을 한복인 양”…김가연, 경복궁 대여점 ‘작심 비판’ - 매일경제 관련 확인할 점",
-              "topic": "한복 대여점 한복인",
+              "seo": "김용준 전 헌법재판소장 별세 최신 이슈와 핵심 내용 정리",
+              "home": "김용준 전 헌법재판소장 별세, 김용준 전 헌법재판소장 별세…지체장애인으로 첫 대법관 지내 관련 확인할 점",
+              "topic": "김용준 전 헌법재판소장 별세",
               "topicGroup": "네이트 실시간 검색어"
             },
             "facts": [
               {
-                "text": "배우 김가연이 경복궁 일대에서 대여하는 관광용 한복의 착용 실태를 지적했다. 27일 유튜브 채널 ‘김가연 임요환의 게임부부’에는 한복 바르게 입기 캠페인 홍보대사로 위촉된 김가연이 경복궁을 찾은 영상이 공개됐다. 김가연은 전통 한복을 입고 경내를 둘러보며 관광객들의 옷차림을 살폈다.",
+                "text": "(서울=연합뉴스) 이미령 기자 = 김용준 전 헌법재판소장이 27일 오후 7시 5분 별세했다.",
                 "sourceIndex": 0
               },
               {
-                "text": "전문가들은 한복 과 한푸를 구분할 보다 구체적인 기준을 정립해야 한다고 말한다.",
+                "text": "재임 중 과외금지·동성동본 혼인금지 위헌결정 김용준 전 (前) 헌법재판소장 이 27일 오후 7시 5분 별세 했다. 1938년 서울에서 태어난 고인은 세 살 때 소아마비를 앓아 지체장애 2급을 판정받았다.",
                 "sourceIndex": 1
               }
             ],
             "links": [
               {
-                "url": "https://www.mk.co.kr/article/12220704",
-                "press": "매일경제"
+                "url": "https://www.yna.co.kr/view/AKR20261128047900004?input=1195m",
+                "press": "연합뉴스"
               },
               {
-                "url": "https://ilyo.co.kr/?ac=article_view&entry_id=513454",
-                "press": "일요신문"
+                "url": "https://biz.chosun.com/topics/topics_social/2026/11/28/3IHVAEXDVRAZDET2C7556Q3ZWM/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+                "press": "조선비즈"
               }
             ],
             "images": [
-              "https://pimg.mk.co.kr/news/cms/202611/28/news-p.v1.20261128.9a201215ee6d4d7abf09dcc35673c802_R.jpg"
+              "https://img8.yna.co.kr/etc/inner/KR/2026/11/28/AKR20261128047900004_01_i_P4.jpg"
             ],
             "press": [
-              "매일경제",
-              "일요신문"
+              "연합뉴스",
+              "조선비즈"
             ],
             "headlines": [
-              "“엉터리 옷을 한복인 양”…김가연, 경복궁 대여점 ‘작심 비판’ - 매일경제",
-              "이러다 10년 뒤 한푸가 한복 될 수도…경복궁 앞 ‘중국풍 한복 ’ 실태"
+              "김용준 전 헌법재판소장 별세…지체장애인으로 첫 대법관 지내",
+              "김용준 전 헌법재판소장 별세 …향년 87세"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-11-28T09:30:27.302Z"
+            "collectedAt": "2026-11-28T17:46:57.625Z"
           }
         },
         {
           "id": "nate-2",
           "rank": 2,
-          "keyword": "이지아 욕 좀 할 테니까",
-          "title": "이지아 욕 좀 할 테니까",
-          "rawKeyword": "이지아 욕 좀 할 테니까",
+          "keyword": "수지 제니 와인",
+          "title": "수지 제니 와인",
+          "rawKeyword": "수지 제니 와인",
           "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
           "priority": 99,
           "source": "nate",
           "expansions": [
-            "서태지 이지아",
-            "이지아 나무위키",
-            "홍쿠이지아",
-            "상해 홍쿠이지아",
-            "홍쿠이지아 상하이",
-            "플로우바이지아",
-            "이지아이",
-            "할테니까"
+            "수지 패딩",
+            "수지 나무위키",
+            "수지 드라마",
+            "수지 맛집",
+            "수지 롯데몰",
+            "수지구청",
+            "롯데몰 수지점",
+            "와인쇼핑몰"
           ],
-          "expansionSeed": "이지아",
+          "expansionSeed": "수지",
           "insight": {
             "titles": {
-              "seo": "이지아 욕 좀 할 테니까 최신 이슈와 핵심 내용 정리",
-              "home": "이지아 욕 좀 할 테니까, 이지아 \"가장 후회되는 연애? 욕 좀 할 테니까\" 관련 확인할 점",
-              "topic": "이지아 욕 좀 할 테니까",
+              "seo": "수지 제니 와인 최신 이슈와 핵심 내용 정리",
+              "home": "수지 제니 와인, “둘이 이렇게 친했어?” 수지·제니, 운동부터 와인 데이트까지…역대급 투샷 관련 확인할 점",
+              "topic": "수지 제니 와인",
               "topicGroup": "네이트 실시간 검색어"
             },
             "facts": [
               {
-                "text": "배우 이지아가 연애관을 밝혔다. 이지아는 27일 유튜브 채널 '외계인이지아'를 개설하고 첫 영상을 공개했다. 영상에는 이지아가 메이크업 아티스트 서옥과 함께 이야기를 나누는 모습이 담겼다.",
+                "text": "[스포츠서울 | 윤동언 기자] 가수 겸 배우 수지와 그룹 블랙핑크 제니의 의외의 친분이 공개돼 화제를 모으고 있다. 함께 운동을 즐기는 것은 물론 와인까지 마시며 여유로운 시간을 보내는 두 사람의 모습에 팬들의 관심이 쏠렸다.",
                 "sourceIndex": 0
               },
               {
-                "text": "“누군가를 만나면 한 사람만 사랑할 수 있어?”라는 질문에 이지아 는 “완전”이라며 자신 있게 답했다. 이어 “가장 후회하는 연애는?”이라는 물음엔 “내가 욕 좀 할 테니까 ”라며 말을 아꼈다.",
+                "text": "배우 배 수지 와 그룹 블랙핑크 멤버 제니 , 와인 데이트 인증. 가수 겸 배우 수지 가 그룹 블랙핑크(BLACKPINK) 제니 와의 친분을 드러냈다.",
                 "sourceIndex": 1
               }
             ],
             "links": [
               {
-                "url": "https://www.newsis.com/view/NISX20261128_0003887044",
-                "press": "뉴시스"
+                "url": "https://www.sportsseoul.com/news/read/1652866?ref=naver",
+                "press": "스포츠서울"
               },
               {
-                "url": "http://enews.imbc.com/News/RetrieveNewsInfo/526322",
-                "press": "MBC연예"
+                "url": "https://www.topstarnews.net/news/articleView.html?idxno=16288620",
+                "press": "톱스타뉴스"
               }
             ],
             "images": [
-              "https://img1.newsis.com/2026/11/28/NISI20261128_0002304995_web.jpg"
+              "https://file.sportsseoul.com/news/cms/2026/11/28/news-p.v1.20261128.8592e760ec604ced860a6f7853671939_T1.png"
             ],
             "press": [
-              "뉴시스",
-              "MBC연예"
+              "스포츠서울",
+              "톱스타뉴스"
             ],
             "headlines": [
-              "이지아 \"가장 후회되는 연애? 욕 좀 할 테니까\"",
-              "이지아 , 가장 후회하는 연애? “ 욕 좀 할 테니까 ”"
+              "“둘이 이렇게 친했어?” 수지·제니, 운동부터 와인 데이트까지…역대급 투샷",
+              "수지 - 제니 , 와인 데이트 인증"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-11-28T09:30:27.302Z"
+            "collectedAt": "2026-11-28T17:46:57.625Z"
           }
         },
         {
           "id": "nate-3",
           "rank": 3,
-          "keyword": "나미애",
-          "title": "나미애",
-          "rawKeyword": "나미애",
+          "keyword": "강금실 무보수 명예직",
+          "title": "강금실 무보수 명예직",
+          "rawKeyword": "강금실 무보수 명예직",
           "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
           "priority": 98,
           "source": "nate",
           "expansions": [
-            "가수 나미애",
-            "나미앤헤어",
-            "미츠나미 액상",
-            "나미애팬카페"
+            "강금실 나무위키",
+            "강금실프로필",
+            "강금실 국정원장",
+            "강금실고향",
+            "강금실 자녀",
+            "강금실장관",
+            "강금실 학력",
+            "강금실 중국"
           ],
-          "expansionSeed": "나미애",
+          "expansionSeed": "강금실",
           "insight": {
             "titles": {
-              "seo": "나미애 최신 이슈와 핵심 내용 정리",
-              "home": "나미애, 가수 나미애, 61세에 생애 첫 결혼..작곡가와 늦사랑 결실 관련 확인할 점",
-              "topic": "나미애",
+              "seo": "강금실 무보수 명예직 최신 이슈와 핵심 내용 정리",
+              "home": "강금실 무보수 명예직, 강금실 \"中특별고문, 박근혜 정부 시기 친선차원 무보수 명예직\" 관련 확인할 점",
+              "topic": "강금실 무보수 명예직",
               "topicGroup": "네이트 실시간 검색어"
             },
             "facts": [
               {
-                "text": "가수 나미애가 61세에 작곡가 남편 인효 씨와 결혼해 환갑의 신부로 새로운 인생을 시작한 늦깎이 신혼 일상을 공개한다.",
+                "text": "",
                 "sourceIndex": 0
               },
               {
-                "text": "'인간극장'이 환갑에 처음 웨딩드레스를 입은 가수 나미애 와 작곡가 김인효의 늦깎이 사랑 이야기를 소개한다.",
+                "text": "강금실 국가정보원장 후보자는 28일 중국 지방정부의 특별고문 이력에 대해 \"박근혜 정부 시기 친선 차원의 무보수 명예직 에 위촉된 것\"이라고 밝혔다.",
                 "sourceIndex": 1
               }
             ],
             "links": [
               {
-                "url": "https://www.sportschosun.com/entertainment/2026-11-28/202611280100175520016279",
-                "press": "스포츠조선"
+                "url": "https://www.yna.co.kr/view/AKR20261128043100504?input=1195m",
+                "press": "연합뉴스"
               },
               {
-                "url": "https://www.mhns.co.kr/news/articleView.html?idxno=770905",
-                "press": "더쎈뉴스"
+                "url": "https://www.jasm.co.kr/news/view/326783/?sc=Naver",
+                "press": "중앙신문"
               }
             ],
             "images": [
-              "https://www.sportschosun.com/article/html/2026/11/28/2026112801001755200162791.jpg"
+              "https://img5.yna.co.kr/photo/yna/YH/2026/10/28/PYH2026102805690001300_P4.jpg"
             ],
             "press": [
-              "스포츠조선",
-              "더쎈뉴스"
+              "연합뉴스",
+              "중앙신문"
             ],
             "headlines": [
-              "가수 나미애, 61세에 생애 첫 결혼..작곡가와 늦사랑 결실",
-              "[KBS 인간극장] 가수 나미애 , 환갑에 웨딩드레스…남편의 특별한 결혼 조..."
+              "강금실 \"中특별고문, 박근혜 정부 시기 친선차원 무보수 명예직\"",
+              "강금실 \"中특별고문, 박근혜정부 때 친선 차원 무보수 명예직 \""
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-11-28T09:30:27.302Z"
+            "collectedAt": "2026-11-28T17:46:57.625Z"
           }
         },
         {
           "id": "nate-4",
           "rank": 4,
-          "keyword": "조작기소 특검법 규탄대회",
-          "title": "조작기소 특검법 규탄대회",
-          "rawKeyword": "조작기소 특검법 규탄대회",
+          "keyword": "정수빈 김가영 우승",
+          "title": "정수빈 김가영 우승",
+          "rawKeyword": "정수빈 김가영 우승",
           "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
           "priority": 97,
           "source": "nate",
           "expansions": [
-            "조작기소 특검법",
-            "조작기소 특검법 뜻",
-            "조작기소 특검법이란",
-            "조작기소 특검법 통과",
-            "조작기소 특검법 내용",
-            "조작기소 특검",
-            "조작기소법",
-            "조작기소특별법"
+            "정수빈 당구선수",
+            "정수빈 fa",
+            "두산 정수빈",
+            "정수빈 배우",
+            "당구 정수빈",
+            "정수빈 나무위키",
+            "정수빈 당구",
+            "정수빈 롯데"
           ],
-          "expansionSeed": "조작기소",
+          "expansionSeed": "정수빈",
           "insight": {
             "titles": {
-              "seo": "조작기소 특검법 규탄대회 최신 이슈와 핵심 내용 정리",
-              "home": "조작기소 특검법 규탄대회, 국힘, 오늘 대전서 '조작기소 특검법' 규탄 대회 관련 확인할 점",
-              "topic": "조작기소 특검법 규탄대회",
+              "seo": "정수빈 김가영 우승 최신 이슈와 핵심 내용 정리",
+              "home": "정수빈 김가영 우승, 김가영 vs 정수빈, 휴온스 LPBA 챔피언십 우승 놓고 격돌 관련 확인할 점",
+              "topic": "정수빈 김가영 우승",
               "topicGroup": "네이트 실시간 검색어"
             },
             "facts": [
               {
-                "text": "국민의힘은 지난 7일 서울 도심에서 조작기소 특검법 규탄대회 를 연 것을 시작으로 지난 14일 부산, 21일 대구 등 매주 주말 권역별로 돌며 장외 여론전을 이어가고 있다. 이후 오후 3시부터 은행동 으능정이문화의거리에서 시·도당위원장과 충북 지역구 의원들과 함께 장외 집회에 나설 예정이다.",
+                "text": "준결승에서 나란히 승리한 김가영 과 정수빈 은 이번 결승전에서 우승 트로피를 두고 진검승부를 펼친다. 김가영 은 이번 시즌 개막 투어(우리금융캐피탈 챔피언십)에서 우승 을 차지했으며, 정수빈 은 4차 투어(크라운해태 챔피언십)에서 첫 우승 의 기쁨을 맛봤다.",
                 "sourceIndex": 0
               },
               {
-                "text": "국민의힘은 28일 대전에서 여당의 이른바 ' 조작기소 특검법 ' 강행 처리와 조희대 대법원장 탄핵 추진을 규탄 하는 대규모 장외 집회를 열었다. 이재명 탈옥법 충청권 규탄대회 '를 개최했다.",
+                "text": "이날 LPBA 결승전 경기에서 정수빈 이 김가영 을 꺽고 우승 을 차지했다. 휴온스 PBA-LPBA 챔피언십 결승전 경기가 28일 밤 경기도 고양시 킨텍스 PBA스타디움에서 열렸다.",
                 "sourceIndex": 1
               }
             ],
             "links": [
               {
-                "url": "https://www.yna.co.kr/view/AKR20261127152700001?input=1195m",
-                "press": "연합뉴스"
+                "url": "https://www.dailian.co.kr/news/view/1720795/?sc=Naver",
+                "press": "데일리안"
               },
               {
-                "url": "https://www.newsis.com/view/NISX20261128_0003887201",
-                "press": "뉴시스"
+                "url": "http://www.stoo.com/article.php?aid=110137873430",
+                "press": "스포츠투데이"
               }
             ],
             "images": [
-              "https://img8.yna.co.kr/photo/yna/YH/2026/11/26/PYH2026112622310006100_P4.jpg"
+              "https://cdnimage.dailian.co.kr/news/202611/news_1795826403677_1720795_m_1.jpg"
             ],
             "press": [
-              "연합뉴스",
-              "뉴시스"
+              "데일리안",
+              "스포츠투데이"
             ],
             "headlines": [
-              "국힘, 오늘 대전서 '조작기소 특검법' 규탄 대회",
-              "국힘, 대전서 대규모 규탄 집회…\"조희대보다 李 먼저 탄핵해야\""
+              "김가영 vs 정수빈, 휴온스 LPBA 챔피언십 우승 놓고 격돌",
+              "[ST포토] 당구요정 정수빈 ' 김가영 꺾고 우승 '"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-11-28T09:30:27.302Z"
+            "collectedAt": "2026-11-28T17:46:57.625Z"
           }
         },
         {
           "id": "nate-5",
           "rank": 5,
-          "keyword": "경찰이 순찰 중 족구",
-          "title": "경찰이 순찰 중 족구",
-          "rawKeyword": "경찰이 순찰 중 족구",
+          "keyword": "대만 지방선거 국민당",
+          "title": "대만 지방선거 국민당",
+          "rawKeyword": "대만 지방선거 국민당",
           "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
           "priority": 96,
           "source": "nate",
           "expansions": [
-            "족구화",
-            "대한족구협회",
-            "족구왕",
-            "족구이",
-            "조이킥 족구화",
-            "족구공",
-            "족구장",
-            "쪽족구이"
+            "대만 지방선거",
+            "대만 국민당",
+            "지방선거 2026",
+            "지방선거 2027",
+            "6.3지방선거",
+            "제9회 지방선거",
+            "지방선거일",
+            "2026 지방선거"
           ],
-          "expansionSeed": "경찰",
+          "expansionSeed": "지방선거",
           "insight": {
             "titles": {
-              "seo": "경찰이 순찰 중 족구 최신 이슈와 핵심 내용 정리",
-              "home": "경찰이 순찰 중 족구, 순찰 중 옷 갈아입고 족구한 경찰관…법원 \"정당한 징계\" 관련 확인할 점",
-              "topic": "경찰이 순찰 중 족구",
+              "seo": "대만 지방선거 국민당 최신 이슈와 핵심 내용 정리",
+              "home": "대만 지방선거 국민당, 대만 지방선거 야당 신승…국민당 11곳·민진당 10곳 차지(종합) 관련 확인할 점",
+              "topic": "대만 지방선거 국민당",
               "topicGroup": "네이트 실시간 검색어"
             },
             "facts": [
               {
-                "text": "순찰 근무 중 총기 등을 순찰 차에 방치한 채 지인들과 족구 를 한 경찰 관이 징계에 불복해 제기한 소송에서 패소했다. 28일 법조계에 따르면 광주지법 행정1부(재판장 김정중)는 지난 19일 경찰 관 A 씨가 전남 경찰 청장을 상대로 제기한 정직처분취소 소송에서 A 씨의 청구를 기각했다.",
+                "text": "",
                 "sourceIndex": 0
               },
               {
-                "text": "이런 상황에 순찰 근무를 나섰던 경찰 관들이 지인들과 족구 를 하다 해당 경찰 관들의 안일한 근무 태도도 문제지만, 순찰 차 상황관리도 부실하다는 지적입니다.",
+                "text": "대만 지방선거 에서 제1야당인 중국 국민당 ( 국민당 ) 소속 장완안(蔣萬安) 타이베이 시장이 재선에 성공했다. 28일(현지 시간) 대만 중앙통신 등에 따르면 장 시장은 이날 지방선거 개표가 진행 중인 가운데 승리를 선언했다.",
                 "sourceIndex": 1
               }
             ],
             "links": [
               {
-                "url": "https://www.news1.kr/local/gwangju-jeonnam/6369087",
-                "press": "뉴스1"
+                "url": "https://www.yna.co.kr/view/AKR20261129000851083?input=1195m",
+                "press": "연합뉴스"
               },
               {
-                "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8356472&ref=A",
-                "press": "KBS"
+                "url": "https://www.mt.co.kr/world/2026/11/28/2026112822594258381",
+                "press": "머니투데이"
               }
             ],
             "images": [
-              "https://i3n.news1.kr/system/photos/2024/11/13/6982491/high.jpg"
+              "https://img4.yna.co.kr/photo/etc/epa/2026/11/28/PEP20261128188501009_P4.jpg"
             ],
             "press": [
-              "뉴스1",
-              "KBS"
+              "연합뉴스",
+              "머니투데이"
             ],
             "headlines": [
-              "순찰 중 옷 갈아입고 족구한 경찰관…법원 \"정당한 징계\"",
-              "집중 호우인데 순찰 중 ‘ 족구 ’…나사 빠진 여수 경찰 서"
+              "대만 지방선거 야당 신승…국민당 11곳·민진당 10곳 차지(종합)",
+              "대만 지방선거 서 국민당 장완안, 격전지 '타이베이 시장' 재선 성공"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-11-28T09:30:27.302Z"
+            "collectedAt": "2026-11-28T17:46:57.625Z"
           }
         }
       ]
@@ -1624,7 +1597,7 @@
               "KB국민은행, 청년 전세사기 예방 수기 공모...상금 1200만원"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-11-28T09:30:27.302Z"
+            "collectedAt": "2026-11-28T17:46:57.625Z"
           }
         },
         {
@@ -1688,7 +1661,7 @@
               "[단독] 책무구조도 도입했지만 금융사고 203건 … 6237억 사고 에도 임원..."
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-11-28T09:30:27.302Z"
+            "collectedAt": "2026-11-28T17:46:57.625Z"
           }
         },
         {
@@ -1752,7 +1725,7 @@
               "K-샴푸, 수출 2억달러 돌파… 10월 미국 수출 5배 급증"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-11-28T09:30:27.302Z"
+            "collectedAt": "2026-11-28T17:46:57.625Z"
           }
         },
         {
@@ -1815,7 +1788,7 @@
               "LH 임대주택 150만호 돌파…하자관리·화재안전 대책 강화"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-11-28T09:30:27.302Z"
+            "collectedAt": "2026-11-28T17:46:57.625Z"
           }
         },
         {
@@ -1879,7 +1852,7 @@
               "노무라 \" 한은 금리 인상 사이클 사실상 끝났다\""
             ],
             "extraction": "search-card",
-            "collectedAt": "2026-11-28T09:30:27.302Z"
+            "collectedAt": "2026-11-28T17:46:57.625Z"
           }
         }
       ]
@@ -1940,7 +1913,7 @@
               "'강정호도 아니라는데' 키움은 또 틀렸고 NC는 옳았다...데이비슨, 확실히 하락세, 키움 2용타 완전 실패"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-11-28T09:30:27.302Z"
+            "collectedAt": "2026-11-28T17:46:57.625Z"
           }
         },
         {
@@ -2005,7 +1978,7 @@
               "'韓 수비 에이스 ' 김민재 미쳤다 , 독일 생활 마침표 찍고 EPL 입성할까....."
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-11-28T09:30:27.302Z"
+            "collectedAt": "2026-11-28T17:46:57.625Z"
           }
         },
         {
@@ -2060,7 +2033,7 @@
               "403 Forbidden"
             ],
             "extraction": "search-card",
-            "collectedAt": "2026-11-28T09:30:27.302Z"
+            "collectedAt": "2026-11-28T17:46:57.625Z"
           }
         },
         {
@@ -2125,7 +2098,7 @@
               "' 선발 제외 ' 손흥민 , 침묵 → 침묵 → 침묵 → 침묵 → 침묵 …' SON 27분' LAFC, 2경..."
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-11-28T09:30:27.302Z"
+            "collectedAt": "2026-11-28T17:46:57.625Z"
           }
         },
         {
@@ -2180,7 +2153,7 @@
               "\"와, 대박이다!\" 7번 물려준 그리즈만도 환호성...'데뷔전 데뷔골' 이강인 '후계자 자격' 완벽 증명"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-11-28T09:30:27.302Z"
+            "collectedAt": "2026-11-28T17:46:57.625Z"
           }
         },
         {
@@ -2235,7 +2208,7 @@
               "'와' 한국 야구 대박 터지나! 17억 이도류 유망주 156km '쾅'→2이닝 4K 무실점 호투...\"정말 인상적\" 美 극찬 이어져"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-11-28T09:30:27.302Z"
+            "collectedAt": "2026-11-28T17:46:57.625Z"
           }
         },
         {
@@ -2290,7 +2263,7 @@
               "[오피셜] 이럴수가, 배지환 ML 생존 벼랑 끝 몰렸다! 30개 구단 모두 외면…웨이버 통과→트리플A 이관 \"FA 선택할 듯\" 美 전망"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-11-28T09:30:27.302Z"
+            "collectedAt": "2026-11-28T17:46:57.625Z"
           }
         },
         {
@@ -2345,7 +2318,7 @@
               "안세영이 돌아왔다! 압승, 쾌승!…유럽 최강자 블리치펠트 43분 만에 2-0 완파→세계선수권 8강행 성공"
             ],
             "extraction": "search-card",
-            "collectedAt": "2026-11-28T09:30:27.302Z"
+            "collectedAt": "2026-11-28T17:46:57.625Z"
           }
         },
         {
@@ -2400,7 +2373,7 @@
               "[오피셜] '충격' 아슬아슬했던 전북현대 끝내 무너졌다...디펜딩 챔피언 코리아컵 16강 탈락, K3 당진 '자이언트 킬링' 성공→8개 팀 생존"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-11-28T09:30:27.302Z"
+            "collectedAt": "2026-11-28T17:46:57.625Z"
           }
         },
         {
@@ -2465,7 +2438,7 @@
               "손흥민 도 꿈의 PL 복귀 가능할까...맨시티 전설 더 브라위너, 나폴리 떠..."
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-11-28T09:30:27.302Z"
+            "collectedAt": "2026-11-28T17:46:57.625Z"
           }
         }
       ]
@@ -2483,7 +2456,7 @@
           "description": "2026.11.28 공식 발표 · 한 총리, \"실패해도 다시 시작할 수 있는 든든한 힘이 될 것\"- '청년미래콘서트'서 청년들과 취·창업 고민 나눠- 국무조정실, 취·창업 정보와 멘토링 한자리에··· 청년 도전 지원- 한 총리, \"청년들의 고민 가까이 듣고 필요한 도움 세심히 살필 것\" 강조□ 국무조정실은 11월 28일",
           "priority": 100,
           "source": "policy",
-          "officialUrl": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791262&pageIndex=1&repCodeType=&repCode=&startDate=2025-11-28&endDate=2026-11-28&srchWord=&period=",
+          "officialUrl": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791262&pageIndex=1&repCodeType=&repCode=&startDate=2025-11-29&endDate=2026-11-29&srchWord=&period=",
           "expansions": [
             "제1차 세계대전",
             "제1차 국공합작",
@@ -2510,7 +2483,7 @@
             ],
             "links": [
               {
-                "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791262&pageIndex=1&repCodeType=&repCode=&startDate=2025-11-28&endDate=2026-11-28&srchWord=&period=",
+                "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791262&pageIndex=1&repCodeType=&repCode=&startDate=2025-11-29&endDate=2026-11-29&srchWord=&period=",
                 "press": "대한민국 정책브리핑"
               }
             ],
@@ -2522,7 +2495,7 @@
               "제1차 청년미래콘서트(취&middot;창업편)"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-11-28T09:30:27.302Z"
+            "collectedAt": "2026-11-28T17:46:57.625Z"
           }
         },
         {
@@ -2534,7 +2507,7 @@
           "description": "2026.11.28 공식 발표 · - 동해 1.2GW급 GS 인공지능 데이터센터 착공식 개최 - - GS, 동해 인공지능 데이터센터 구축 및 지역상생 계획 공개 - - 과기정통부, 인공지능 데이터센터 생태계 활성화를 위한 정책적 지원 본격화 -",
           "priority": 99,
           "source": "policy",
-          "officialUrl": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791260&pageIndex=1&repCodeType=&repCode=&startDate=2025-11-28&endDate=2026-11-28&srchWord=&period=",
+          "officialUrl": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791260&pageIndex=1&repCodeType=&repCode=&startDate=2025-11-29&endDate=2026-11-29&srchWord=&period=",
           "expansions": [
             "초대형 거인",
             "초대형소녀",
@@ -2569,7 +2542,7 @@
             ],
             "links": [
               {
-                "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791260&pageIndex=1&repCodeType=&repCode=&startDate=2025-11-28&endDate=2026-11-28&srchWord=&period=",
+                "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791260&pageIndex=1&repCodeType=&repCode=&startDate=2025-11-29&endDate=2026-11-29&srchWord=&period=",
                 "press": "대한민국 정책브리핑"
               },
               {
@@ -2595,7 +2568,7 @@
               "이재명 대통령 \"강원은 인공지능 산업을 선도하는 핵심 거점으로 새롭게..."
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-11-28T09:30:27.302Z"
+            "collectedAt": "2026-11-28T17:46:57.625Z"
           }
         },
         {
@@ -2607,7 +2580,7 @@
           "description": "2026.11.28 공식 발표 · 정은경 장관, 국가시험 현장 점검, 첨단기기 부정행위 빈틈없이 차단 강조- 전파탐지기 활용 및 전신 가리개 도입 등 강화된 부정행위 관리 대책 이행 실태 확인 - 보건복지부(장관 정은경)는 정은경 장관이 11월 28일(토) 7시 45분에 제54회 치과기공사 국가시험이 치러지는 서울 용산",
           "priority": 98,
           "source": "policy",
-          "officialUrl": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791251&pageIndex=1&repCodeType=&repCode=&startDate=2025-11-28&endDate=2026-11-28&srchWord=&period=",
+          "officialUrl": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791251&pageIndex=1&repCodeType=&repCode=&startDate=2025-11-29&endDate=2026-11-29&srchWord=&period=",
           "expansions": [
             "강조하다",
             "교육부장관",
@@ -2634,7 +2607,7 @@
             ],
             "links": [
               {
-                "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791251&pageIndex=1&repCodeType=&repCode=&startDate=2025-11-28&endDate=2026-11-28&srchWord=&period=",
+                "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791251&pageIndex=1&repCodeType=&repCode=&startDate=2025-11-29&endDate=2026-11-29&srchWord=&period=",
                 "press": "대한민국 정책브리핑"
               }
             ],
@@ -2646,7 +2619,7 @@
               "정은경 장관 국가시험 현장 점검 첨단기기 부정행위 빈틈없이 차단 강조"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-11-28T09:30:27.302Z"
+            "collectedAt": "2026-11-28T17:46:57.625Z"
           }
         },
         {
@@ -2658,7 +2631,7 @@
           "description": "2026.11.28 공식 발표 · 박형철 외교부 유럽국장은 한-독일 정상회담(10.29.) 후속 조치 점검을 위해 11.26.(목)~11.27.(금) 독일을 방문하여 ▴프랑크 하르트만(Frank Hartmann) 외교부 아태총국장, ▴니클라스 바그너(Niklas Wagner) 외교부 러시아·우크라이나 국장 및 ▴마르틴 ",
           "priority": 97,
           "source": "policy",
-          "officialUrl": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791249&pageIndex=1&repCodeType=&repCode=&startDate=2025-11-28&endDate=2026-11-28&srchWord=&period=",
+          "officialUrl": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791249&pageIndex=1&repCodeType=&repCode=&startDate=2025-11-29&endDate=2026-11-29&srchWord=&period=",
           "expansions": [
             "결과 영어로",
             "추성훈 결과",
@@ -2693,7 +2666,7 @@
             ],
             "links": [
               {
-                "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791249&pageIndex=1&repCodeType=&repCode=&startDate=2025-11-28&endDate=2026-11-28&srchWord=&period=",
+                "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791249&pageIndex=1&repCodeType=&repCode=&startDate=2025-11-29&endDate=2026-11-29&srchWord=&period=",
                 "press": "대한민국 정책브리핑"
               },
               {
@@ -2706,7 +2679,7 @@
               }
             ],
             "images": [
-              "https://search.pstatic.net/common/?src=https%3A%2F%2Fimgnews.pstatic.net%2Fimage%2Forigin%2F5133%2F2026%2F11%2F23%2F790121.jpg&type=ofullfill208_208_dominantcolor&expire=2&refresh=true"
+              "https://www.ekn.kr/mnt/file/202611/news-p.v1.20261123.cdac953683764a3fb4a5d2a1b26a54c8_R.png"
             ],
             "press": [
               "대한민국 정책브리핑",
@@ -2715,11 +2688,11 @@
             ],
             "headlines": [
               "유럽국장 독일 방문 결과",
-              "강원 의료기기, 독일 MEDICA서 320억원 수출 상담… 유럽 인증 장벽 낮춘...",
+              "강원 의료기기, 독일 MEDICA서 320억원 수출 상담…유럽 인증 장벽 낮춘다",
               "트럼프, 관세 압박 재개...북, 전술핵 위협 노골화"
             ],
-            "extraction": "search-card",
-            "collectedAt": "2026-11-28T09:30:27.302Z"
+            "extraction": "playwright",
+            "collectedAt": "2026-11-28T17:46:57.625Z"
           }
         },
         {
@@ -2731,7 +2704,7 @@
           "description": "2026.11.27 공식 발표 · 제5회 K-디지털 그랜드 챔피언십 개최… 대한민국 대표 인공지능 창업 초기 기업 발굴·육성 관련 보도자료 내용입니다. 자세한 내용은 첨부파일을 참고하시기 바랍니다.※ 대용량 첨부파일은 바로보기가 지원되지 않으니, 첨부파일명을 클릭하여 확인하시기 바랍니다.",
           "priority": 96,
           "source": "policy",
-          "officialUrl": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791248&pageIndex=1&repCodeType=&repCode=&startDate=2025-11-28&endDate=2026-11-28&srchWord=&period=",
+          "officialUrl": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791248&pageIndex=1&repCodeType=&repCode=&startDate=2025-11-29&endDate=2026-11-29&srchWord=&period=",
           "expansions": [
             "제5회 밤섬 마라톤",
             "제5회 청룡어워즈",
@@ -2758,7 +2731,7 @@
             ],
             "links": [
               {
-                "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791248&pageIndex=1&repCodeType=&repCode=&startDate=2025-11-28&endDate=2026-11-28&srchWord=&period=",
+                "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791248&pageIndex=1&repCodeType=&repCode=&startDate=2025-11-29&endDate=2026-11-29&srchWord=&period=",
                 "press": "대한민국 정책브리핑"
               }
             ],
@@ -2770,7 +2743,7 @@
               "제5회 K-디지털 그랜드 챔피언십 개최 대한민국 대표 인공지능 창업 초기"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-11-28T09:30:27.302Z"
+            "collectedAt": "2026-11-28T17:46:57.625Z"
           }
         },
         {
@@ -2782,7 +2755,7 @@
           "description": "2026.11.27 공식 발표 · - 디지털·아날로그·혼성신호부터 인공지능 연산·메모리까지 다양한 칩 성과 공유 - - 학생들이 직접 설계해 공공 나노팹에서 제작한 실물 칩 현장 전시 - - 대상 2개 팀 등 본선 진출 14개 팀 시상, 반도체 원천기술 발전 유공자 2명 표창 -",
           "priority": 95,
           "source": "policy",
-          "officialUrl": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791247&pageIndex=1&repCodeType=&repCode=&startDate=2025-11-28&endDate=2026-11-28&srchWord=&period=",
+          "officialUrl": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791247&pageIndex=1&repCodeType=&repCode=&startDate=2025-11-29&endDate=2026-11-29&srchWord=&period=",
           "expansions": [
             "설계한매치리스 뜻",
             "설계한매트리스 뜻",
@@ -2813,7 +2786,7 @@
             ],
             "links": [
               {
-                "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791247&pageIndex=1&repCodeType=&repCode=&startDate=2025-11-28&endDate=2026-11-28&srchWord=&period=",
+                "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791247&pageIndex=1&repCodeType=&repCode=&startDate=2025-11-29&endDate=2026-11-29&srchWord=&period=",
                 "press": "대한민국 정책브리핑"
               },
               {
@@ -2833,7 +2806,7 @@
               "반도체 설계부터 실물 칩 제작까지…대학 연구팀 성과 한자리에"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-11-28T09:30:27.302Z"
+            "collectedAt": "2026-11-28T17:46:57.625Z"
           }
         },
         {
@@ -2845,7 +2818,7 @@
           "description": "2026.11.27 공식 발표 · 올해 주택공급 목표 달성에 총력- 한 총리, \"연말까지 모든 역량 집중, 내년 공급 준비도 속도\" -- 제5차 범부처 주택 신속공급 점검회의 개최…▴연말 착공 예정사업 집중 관리 ▴내년도 공급을 위한 보상·설계 등 사전절차 조기 추진 주문- LH·한국부동산원 실행역량 강화, 관계부처 적",
           "priority": 94,
           "source": "policy",
-          "officialUrl": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791246&pageIndex=1&repCodeType=&repCode=&startDate=2025-11-28&endDate=2026-11-28&srchWord=&period=",
+          "officialUrl": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791246&pageIndex=1&repCodeType=&repCode=&startDate=2025-11-29&endDate=2026-11-29&srchWord=&period=",
           "expansions": [
             "한성숙 국무총리",
             "한성숙총리",
@@ -2880,7 +2853,7 @@
             ],
             "links": [
               {
-                "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791246&pageIndex=1&repCodeType=&repCode=&startDate=2025-11-28&endDate=2026-11-28&srchWord=&period=",
+                "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791246&pageIndex=1&repCodeType=&repCode=&startDate=2025-11-29&endDate=2026-11-29&srchWord=&period=",
                 "press": "대한민국 정책브리핑"
               },
               {
@@ -2906,7 +2879,7 @@
               "범부처 주택 신속공급 점검회의 주재 하는 한성숙 총리"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-11-28T09:30:27.302Z"
+            "collectedAt": "2026-11-28T17:46:57.625Z"
           }
         },
         {
@@ -2918,7 +2891,7 @@
           "description": "2026.11.27 공식 발표 · 고용노동부(장관 김영훈)는 11.27.(금) 이해당사자인 노사와 관계부처가 모두 참여하는 (약칭)초광역특구법 관련 원포인트 사회적 대화 제11차 실무협의체(실장급)*를 개최했다고 밝혔다.* 실무협의체 참석자 (노동계) 한국노총 정책본부장, 민주노총 정책실장 (경영계) 경총 이사, 대한상",
           "priority": 93,
           "source": "policy",
-          "officialUrl": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791245&pageIndex=1&repCodeType=&repCode=&startDate=2025-11-28&endDate=2026-11-28&srchWord=&period=",
+          "officialUrl": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791245&pageIndex=1&repCodeType=&repCode=&startDate=2025-11-29&endDate=2026-11-29&srchWord=&period=",
           "expansions": [
             "사물관련이모지",
             "로봇 관련주",
@@ -2945,7 +2918,7 @@
             ],
             "links": [
               {
-                "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791245&pageIndex=1&repCodeType=&repCode=&startDate=2025-11-28&endDate=2026-11-28&srchWord=&period=",
+                "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791245&pageIndex=1&repCodeType=&repCode=&startDate=2025-11-29&endDate=2026-11-29&srchWord=&period=",
                 "press": "대한민국 정책브리핑"
               }
             ],
@@ -2957,7 +2930,7 @@
               "(참고) 「(약칭)초광역특구법 관련 원포인트 사회적 대화」 제11차 실무"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-11-28T09:30:27.302Z"
+            "collectedAt": "2026-11-28T17:46:57.625Z"
           }
         },
         {
@@ -2969,7 +2942,7 @@
           "description": "2026.11.27 공식 발표 · 지식재산처, 반도체 장비 제조기업의 지식재산(IP) 경쟁력 강화를 위한 현장 소통 간담회 개최 - ㈜유진테크 현장방문 및 간담회 개최(11.27) - 지식재산처(처장 김용선)는 11.27.(금) 14시 ㈜유진테크(경기 이천시)를 방문해 반도체 원자층증착(ALD*) 장비 제조기업의 지식재",
           "priority": 92,
           "source": "policy",
-          "officialUrl": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791243&pageIndex=1&repCodeType=&repCode=&startDate=2025-11-28&endDate=2026-11-28&srchWord=&period=",
+          "officialUrl": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791243&pageIndex=1&repCodeType=&repCode=&startDate=2025-11-29&endDate=2026-11-29&srchWord=&period=",
           "expansions": [
             "지식재산처장",
             "지식재산처 채용",
@@ -2996,7 +2969,7 @@
             ],
             "links": [
               {
-                "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791243&pageIndex=1&repCodeType=&repCode=&startDate=2025-11-28&endDate=2026-11-28&srchWord=&period=",
+                "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791243&pageIndex=1&repCodeType=&repCode=&startDate=2025-11-29&endDate=2026-11-29&srchWord=&period=",
                 "press": "대한민국 정책브리핑"
               }
             ],
@@ -3008,7 +2981,7 @@
               "지식재산처 반도체 장비 제조기업의 지식재산(IP) 경쟁력 강화를 위한 현"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-11-28T09:30:27.302Z"
+            "collectedAt": "2026-11-28T17:46:57.625Z"
           }
         },
         {
@@ -3020,7 +2993,7 @@
           "description": "2026.11.27 공식 발표 · 한성숙 국무총리,｢응이｣ 베트남 당 중앙정책전략위원장 접견□ 한성숙 국무총리는 11.27(금) 오전 정부서울청사에서 ｢응우옌 타잉 응이(Nguyen Thanh Nghi)｣ 베트남 당 중앙정책전략위원장을 접견하고, 최근 양국관계 발전 현황을 평가하는 한편 향후 협력 강화 방안에 대해 의견",
           "priority": 91,
           "source": "policy",
-          "officialUrl": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791244&pageIndex=1&repCodeType=&repCode=&startDate=2025-11-28&endDate=2026-11-28&srchWord=&period=",
+          "officialUrl": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791244&pageIndex=1&repCodeType=&repCode=&startDate=2025-11-29&endDate=2026-11-29&srchWord=&period=",
           "expansions": [
             "한성숙 국무총리",
             "한성숙총리",
@@ -3055,7 +3028,7 @@
             ],
             "links": [
               {
-                "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791244&pageIndex=1&repCodeType=&repCode=&startDate=2025-11-28&endDate=2026-11-28&srchWord=&period=",
+                "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791244&pageIndex=1&repCodeType=&repCode=&startDate=2025-11-29&endDate=2026-11-29&srchWord=&period=",
                 "press": "대한민국 정책브리핑"
               },
               {
@@ -3063,7 +3036,7 @@
                 "press": "연합뉴스"
               },
               {
-                "url": "https://www.news1.kr/photos/8237257",
+                "url": "https://www.news1.kr/photos/8237258",
                 "press": "뉴스1"
               }
             ],
@@ -3081,7 +3054,7 @@
               "한성숙 총리 , 베트남 당 중앙정책전략위원장 접견"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-11-28T09:30:27.302Z"
+            "collectedAt": "2026-11-28T17:46:57.625Z"
           }
         }
       ]
@@ -3093,469 +3066,578 @@
         {
           "id": "issue-1",
           "rank": 1,
-          "keyword": "황정민, 냉정한 아들 앞 진땀..뮤지컬 실수에 \"장난해?\" 일침",
-          "title": "황정민, 냉정한 아들 앞 진땀..뮤지컬 실수에 \"장난해?\" 일침",
-          "rawKeyword": "황정민, 냉정한 아들 앞 진땀..뮤지컬 실수에 \"장난해?\" 일침",
-          "description": "스타뉴스 최신 기사 · 황정민, 냉정한 아들 앞 진땀..뮤지컬 실수에 \"장난해?\" 일침",
+          "keyword": "아이브 리즈, 생일 맞아 일본으로 떠났나..힙한 고양이 미모",
+          "title": "아이브 리즈, 생일 맞아 일본으로 떠났나..힙한 고양이 미모",
+          "rawKeyword": "아이브 리즈, 생일 맞아 일본으로 떠났나..힙한 고양이 미모",
+          "description": "스타뉴스 최신 기사 · 아이브 리즈, 생일 맞아 일본으로 떠났나..힙한 고양이 미모",
           "priority": 100,
           "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/star/2026/11/28/2026112818115718258",
+          "officialUrl": "https://www.starnewskorea.com/star/2026/11/29/2026112823153024742",
           "sourceLabel": "스타뉴스",
           "expansions": [
-            "일침 뜻",
-            "황정민 폭로",
-            "황정민 영화",
-            "황정민 짤",
-            "황정민 나무위키",
-            "황정민 호프",
-            "황정민 류승범",
-            "전도연 황정민"
+            "아이브 리즈",
+            "아이브 나무위키",
+            "아이브 이서",
+            "아이브 레이",
+            "아이브 가을",
+            "아이브 유진",
+            "아이브 신곡",
+            "아이브 앨범"
           ],
-          "expansionSeed": "황정민",
-          "ago": "14분 전",
-          "agoMinutes": 14,
-          "publishedLabel": "2026-11-28T09:14:58.000Z",
-          "image": "https://image.starnewskorea.com/cdn-cgi/image/f=avif,w=150,h=150,fit=cover,g=face/21/2026/11/2026112818115718258_1.jpg",
+          "expansionSeed": "아이브",
+          "ago": "1시간 전",
+          "agoMinutes": 60,
+          "publishedLabel": "2026-11-28T16:11:04.000Z",
+          "image": "https://image.starnewskorea.com/cdn-cgi/image/f=avif,w=150,h=150,fit=cover,g=face/21/2026/11/2026112823153024742_1.jpg",
           "insight": {
             "titles": {
-              "seo": "황정민, 냉정한 아들 앞 진땀..뮤지컬 실수에 \"장난해?\" 일침 최신 이슈와 핵심 내용 정리",
-              "home": "황정민, 냉정한 아들 앞 진땀..뮤지컬 실수에 \"장난해?\" 일침, 황정민, 냉정한 아들 앞 진땀..뮤지컬 실수에 \"장난해?\" 일침 관련 확인할 점",
-              "topic": "황정민, 냉정한 아들 앞 진땀..뮤지컬 실수에 \"장난해?\" 일침",
+              "seo": "아이브 리즈, 생일 맞아 일본으로 떠났나..힙한 고양이 미모 최신 이슈와 핵심 내용 정리",
+              "home": "아이브 리즈, 생일 맞아 일본으로 떠났나..힙한 고양이 미모, 아이브 리즈, 생일 맞아 일본으로 떠났나..힙한 고양이 미모 관련 확인할 점",
+              "topic": "아이브 리즈, 생일 맞아 일본으로 떠났나..힙한 고양이 미모",
               "topicGroup": "이슈 실시간 검색어"
             },
             "facts": [
               {
-                "text": "스타뉴스 최신 기사 · 황정민, 냉정한 아들 앞 진땀..뮤지컬 실수에 \"장난해?\" 일침",
+                "text": "스타뉴스 최신 기사 · 아이브 리즈, 생일 맞아 일본으로 떠났나..힙한 고양이 미모",
                 "sourceIndex": 0
               }
             ],
             "links": [
               {
-                "url": "https://www.starnewskorea.com/star/2026/11/28/2026112818115718258",
+                "url": "https://www.starnewskorea.com/star/2026/11/29/2026112823153024742",
                 "press": "스타뉴스"
               }
             ],
             "images": [
-              "https://image.starnewskorea.com/cdn-cgi/image/f=avif,w=150,h=150,fit=cover,g=face/21/2026/11/2026112818115718258_1.jpg"
+              "https://image.starnewskorea.com/cdn-cgi/image/f=avif,w=150,h=150,fit=cover,g=face/21/2026/11/2026112823153024742_1.jpg"
             ],
             "press": [
               "스타뉴스"
             ],
             "headlines": [
-              "황정민, 냉정한 아들 앞 진땀..뮤지컬 실수에 \"장난해?\" 일침"
+              "아이브 리즈, 생일 맞아 일본으로 떠났나..힙한 고양이 미모"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-11-28T09:30:27.302Z"
+            "collectedAt": "2026-11-28T17:46:57.625Z"
           }
         },
         {
           "id": "issue-2",
           "rank": 2,
-          "keyword": "황정민, '관크' 뜻도 모르더니..\"우리 뮤지컬은 많은데 너무 좋아\"",
-          "title": "황정민, '관크' 뜻도 모르더니..\"우리 뮤지컬은 많은데 너무 좋아\"",
-          "rawKeyword": "황정민, '관크' 뜻도 모르더니..\"우리 뮤지컬은 많은데 너무 좋아\"",
-          "description": "스타뉴스 최신 기사 · 황정민, '관크' 뜻도 모르더니..\"우리 뮤지컬은 많은데 너무 좋아\"",
+          "keyword": "'장구의 신' 박서진, 무형문화재 장인에 호되게 혼났다..결국 감동 선물",
+          "title": "'장구의 신' 박서진, 무형문화재 장인에 호되게 혼났다..결국 감동 선물",
+          "rawKeyword": "'장구의 신' 박서진, 무형문화재 장인에 호되게 혼났다..결국 감동 선물",
+          "description": "스타뉴스 최신 기사 · '장구의 신' 박서진, 무형문화재 장인에 호되게 혼났다..결국 감동 선물",
           "priority": 99,
           "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/star/2026/11/28/2026112817561622347",
+          "officialUrl": "https://www.starnewskorea.com/broadcast-show/2026/11/29/2026112900104967295",
           "sourceLabel": "스타뉴스",
           "expansions": [
-            "황정민 폭로",
-            "황정민 영화",
-            "황정민 짤",
-            "황정민 나무위키",
-            "황정민 호프",
-            "황정민 류승범",
-            "전도연 황정민",
-            "배우 황정민"
+            "주식 선물 뜻",
+            "나스닥 선물",
+            "선물 추천",
+            "코스피 야간선물",
+            "나스닥 100 선물",
+            "선물 가사",
+            "수능선물",
+            "집들이선물"
           ],
-          "expansionSeed": "황정민",
-          "ago": "24분 전",
-          "agoMinutes": 24,
-          "publishedLabel": "2026-11-28T09:05:02.000Z",
-          "image": "https://image.starnewskorea.com/cdn-cgi/image/f=avif,w=150,h=150,fit=cover,g=face/21/2026/11/2026112817561622347_1.jpg",
+          "expansionSeed": "박서진",
+          "ago": "2시간 전",
+          "agoMinutes": 120,
+          "publishedLabel": "2026-11-28T15:42:20.000Z",
+          "image": "https://image.starnewskorea.com/cdn-cgi/image/f=avif,w=150,h=150,fit=cover,g=face/21/2026/11/2026112900104967295_1.jpg",
           "insight": {
             "titles": {
-              "seo": "황정민, '관크' 뜻도 모르더니..\"우리 뮤지컬은 많은데 너무 좋아\" 최신 이슈와 핵심 내용 정리",
-              "home": "황정민, '관크' 뜻도 모르더니..\"우리 뮤지컬은 많은데 너무 좋아\", 황정민, '관크' 뜻도 모르더니..\"우리 뮤지컬은 많은데 너무 좋아\" 관련 확인할 점",
-              "topic": "황정민, '관크' 뜻도 모르더니..\"우리 뮤지컬은 많은데 너무 좋아\"",
+              "seo": "'장구의 신' 박서진, 무형문화재 장인에 호되게 혼났다..결국 감동 선물 최신 이슈와 핵심 내용 정리",
+              "home": "'장구의 신' 박서진, 무형문화재 장인에 호되게 혼났다..결국 감동 선물, '장구의 신' 박서진, 무형문화재 장인에 호되게 혼났다..결국 감동 선물 관련 확인할 점",
+              "topic": "'장구의 신' 박서진, 무형문화재 장인에 호되게 혼났다..결국 감동 선물",
               "topicGroup": "이슈 실시간 검색어"
             },
             "facts": [
               {
-                "text": "스타뉴스 최신 기사 · 황정민, '관크' 뜻도 모르더니..\"우리 뮤지컬은 많은데 너무 좋아\"",
+                "text": "스타뉴스 최신 기사 · '장구의 신' 박서진, 무형문화재 장인에 호되게 혼났다..결국 감동 선물",
                 "sourceIndex": 0
               }
             ],
             "links": [
               {
-                "url": "https://www.starnewskorea.com/star/2026/11/28/2026112817561622347",
+                "url": "https://www.starnewskorea.com/broadcast-show/2026/11/29/2026112900104967295",
                 "press": "스타뉴스"
               }
             ],
             "images": [
-              "https://image.starnewskorea.com/cdn-cgi/image/f=avif,w=150,h=150,fit=cover,g=face/21/2026/11/2026112817561622347_1.jpg"
+              "https://image.starnewskorea.com/cdn-cgi/image/f=avif,w=150,h=150,fit=cover,g=face/21/2026/11/2026112900104967295_1.jpg"
             ],
             "press": [
               "스타뉴스"
             ],
             "headlines": [
-              "황정민, '관크' 뜻도 모르더니..\"우리 뮤지컬은 많은데 너무 좋아\""
+              "'장구의 신' 박서진, 무형문화재 장인에 호되게 혼났다..결국 감동 선물"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-11-28T09:30:27.302Z"
+            "collectedAt": "2026-11-28T17:46:57.625Z"
           }
         },
         {
           "id": "issue-3",
           "rank": 3,
-          "keyword": "서동주, 난임 고충 속 소중한 배아 한 개 \"세상에 나올 수 있길\"",
-          "title": "서동주, 난임 고충 속 소중한 배아 한 개 \"세상에 나올 수 있길\"",
-          "rawKeyword": "서동주, 난임 고충 속 소중한 배아 한 개 \"세상에 나올 수 있길\"",
-          "description": "스타뉴스 최신 기사 · 서동주, 난임 고충 속 소중한 배아 한 개 \"세상에 나올 수 있길\"",
+          "keyword": "윤기원, 11살 연하 아내와 재혼 전 고독사 걱정..\"선배들 보니 남 일 아냐\"",
+          "title": "윤기원, 11살 연하 아내와 재혼 전 고독사 걱정..\"선배들 보니 남 일 아냐\"",
+          "rawKeyword": "윤기원, 11살 연하 아내와 재혼 전 고독사 걱정..\"선배들 보니 남 일 아냐\"",
+          "description": "스타뉴스 최신 기사 · 윤기원, 11살 연하 아내와 재혼 전 고독사 걱정..\"선배들 보니 남 일 아냐\"",
           "priority": 98,
           "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/star/2026/11/28/2026112817285014001",
+          "officialUrl": "https://www.starnewskorea.com/star/2026/11/29/2026112900381390886",
           "sourceLabel": "스타뉴스",
           "expansions": [
-            "난임 뜻",
-            "난임병원",
-            "난임휴직",
-            "난임지원",
-            "난임검사",
-            "난임 기준",
-            "난임휴가",
-            "공무원 난임휴직"
+            "11살 연하",
+            "11살 평균키",
+            "11살 학년",
+            "11살 띠",
+            "11살 차이",
+            "11살 키",
+            "11살 생일선물",
+            "11살 몇학년"
           ],
-          "expansionSeed": "서동주",
-          "ago": "49분 전",
-          "agoMinutes": 49,
-          "publishedLabel": "2026-11-28T08:40:03.000Z",
-          "image": "https://image.starnewskorea.com/cdn-cgi/image/f=avif,w=150,h=150,fit=cover,g=face/21/2026/11/2026112817285014001_1.jpg",
+          "expansionSeed": "아냐",
+          "ago": "2시간 전",
+          "agoMinutes": 120,
+          "publishedLabel": "2026-11-28T15:41:46.000Z",
+          "image": "https://image.starnewskorea.com/cdn-cgi/image/f=avif,w=150,h=150,fit=cover,g=face/21/2026/11/2026112900381390886_1.jpg",
           "insight": {
             "titles": {
-              "seo": "서동주, 난임 고충 속 소중한 배아 한 개 \"세상에 나올 수 있길\" 최신 이슈와 핵심 내용 정리",
-              "home": "서동주, 난임 고충 속 소중한 배아 한 개 \"세상에 나올 수 있길\", 서동주, 난임 고충 속 소중한 배아 한 개 \"세상에 나올 수 있길\" 관련 확인할 점",
-              "topic": "서동주, 난임 고충 속 소중한 배아 한 개 \"세상에 나올 수 있길\"",
+              "seo": "윤기원, 11살 연하 아내와 재혼 전 고독사 걱정..\"선배들 보니 남 일 아냐\" 최신 이슈와 핵심 내용 정리",
+              "home": "윤기원, 11살 연하 아내와 재혼 전 고독사 걱정..\"선배들 보니 남 일 아냐\", 윤기원, 11살 연하 아내와 재혼 전 고독사 걱정..\"선배들 보니 남 일 아냐\" 관련 확인할 점",
+              "topic": "윤기원, 11살 연하 아내와 재혼 전 고독사 걱정..\"선배들 보니 남 일 아냐\"",
               "topicGroup": "이슈 실시간 검색어"
             },
             "facts": [
               {
-                "text": "스타뉴스 최신 기사 · 서동주, 난임 고충 속 소중한 배아 한 개 \"세상에 나올 수 있길\"",
+                "text": "스타뉴스 최신 기사 · 윤기원, 11살 연하 아내와 재혼 전 고독사 걱정..\"선배들 보니 남 일 아냐\"",
                 "sourceIndex": 0
               }
             ],
             "links": [
               {
-                "url": "https://www.starnewskorea.com/star/2026/11/28/2026112817285014001",
+                "url": "https://www.starnewskorea.com/star/2026/11/29/2026112900381390886",
                 "press": "스타뉴스"
               }
             ],
             "images": [
-              "https://image.starnewskorea.com/cdn-cgi/image/f=avif,w=150,h=150,fit=cover,g=face/21/2026/11/2026112817285014001_1.jpg"
+              "https://image.starnewskorea.com/cdn-cgi/image/f=avif,w=150,h=150,fit=cover,g=face/21/2026/11/2026112900381390886_1.jpg"
             ],
             "press": [
               "스타뉴스"
             ],
             "headlines": [
-              "서동주, 난임 고충 속 소중한 배아 한 개 \"세상에 나올 수 있길\""
+              "윤기원, 11살 연하 아내와 재혼 전 고독사 걱정..\"선배들 보니 남 일 아냐\""
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-11-28T09:30:27.302Z"
+            "collectedAt": "2026-11-28T17:46:57.625Z"
           }
         },
         {
           "id": "issue-4",
           "rank": 4,
-          "keyword": "유재석, 보령 산속 이상이 父 공간에 감탄 \"잘해준 게 다행\"",
-          "title": "유재석, 보령 산속 이상이 父 공간에 감탄 \"잘해준 게 다행\"",
-          "rawKeyword": "유재석, 보령 산속 이상이 父 공간에 감탄 \"잘해준 게 다행\"",
-          "description": "스타뉴스 최신 기사 · 유재석, 보령 산속 이상이 父 공간에 감탄 \"잘해준 게 다행\"",
+          "keyword": "서현, 효연과 숙소 생활 어땠길래 \"악몽..나가는 거 맨날 막아\"",
+          "title": "서현, 효연과 숙소 생활 어땠길래 \"악몽..나가는 거 맨날 막아\"",
+          "rawKeyword": "서현, 효연과 숙소 생활 어땠길래 \"악몽..나가는 거 맨날 막아\"",
+          "description": "스타뉴스 최신 기사 · 서현, 효연과 숙소 생활 어땠길래 \"악몽..나가는 거 맨날 막아\"",
           "priority": 97,
           "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/star/2026/11/28/2026112816593184331",
+          "officialUrl": "https://www.starnewskorea.com/broadcast-show/2026/11/28/2026112823401532905",
           "sourceLabel": "스타뉴스",
           "expansions": [
-            "보령 날씨",
-            "보령 가볼만한곳",
-            "보령 맛집",
-            "보령 상화원",
-            "보령제약",
-            "보령시청",
-            "보령 비체팰리스",
-            "보령 청보리밭"
+            "서현진",
+            "서현 맛집",
+            "서현 cgv",
+            "서현 ak",
+            "서현철",
+            "서현우",
+            "서현왁싱",
+            "서현역 맛집"
           ],
-          "expansionSeed": "유재석",
-          "ago": "1시간 전",
-          "agoMinutes": 60,
-          "publishedLabel": "2026-11-28T08:28:39.000Z",
-          "image": "https://image.starnewskorea.com/cdn-cgi/image/f=avif,w=150,h=150,fit=cover,g=face/21/2026/11/2026112816593184331_1.jpg",
+          "expansionSeed": "서현",
+          "ago": "2026.11.28 ・ 23:58",
+          "publishedLabel": "2026-11-28T14:58:08.000Z",
+          "image": "https://image.starnewskorea.com/cdn-cgi/image/f=avif,w=150,h=150,fit=cover,g=face/21/2026/11/2026112823401532905_1.jpg",
           "insight": {
             "titles": {
-              "seo": "유재석, 보령 산속 이상이 父 공간에 감탄 \"잘해준 게 다행\" 최신 이슈와 핵심 내용 정리",
-              "home": "유재석, 보령 산속 이상이 父 공간에 감탄 \"잘해준 게 다행\", 유재석, 보령 산속 이상이 父 공간에 감탄 \"잘해준 게 다행\" 관련 확인할 점",
-              "topic": "유재석, 보령 산속 이상이 父 공간에 감탄 \"잘해준 게 다행\"",
+              "seo": "서현, 효연과 숙소 생활 어땠길래 \"악몽..나가는 거 맨날 막아\" 최신 이슈와 핵심 내용 정리",
+              "home": "서현, 효연과 숙소 생활 어땠길래 \"악몽..나가는 거 맨날 막아\", 서현, 효연과 숙소 생활 어땠길래 \"악몽..나가는 거 맨날 막아\" 관련 확인할 점",
+              "topic": "서현, 효연과 숙소 생활 어땠길래 \"악몽..나가는 거 맨날 막아\"",
               "topicGroup": "이슈 실시간 검색어"
             },
             "facts": [
               {
-                "text": "스타뉴스 최신 기사 · 유재석, 보령 산속 이상이 父 공간에 감탄 \"잘해준 게 다행\"",
+                "text": "스타뉴스 최신 기사 · 서현, 효연과 숙소 생활 어땠길래 \"악몽..나가는 거 맨날 막아\"",
                 "sourceIndex": 0
               }
             ],
             "links": [
               {
-                "url": "https://www.starnewskorea.com/star/2026/11/28/2026112816593184331",
+                "url": "https://www.starnewskorea.com/broadcast-show/2026/11/28/2026112823401532905",
                 "press": "스타뉴스"
               }
             ],
             "images": [
-              "https://image.starnewskorea.com/cdn-cgi/image/f=avif,w=150,h=150,fit=cover,g=face/21/2026/11/2026112816593184331_1.jpg"
+              "https://image.starnewskorea.com/cdn-cgi/image/f=avif,w=150,h=150,fit=cover,g=face/21/2026/11/2026112823401532905_1.jpg"
             ],
             "press": [
               "스타뉴스"
             ],
             "headlines": [
-              "유재석, 보령 산속 이상이 父 공간에 감탄 \"잘해준 게 다행\""
+              "서현, 효연과 숙소 생활 어땠길래 \"악몽..나가는 거 맨날 막아\""
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-11-28T09:30:27.302Z"
+            "collectedAt": "2026-11-28T17:46:57.625Z"
           }
         },
         {
           "id": "issue-5",
           "rank": 5,
-          "keyword": "\"곧 세 가족\" 김지민, 만삭 D라인..김준호와 결혼식장 포착",
-          "title": "\"곧 세 가족\" 김지민, 만삭 D라인..김준호와 결혼식장 포착",
-          "rawKeyword": "\"곧 세 가족\" 김지민, 만삭 D라인..김준호와 결혼식장 포착",
-          "description": "스타뉴스 최신 기사 · \"곧 세 가족\" 김지민, 만삭 D라인..김준호와 결혼식장 포착",
+          "keyword": "효연, 효리수 새벽 회식..활동 고충 \"두 배우 스케줄 맞추기 까다로워\"",
+          "title": "효연, 효리수 새벽 회식..활동 고충 \"두 배우 스케줄 맞추기 까다로워\"",
+          "rawKeyword": "효연, 효리수 새벽 회식..활동 고충 \"두 배우 스케줄 맞추기 까다로워\"",
+          "description": "스타뉴스 최신 기사 · 효연, 효리수 새벽 회식..활동 고충 \"두 배우 스케줄 맞추기 까다로워\"",
           "priority": 96,
           "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/star/2026/11/28/2026112816072466333",
+          "officialUrl": "https://www.starnewskorea.com/broadcast-show/2026/11/28/2026112823233674058",
           "sourceLabel": "스타뉴스",
           "expansions": [
-            "만삭사진",
-            "만삭촬영",
-            "만삭 기준",
-            "셀프 만삭촬영",
-            "만삭사진 옷",
-            "45id 만삭",
-            "승리 만삭",
-            "광주 만삭사진"
+            "효리수 skibidi",
+            "효리수 나무위키",
+            "효리수 노래",
+            "효리수 뜻",
+            "소녀시대 효리수",
+            "놀면뭐하니 효리수",
+            "효리수 스키비디",
+            "효리수 수영"
           ],
-          "expansionSeed": "김지민",
-          "ago": "2시간 전",
-          "agoMinutes": 120,
-          "publishedLabel": "2026-11-28T07:11:39.000Z",
-          "image": "https://image.starnewskorea.com/cdn-cgi/image/f=avif,w=150,h=150,fit=cover,g=face/21/2026/11/2026112816072466333_1.jpg",
+          "expansionSeed": "효연",
+          "ago": "2026.11.28 ・ 23:26",
+          "publishedLabel": "2026-11-28T14:26:49.000Z",
+          "image": "https://image.starnewskorea.com/cdn-cgi/image/f=avif,w=150,h=150,fit=cover,g=face/21/2026/11/2026112823233674058_1.jpg",
           "insight": {
             "titles": {
-              "seo": "\"곧 세 가족\" 김지민, 만삭 D라인..김준호와 결혼식장 포착 최신 이슈와 핵심 내용 정리",
-              "home": "\"곧 세 가족\" 김지민, 만삭 D라인..김준호와 결혼식장 포착, \"곧 세 가족\" 김지민, 만삭 D라인..김준호와 결혼식장 포착 관련 확인할 점",
-              "topic": "\"곧 세 가족\" 김지민, 만삭 D라인..김준호와 결혼식장 포착",
+              "seo": "효연, 효리수 새벽 회식..활동 고충 \"두 배우 스케줄 맞추기 까다로워\" 최신 이슈와 핵심 내용 정리",
+              "home": "효연, 효리수 새벽 회식..활동 고충 \"두 배우 스케줄 맞추기 까다로워\", 효연, 효리수 새벽 회식..활동 고충 \"두 배우 스케줄 맞추기 까다로워\" 관련 확인할 점",
+              "topic": "효연, 효리수 새벽 회식..활동 고충 \"두 배우 스케줄 맞추기 까다로워\"",
               "topicGroup": "이슈 실시간 검색어"
             },
             "facts": [
               {
-                "text": "스타뉴스 최신 기사 · \"곧 세 가족\" 김지민, 만삭 D라인..김준호와 결혼식장 포착",
+                "text": "스타뉴스 최신 기사 · 효연, 효리수 새벽 회식..활동 고충 \"두 배우 스케줄 맞추기 까다로워\"",
                 "sourceIndex": 0
               }
             ],
             "links": [
               {
-                "url": "https://www.starnewskorea.com/star/2026/11/28/2026112816072466333",
+                "url": "https://www.starnewskorea.com/broadcast-show/2026/11/28/2026112823233674058",
                 "press": "스타뉴스"
               }
             ],
             "images": [
-              "https://image.starnewskorea.com/cdn-cgi/image/f=avif,w=150,h=150,fit=cover,g=face/21/2026/11/2026112816072466333_1.jpg"
+              "https://image.starnewskorea.com/cdn-cgi/image/f=avif,w=150,h=150,fit=cover,g=face/21/2026/11/2026112823233674058_1.jpg"
             ],
             "press": [
               "스타뉴스"
             ],
             "headlines": [
-              "\"곧 세 가족\" 김지민, 만삭 D라인..김준호와 결혼식장 포착"
+              "효연, 효리수 새벽 회식..활동 고충 \"두 배우 스케줄 맞추기 까다로워\""
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-11-28T09:30:27.302Z"
+            "collectedAt": "2026-11-28T17:46:57.625Z"
           }
         },
         {
           "id": "issue-6",
           "rank": 6,
-          "keyword": "\"유진이가 바다에 빠졌슈\"..S.E.S 불화설 끝, 29주년 자축",
-          "title": "\"유진이가 바다에 빠졌슈\"..S.E.S 불화설 끝, 29주년 자축",
-          "rawKeyword": "\"유진이가 바다에 빠졌슈\"..S.E.S 불화설 끝, 29주년 자축",
-          "description": "스타뉴스 최신 기사 · \"유진이가 바다에 빠졌슈\"..S.E.S 불화설 끝, 29주년 자축",
+          "keyword": "은가은 母, 무명 시절 딸 위해 8년째 기도..\"해줄 수 있는 게 이것뿐\"",
+          "title": "은가은 母, 무명 시절 딸 위해 8년째 기도..\"해줄 수 있는 게 이것뿐\"",
+          "rawKeyword": "은가은 母, 무명 시절 딸 위해 8년째 기도..\"해줄 수 있는 게 이것뿐\"",
+          "description": "스타뉴스 최신 기사 · 은가은 母, 무명 시절 딸 위해 8년째 기도..\"해줄 수 있는 게 이것뿐\"",
           "priority": 95,
           "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/star/2026/11/28/2026112815370935467",
+          "officialUrl": "https://www.starnewskorea.com/star/2026/11/28/2026112823155742318",
           "sourceLabel": "스타뉴스",
           "expansions": [
-            "자축인묘진사",
-            "자축인묘 순서",
-            "자축인묘 동물",
-            "자축 뜻",
-            "자축인묘 시간",
-            "자축인묘",
-            "자축합",
-            "자축매트"
+            "은가은",
+            "무명전설2",
+            "무명전설",
+            "무명전설 콘서트",
+            "무명 뜻",
+            "무명전설 탑7",
+            "무명김치",
+            "무명의더쿠"
           ],
-          "expansionSeed": "유진이",
-          "ago": "2시간 전",
-          "agoMinutes": 120,
-          "publishedLabel": "2026-11-28T06:51:31.000Z",
-          "image": "https://image.starnewskorea.com/cdn-cgi/image/f=avif,w=150,h=150,fit=cover,g=face/21/2026/11/2026112815370935467_1.jpg",
+          "expansionSeed": "이것뿐",
+          "ago": "2026.11.28 ・ 23:17",
+          "publishedLabel": "2026-11-28T14:17:58.000Z",
+          "image": "https://image.starnewskorea.com/cdn-cgi/image/f=avif,w=150,h=150,fit=cover,g=face/21/2026/11/2026112823155742318_1.jpg",
           "insight": {
             "titles": {
-              "seo": "\"유진이가 바다에 빠졌슈\"..S.E.S 불화설 끝, 29주년 자축 최신 이슈와 핵심 내용 정리",
-              "home": "\"유진이가 바다에 빠졌슈\"..S.E.S 불화설 끝, 29주년 자축, \"유진이가 바다에 빠졌슈\"..S.E.S 불화설 끝, 29주년 자축 관련 확인할 점",
-              "topic": "\"유진이가 바다에 빠졌슈\"..S.E.S 불화설 끝, 29주년 자축",
+              "seo": "은가은 母, 무명 시절 딸 위해 8년째 기도..\"해줄 수 있는 게 이것뿐\" 최신 이슈와 핵심 내용 정리",
+              "home": "은가은 母, 무명 시절 딸 위해 8년째 기도..\"해줄 수 있는 게 이것뿐\", 은가은 母, 무명 시절 딸 위해 8년째 기도..\"해줄 수 있는 게 이것뿐\" 관련 확인할 점",
+              "topic": "은가은 母, 무명 시절 딸 위해 8년째 기도..\"해줄 수 있는 게 이것뿐\"",
               "topicGroup": "이슈 실시간 검색어"
             },
             "facts": [
               {
-                "text": "스타뉴스 최신 기사 · \"유진이가 바다에 빠졌슈\"..S.E.S 불화설 끝, 29주년 자축",
+                "text": "스타뉴스 최신 기사 · 은가은 母, 무명 시절 딸 위해 8년째 기도..\"해줄 수 있는 게 이것뿐\"",
                 "sourceIndex": 0
               }
             ],
             "links": [
               {
-                "url": "https://www.starnewskorea.com/star/2026/11/28/2026112815370935467",
+                "url": "https://www.starnewskorea.com/star/2026/11/28/2026112823155742318",
                 "press": "스타뉴스"
               }
             ],
             "images": [
-              "https://image.starnewskorea.com/cdn-cgi/image/f=avif,w=150,h=150,fit=cover,g=face/21/2026/11/2026112815370935467_1.jpg"
+              "https://image.starnewskorea.com/cdn-cgi/image/f=avif,w=150,h=150,fit=cover,g=face/21/2026/11/2026112823155742318_1.jpg"
             ],
             "press": [
               "스타뉴스"
             ],
             "headlines": [
-              "\"유진이가 바다에 빠졌슈\"..S.E.S 불화설 끝, 29주년 자축"
+              "은가은 母, 무명 시절 딸 위해 8년째 기도..\"해줄 수 있는 게 이것뿐\""
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-11-28T09:30:27.302Z"
+            "collectedAt": "2026-11-28T17:46:57.625Z"
           }
         },
         {
           "id": "issue-7",
           "rank": 7,
-          "keyword": "\"제발 살아있길\" 홍민기 전 여친, 마포대교 인근서 실종..쏟아지는 걱정",
-          "title": "\"제발 살아있길\" 홍민기 전 여친, 마포대교 인근서 실종..쏟아지는 걱정",
-          "rawKeyword": "\"제발 살아있길\" 홍민기 전 여친, 마포대교 인근서 실종..쏟아지는 걱정",
-          "description": "스타뉴스 최신 기사 · \"제발 살아있길\" 홍민기 전 여친, 마포대교 인근서 실종..쏟아지는 걱정",
+          "keyword": "서현진, 유연석 살해 혐의 부인..\"어떻게 죽어서도 날 괴롭히냐\" 절규",
+          "title": "서현진, 유연석 살해 혐의 부인..\"어떻게 죽어서도 날 괴롭히냐\" 절규",
+          "rawKeyword": "서현진, 유연석 살해 혐의 부인..\"어떻게 죽어서도 날 괴롭히냐\" 절규",
+          "description": "스타뉴스 최신 기사 · 서현진, 유연석 살해 혐의 부인..\"어떻게 죽어서도 날 괴롭히냐\" 절규",
           "priority": 94,
           "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/star/2026/11/28/2026112814140812783",
+          "officialUrl": "https://www.starnewskorea.com/broadcast-drama/2026/11/28/2026112822082130180",
           "sourceLabel": "스타뉴스",
           "expansions": [
-            "배우 홍민기",
-            "홍민기 나무위키",
-            "롯데 홍민기",
-            "홍민기목사",
-            "홍민기 배우",
-            "홍민기 폭로",
-            "트리거 홍민기",
-            "홍민기 트리거"
+            "서현진 유연석",
+            "유연석 나무위키",
+            "유연석 드라마",
+            "유연석 채수빈",
+            "유연석 문가영",
+            "유연석 프로필",
+            "유연석 교수",
+            "라이어 유연석"
           ],
-          "expansionSeed": "홍민기",
-          "ago": "3시간 전",
-          "agoMinutes": 180,
-          "publishedLabel": "2026-11-28T06:24:51.000Z",
-          "image": "https://image.starnewskorea.com/cdn-cgi/image/f=avif,w=150,h=150,fit=cover,g=face/21/2026/11/2026112814140812783_1.jpg",
+          "expansionSeed": "서현진",
+          "ago": "2026.11.28 ・ 22:46",
+          "publishedLabel": "2026-11-28T13:46:08.000Z",
+          "image": "https://image.starnewskorea.com/cdn-cgi/image/f=avif,w=150,h=150,fit=cover,g=face/21/2026/11/2026112822082130180_1.jpg",
           "insight": {
             "titles": {
-              "seo": "\"제발 살아있길\" 홍민기 전 여친, 마포대교 인근서 실종..쏟아지는 걱정 최신 이슈와 핵심 내용 정리",
-              "home": "\"제발 살아있길\" 홍민기 전 여친, 마포대교 인근서 실종..쏟아지는 걱정, \"제발 살아있길\" 홍민기 전 여친, 마포대교 인근서 실종..쏟아지는 걱정 관련 확인할 점",
-              "topic": "\"제발 살아있길\" 홍민기 전 여친, 마포대교 인근서 실종..쏟아지는 걱정",
+              "seo": "서현진, 유연석 살해 혐의 부인..\"어떻게 죽어서도 날 괴롭히냐\" 절규 최신 이슈와 핵심 내용 정리",
+              "home": "서현진, 유연석 살해 혐의 부인..\"어떻게 죽어서도 날 괴롭히냐\" 절규, 서현진, 유연석 살해 혐의 부인..\"어떻게 죽어서도 날 괴롭히냐\" 절규 관련 확인할 점",
+              "topic": "서현진, 유연석 살해 혐의 부인..\"어떻게 죽어서도 날 괴롭히냐\" 절규",
               "topicGroup": "이슈 실시간 검색어"
             },
             "facts": [
               {
-                "text": "스타뉴스 최신 기사 · \"제발 살아있길\" 홍민기 전 여친, 마포대교 인근서 실종..쏟아지는 걱정",
+                "text": "스타뉴스 최신 기사 · 서현진, 유연석 살해 혐의 부인..\"어떻게 죽어서도 날 괴롭히냐\" 절규",
                 "sourceIndex": 0
               }
             ],
             "links": [
               {
-                "url": "https://www.starnewskorea.com/star/2026/11/28/2026112814140812783",
+                "url": "https://www.starnewskorea.com/broadcast-drama/2026/11/28/2026112822082130180",
                 "press": "스타뉴스"
               }
             ],
             "images": [
-              "https://image.starnewskorea.com/cdn-cgi/image/f=avif,w=150,h=150,fit=cover,g=face/21/2026/11/2026112814140812783_1.jpg"
+              "https://image.starnewskorea.com/cdn-cgi/image/f=avif,w=150,h=150,fit=cover,g=face/21/2026/11/2026112822082130180_1.jpg"
             ],
             "press": [
               "스타뉴스"
             ],
             "headlines": [
-              "\"제발 살아있길\" 홍민기 전 여친, 마포대교 인근서 실종..쏟아지는 걱정"
+              "서현진, 유연석 살해 혐의 부인..\"어떻게 죽어서도 날 괴롭히냐\" 절규"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-11-28T09:30:27.302Z"
+            "collectedAt": "2026-11-28T17:46:57.625Z"
           }
         },
         {
           "id": "issue-8",
           "rank": 8,
-          "keyword": "박보검, 연탄 봉사인줄 알았는데..의료 봉사? '절친' 고경표와 다른 행보",
-          "title": "박보검, 연탄 봉사인줄 알았는데..의료 봉사? '절친' 고경표와 다른 행보",
-          "rawKeyword": "박보검, 연탄 봉사인줄 알았는데..의료 봉사? '절친' 고경표와 다른 행보",
-          "description": "스타뉴스 최신 기사 · 박보검, 연탄 봉사인줄 알았는데..의료 봉사? '절친' 고경표와 다른 행보",
+          "keyword": "은가은, 母 \"인연 끊자\" 절연 선언 후 연락 두절 \"급히 비행기 타..걱정\"",
+          "title": "은가은, 母 \"인연 끊자\" 절연 선언 후 연락 두절 \"급히 비행기 타..걱정\"",
+          "rawKeyword": "은가은, 母 \"인연 끊자\" 절연 선언 후 연락 두절 \"급히 비행기 타..걱정\"",
+          "description": "스타뉴스 최신 기사 · 은가은, 母 \"인연 끊자\" 절연 선언 후 연락 두절 \"급히 비행기 타..걱정\"",
           "priority": 93,
           "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/star/2026/11/28/2026112814261730241",
+          "officialUrl": "https://www.starnewskorea.com/broadcast-show/2026/11/28/2026112822434439192",
           "sourceLabel": "스타뉴스",
           "expansions": [
-            "행보 뜻",
-            "연탄가격",
-            "연탄불고기",
-            "연탄구이",
-            "연탄난로",
-            "연탄집",
-            "연탄갈비",
-            "연탄봉사"
+            "비행기표예약",
+            "비행기 예매",
+            "비행기표",
+            "비행기 보조배터리",
+            "비행기 반입금지",
+            "비행기 추적",
+            "제주도 비행기표",
+            "네이버비행기"
           ],
-          "expansionSeed": "박보검",
-          "ago": "3시간 전",
-          "agoMinutes": 180,
-          "publishedLabel": "2026-11-28T06:11:33.000Z",
-          "image": "https://image.starnewskorea.com/cdn-cgi/image/f=avif,w=150,h=150,fit=cover,g=face/21/2026/11/2026112814261730241_1.jpg",
+          "expansionSeed": "은가",
+          "ago": "2026.11.28 ・ 22:45",
+          "publishedLabel": "2026-11-28T13:45:36.000Z",
+          "image": "https://image.starnewskorea.com/cdn-cgi/image/f=avif,w=150,h=150,fit=cover,g=face/21/2026/11/2026112822434439192_1.jpg",
           "insight": {
             "titles": {
-              "seo": "박보검, 연탄 봉사인줄 알았는데..의료 봉사? '절친' 고경표와 다른 행보 최신 이슈와 핵심 내용 정리",
-              "home": "박보검, 연탄 봉사인줄 알았는데..의료 봉사? '절친' 고경표와 다른 행보, 박보검, 연탄 봉사인줄 알았는데..의료 봉사? '절친' 고경표와 다른 행보 관련 확인할 점",
-              "topic": "박보검, 연탄 봉사인줄 알았는데..의료 봉사? '절친' 고경표와 다른 행보",
+              "seo": "은가은, 母 \"인연 끊자\" 절연 선언 후 연락 두절 \"급히 비행기 타..걱정\" 최신 이슈와 핵심 내용 정리",
+              "home": "은가은, 母 \"인연 끊자\" 절연 선언 후 연락 두절 \"급히 비행기 타..걱정\", 은가은, 母 \"인연 끊자\" 절연 선언 후 연락 두절 \"급히 비행기 타..걱정\" 관련 확인할 점",
+              "topic": "은가은, 母 \"인연 끊자\" 절연 선언 후 연락 두절 \"급히 비행기 타..걱정\"",
               "topicGroup": "이슈 실시간 검색어"
             },
             "facts": [
               {
-                "text": "스타뉴스 최신 기사 · 박보검, 연탄 봉사인줄 알았는데..의료 봉사? '절친' 고경표와 다른 행보",
+                "text": "스타뉴스 최신 기사 · 은가은, 母 \"인연 끊자\" 절연 선언 후 연락 두절 \"급히 비행기 타..걱정\"",
                 "sourceIndex": 0
               }
             ],
             "links": [
               {
-                "url": "https://www.starnewskorea.com/star/2026/11/28/2026112814261730241",
+                "url": "https://www.starnewskorea.com/broadcast-show/2026/11/28/2026112822434439192",
                 "press": "스타뉴스"
               }
             ],
             "images": [
-              "https://image.starnewskorea.com/cdn-cgi/image/f=avif,w=150,h=150,fit=cover,g=face/21/2026/11/2026112814261730241_1.jpg"
+              "https://image.starnewskorea.com/cdn-cgi/image/f=avif,w=150,h=150,fit=cover,g=face/21/2026/11/2026112822434439192_1.jpg"
             ],
             "press": [
               "스타뉴스"
             ],
             "headlines": [
-              "박보검, 연탄 봉사인줄 알았는데..의료 봉사? '절친' 고경표와 다른 행보"
+              "은가은, 母 \"인연 끊자\" 절연 선언 후 연락 두절 \"급히 비행기 타..걱정\""
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-11-28T09:30:27.302Z"
+            "collectedAt": "2026-11-28T17:46:57.625Z"
+          }
+        },
+        {
+          "id": "issue-9",
+          "rank": 9,
+          "keyword": "'라이어' 유연석 아들, 친구들 놀림받다 교통사고..서현진이 목격",
+          "title": "'라이어' 유연석 아들, 친구들 놀림받다 교통사고..서현진이 목격",
+          "rawKeyword": "'라이어' 유연석 아들, 친구들 놀림받다 교통사고..서현진이 목격",
+          "description": "스타뉴스 최신 기사 · '라이어' 유연석 아들, 친구들 놀림받다 교통사고..서현진이 목격",
+          "priority": 92,
+          "source": "issue",
+          "officialUrl": "https://www.starnewskorea.com/broadcast-drama/2026/11/28/2026112822025733428",
+          "sourceLabel": "스타뉴스",
+          "expansions": [
+            "유연석 나무위키",
+            "유연석 드라마",
+            "유연석 채수빈",
+            "유연석 문가영",
+            "유연석 프로필",
+            "유연석 교수",
+            "서현진 유연석",
+            "라이어 유연석"
+          ],
+          "expansionSeed": "유연석",
+          "ago": "2026.11.28 ・ 22:30",
+          "publishedLabel": "2026-11-28T13:30:46.000Z",
+          "image": "https://image.starnewskorea.com/cdn-cgi/image/f=avif,w=150,h=150,fit=cover,g=face/21/2026/11/2026112822025733428_1.jpg",
+          "insight": {
+            "titles": {
+              "seo": "'라이어' 유연석 아들, 친구들 놀림받다 교통사고..서현진이 목격 최신 이슈와 핵심 내용 정리",
+              "home": "'라이어' 유연석 아들, 친구들 놀림받다 교통사고..서현진이 목격, '라이어' 유연석 아들, 친구들 놀림받다 교통사고..서현진이 목격 관련 확인할 점",
+              "topic": "'라이어' 유연석 아들, 친구들 놀림받다 교통사고..서현진이 목격",
+              "topicGroup": "이슈 실시간 검색어"
+            },
+            "facts": [
+              {
+                "text": "스타뉴스 최신 기사 · '라이어' 유연석 아들, 친구들 놀림받다 교통사고..서현진이 목격",
+                "sourceIndex": 0
+              }
+            ],
+            "links": [
+              {
+                "url": "https://www.starnewskorea.com/broadcast-drama/2026/11/28/2026112822025733428",
+                "press": "스타뉴스"
+              }
+            ],
+            "images": [
+              "https://image.starnewskorea.com/cdn-cgi/image/f=avif,w=150,h=150,fit=cover,g=face/21/2026/11/2026112822025733428_1.jpg"
+            ],
+            "press": [
+              "스타뉴스"
+            ],
+            "headlines": [
+              "'라이어' 유연석 아들, 친구들 놀림받다 교통사고..서현진이 목격"
+            ],
+            "extraction": "playwright",
+            "collectedAt": "2026-11-28T17:46:57.625Z"
+          }
+        },
+        {
+          "id": "issue-10",
+          "rank": 10,
+          "keyword": "수지·제니 투샷이라니..친분 이 정도? 운동→와인 데이트 인증",
+          "title": "수지·제니 투샷이라니..친분 이 정도? 운동→와인 데이트 인증",
+          "rawKeyword": "수지·제니 투샷이라니..친분 이 정도? 운동→와인 데이트 인증",
+          "description": "스타뉴스 최신 기사 · 수지·제니 투샷이라니..친분 이 정도? 운동→와인 데이트 인증",
+          "priority": 91,
+          "source": "issue",
+          "officialUrl": "https://www.starnewskorea.com/star/2026/11/28/2026112821595874610",
+          "sourceLabel": "스타뉴스",
+          "expansions": [
+            "데이트 코스",
+            "데이트 할거",
+            "두시의 데이트 안영미입니다",
+            "실내 데이트",
+            "데이트 뜻",
+            "이색데이트",
+            "천안 데이트",
+            "전주 데이트"
+          ],
+          "expansionSeed": "데이트",
+          "ago": "2026.11.28 ・ 22:04",
+          "publishedLabel": "2026-11-28T13:04:14.000Z",
+          "image": "https://image.starnewskorea.com/cdn-cgi/image/f=avif,w=150,h=150,fit=cover,g=face/21/2026/11/2026112821595874610_1.jpg",
+          "insight": {
+            "titles": {
+              "seo": "수지·제니 투샷이라니..친분 이 정도? 운동→와인 데이트 인증 최신 이슈와 핵심 내용 정리",
+              "home": "수지·제니 투샷이라니..친분 이 정도? 운동→와인 데이트 인증, 수지·제니 투샷이라니..친분 이 정도? 운동→와인 데이트 인증 관련 확인할 점",
+              "topic": "수지·제니 투샷이라니..친분 이 정도? 운동→와인 데이트 인증",
+              "topicGroup": "이슈 실시간 검색어"
+            },
+            "facts": [
+              {
+                "text": "스타뉴스 최신 기사 · 수지·제니 투샷이라니..친분 이 정도? 운동→와인 데이트 인증",
+                "sourceIndex": 0
+              }
+            ],
+            "links": [
+              {
+                "url": "https://www.starnewskorea.com/star/2026/11/28/2026112821595874610",
+                "press": "스타뉴스"
+              }
+            ],
+            "images": [
+              "https://image.starnewskorea.com/cdn-cgi/image/f=avif,w=150,h=150,fit=cover,g=face/21/2026/11/2026112821595874610_1.jpg"
+            ],
+            "press": [
+              "스타뉴스"
+            ],
+            "headlines": [
+              "수지·제니 투샷이라니..친분 이 정도? 운동→와인 데이트 인증"
+            ],
+            "extraction": "playwright",
+            "collectedAt": "2026-11-28T17:46:57.625Z"
           }
         }
       ]
     }
   ],
-  "updatedAt": "2026-11-28T09:32:55.664Z"
+  "updatedAt": "2026-11-28T17:49:26.993Z"
 }
