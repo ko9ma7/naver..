@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-12-01T20:51:54.690Z",
-  "prevFetchedAt": "2026-12-01T03:04:28.598Z",
+  "fetchedAt": "2026-12-02T16:41:31.405Z",
+  "prevFetchedAt": "2026-12-01T20:51:54.690Z",
   "criteria": {
     "hidden": "3일 안 최신 · 조회 50+ · 답변 2개 이하 · 전문가답변 제외 · 지금 조회가 붙는 순(15분 스냅샷 비교, 3시간 정체 시 탈락)",
     "rising": "직전 스냅샷 대비 조회 +20 이상, 시간당 증가 순"
@@ -8,431 +8,342 @@
   "realtime": [
     {
       "rank": 1,
-      "title": "내년 연애운 봐주세요",
-      "link": "https://kin.naver.com/qna/detail.naver?d1id=3&dirId=31501&docId=496168257",
-      "summary": "이미 사귀고 있거나 연초에 연애 될까요 2000 07 28 1050 양력 오전 남성입니다",
-      "views": 224,
-      "answers": 19,
-      "askedAt": "2026.12.01"
+      "title": "그냥 다 답이 없는 거 같아요",
+      "link": "https://kin.naver.com/qna/detail.naver?d1id=6&dirId=60221&docId=496182260",
+      "summary": "지금 23살이고 전남친한테 400정도 빌려줬다가 1년이 훨씬 넘도록 못 받아서 지급명령신청 도전했었는데 주소 변경하라고 메일 날라와서 친구 지인분이 경찰 쪽에서 일한다 해서 조언을 구해보니 이런 상황엔 민사소송을 해야 하는데 애초에 돈 없으면 시작도 하지 말고 포기하라는 소리 듣고 너무 현타가 왔어요 내가 좋은 마음으로 빌려준 돈인데도 그 돈 다시 받으려면...",
+      "views": 279,
+      "answers": 10,
+      "askedAt": "2026.12.02"
     },
     {
       "rank": 2,
-      "title": "기초수급자 조건안된사람",
-      "link": "https://kin.naver.com/qna/detail.naver?d1id=6&dirId=6100101&docId=496139562",
-      "summary": "64세 남성입니다. 2년전 준 종합 병원에서 폐암이 의심되 대학병원에서 일년동안 추이를 살피다 이상이 없다는 진단이 내려젔습니다. 2년동안 경제활동을 못하고있습니다. 홀로 사는것도 15년이 지났고월세 보증금도 없어 조카 가게에서 칩거중인데 가게도 내년에 그만둘 형편이라 윈룸이라도 들어가야 하는데 보증금이 없어 큰 고민입다. 재산은 없고 연금을 월67만원 받...",
-      "views": 1150,
-      "answers": 14,
-      "askedAt": "2026.11.28"
+      "title": "네이버 멤버십 연간결제 중인데 스무살클럽 받으면 어떻게 되나요?",
+      "link": "https://kin.naver.com/qna/detail.naver?d1id=1&dirId=1060104&docId=496178388",
+      "summary": "멤버십 연간 결제 중인데요~ 이 상태에서 스무살클럽 혜택을 받으면 어떻게 처리 되는건가요?? 결제예정일이 1년 늘어나는 개념인가요?? 아니면 멤버십을 해지하고 혜택을 받아야하나요?",
+      "views": 773,
+      "answers": 2,
+      "askedAt": "2026.12.01"
     },
     {
       "rank": 3,
-      "title": "카드값대출금값고있는데요",
-      "link": "https://kin.naver.com/qna/detail.naver?d1id=4&dirId=4010506&docId=496159154",
-      "summary": "회사가어려워져서 다음달에 카드값까지는낼수있는데 대출금값기가힘들것같아요 신속채무조정신청하려고상담도받았는데 조건이안되서 하려면 내년4월달부터가능하다고하더라고요 은행에전화해서 제사정말하고 어떡해 이자만값고 나중에값는법없는지문의해봤는데 그것도 제가 조건이안되서 불가능이라고하네요 대출금이 4000가까이되는데요 다른방법없을까요?ㅠㅠ 개인회생신청도생각해봤는데 조건이 안...",
-      "views": 368,
-      "answers": 19,
-      "askedAt": "2026.11.30"
+      "title": "영어 회화 공부법",
+      "link": "https://kin.naver.com/qna/detail.naver?d1id=11&dirId=11080305&docId=496099224",
+      "summary": "영어로 말하고 대화하고 싶은데 공부를 뭐부터 시작해야할지 감이 잘 안와요.. 혹시 실제로 영어 가능하신 분들 어떻게 공부하셨는지 궁금합니다..!",
+      "views": 1755,
+      "answers": 22,
+      "askedAt": "2026.11.25"
     },
     {
       "rank": 4,
-      "title": "스타벅스 헬로키티 재출시 가능성",
-      "link": "https://kin.naver.com/qna/detail.naver?d1id=5&dirId=50503&docId=496125672",
-      "summary": "2차 나온거 사진이랑 영상봤는데 솔직히 1차에 비해서 너무 못생겼음 돈주고 안 사고싶은 디자인 ㅜㅜ 제발 1차 재출시 안되나요 아 진짜 되팔이들건 절대 안 살예정이라서",
-      "views": 839,
-      "answers": 4,
-      "askedAt": "2026.11.27"
+      "title": "도화살 있으면 짧게 짧게 연애하나요..?",
+      "link": "https://kin.naver.com/qna/detail.naver?d1id=3&dirId=31501&docId=496168617",
+      "summary": "제가 도화살 홍염살? 잇는데요.. 지금까지 연애가 다 짧게짧게해서.. 지금 연애중이거든요.. 근데 너무 잘맞고 오래가고 싶은데 전연애들이 다 3개월.. 정도 교재하다 헤어졌었거든요.. 진짜 오래가고싶은데..ㅜㅜ…고민입니다",
+      "views": 495,
+      "answers": 17,
+      "askedAt": "2026.12.01"
     },
     {
       "rank": 5,
-      "title": "27년 운세 원숭이띠",
-      "link": "https://kin.naver.com/qna/detail.naver?d1id=3&dirId=31501&docId=496166661",
-      "summary": "안녕하세요 음력1980년 2월 26일 오후3시 여자 27년 운세가 궁금해요~ 그리고 물,불,땅?의기운이 있다고 하는데 그것도 궁금합니다",
-      "views": 261,
-      "answers": 20,
+      "title": "살빠질까요",
+      "link": "https://kin.naver.com/qna/detail.naver?d1id=7&dirId=706&docId=496163930",
+      "summary": "초등학교 6학년인데요, 요즘 몸무게가 늘고있어서 질문 드립니다. 제가 간식도 많이먹고 밥도 건강하게 안먹고 인스턴트같은걸 자주 먹었더니 키 153에 몸무게50이 되어버렸네요.. 혹시 지금이라도 군것질 자제하고 밥 잘 먹으면 올해 안에 살 빠질까요?",
+      "views": 523,
+      "answers": 15,
       "askedAt": "2026.11.30"
     },
     {
       "rank": 6,
-      "title": "2027년 사주 월별로 구체적으로 봐주세요",
-      "link": "https://kin.naver.com/qna/detail.naver?d1id=3&dirId=31501&docId=496168043",
-      "summary": "사주 월별로 구체적으로 봐주세요 올해보다 내년이 더 좋은지",
-      "views": 214,
-      "answers": 14,
+      "title": "100일의 거짓말 방꽃님",
+      "link": "https://kin.naver.com/qna/detail.naver?d1id=7&dirId=71104&docId=496179920",
+      "summary": "마지막에 노마는 구국단에 들어가서 명남이와 같이 구국단 활동을 하는것으로 보여지는데 꽃님이는 어디갔나요? 꽃님이는 성인이 된건가요 하나코도 궁금하네여",
+      "views": 175,
+      "answers": 3,
       "askedAt": "2026.12.01"
     },
     {
       "rank": 7,
-      "title": "궁금한게 있어요",
-      "link": "https://kin.naver.com/qna/detail.naver?d1id=3&dirId=31501&docId=496168228",
-      "summary": "지지가 경금2개라고 가정하고 천간에 임수랑 갑목이 각각 경금 위에 있다면 금생수 수생목 이 되는건가요? 금극목 금생수 수생목이 되는건가요? 둘이 각각 따로 작용하나요?아니면 다 생해주는 걸로 가나요?",
-      "views": 249,
-      "answers": 17,
-      "askedAt": "2026.12.01"
-    },
-    {
-      "rank": 8,
-      "title": "살빠질까요",
-      "link": "https://kin.naver.com/qna/detail.naver?d1id=7&dirId=706&docId=496163930",
-      "summary": "초등학교 6학년인데요, 요즘 몸무게가 늘고있어서 질문 드립니다. 제가 간식도 많이먹고 밥도 건강하게 안먹고 인스턴트같은걸 자주 먹었더니 키 153에 몸무게50이 되어버렸네요.. 혹시 지금이라도 군것질 자제하고 밥 잘 먹으면 올해 안에 살 빠질까요?",
-      "views": 346,
-      "answers": 7,
-      "askedAt": "2026.11.30"
-    },
-    {
-      "rank": 9,
-      "title": "지하철 파업",
-      "link": "https://kin.naver.com/qna/detail.naver?d1id=8&dirId=81203&docId=496150641",
-      "summary": "내일 지하철 9호선이랑 수인분당선 타야되는데 둘 다 파업하나요???",
-      "views": 1081,
-      "answers": 8,
-      "askedAt": "2026.11.29"
-    },
-    {
-      "rank": 10,
       "title": "독감증상 확진",
       "link": "https://kin.naver.com/qna/detail.naver?d1id=7&dirId=7010101&docId=496160235",
       "summary": "제가 지금 3-4일전에 독감 증상으로 열도 39도 까지 났고 가래기침에 콧물에 몸살에 오한까지 오고 식욕도 저하되고 설사까지 하는 그런 증상들이 있었구요 너무 몸도 움직이기가 힘들고 그래서 집에 있는 간단한약을 먹고 열이 떨어지긴 떨어졌는데 지금 병원을 가면 독감이라고 확진이 되나요? 3-4일이 지나고 가도 확진이라고 뜨나요..",
-      "views": 368,
-      "answers": 6,
-      "askedAt": "2026.11.30"
-    },
-    {
-      "rank": 11,
-      "title": "2027년 이직운, 직장운",
-      "link": "https://kin.naver.com/qna/detail.naver?d1id=3&dirId=31501&docId=496162165",
-      "summary": "음력 1982년 7월 22일 유시18시5분 출생 여자입니다. 디자이너로 근무중인데 2027년 이직운(스카웃제의 등), 직장운 봐주세요. 지금 다니는 회사가 힘들어요.",
-      "views": 300,
-      "answers": 33,
-      "askedAt": "2026.11.30"
-    },
-    {
-      "rank": 12,
-      "title": "만 1년 근무자 퇴직금 및 연차 문의 도움 부탁드려요!!",
-      "link": "https://kin.naver.com/qna/detail.naver?d1id=6&dirId=60802&docId=496135483",
-      "summary": "안녕하세요. 올해1월20일에 새로운 회사로 첫 출근을 했는데, 만 1년이 도래하는 날에 퇴직금 받고 퇴사를 계획 중이라서 여쭤봅니다. 1. 올해 생긴 연차(연 11개)는 올해 다 사용해야하는 연차고 내년(27년) 1/1자로 15개 연차가 나오는게 맞나요?? 아니면 1/20이 되었을때 새로운 연차 15개가 나오는걸까요?? 2. 1/1자로 연차가 생긴다면 1월...",
-      "views": 706,
-      "answers": 15,
-      "askedAt": "2026.11.28"
-    },
-    {
-      "rank": 13,
-      "title": "실업급여 4차에대한 질문",
-      "link": "https://kin.naver.com/qna/detail.naver?d1id=6&dirId=6080402&docId=496116458",
-      "summary": "12월 18일에 실업급여 4차 신청을 하러가야되는데 몇가지 궁금한게 있어서 질문합니다! 1.실업급여 4차는 방문 해야된다던데 고용24에서 알바 구한건 증빙서류가 필요없는게 맞나요? 2.실업급여 4차는 구직활동은 알바 지원했는데 면접 보러오라고 안하던데 그래도 인정이 되나요? 3. 구직활동을 2번 해야되는데 그냥 고용24에서 알바로 계속 지원해도 되나요?",
-      "views": 621,
+      "views": 571,
       "answers": 12,
-      "askedAt": "2026.11.26"
-    },
-    {
-      "rank": 14,
-      "title": "나이차 많이나는 만남?",
-      "link": "https://kin.naver.com/qna/detail.naver?d1id=7&dirId=71104&docId=496154174",
-      "summary": "안녕하세요! 전 09년생 18살학생입니다! 저에게는 큰고민이 있는데요..! 저는 예체능을 준비하고있습니다! 제가 예체능을 준비하면서 힘듬도겪고있고 미래불안도 겪고있어요. 그래서 저는 대화할사람없나? 하고 카톡으로 오픈채팅이나 해볼까? 하는 호기심으로 오픈채팅을열었는데 성인인남성분이랑 대화를 했어요. 근데 대화하면서 너무대화가잘통하는거에요. 근데 알고보니까 ...",
-      "views": 582,
-      "answers": 10,
       "askedAt": "2026.11.30"
     },
     {
-      "rank": 15,
-      "title": "사주 연애운",
-      "link": "https://kin.naver.com/qna/detail.naver?d1id=3&dirId=31501&docId=496168539",
-      "summary": "저 2009년 4월 19일 오전 11시 38분에 태어났는데 사주랑 연애운 보고 싶은데 알려주실 분 있나요 ㅎㅎ",
-      "views": 245,
-      "answers": 20,
+      "rank": 8,
+      "title": "이게 뭔가요??",
+      "link": "https://kin.naver.com/qna/detail.naver?d1id=7&dirId=70108&docId=496182186",
+      "summary": "제가 잠이 든건 아닌데 순간적으로 한쪽팔에는 링거를 꼽고있고 환자복을 입고 있고 손에 흰색 노란색 초록색 알약이 엄청 많이 쏟아지는 장면이 눈 앞에서 스쳐지나갔는데 그걸 보고 무의식적으로 알약이 너무 많아요 라고 했는데 이게 뭘까요..",
+      "views": 854,
+      "answers": 5,
+      "askedAt": "2026.12.02"
+    },
+    {
+      "rank": 9,
+      "title": "하이디라오 토마토탕 토마토 싫어해도 맛있나요?",
+      "link": "https://kin.naver.com/qna/detail.naver?d1id=7&dirId=706&docId=496165814",
+      "summary": "먼가ㅠㅠㅠ 토마토 맛이 당연히 나겠지만 유튜브 보면 싫어하는 사람도 맛있게 먹을 수 있다는 영상이 많아서 궁금해서 물어봅니당",
+      "views": 353,
+      "answers": 3,
       "askedAt": "2026.12.01"
     },
     {
-      "rank": 16,
-      "title": "물 안마시는 사람 수분섭취량 어떻게 늘려야하나요?",
-      "link": "https://kin.naver.com/qna/detail.naver?d1id=7&dirId=706&docId=496164441",
-      "summary": "진짜 120ml 마실까말까한데 물 마셔도 증량 안되도록 천천히 늘려가는 일정표좀 짜주세요 변비를 해결해야해요…내공 많이드려요",
-      "views": 299,
-      "answers": 4,
-      "askedAt": "2026.11.30"
-    },
-    {
-      "rank": 17,
-      "title": "체험단 추천",
-      "link": "https://kin.naver.com/qna/detail.naver?d1id=4&dirId=40611&docId=496094740",
-      "summary": "지갑이 너덜너덜한 고3 학생입니다. 저는 예체능생인데요 학원이 타지역에 있어서 버스비까지 듭니다. 그래서 비용 문제 때문에 엄마랑 싸우는 일이 잦습니다 알바는 못하고요(학원을 일주일 다 나오고 저희 지역은 시골이라 알바할 자리도 얼마 없고 저희 지역은 노동은 겁나 굴리고 알바를 안주기로 유명한 지역입니다), 그래서 번개장터에서 물건을 팔아서 돈 벌거나 나라...",
-      "views": 1712,
-      "answers": 8,
-      "askedAt": "2026.11.25"
-    },
-    {
-      "rank": 18,
-      "title": "사주 좀 봐주세요",
-      "link": "https://kin.naver.com/qna/detail.naver?d1id=3&dirId=31501&docId=496167790",
-      "summary": "2006년생 07월 04일 11시 30분경 태어났습니다. 성별은 남자입니다. 이번에 공기업 최종면접까지 봤는데 붙을 수 있을까요? 너무 떨려서 이렇게라도 물어봅니다..",
-      "views": 274,
-      "answers": 27,
-      "askedAt": "2026.12.01"
-    },
-    {
-      "rank": 19,
-      "title": "엔큐엔에이- 에이치투오 드림 관련 질문",
-      "link": "https://kin.naver.com/qna/detail.naver?d1id=7&dirId=71104&docId=496164854",
-      "summary": "현재 곧 고등학교 졸업을 앞두고 있는 고등학생입니디 요즘 자주피로해지고 입이 말라서 구매후 복용할려고 하는데 궁금한 점이 생겨서 질문드립니다. 에이치투오드림을 개봉한 후 컵에 일부만 따라 마시고 남은 제품을 냉장 보관해도 제품 기능에 영향이 안갈까요? 개봉 후 권장 보관 온도와 섭취 가능 기간이 어떻게 되나요? 냉장 보관 시 전해질 및 제품의 기능에 영향을...",
-      "views": 238,
-      "answers": 2,
-      "askedAt": "2026.11.30"
-    },
-    {
-      "rank": 20,
-      "title": "외힙 노래 제목 급해요ㅠ",
-      "link": "https://kin.naver.com/qna/detail.naver?d1id=7&dirId=70601&docId=496166344",
-      "summary": "외힙이고 남자고 흑인이고요 디게 신나고요 막 계속 뚜이밥 뚜이밥 뚜이밥 뚜이밥 거리다가 갑자기 높은 목소리로 싱잉 하고 그런 노랩니다 혹시 아시는 분? 음성도 넣겠습니다 좀 웃기지만 ㅋ 그리고 엄청 유명한걸로 알고 있어요 뚜이밥이 계속 나와요",
-      "views": 271,
-      "answers": 1,
-      "askedAt": "2026.11.30"
-    },
-    {
-      "rank": 21,
-      "title": "맛집블로그체험단 효과 있을까요?",
-      "link": "https://kin.naver.com/qna/detail.naver?d1id=8&dirId=80208&docId=496131394",
-      "summary": "최근에 수원에서 중국집을 하나 오픈했는데 맛집블로그체험단 효과가 있을까요? 요즘 너무 경기가 안 좋아서 손님이 좀 떨어지는 것 같아서요. 맛집블로그체험단모집 외에도 인스타 체험단, 맘카페 체험단, 네이버검색광고 등등을 고려하고 있는데 어떤 게 가장 효과적일까요? 유튜브 쇼츠나 인스타 릴스 같은 것도 효과가 있겠죠? 좀 답답한데 잘 아시는 분 답변 부탁드리겠...",
-      "views": 929,
-      "answers": 11,
-      "askedAt": "2026.11.28"
-    },
-    {
-      "rank": 22,
+      "rank": 10,
       "title": "흑염소진액요.",
       "link": "https://kin.naver.com/qna/detail.naver?d1id=7&dirId=70601&docId=496150142",
       "summary": "홍성호울릉도마가목흑염소진액 맛이 원래 이렇게 안쓰나요?",
-      "views": 840,
+      "views": 1128,
       "answers": 5,
       "askedAt": "2026.11.29"
     },
     {
-      "rank": 23,
-      "title": "오븐을 온장고로 사용해도 되나요",
-      "link": "https://kin.naver.com/qna/detail.naver?d1id=7&dirId=70601&docId=496165047",
-      "summary": "어린이집조리사가 돈육오징어볶음 교사용을 볶아서 바트에 담아 건열오븐 200도 예열해서 음식을 오븐에 넣어 두는데 괜찮나요,",
-      "views": 296,
-      "answers": 1,
+      "rank": 11,
+      "title": "꿈해몽 부탁드려요",
+      "link": "https://kin.naver.com/qna/detail.naver?d1id=3&dirId=31505&docId=496181467",
+      "summary": "엄마가 집앞에 스터디카페를 차렸는데 엄청 잘되는 꿈이었어요 처음엔 그냥 엄마가 차린 새로운 스카인줄 모르고 들어가서 공부했었는데 알고보니까 엄마가 차린 카페였고 사람들고 엄청 많고 엄청컸어요 거기서 엄마가 열심히 관리하고 계셨고요 뭔가 그때느낌은 와 돈 많이 벌겠다 우리 이제 부자되겠다 약간 이런 느낌이었어요 이건 무슨 꿈을 의미하죠?.. 궁금합니다 그리고...",
+      "views": 284,
+      "answers": 17,
+      "askedAt": "2026.12.02"
+    },
+    {
+      "rank": 12,
+      "title": "체험단 추천",
+      "link": "https://kin.naver.com/qna/detail.naver?d1id=4&dirId=40611&docId=496094740",
+      "summary": "지갑이 너덜너덜한 고3 학생입니다. 저는 예체능생인데요 학원이 타지역에 있어서 버스비까지 듭니다. 그래서 비용 문제 때문에 엄마랑 싸우는 일이 잦습니다 알바는 못하고요(학원을 일주일 다 나오고 저희 지역은 시골이라 알바할 자리도 얼마 없고 저희 지역은 노동은 겁나 굴리고 알바를 안주기로 유명한 지역입니다), 그래서 번개장터에서 물건을 팔아서 돈 벌거나 나라...",
+      "views": 1937,
+      "answers": 10,
+      "askedAt": "2026.11.25"
+    },
+    {
+      "rank": 13,
+      "title": "사기죄가 인정될경우",
+      "link": "https://kin.naver.com/qna/detail.naver?d1id=4&dirId=40106&docId=496166516",
+      "summary": "제가 4억중 1억 미지급으로 형사 고소를 당한 상태입니다 근데 궁금한게 저는 현재 개인파산으루신청한 상황이고요 근대파산이ㅜ안될경우 회생으로 바꿀려고 하는대요 문제가 재가 만략 사기되로 인정이 될경우 이거 1억은 변제금으로 안된다고 하더라고요 갚는 방법말고는 방법이 없는건가요.. 제가 개인회생을 할경우 1인생계비 150으로 생활 해야하는데 저걸 갚을려면 회생...",
+      "views": 528,
+      "answers": 20,
       "askedAt": "2026.11.30"
     },
     {
-      "rank": 24,
-      "title": "급여압류통장",
-      "link": "https://kin.naver.com/qna/detail.naver?d1id=4&dirId=40106&docId=496152564",
-      "summary": "생계비계좌를 만들려고합니다 개인회생 폐지하고 재신청을할려고하는데 지금 구직하고있는곳이 4대보험은 안들어가고 소득신고 3.3프로만 떼고있는걸로알고있습니다 주급으로 급여를 받고있는데 이런경우에도 생계비계좌를 만들어서 받을수있나요 ?",
-      "views": 629,
-      "answers": 16,
+      "rank": 14,
+      "title": "오마하의 현인’ 워런 버핏 별세",
+      "link": "https://kin.naver.com/qna/detail.naver?d1id=2&dirId=2011602&docId=496183089",
+      "summary": "여기서 오마하는 무슨 뜻이죠 상세 설명바랍니다",
+      "views": 405,
+      "answers": 6,
+      "askedAt": "2026.12.02"
+    },
+    {
+      "rank": 15,
+      "title": "베르사체 에로스 에너지",
+      "link": "https://kin.naver.com/qna/detail.naver?d1id=7&dirId=71104&docId=496179288",
+      "summary": "향수를 구매하기 위해서 중고거래앱을 보는데 옆면에 영어로 된 각인은 왜 있는 건가요?",
+      "views": 229,
+      "answers": 3,
+      "askedAt": "2026.12.01"
+    },
+    {
+      "rank": 16,
+      "title": "맛집블로그체험단 효과 있을까요?",
+      "link": "https://kin.naver.com/qna/detail.naver?d1id=8&dirId=80208&docId=496131394",
+      "summary": "최근에 수원에서 중국집을 하나 오픈했는데 맛집블로그체험단 효과가 있을까요? 요즘 너무 경기가 안 좋아서 손님이 좀 떨어지는 것 같아서요. 맛집블로그체험단모집 외에도 인스타 체험단, 맘카페 체험단, 네이버검색광고 등등을 고려하고 있는데 어떤 게 가장 효과적일까요? 유튜브 쇼츠나 인스타 릴스 같은 것도 효과가 있겠죠? 좀 답답한데 잘 아시는 분 답변 부탁드리겠...",
+      "views": 1208,
+      "answers": 14,
+      "askedAt": "2026.11.28"
+    },
+    {
+      "rank": 17,
+      "title": "쿠팡알바.",
+      "link": "https://kin.naver.com/qna/detail.naver?d1id=1&dirId=1061201&docId=496145469",
+      "summary": "수능끝난 고3남자인데요 내일부터 쿠팡 아무거나 뛰고싶은데 어떤 준비물같은게 필요한가요? 어떻게 신청하는지도 잘 모르겟어요. 그리고 복장같은거도 추천해주세요 감사합니다",
+      "views": 671,
+      "answers": 4,
       "askedAt": "2026.11.29"
     },
     {
+      "rank": 18,
+      "title": "실업급여 4차에대한 질문",
+      "link": "https://kin.naver.com/qna/detail.naver?d1id=6&dirId=6080402&docId=496116458",
+      "summary": "12월 18일에 실업급여 4차 신청을 하러가야되는데 몇가지 궁금한게 있어서 질문합니다! 1.실업급여 4차는 방문 해야된다던데 고용24에서 알바 구한건 증빙서류가 필요없는게 맞나요? 2.실업급여 4차는 구직활동은 알바 지원했는데 면접 보러오라고 안하던데 그래도 인정이 되나요? 3. 구직활동을 2번 해야되는데 그냥 고용24에서 알바로 계속 지원해도 되나요?",
+      "views": 971,
+      "answers": 14,
+      "askedAt": "2026.11.26"
+    },
+    {
+      "rank": 19,
+      "title": "중국 무비자 정책 종료일 이후 출국 일정 문의드립니다 (12/30 입국, 1/1 귀국)",
+      "link": "https://kin.naver.com/qna/detail.naver?d1id=6&dirId=60217&docId=496144676",
+      "summary": "중국 무비자 정책 종료일 이후 출국 일정 문의드립니다 (2026/12/30 중국입국, 2027/1/1 한국귀국) 안녕하세요. 중국 무비자 입국 관련하여 궁금한 점이 있어 문의드립니다. 현재 대한민국 일반여권 소지자 대상 중국 무비자 정책이 2026년 12월 31일까지로 안내되어 있는 것으로 알고 있습니다. 제가 계획하고 있는 여행 일정은 다음과 같습니다. ...",
+      "views": 1411,
+      "answers": 8,
+      "askedAt": "2026.11.29"
+    },
+    {
+      "rank": 20,
+      "title": "이거 열면 어케 돼나요",
+      "link": "https://kin.naver.com/qna/detail.naver?d1id=4&dirId=40307&docId=496183066",
+      "summary": "혹시 사이렌 울리거나 쌤들께 연락가나요? 비밀번호만 입력해도 열리나요?",
+      "views": 226,
+      "answers": 2,
+      "askedAt": "2026.12.02"
+    },
+    {
+      "rank": 21,
+      "title": "올리브영 올영세일 쿠폰팩 매일?",
+      "link": "https://kin.naver.com/qna/detail.naver?d1id=5&dirId=5030101&docId=496146001",
+      "summary": "안녕하세요 사진상의 올영쿠폰팩은 이번 세일 기간내에 매일 발급 기회가 주어지나요? 아니면 오늘 첫날에만 발급기회가 주어진건가요?? 11만원 이상 구매할 예정이라 2만원사용 가능한데 유효기간이 오늘까지여서요ㅠ 12.5일에 라로슈포제 라이브 특가할때 구매하고싶은데 그때도 저 쿠폰팩을 받을슈있을지 궁금합니다!",
+      "views": 643,
+      "answers": 4,
+      "askedAt": "2026.11.29"
+    },
+    {
+      "rank": 22,
+      "title": "개인사업자와 프리랜서3.3",
+      "link": "https://kin.naver.com/qna/detail.naver?d1id=6&dirId=60203&docId=496174303",
+      "summary": "타투업을 하고 있는데 아직 사업자 등록을 못했습니다 혅재 일하고있는 사업장에서는 임대차계약서를 써주기힘들다고하여서 본 계약하신 대표님 밑으로 들어가 프리랜서 3.3프로를 떼면서 일하려고합니다 그런데 타투업이라는 자체가 수입을 각자의 계좌로 받기때문에 월급을 받는 프리랜서로 하기에는 애매해서요 이때 프리랜서로 등록을 햐놓고 개인적으로 사업자를 내면서 개인으로...",
+      "views": 414,
+      "answers": 15,
+      "askedAt": "2026.12.01"
+    },
+    {
+      "rank": 23,
+      "title": "굿노트 튕김 오류",
+      "link": "https://kin.naver.com/qna/detail.naver?d1id=1&dirId=1070401&docId=496176333",
+      "summary": "오늘 점심까지 잘 사용하던 굿노트 앱이 이상합니다.. 들어가서 파일을 선택하면 3초 후 갑자기 강제로 앱이 종료돼요. 저장공간도 충분하고 아이패드도 계속 껐다가 켜보기도 하고.. 업데이트 문제인가 해서 업데이트했는데도 이러네요… 네트워크 문제도 아닌 거 같고ㅠ 곧 시험이라서 빨리 고쳐야하는데 방법을 모르겠어요…",
+      "views": 492,
+      "answers": 8,
+      "askedAt": "2026.12.01"
+    },
+    {
+      "rank": 24,
+      "title": "돌아가신 엄마 나온 꿈 해몽",
+      "link": "https://kin.naver.com/qna/detail.naver?d1id=3&dirId=31505&docId=496138360",
+      "summary": "암투병 하시다가 몇주전에 돌아가셨는데 오늘 꿈에 나오셨거든요 꿈 내용은 잘 기억이 나지 않지만 암투병 하시기 전 모습으로 나타나서 안방 침대에 누워계셨는데 저는 그 꿈을 꿀 때 너무 생생해서 엄마 죽은 거 아니였어? 라고 했는데 엄마가 아니야ㅎㅎ 이랬어요 이거 혹시 어떤 꿈인지 해몽해주실 수 있나요?",
+      "views": 1067,
+      "answers": 25,
+      "askedAt": "2026.11.28"
+    },
+    {
       "rank": 25,
-      "title": "사주 분석좀 정확하게 해주세요...",
-      "link": "https://kin.naver.com/qna/detail.naver?d1id=3&dirId=31501&docId=496167490",
-      "summary": "어디선 정시 노려라 어디선 추합이다 어디선 12월 18일 날 결과가 좋게 나온다 하는데 최대한 일관되게 알려주실 수 있으신가요?? 굉장히 고민이 많아서요... 남자입니다.",
-      "views": 200,
-      "answers": 16,
+      "title": "이런 웹툰 있을까요?",
+      "link": "https://kin.naver.com/qna/detail.naver?d1id=3&dirId=30511&docId=496180820",
+      "summary": "이번에 미드우트를 봤는데 청도가 엄청 매력적이게 보이더라구요 그래서 청도 같은 무감정 주인공이 있는 웹툰, 미드우트 같은 웹툰을 찾고싶어요. 되도록이면 로맨스가 없고 완결된 웹툰이면 좋겠어요 웹툰 말고도 애니도 괜찮아요",
+      "views": 295,
+      "answers": 1,
       "askedAt": "2026.12.01"
     },
     {
       "rank": 26,
-      "title": "시골 고1 학생의 영어 교사 임용 고민",
-      "link": "https://kin.naver.com/qna/detail.naver?d1id=11&dirId=110306&docId=496167914",
-      "summary": "안녕하세요 저는 시골에 사는 영어교사를 꿈꾸는 고1 학생입니다. 최근 들어 많이 고민하고 있어요. 시골에 살았었고, 내향적이고 사교성이 부족하며 공부 실력이 출중하지도 않은 제가 영어 교사가될 수 있을까요. 예전에 사범대 프로그램에 참여 한 적이 있는데 다른 지역의 친구들은 모두 사교성도 좋고 외향적이고 다른사람과 잘 어울리더라고요,, 저는.. 잘 모르겠어...",
-      "views": 298,
-      "answers": 4,
-      "askedAt": "2026.12.01"
+      "title": "이빨 다 빠지는 꿈 해몽",
+      "link": "https://kin.naver.com/qna/detail.naver?d1id=3&dirId=31505&docId=496125519",
+      "summary": "예전부터 이빨 빠지는 꿈들을 많이 꿨는데 이번 꿈은 유난히 실감이 나는 꿈이였어요.. 치통이 느껴지면서 모든 이빨이 빠지려고 흔들리다가 하나 둘 빠지길래 숙여서 토하듯이 이빨을 우수수 뱉었거든요. 꿈 괜찮은 건가요??",
+      "views": 1499,
+      "answers": 20,
+      "askedAt": "2026.11.27"
     },
     {
       "rank": 27,
-      "title": "중국 무비자 정책 종료일 이후 출국 일정 문의드립니다 (12/30 입국, 1/1 귀국)",
-      "link": "https://kin.naver.com/qna/detail.naver?d1id=6&dirId=60217&docId=496144676",
-      "summary": "중국 무비자 정책 종료일 이후 출국 일정 문의드립니다 (2026/12/30 중국입국, 2027/1/1 한국귀국) 안녕하세요. 중국 무비자 입국 관련하여 궁금한 점이 있어 문의드립니다. 현재 대한민국 일반여권 소지자 대상 중국 무비자 정책이 2026년 12월 31일까지로 안내되어 있는 것으로 알고 있습니다. 제가 계획하고 있는 여행 일정은 다음과 같습니다. ...",
-      "views": 1240,
-      "answers": 7,
-      "askedAt": "2026.11.29"
+      "title": "새도약기금  대출채권소각정보 질문입니다.",
+      "link": "https://kin.naver.com/qna/detail.naver?d1id=6&dirId=6100101&docId=496168459",
+      "summary": "크레딧포유에 대출채권소각정보검색하니까 아무것도뜨지 않더라고요. 서민금융진흥원,제니스대부에 채무를갚아야 하는데 이거 시간계속기다려도 새도약기금으로 일괄청산 안되겠죠? 아니면 시간기다리면 될까요? 채무가 장시간흐르면 전액 소각이되나요? 아니면 빨리 개 인회생을 하는게낫나요? 기초생활수급자인데 개인회생같은 좋은제도있으면 소개해 주세요.",
+      "views": 406,
+      "answers": 9,
+      "askedAt": "2026.12.01"
     },
     {
       "rank": 28,
-      "title": "안녕하세요. 다름이 아니라 취업 문제로 고민이 많아 조언을 구하고자 연락드립니다.",
-      "link": "https://kin.naver.com/qna/detail.naver?d1id=4&dirId=406&docId=496140026",
-      "summary": "안녕하세요. 다름이 아니라 취업 문제로 고민이 많아 조언을 구하고자 연락드립니다. 이번에 두 군데 기업에 면접을 보았고, 다행히 모두 합격하게 되었습니다. 첫 번째는 형님과 형수님 지인분의 소개로 면접을 보았던 울산의 한창중기라는 기업입니다. 연봉은 5,200만 원이며 포괄임금제에 주 52시간 근무 조건이고, 기숙사도 제공되지만 한 달 정도만 이용할 수 있...",
-      "views": 611,
-      "answers": 9,
-      "askedAt": "2026.11.28"
+      "title": "가스 빼는법",
+      "link": "https://kin.naver.com/qna/detail.naver?d1id=7&dirId=71103&docId=496153480",
+      "summary": "제가 과민성대장증후군이라 가스가 자주 차는데 원래 저녁에 씻다가 화장실에서 고양이 자세 하고 다 뺐었는데 이게 20~30분씩 걸리다보니까 부모님이 자꾸 뭐하느라 늦게 씻냐고 뭐라 하셔서 방법을 바꿔야 할것 같은데 ㅜㅜ 부모님께 안들키고 빨리 가스 빼는법 뭐가 있을까요 .. 완벽하게 다 안빼면 담날 너무 배가 아파서요 ㅜ",
+      "views": 936,
+      "answers": 13,
+      "askedAt": "2026.11.30"
     },
     {
       "rank": 29,
-      "title": "퇴사후 사직서 제출 의무?",
-      "link": "https://kin.naver.com/qna/detail.naver?d1id=6&dirId=60802&docId=496146920",
-      "summary": "퇴사할때 사직서를 작성안하고 퇴사하였는데, 경력증명서때문에 인사팀과 소통중 사직서 작성해달라고하는데, 꼭 써야할까요? 퇴사시 사직서 안써도 괜찮지않나요? 사직서 내용이 근로자에게 너무 불리한 내용이라 작성하고싶지않습니다. 사직서 내용이 이렇습니다. 본인은 서명 이후 재직 중 일체의 사유 (임금 및 기타 청구권) 및 사직과 관련하여 관계법령에 의한 이의 제기...",
-      "views": 779,
-      "answers": 12,
-      "askedAt": "2026.11.29"
+      "title": "31.9-37kg 4개월 증량식단이 무엇인가요?",
+      "link": "https://kin.naver.com/qna/detail.naver?d1id=7&dirId=711&docId=496177531",
+      "summary": "정말 급합니다 그런데 제가 갑상선 기능 저하증을 앓고있어서 너무나 빨리 증량되는건 아닌지 걱정되고 그건 원치 않아요. 정말 세세하게 짜주실뿐 알려주세요 포인트 많이드려요 제발요",
+      "views": 234,
+      "answers": 3,
+      "askedAt": "2026.12.01"
     },
     {
       "rank": 30,
-      "title": "돌아가신 엄마 나온 꿈 해몽",
-      "link": "https://kin.naver.com/qna/detail.naver?d1id=3&dirId=31505&docId=496138360",
-      "summary": "암투병 하시다가 몇주전에 돌아가셨는데 오늘 꿈에 나오셨거든요 꿈 내용은 잘 기억이 나지 않지만 암투병 하시기 전 모습으로 나타나서 안방 침대에 누워계셨는데 저는 그 꿈을 꿀 때 너무 생생해서 엄마 죽은 거 아니였어? 라고 했는데 엄마가 아니야ㅎㅎ 이랬어요 이거 혹시 어떤 꿈인지 해몽해주실 수 있나요?",
-      "views": 895,
-      "answers": 23,
-      "askedAt": "2026.11.28"
+      "title": "친구 문제로 힘이 듭니다.",
+      "link": "https://kin.naver.com/qna/detail.naver?d1id=7&dirId=70109&docId=496181463",
+      "summary": "제 친구가 저랑 멀어지기 전에, 어떠한 한 친구와 다툼이 있었습니다. 그런데 그 친구가 멀어진 친구에 대한 고민을 저한테 토로했었고 저는 거기에 맞장구를 쳐주었었는데, 그 내용을 저랑 멀어지고 나니 그 친구한테 가서 전부 다 이야기를 한 거 같더라구요. 그런데 이걸 사과하자니 사과하기도 조금은 애매한 상황이여서 어떻게 해야할지 모르겠습니다. 물론 제가 맞장...",
+      "views": 275,
+      "answers": 7,
+      "askedAt": "2026.12.02"
     }
   ],
   "rising": [
     {
-      "title": "스타벅스 헬로키티 재출시 가능성",
-      "link": "https://kin.naver.com/qna/detail.naver?d1id=5&dirId=50503&docId=496125672",
-      "views": 839,
-      "answers": 4,
-      "viewsDelta": 365,
-      "perHour": 21
+      "title": "실업급여 4차에대한 질문",
+      "link": "https://kin.naver.com/qna/detail.naver?d1id=6&dirId=6080402&docId=496116458",
+      "views": 971,
+      "answers": 14,
+      "viewsDelta": 350,
+      "perHour": 18
     },
     {
-      "title": "중국 무비자 정책 종료일 이후 출국 일정 문의드립니다 (12/30 입국, 1/1 귀국)",
-      "link": "https://kin.naver.com/qna/detail.naver?d1id=6&dirId=60217&docId=496144676",
-      "views": 1240,
-      "answers": 7,
-      "viewsDelta": 311,
-      "perHour": 17
-    },
-    {
-      "title": "퇴사후 사직서 제출 의무?",
-      "link": "https://kin.naver.com/qna/detail.naver?d1id=6&dirId=60802&docId=496146920",
-      "views": 779,
-      "answers": 12,
-      "viewsDelta": 244,
-      "perHour": 14
+      "title": "흑염소진액요.",
+      "link": "https://kin.naver.com/qna/detail.naver?d1id=7&dirId=70601&docId=496150142",
+      "views": 1128,
+      "answers": 5,
+      "viewsDelta": 288,
+      "perHour": 15
     },
     {
       "title": "맛집블로그체험단 효과 있을까요?",
       "link": "https://kin.naver.com/qna/detail.naver?d1id=8&dirId=80208&docId=496131394",
-      "views": 929,
-      "answers": 11,
-      "viewsDelta": 228,
-      "perHour": 13
+      "views": 1208,
+      "answers": 14,
+      "viewsDelta": 279,
+      "perHour": 14
     },
     {
-      "title": "살빠질까요",
-      "link": "https://kin.naver.com/qna/detail.naver?d1id=7&dirId=706&docId=496163930",
-      "views": 346,
-      "answers": 7,
-      "viewsDelta": 164,
-      "perHour": 9
+      "title": "체험단 추천",
+      "link": "https://kin.naver.com/qna/detail.naver?d1id=4&dirId=40611&docId=496094740",
+      "views": 1937,
+      "answers": 10,
+      "viewsDelta": 225,
+      "perHour": 11
     },
     {
       "title": "독감증상 확진",
       "link": "https://kin.naver.com/qna/detail.naver?d1id=7&dirId=7010101&docId=496160235",
-      "views": 368,
-      "answers": 6,
-      "viewsDelta": 168,
+      "views": 571,
+      "answers": 12,
+      "viewsDelta": 203,
+      "perHour": 10
+    },
+    {
+      "title": "살빠질까요",
+      "link": "https://kin.naver.com/qna/detail.naver?d1id=7&dirId=706&docId=496163930",
+      "views": 523,
+      "answers": 15,
+      "viewsDelta": 177,
       "perHour": 9
     },
     {
-      "title": "카드값대출금값고있는데요",
-      "link": "https://kin.naver.com/qna/detail.naver?d1id=4&dirId=4010506&docId=496159154",
-      "views": 368,
-      "answers": 19,
-      "viewsDelta": 138,
-      "perHour": 8
-    },
-    {
-      "title": "지하철 파업",
-      "link": "https://kin.naver.com/qna/detail.naver?d1id=8&dirId=81203&docId=496150641",
-      "views": 1081,
+      "title": "중국 무비자 정책 종료일 이후 출국 일정 문의드립니다 (12/30 입국, 1/1 귀국)",
+      "link": "https://kin.naver.com/qna/detail.naver?d1id=6&dirId=60217&docId=496144676",
+      "views": 1411,
       "answers": 8,
-      "viewsDelta": 121,
-      "perHour": 7
+      "viewsDelta": 171,
+      "perHour": 9
     },
     {
-      "title": "만 1년 근무자 퇴직금 및 연차 문의 도움 부탁드려요!!",
-      "link": "https://kin.naver.com/qna/detail.naver?d1id=6&dirId=60802&docId=496135483",
-      "views": 706,
-      "answers": 15,
-      "viewsDelta": 116,
-      "perHour": 7
-    },
-    {
-      "title": "사주 좀 봐주세요",
-      "link": "https://kin.naver.com/qna/detail.naver?d1id=3&dirId=31501&docId=496167790",
-      "views": 274,
-      "answers": 27,
-      "viewsDelta": 132,
-      "perHour": 7
-    },
-    {
-      "title": "궁금한게 있어요",
-      "link": "https://kin.naver.com/qna/detail.naver?d1id=3&dirId=31501&docId=496168228",
-      "views": 249,
-      "answers": 17,
-      "viewsDelta": 112,
-      "perHour": 6
-    },
-    {
-      "title": "엔큐엔에이- 에이치투오 드림 관련 질문",
-      "link": "https://kin.naver.com/qna/detail.naver?d1id=7&dirId=71104&docId=496164854",
-      "views": 238,
-      "answers": 2,
-      "viewsDelta": 101,
-      "perHour": 6
-    },
-    {
-      "title": "안녕하세요. 다름이 아니라 취업 문제로 고민이 많아 조언을 구하고자 연락드립니다.",
-      "link": "https://kin.naver.com/qna/detail.naver?d1id=4&dirId=406&docId=496140026",
-      "views": 611,
-      "answers": 9,
-      "viewsDelta": 112,
-      "perHour": 6
-    },
-    {
-      "title": "내년 연애운 봐주세요",
-      "link": "https://kin.naver.com/qna/detail.naver?d1id=3&dirId=31501&docId=496168257",
-      "views": 224,
-      "answers": 19,
-      "viewsDelta": 95,
-      "perHour": 5
-    },
-    {
-      "title": "2027년 사주 월별로 구체적으로 봐주세요",
-      "link": "https://kin.naver.com/qna/detail.naver?d1id=3&dirId=31501&docId=496168043",
-      "views": 214,
-      "answers": 14,
-      "viewsDelta": 82,
-      "perHour": 5
+      "title": "돌아가신 엄마 나온 꿈 해몽",
+      "link": "https://kin.naver.com/qna/detail.naver?d1id=3&dirId=31505&docId=496138360",
+      "views": 1067,
+      "answers": 25,
+      "viewsDelta": 172,
+      "perHour": 9
     }
   ],
   "hidden": [
-    {
-      "title": "tv 셋톱박스 연결",
-      "link": "https://kin.naver.com/qna/detail.naver?dirId=50103&docId=496144365&answerNo=1&qb=67Cw7YSw66as67Cp7KCE",
-      "answers": 2,
-      "summary": "화면 속에서 보라색이나 흰색 불빛이 반짝이면 리모컨 발광은 정상이고, 안 보이면 배터리 방전이나 리모컨 불량입니다. 발광이 정상인데 TV만 안 된다면 사운드바나 장식물...",
-      "askedAt": "2026.11.29",
-      "askedAtVerified": true,
-      "views": 150,
-      "viewsDelta": 39,
-      "staleRuns": 0
-    },
-    {
-      "title": "중고차 수출",
-      "link": "https://kin.naver.com/qna/detail.naver?dirId=40501&docId=496144859&answerNo=2&qb=7Y+Q7LCo",
-      "answers": 2,
-      "summary": "가까이 계시니 실물 확인후 거래 가능 합니다. 부산,울산,김해,양산,창원,경남,울주,통영,진해,거제,진주,함안,산청,밀양,경주,포항 중고차수출,폐차장 내카니카...",
-      "askedAt": "2026.11.29",
-      "askedAtVerified": true,
-      "views": 103,
-      "viewsDelta": 38,
-      "staleRuns": 0
-    },
-    {
-      "title": "쏘카 환불",
-      "link": "https://kin.naver.com/qna/detail.naver?dirId=8110104&docId=496150137&answerNo=2&qb=6rKs7J24",
-      "answers": 2,
-      "summary": "쏘카 환불은 실제로 이용하지 못한 시간·구간은 환불 대상이 될 수 있지만 예약할 때 선택한 반납지점 변경 요금은 별도 서비스라서 보통은 환불이 안 된다고 안내하는 경우가...",
-      "askedAt": "2026.11.29",
-      "askedAtVerified": true,
-      "views": 92,
-      "viewsDelta": 33,
-      "staleRuns": 0
-    },
     {
       "title": "G80자동차입고대출받았는데미션이고장났읍니....",
       "link": "https://kin.naver.com/qna/detail.naver?dirId=81208&docId=496153223&answerNo=0&qb=6rKs7J24",
@@ -442,50 +353,6 @@
       "askedAtVerified": true,
       "views": 211,
       "viewsDelta": 30,
-      "staleRuns": 0
-    },
-    {
-      "title": "공황장애 통증 이게 맞나요",
-      "link": "https://kin.naver.com/qna/detail.naver?dirId=70105&docId=496150594&answerNo=1&qb=6rKs7J24",
-      "answers": 2,
-      "summary": "몸이 추우면 마음도 추워지고 몸을 따뜻하게 덥히면 마음도 풀리는 원리와 같이 몸과 마음은 서로 동시 발생적 견인역할을 하는 것이니 마음이 아프면 몸을 많이 움직여서...",
-      "askedAt": "2026.11.29",
-      "askedAtVerified": true,
-      "views": 86,
-      "viewsDelta": 28,
-      "staleRuns": 0
-    },
-    {
-      "title": "자동차압류정보",
-      "link": "https://kin.naver.com/qna/detail.naver?dirId=8110102&docId=496147548&answerNo=1&qb=7Y+Q7LCo",
-      "answers": 2,
-      "summary": "차량은 폐차 전에 먼저 확인해야 하는데 보통 자동차등록원부에서 압류 내역을 확인해요! 2012년식 싼타페처럼 폐차... 있으면 폐차가 바로 안 될 수 있어서 먼저 압류 해제...",
-      "askedAt": "2026.11.29",
-      "askedAtVerified": true,
-      "views": 101,
-      "viewsDelta": 27,
-      "staleRuns": 0
-    },
-    {
-      "title": "투루카 단독사고",
-      "link": "https://kin.naver.com/qna/detail.naver?dirId=81101&docId=496142748&answerNo=2&qb=6rKs7J24",
-      "answers": 2,
-      "summary": "견인비·구난비: 실제 견인이나 구난이 발생한 경우 기타 사고 처리 관련 비용: 약관에 근거가 있는 경우 특히 이번 사고는 운행이 가능했고, 사고 후 약 20분 정도 운행하셨다가...",
-      "askedAt": "2026.11.29",
-      "askedAtVerified": true,
-      "views": 105,
-      "viewsDelta": 26,
-      "staleRuns": 0
-    },
-    {
-      "title": "한국타이어 금산공장 생산직 기간제",
-      "link": "https://kin.naver.com/qna/detail.naver?dirId=406&docId=496147952&answerNo=2&qb=7YOA7J207Ja0",
-      "answers": 2,
-      "summary": "한국타이어 금산공장 생산직 기간제는 협력 업체가 아닌... 일 강도는 타이어 제조 공정 특성상 열기와 소음이 있고... 실제로 한국타이어 금산공장 생산직 기간제로 입사하면서...",
-      "askedAt": "2026.11.29",
-      "askedAtVerified": true,
-      "views": 96,
-      "viewsDelta": 26,
       "staleRuns": 0
     },
     {
@@ -500,105 +367,6 @@
       "staleRuns": 0
     },
     {
-      "title": "저희 강아지가 비염이 있는거 같아요ㅠㅠ..",
-      "link": "https://kin.naver.com/qna/detail.naver?dirId=80511&docId=496145214&answerNo=1&qb=6rKs7J24",
-      "answers": 1,
-      "summary": "- 노령견인 만큼 조기 치료가 상태 악화를 막는 데 중요합니다. 요약하자면, 강아지의 비염 증상이 의심되면 집 안 환경을 청결히 하고 적정 습도를 유지하되, 무엇보다 빠르게...",
-      "askedAt": "2026.11.29",
-      "askedAtVerified": true,
-      "views": 92,
-      "viewsDelta": 25,
-      "staleRuns": 0
-    },
-    {
-      "title": "이노스삼탠바이미 화면 안넘어감",
-      "link": "https://kin.naver.com/qna/detail.naver?dirId=50103&docId=496143150&answerNo=1&qb=67Cw7YSw66as67Cp7KCE",
-      "answers": 1,
-      "summary": "그래서 '완전 방전 후 재부팅'이 첫 처방입니다. ✔ 어댑터를 뽑고, 배터리 내장형이면 배터리 전원 스위치도 끈 뒤 10~15분 정도 그대로 두세요. ✔ 다시 어댑터만 연결한 상태에서...",
-      "askedAt": "2026.11.29",
-      "askedAtVerified": true,
-      "views": 99,
-      "viewsDelta": 24,
-      "staleRuns": 0
-    },
-    {
-      "title": "교통사고 관련 질문",
-      "link": "https://kin.naver.com/qna/detail.naver?dirId=60201&docId=496150987&answerNo=1&qb=7IaN64+E7JyE67CY",
-      "answers": 2,
-      "summary": "차량의 속도, 충돌 위치, 회피 가능성 등에 따라 과실비율은 달라질 수 있습니다. 공사구간에서 진로를 변경했다는 사실만으로 상대방의 법규 위반이나 100% 과실이 자동으로...",
-      "askedAt": "2026.11.29",
-      "askedAtVerified": true,
-      "views": 83,
-      "viewsDelta": 24,
-      "staleRuns": 0
-    },
-    {
-      "title": "cyon 쿠키폰",
-      "link": "https://kin.naver.com/qna/detail.naver?dirId=1070202&docId=496142565&answerNo=2&qb=67Cw7YSw66as67Cp7KCE",
-      "answers": 2,
-      "summary": "오래된 피처폰이 안 켜지는 경우는 대부분 배터리 완전 방전이나 수명 저하 때문인 경우가 많습니다. 쿠키폰은 통합 20핀 규격을 사용하므로 20핀 충전 케이블이나 변환 젠더를...",
-      "askedAt": "2026.11.29",
-      "askedAtVerified": true,
-      "views": 96,
-      "viewsDelta": 23,
-      "staleRuns": 0
-    },
-    {
-      "title": "중고차 추천을 기다리며.......",
-      "link": "https://kin.naver.com/qna/detail.naver?dirId=50704&docId=496144480&answerNo=1&qb=7JeU7KeE7Jik7J28",
-      "answers": 1,
-      "summary": "동안 엔진오일과 타이어 외에 큰돈 들어갈 일이 거의 없습니다. 만약 조금 더 세련된 감성과 운전 재미를 원하신다면 '미니(MINI) 쿠퍼 3도어 또는 5도어(3세대 F55·F56, 2018년식...",
-      "askedAt": "2026.11.29",
-      "askedAtVerified": true,
-      "views": 86,
-      "viewsDelta": 21,
-      "staleRuns": 0
-    },
-    {
-      "title": "제네시스 g80(2021년식) 엔진오일 교환",
-      "link": "https://kin.naver.com/qna/detail.naver?dirId=50704&docId=496144387&answerNo=2&qb=7JeU7KeE7Jik7J28",
-      "answers": 2,
-      "summary": "말씀하신 주행거리라면 연간 주행량이 약 3,000km로 적은 편이지만, 엔진오일은 주행거리뿐 아니라 교환 후 경과 기간도 고려해야 합니다. 2025년 11월 28일 교환했고 현재 2026년...",
-      "askedAt": "2026.11.29",
-      "askedAtVerified": true,
-      "views": 80,
-      "viewsDelta": 20,
-      "staleRuns": 0
-    },
-    {
-      "title": "쿠팡택배기사 화물운송자격증? 필수인가요?",
-      "link": "https://kin.naver.com/qna/detail.naver?dirId=40607&docId=496147715&answerNo=2&qb=67aA7JeF",
-      "answers": 2,
-      "summary": "원하는 날만 골라 하는 부업이라 처음엔 이걸로 감을 잡아 보는 분이 많아요. 쿠팡친구(CLS 배송사원)는 채용공고에 자격증 없이 지원은 가능하지만 입사 전까지 취득해야 한다고...",
-      "askedAt": "2026.11.29",
-      "askedAtVerified": true,
-      "views": 83,
-      "viewsDelta": 19,
-      "staleRuns": 0
-    },
-    {
-      "title": "예술의전당 취업 스펙",
-      "link": "https://kin.naver.com/qna/detail.naver?dirId=40612&docId=496147325&answerNo=2&qb=6rOE7JW97KeB",
-      "answers": 2,
-      "summary": "공연기획 자리는 자주 나지 않고, 올해 공고만 봐도 육아휴직 대체 계약직 1명 모집이었어요. 서류는 입사지원서와 자기소개서, 그다음 실무면접에서 의사소통과 문제해결 능력을...",
-      "askedAt": "2026.11.29",
-      "askedAtVerified": true,
-      "views": 76,
-      "viewsDelta": 15,
-      "staleRuns": 0
-    },
-    {
-      "title": "쿠팡부업알바",
-      "link": "https://kin.naver.com/qna/detail.naver?dirId=40611&docId=496145223&answerNo=2&qb=67aA7JeF",
-      "answers": 2,
-      "summary": "진짜 쿠팡 일이 아니라, 요즘 많이 도는 '영상 미션 부업' 수법으로 보여요. 더 진행하지 않으시는 게 좋아요. 올려 주신 대화를 보면 영상을 3~5초 보고 캡처만 보내면 7천 원을...",
-      "askedAt": "2026.11.29",
-      "askedAtVerified": true,
-      "views": 74,
-      "viewsDelta": 12,
-      "staleRuns": 0
-    },
-    {
       "title": "공군 운전병 2027년 5월 입영",
       "link": "https://kin.naver.com/qna/detail.naver?dirId=6030203&docId=496078595&answerNo=1&qb=7J6Q64+Z7LCo6rKA7IKs",
       "answers": 1,
@@ -610,68 +378,13 @@
       "staleRuns": 0
     },
     {
-      "title": "단체협약 징계 5일 전 서면 통보, 보낸 날 기....",
-      "link": "https://kin.naver.com/qna/detail.naver?dirId=60802&docId=496144011&answerNo=1&qb=7ZW06rOg",
-      "answers": 1,
-      "summary": "근로기준법 제23조 제1항은 사용자가 정당한 이유 없이 해고, 정직, 감봉, 그 밖의 징벌을 하지 못한다고 정합니다. 대법원 1991. 11. 26. 선고 91다22070 판결은 단체협약에 조합원을...",
-      "askedAt": "2026.11.29",
-      "askedAtVerified": true,
-      "views": 123,
-      "viewsDelta": null,
-      "staleRuns": 0
-    },
-    {
-      "title": "단체협약상 구두 또는 서면 소명, 관행이라며....",
-      "link": "https://kin.naver.com/qna/detail.naver?dirId=60802&docId=496150954&answerNo=1&qb=7ZW06rOg",
-      "answers": 1,
-      "summary": "근로기준법 제23조 제1항은 사용자는 근로자에게 정당한 이유 없이 해고, 휴직, 정직, 전직, 감봉, 그 밖의 징벌을 하지 못한다고 정합니다. 대법원 1991. 11. 26. 선고 91다22070 판결은...",
-      "askedAt": "2026.11.29",
-      "askedAtVerified": true,
-      "views": 119,
-      "viewsDelta": null,
-      "staleRuns": 0
-    },
-    {
-      "title": "안녕하세요",
-      "link": "https://kin.naver.com/qna/detail.naver?dirId=110307&docId=496151602&answerNo=1&qb=7J6Q6riw7IaM6rCc7ISc",
-      "answers": 1,
-      "summary": "그리고 자사고들은 성적만 아니고 독서록, 자소서, 생기부, 출석 등도 중요하고 이 모든걸 3학년 2학기에 내신 총점 나오면 그걸로 지원 가능성 여부를 판단해야죠. 3학년에도 96점...",
-      "askedAt": "2026.11.29",
-      "askedAtVerified": true,
-      "views": 97,
-      "viewsDelta": null,
-      "staleRuns": 0
-    },
-    {
-      "title": "한양여대 영상콘텐츠과 취업",
-      "link": "https://kin.naver.com/qna/detail.naver?dirId=406&docId=496142313&answerNo=1&qb=6rO16riw7JeF",
+      "title": "kb펫보험 한도초과",
+      "link": "https://kin.naver.com/qna/detail.naver?dirId=4010302&docId=496174107&answerNo=2&qb=67OR7JuQ67mE",
       "answers": 2,
-      "summary": "다만 지원 자격에 학사 학위를 거는 공기업이나 대기업 공채는 4년제 졸업이 필요해서, 그쪽까지 열어 두실지가 기준이에요. 번호대로 답드리면, 1번은 제작사·채널·프리랜서처럼......",
-      "askedAt": "2026.11.29",
+      "summary": "첨부하신 문자를 보면 가입하신 펫보험의 하루 외래진료비 보상한도가 15만 원으로... 가정하면, - 병원비 11만 원 : 7만 원 지급 - 병원비 21만 원 : 14만 원 지급 - 병원비 31만 원...",
+      "askedAt": "2026.12.01",
       "askedAtVerified": true,
-      "views": 90,
-      "viewsDelta": null,
-      "staleRuns": 0
-    },
-    {
-      "title": "신용회복 관련 질문입니다.",
-      "link": "https://kin.naver.com/qna/detail.naver?dirId=40105&docId=496150349&answerNo=1&qb=7ZSE66as656c7ISc",
-      "answers": 2,
-      "summary": "소득 측면에서는 정규직 직장인뿐만 아니라 아르바이트, 일용직, 프리랜서, 자영업자, 현금수령자 등 소득의 형태와 무관하게 계속적인 수입이 있다면 누구나 신청할 수 있어요....",
-      "askedAt": "2026.11.29",
-      "askedAtVerified": true,
-      "views": 89,
-      "viewsDelta": null,
-      "staleRuns": 0
-    },
-    {
-      "title": "장기연체기록 삭제 질문",
-      "link": "https://kin.naver.com/qna/detail.naver?dirId=40105&docId=496151624&answerNo=1&qb=7J6l6riw66CM7Yq4",
-      "answers": 1,
-      "summary": "ㅤ ㅤ ● 마무리하며 ㅤ 오래전 지나간 일이라고 생각했던 렌탈비 문제로 갑작스럽게 장기연체 기록이 등록되어 당장 대출을 앞둔 상황에서 얼마나 놀라고 속상하셨을지 충분히...",
-      "askedAt": "2026.11.29",
-      "askedAtVerified": true,
-      "views": 86,
+      "views": 93,
       "viewsDelta": null,
       "staleRuns": 0
     },
@@ -681,17 +394,6 @@
       "answers": 2,
       "summary": "대물의 경우 전손처리시 차량가액과 렌트비를 지급합니다. 렌트는 퇴원 후에도... 강아지 검사비 및 치료비는 대물에서 처리합니다. 차량 물품의 경우 종류에따라 처리...",
       "askedAt": "2026.12.01",
-      "askedAtVerified": true,
-      "views": 84,
-      "viewsDelta": null,
-      "staleRuns": 0
-    },
-    {
-      "title": "로프리 플로우 키보드 라이트 키보드 충전 오....",
-      "link": "https://kin.naver.com/qna/detail.naver?dirId=1010402&docId=496152793&answerNo=1&qb=67Cw7YSw66as67Cp7KCE",
-      "answers": 2,
-      "summary": "꺼졌다면 배터리가 너무 방전됐거나 충전이 제대로 안 들어가서 보호회로가 동작했을 가능성이 있어요 갤럭시탭 연결이 안 되는 것도 전원이 불안정하면 같이 생길 수 있고요...",
-      "askedAt": "2026.11.29",
       "askedAtVerified": true,
       "views": 84,
       "viewsDelta": null,
@@ -709,17 +411,6 @@
       "staleRuns": 0
     },
     {
-      "title": "고졸 공기업 취업 방법",
-      "link": "https://kin.naver.com/qna/detail.naver?dirId=406&docId=496142773&answerNo=2&qb=6rO16riw7JeF",
-      "answers": 2,
-      "summary": "고졸 채용 전형을 통해 공기업 사무직에 지원할 수 있습니다. 우선 잡알리오에서 고졸... 마이스터고 전공을 살릴 수 있는 공기업 기술직도 함께 알아보시는 것을 추천드립니다....",
-      "askedAt": "2026.11.29",
-      "askedAtVerified": true,
-      "views": 78,
-      "viewsDelta": null,
-      "staleRuns": 0
-    },
-    {
       "title": "접촉사고 합의금 관련 질문",
       "link": "https://kin.naver.com/qna/detail.naver?dirId=401030202&docId=496163294&answerNo=2&qb=7KCR7LSJ7IKs6rOg",
       "answers": 2,
@@ -731,24 +422,13 @@
       "staleRuns": 0
     },
     {
-      "title": "고3 알바 추천해주세요",
-      "link": "https://kin.naver.com/qna/detail.naver?dirId=40611&docId=496142124&answerNo=1&qb=7IiY7Iq16riw6rCE",
+      "title": "안녕하세요 김 고라니 입니다",
+      "link": "https://kin.naver.com/qna/detail.naver?dirId=401030202&docId=496188179&answerNo=2&qb=7JyE7J6Q66OM",
       "answers": 2,
-      "summary": "일 시작 전에 시급과 근무시간 및 수습기간을 알아보고 근로계약서 한 부를 받아두세요. 실제 출근과 퇴근 시간도 기록해 두면 급여가 다를 때 확인하기 쉬워요. 첫날부터 혼자 다...",
-      "askedAt": "2026.11.29",
+      "summary": "경추 염좌로만 끝나면 위자료와 휴업손해가 낮게 책정되니, MRI 결과를 진단서에 반영해 달라고 하세요. 보험사 담당자에게 접수번호로 MRI 처방 사실을 미리 알려두면 지급이...",
+      "askedAt": "2026.12.02",
       "askedAtVerified": true,
-      "views": 77,
-      "viewsDelta": null,
-      "staleRuns": 0
-    },
-    {
-      "title": "해군 지원할때 단증",
-      "link": "https://kin.naver.com/qna/detail.naver?dirId=6030202&docId=496143115&answerNo=1&qb=6rK966Cl7Kad66qF7ISc",
-      "answers": 1,
-      "summary": "자격'이나 '체력 증명 자료'의 범주에 속한다면, 지원 시 제출... 직접 확인하는 것이 가장 정확합니다. 예를 들어, 특정 스포츠 종목에 대한 경력 증명서가 필요한 경우라면, 단순히......",
-      "askedAt": "2026.11.29",
-      "askedAtVerified": true,
-      "views": 77,
+      "views": 74,
       "viewsDelta": null,
       "staleRuns": 0
     },
@@ -764,17 +444,6 @@
       "staleRuns": 0
     },
     {
-      "title": "부산대학교 건축학과",
-      "link": "https://kin.naver.com/qna/detail.naver?dirId=1119&docId=496142854&answerNo=1&qb=6rO16riw7JeF",
-      "answers": 2,
-      "summary": "공기업 취업에서의 강력한 메리트 (지역인재 전형)... 이전 공기업(주택도시보증공사 HUG 등) 지원 시 이전지역 인재... 수도권 대학 대비 우위: 공기업이나 공무원 진로를 희망하는...",
-      "askedAt": "2026.11.29",
-      "askedAtVerified": true,
-      "views": 72,
-      "viewsDelta": null,
-      "staleRuns": 0
-    },
-    {
       "title": "오토바이 개인리스질문",
       "link": "https://kin.naver.com/qna/detail.naver?dirId=4010302&docId=496172230&answerNo=2&qb=64yA66y8",
       "answers": 2,
@@ -786,11 +455,11 @@
       "staleRuns": 0
     },
     {
-      "title": "충남삼성고등학교",
-      "link": "https://kin.naver.com/qna/detail.naver?dirId=1104&docId=496146929&answerNo=1&qb=7J6Q6riw7IaM6rCc7ISc",
+      "title": "비뇨기과 약 전립선염 약 과 추가 항생제 처....",
+      "link": "https://kin.naver.com/qna/detail.naver?dirId=70305&docId=496187384&answerNo=2&qb=7J2R6riJ7Iuk",
       "answers": 2,
-      "summary": "(생기부)와 자기소개서를 바탕으로 ‘진짜 스스로... 생기부와 자소서 형광펜으로 분석하기 면접관의 모든 질문은... 등 자기주도적인 학업 환경이 가장 큰 특징이에요. 중학교 때...",
-      "askedAt": "2026.11.29",
+      "summary": "※ 두드러기·입술 붓기·숨참은 과민반응일 수 있어 즉시 응급실, 일어서다 쓰러질 듯하면 혈압이 뚝 떨어진 신호라 바로 진료받으세요. ■ 리뉴시아 데일리 케어 리뉴시아는...",
+      "askedAt": "2026.12.02",
       "askedAtVerified": true,
       "views": 68,
       "viewsDelta": null,
@@ -830,66 +499,44 @@
       "staleRuns": 0
     },
     {
-      "title": "쉐보레 트랙스 22년식 오일팬 드레인 프러그",
-      "link": "https://kin.naver.com/qna/detail.naver?dirId=1060115&docId=496146184&answerNo=1&qb=7JeU7KeE7Jik7J28",
-      "answers": 1,
-      "summary": "쉐보레 트랙스 22년식 오일팬 드레인 프러그는 보통 볼트와 와셔가 분리된 형태로 보는 경우가 많아요 다만 차종 엔진 연식에 따라 부품 구성이 조금씩 달라서 차대번호로 부품...",
-      "askedAt": "2026.11.29",
-      "askedAtVerified": true,
-      "views": 67,
-      "viewsDelta": null,
-      "staleRuns": 0
-    },
-    {
-      "title": "제가 고등학교 교사가 있었는데 강제라 야간 ....",
-      "link": "https://kin.naver.com/qna/detail.naver?dirId=70109&docId=496152878&answerNo=2&qb=66qo7JqV7KOE",
+      "title": "워크아웃 실효후 대부업체에서 연락이 왔습....",
+      "link": "https://kin.naver.com/qna/detail.naver?dirId=60220&docId=496189211&answerNo=2&qb=7JaR7Jyh67mE",
       "answers": 2,
-      "summary": "무례하거나 불쾌한 말을 했다는 사실만으로 형사처벌이 가능한 것은 아니며, 협박이나 모욕 등의 법적 요건이 충족되어야 합니다. 또한 외모가 비슷하거나 유사한 말을 했다는...",
-      "askedAt": "2026.11.29",
+      "summary": "질문자님께서 만약 미성년 자녀를 양육하고 계시거나, 65세 이상의 소득이 없는 부모님을 실질적으로 부양하고 계신다면 부양가족으로 올려 최저생계비 한도를 크게 늘릴 수...",
+      "askedAt": "2026.12.02",
       "askedAtVerified": true,
       "views": 66,
       "viewsDelta": null,
       "staleRuns": 0
     },
     {
-      "title": "그랜저hg앞범퍼 덜렁거림 브라켓교환 비용은?",
-      "link": "https://kin.naver.com/qna/detail.naver?dirId=8110301&docId=496151992&answerNo=0&qb=7YOA7J207Ja0",
+      "title": "고양이 가정분양",
+      "link": "https://kin.naver.com/qna/detail.naver?dirId=40203&docId=496178132&answerNo=2&qb=7JiI67Cp7KCR7KKF",
       "answers": 2,
-      "summary": "범퍼?그리고 타이어앞휠하우스라눈곳도 덜렁거리고요..교체비용이얼마나할까요? 낼당장 출근해야하는데..걱정이네요ㅜㅜ 알려주시면 감사하겟습니다.",
-      "askedAt": "2026.11.29",
-      "askedAtVerified": true,
-      "views": 66,
-      "viewsDelta": null,
-      "staleRuns": 0
-    },
-    {
-      "title": "서행중 하부 소리 질문드립니다",
-      "link": "https://kin.naver.com/qna/detail.naver?dirId=50704&docId=496146770&answerNo=1&qb=7JeU7KeE7Jik7J28",
-      "answers": 1,
-      "summary": "리프트에 차를 띄운 육안 점검(공임나라 엔진오일 교환 시 점검)에서는 하체 부싱이 찢어지거나 유격이 있는 것만 확인하므로 '이상 없음' 판정을 받기 쉽습니다. 도움되셨다면...",
-      "askedAt": "2026.11.29",
+      "summary": "예방접종과 구충 기록도 확인하시는 것이 좋습니다. 특히 먼치킨은 체형 특성상 관절이나 척추 관련 건강 문제도 살펴보셔야 합니다. 실물을 확인하기 전에 예약금을 먼저...",
+      "askedAt": "2026.12.01",
       "askedAtVerified": true,
       "views": 65,
       "viewsDelta": null,
       "staleRuns": 0
     },
     {
-      "title": "공무원 시험 원서접수 후, 시험 직전에 개명....",
-      "link": "https://kin.naver.com/qna/detail.naver?dirId=60219&docId=496149510&answerNo=1&qb=6rK966Cl7Kad66qF7ISc",
-      "answers": 1,
-      "summary": "확인서를 챙기시고, 여기에 개명 전후 이름이 다 적힌 주민등록초본을 꼭 같이 들고 가시면 감독관이 동일인 확인 후... 이력이 증명되므로 불이익은 전혀 없고, 추후 한능검...",
-      "askedAt": "2026.11.29",
+      "title": "허리 디스크 초기에는 수술 없이 치료가 가능....",
+      "link": "https://kin.naver.com/qna/detail.naver?dirId=70106&docId=496179583&answerNo=2&qb=64+E7IiY7LmY66OM",
+      "answers": 2,
+      "summary": "도수치료나 주사치료 역시 상태에 따라 고려할 수 있지만, 모든 환자에게 필요한 것은 아닙니다. 그리고 제가 강조하고 싶은 것은 치료만큼 평소 앉아 있을 때 허리를 어떻게...",
+      "askedAt": "2026.12.01",
       "askedAtVerified": true,
-      "views": 65,
+      "views": 64,
       "viewsDelta": null,
       "staleRuns": 0
     },
     {
-      "title": "오토바이 내부에 엔진오일이 세서 부품에 기....",
-      "link": "https://kin.naver.com/qna/detail.naver?dirId=50704&docId=496145715&answerNo=2&qb=7JeU7KeE7Jik7J28",
+      "title": "전세 명의 변경과 압류?",
+      "link": "https://kin.naver.com/qna/detail.naver?dirId=4020201&docId=496188510&answerNo=2&qb=7JaR7Jyh67mE",
       "answers": 2,
-      "summary": "엔진이 좌우로 분리되어 조립되고 중간 연결부에 종이 혹은 석면계열의 가스켓을... 먼지 결합되어 오염이 커지고 여름철 엔진 과열의 원인. 자동차용 파츠크리너 흡기크리너...",
-      "askedAt": "2026.11.29",
+      "summary": "질문자님께서 만약 미성년 자녀를 양육하고 계시거나, 65세 이상의 소득이 없는 부모님을 실질적으로 부양하고 계신다면 부양가족으로 올려 최저생계비 한도를 크게 늘릴 수...",
+      "askedAt": "2026.12.02",
       "askedAtVerified": true,
       "views": 64,
       "viewsDelta": null,
@@ -907,33 +554,11 @@
       "staleRuns": 0
     },
     {
-      "title": "쿠팡인천28센터주간조아이비",
-      "link": "https://kin.naver.com/qna/detail.naver?dirId=40104&docId=496146323&answerNo=2&qb=6rOE7JW97KeB",
-      "answers": 2,
-      "summary": "쿠팡 계약직 근무 중 조퇴하셨다면 원칙적으로 근무하지 않은 시간만큼 급여가 공제됩니다. 정상 퇴근 시간이 오후 5시이고, 오후 3시 20분에 두 번, 오후 3시 45분에 한 번...",
-      "askedAt": "2026.11.29",
-      "askedAtVerified": true,
-      "views": 63,
-      "viewsDelta": null,
-      "staleRuns": 0
-    },
-    {
       "title": "배기 튜닝 질문",
       "link": "https://kin.naver.com/qna/detail.naver?dirId=50703&docId=496178844&answerNo=1&qb=7KCE6riw7LCo",
       "answers": 2,
       "summary": "혹여 자동차 정기검사를 받아 본 적이 있는지요 ? 없다면 등록증에 검사일정이 있을... 아무런 의미(가치)가 없다고 봅니다. &lt; 제공=전기.제어전문VAD/https://www.motorpower.co.kr &gt;...",
       "askedAt": "2026.12.01",
-      "askedAtVerified": true,
-      "views": 62,
-      "viewsDelta": null,
-      "staleRuns": 0
-    },
-    {
-      "title": "맥북 프로 M6 vs 프로 M5 Pro vs 에어 M5",
-      "link": "https://kin.naver.com/qna/detail.naver?dirId=10303&docId=496142135&answerNo=2&qb=67aA7JeF",
-      "answers": 2,
-      "summary": "웹·앱 개발을 취미나 부업 수준으로 하시고 AI 툴을 주로 쓰신다면 대부분의 작업은 클라우드나 서버에서 돌아가기 때문에 에어급 칩으로도 충분한 경우가 많습니다. 다만...",
-      "askedAt": "2026.11.29",
       "askedAtVerified": true,
       "views": 62,
       "viewsDelta": null,
@@ -956,17 +581,6 @@
       "answers": 1,
       "summary": "시동을 걸면 여러가지 밸트와 베어링이 화전하는데 냉간사만 그런다면 윤활이 밤새 말라서 발생됩니다. 다만 소음 유형이 일반적이지 않아 정비소 의뢰하는 것이 좋와 보입니다.",
       "askedAt": "2026.12.01",
-      "askedAtVerified": true,
-      "views": 60,
-      "viewsDelta": null,
-      "staleRuns": 0
-    },
-    {
-      "title": "자동차에 대해 질문",
-      "link": "https://kin.naver.com/qna/detail.naver?dirId=811&docId=496148530&answerNo=2&qb=7YOA7J207Ja0",
-      "answers": 2,
-      "summary": "서스펜션 타이어 운전 습관에 따라 많이 달라요 하이브리드라도 부드럽게 세팅된 SUV는 멀미가 적고 디젤이라도 차체가 흔들리면 멀미가 날 수 있어요 결국 디젤이라서 무조건 안...",
-      "askedAt": "2026.11.29",
       "askedAtVerified": true,
       "views": 60,
       "viewsDelta": null,
@@ -1006,6 +620,17 @@
       "staleRuns": 0
     },
     {
+      "title": "강아지 간수치가 계속 높아요",
+      "link": "https://kin.naver.com/qna/detail.naver?dirId=80511&docId=496172964&answerNo=1&qb=UFQ=",
+      "answers": 1,
+      "summary": "· 담즙산 검사(식전·식후), 알부민·콜레스테롤·빌리루빈, 혈액응고(PT/aPTT) — 간의 기능을 보는 검사입니다. · 갑상선(T4, 필요 시 TSH), 부신 평가(ACTH 자극 또는 저용량...",
+      "askedAt": "2026.12.01",
+      "askedAtVerified": true,
+      "views": 59,
+      "viewsDelta": null,
+      "staleRuns": 0
+    },
+    {
       "title": "소액재판 문의합니다",
       "link": "https://kin.naver.com/qna/detail.naver?dirId=60207&docId=496172445&answerNo=2&qb=7IaM7JWh7J6s7YyQ",
       "answers": 2,
@@ -1028,22 +653,44 @@
       "staleRuns": 0
     },
     {
-      "title": "23'스팅어 마이스터 2.5t 후륜 악셀링 소음",
-      "link": "https://kin.naver.com/qna/detail.naver?dirId=81104&docId=496164223&answerNo=1&qb=6rKs7J24",
+      "title": "표피낭종 주머니 제거 수술후 골프",
+      "link": "https://kin.naver.com/qna/detail.naver?dirId=70118&docId=496177411&answerNo=1&qb=7Iuk67mE7LKt6rWs",
+      "answers": 1,
+      "summary": "이번 수술은 실비로 수술비와 조직검사비를 청구할 수 있고, 보험에 질병 수술비가 있으면 따로 나오기도 해요. 수술 이름만 넣으면 가입하신 보험에서 나올 수 있는 걸...",
+      "askedAt": "2026.12.01",
+      "askedAtVerified": true,
+      "views": 58,
+      "viewsDelta": null,
+      "staleRuns": 0
+    },
+    {
+      "title": "에어로케이 여행자보험",
+      "link": "https://kin.naver.com/qna/detail.naver?dirId=401030203&docId=496185391&answerNo=2&qb=7IaQ7ZW067Cw7IOB",
       "answers": 2,
-      "summary": "냉간과 예열 후 중 언제 더 잘 나는지도 알려주면 도움이 됩니다. 오일압 경고등이 켜지거나 금속 두드리는 소리가 갑자기 커지면 운행을 멈추고 견인 점검을 받으세요....",
-      "askedAt": "2026.11.30",
+      "summary": "▪ 캐리어 파손은 청구 창구가 둘 위탁 수하물이 파손되면 여행자보험의 휴대품 손해 담보로 청구할 수 있고, 동시에 몬트리올협약에 따라 항공사에도 배상을 요구할 수 있습니다.......",
+      "askedAt": "2026.12.02",
       "askedAtVerified": true,
       "views": 57,
       "viewsDelta": null,
       "staleRuns": 0
     },
     {
-      "title": "하이패스. 신용지불 비정상 통신이상 므슨뜻....",
-      "link": "https://kin.naver.com/qna/detail.naver?dirId=81208&docId=496144506&answerNo=1&qb=6rKs7J24",
+      "title": "Hpv53번",
+      "link": "https://kin.naver.com/qna/detail.naver?dirId=70114&docId=496175139&answerNo=2&qb=7JiI67Cp7KCR7KKF",
       "answers": 2,
-      "summary": "사고 후 차량의 충격이나 견인 과정에서 단말기의 전원이 불안정해졌거나, 카드가 제대로 삽입되지 않았을 가능성이 있습니다. 또한, 접점에 먼지가 쌓이거나 오래된 단말기가...",
-      "askedAt": "2026.11.29",
+      "summary": "다만 백신은 이미 보유한 HPV를 치료하는 약이 아닙니다. 앞으로 새로운 유형의 HPV 감염을 예방하는 목적입니다. 질문자분도 접종은 정해진 일정대로 완료하시고 가장 중요한...",
+      "askedAt": "2026.12.01",
+      "askedAtVerified": true,
+      "views": 57,
+      "viewsDelta": null,
+      "staleRuns": 0
+    },
+    {
+      "title": "23'스팅어 마이스터 2.5t 후륜 악셀링 소음",
+      "link": "https://kin.naver.com/qna/detail.naver?dirId=81104&docId=496164223&answerNo=1&qb=6rKs7J24",
+      "answers": 2,
+      "summary": "냉간과 예열 후 중 언제 더 잘 나는지도 알려주면 도움이 됩니다. 오일압 경고등이 켜지거나 금속 두드리는 소리가 갑자기 커지면 운행을 멈추고 견인 점검을 받으세요....",
+      "askedAt": "2026.11.30",
       "askedAtVerified": true,
       "views": 57,
       "viewsDelta": null,
@@ -1057,6 +704,61 @@
       "askedAt": "2026.11.30",
       "askedAtVerified": true,
       "views": 56,
+      "viewsDelta": null,
+      "staleRuns": 0
+    },
+    {
+      "title": "유튜브 악플 고소",
+      "link": "https://kin.naver.com/qna/detail.naver?dirId=60211&docId=496176413&answerNo=2&qb=66qF7JiI7Zu87IaQ",
+      "answers": 2,
+      "summary": "다만 구글은 범죄의 중대성에 따라 자료 제공 여부를 달리 판단하고, 모욕이나 명예훼손처럼 비교적 경미한 사건은 거절되거나 오래 걸리는 사례가 많습니다....",
+      "askedAt": "2026.12.01",
+      "askedAtVerified": true,
+      "views": 54,
+      "viewsDelta": null,
+      "staleRuns": 0
+    },
+    {
+      "title": "실업급여 수급조건 안전상의 이유로 퇴사",
+      "link": "https://kin.naver.com/qna/detail.naver?dirId=6080402&docId=496191782&answerNo=1&qb=7J6E6riI7LK067aI",
+      "answers": 2,
+      "summary": "bo_table=case [부당해고, 직장내괴롭힘, 체불임금, 지급정지, 채무부존재확인, 보이스피싱, 계좌지급정지해제. 금융거래제한 해제, 스토킹, 보이스피싱, 성범죄 등 다수 성공사례...",
+      "askedAt": "2026.12.02",
+      "askedAtVerified": true,
+      "views": 54,
+      "viewsDelta": null,
+      "staleRuns": 0
+    },
+    {
+      "title": "제가 pc방 회원이 박탈됐는데 어떡할까요?",
+      "link": "https://kin.naver.com/qna/detail.naver?dirId=10501&docId=496188210&answerNo=1&qb=66qo7JqV7KOE",
+      "answers": 2,
+      "summary": "사장님 욕설 녹음본 때문에 화가 나시겠지만, 1:1 통화라 제3자가 들은 게 아니어서 법적으로 모욕죄 처벌이 안 됩니다. 반대로 출입 금지 통보를 받은 상태에서 매장에 또...",
+      "askedAt": "2026.12.02",
+      "askedAtVerified": true,
+      "views": 52,
+      "viewsDelta": null,
+      "staleRuns": 0
+    },
+    {
+      "title": "보건행정학과 졸업 후 진로는 어떤가요?",
+      "link": "https://kin.naver.com/qna/detail.naver?dirId=406&docId=496183813&answerNo=2&qb=67OR7JuQ67mE",
+      "answers": 2,
+      "summary": "병원 행정직의 경우 주로 오전에는 외래·입원 수납 및 보험 청구 업무를 보고, 오후에는 진료비 심사 대응과 서류 정리 등 체계적인 루틴으로 하루를 보냅니다. 최근에는 전공을...",
+      "askedAt": "2026.12.02",
+      "askedAtVerified": true,
+      "views": 51,
+      "viewsDelta": null,
+      "staleRuns": 0
+    },
+    {
+      "title": "강아지 분양 질문",
+      "link": "https://kin.naver.com/qna/detail.naver?dirId=8050101&docId=496173487&answerNo=2&qb=7JiI67Cp7KCR7KKF",
+      "answers": 2,
+      "summary": "분양할 때는 처음 들은 금액 말고도 예방접종비, 건강보장 관련 비용, 용품이나 사료... 계약할 때는 개체관리카드(출생일 등 아이 정보), 예방접종·구충 기록과 건강 관련 서류...",
+      "askedAt": "2026.12.01",
+      "askedAtVerified": true,
+      "views": 50,
       "viewsDelta": null,
       "staleRuns": 0
     }
