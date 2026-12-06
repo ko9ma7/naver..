@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-12-06T00:43:33.964Z",
-  "prevFetchedAt": "2026-12-05T18:47:45.709Z",
+  "fetchedAt": "2026-12-06T08:22:46.093Z",
+  "prevFetchedAt": "2026-12-06T00:43:33.964Z",
   "criteria": {
     "hidden": "3일 안 최신 · 조회 50+ · 답변 2개 이하 · 전문가답변 제외 · 지금 조회가 붙는 순(15분 스냅샷 비교, 3시간 정체 시 탈락)",
     "rising": "직전 스냅샷 대비 조회 +20 이상, 시간당 증가 순"
@@ -8,407 +8,362 @@
   "realtime": [
     {
       "rank": 1,
-      "title": "마운자로 맞은 다음 날 몸살처럼 아픈데 부작용일까요?",
-      "link": "https://kin.naver.com/qna/detail.naver?d1id=7&dirId=7010106&docId=496158994",
-      "summary": "어제 마운자로 주사를 맞고 나서 밤부터 온몸이 쑤시고 으슬으슬합니다. 단순히 주사 후 생길 수 있는 반응인가요? 열까지 나면 다른 질환과 어떻게 구별하나요? 다음 주사 전에 처방받은 병원에 알려야 할 정도인지 궁금합니다. 주사 부위가 붓지 않았어도 약과 관련된 증상일 수 있나요?",
-      "views": 2310,
-      "answers": 15,
-      "askedAt": "2026.11.30"
+      "title": "매일 먹는 양 줄여가면",
+      "link": "https://kin.naver.com/qna/detail.naver?d1id=7&dirId=71102&docId=496230851",
+      "summary": "매일 조금씩 먹는 양 줄여가면 적게 먹어도 배 안고픈가요 오늘 1100 칼로리 정도 먹엇는데 이정도 유지하면 어떤가요 청소년이구 여자에요",
+      "views": 167,
+      "answers": 2,
+      "askedAt": "2026.12.06"
     },
     {
       "rank": 2,
-      "title": "사람이 너무 질려요",
-      "link": "https://kin.naver.com/qna/detail.naver?d1id=3&dirId=31503&docId=496221576",
-      "summary": "제가 규칙지키면서 살아도 모르는 사람이 쟤가 이거 했다고 퍼트리자 어쩌구 저쩌구 잘은 모르겠고 쟤에대해서 잘은 모르지만 쟤 소문 더러워~ 왜저래~ 내친구가 쟤 그런사람이래~ 본적은 없지만 소문더러워~ 이러면 규칙 지키면서 살아도 진짜 소용없나싶고 너무 화가 나요 사람들이 진짜 질리게 만드는 것 같아요 지금의 상황에서 그나마 나아질 수 있을까요 정말 너무 속...",
-      "views": 272,
-      "answers": 9,
-      "askedAt": "2026.12.05"
+      "title": "꿈해몽 좀요",
+      "link": "https://kin.naver.com/qna/detail.naver?d1id=3&dirId=31505&docId=496230627",
+      "summary": "꿈에서 서로 좋아하다 6개월전에 즉흥적인 말다툼으로 헤어진사람이 무덤덤하게 예전의 친구처럼 이야기하면서 나에게 열쇠한개를 건네주었고 같이 그의집 문앞에가니 비번을알려주어 같이 들어가 그는설거지 나는 이불정리하는꿈을 꾸었어요 꿈해몽 좀요",
+      "views": 178,
+      "answers": 13,
+      "askedAt": "2026.12.06"
     },
     {
       "rank": 3,
-      "title": "한끼에 300칼로리 식사량이 얼마정도되나요?",
-      "link": "https://kin.naver.com/qna/detail.naver?d1id=7&dirId=71105&docId=496218711",
-      "summary": "밥 국 반찬 다해서요",
-      "views": 352,
-      "answers": 3,
-      "askedAt": "2026.12.04"
+      "title": "전쟁꿈 해몽",
+      "link": "https://kin.naver.com/qna/detail.naver?d1id=3&dirId=31505&docId=496222474",
+      "summary": "제가 전쟁나는 꿈을 꿨는데요 가족들과 같이 과일을 먹던중 뉴스에사 전쟁이 났다고 했어요! 현재 실제 집은 중부지방 쪽이지만 꿈에서는 부산 끝자락 다대포? 쯤으로 나왔고 집구조는 같았어요 어쨌든 여긴 안전하겠지~ 했는데 갑자기 지름 약140m에 높이 200m 정더의 큰 폭탄이 떨어진다고 안내문자가 왔어요 ㅜㅜ 그 뒤로 가족들 다같이 화장실이나 집 구석에 가서...",
+      "views": 270,
+      "answers": 15,
+      "askedAt": "2026.12.05"
     },
     {
       "rank": 4,
-      "title": "악몽 안 꾸는 법",
-      "link": "https://kin.naver.com/qna/detail.naver?d1id=3&dirId=31505&docId=496220486",
-      "summary": "ㅈㄱㄴ 최근들어 잠잠해지긴 했는데 악몽 꾸면 최소 몇일은 이어짐. 내용도 이어지고 거기서 죽으면 현실에서도 개 아프면서 잠에서 깸. 한 번 쇼크 와서 새벽에 응급실 간 적도 있는 정도. 몽중몽같은거 꾸면 꿈속의 꿈 정도가 아니라 꿈속의꿈속의 꿈속의 꿈 정도가 기본.. 전에 있던 일 하나 말해보자면 몽중몽겸 자각몽을 꾼 적 있음. 자각몽인거 알아채고 마음대로...",
-      "views": 353,
-      "answers": 10,
+      "title": "결혼궁합 봐주세요",
+      "link": "https://kin.naver.com/qna/detail.naver?d1id=3&dirId=31501&docId=496229182",
+      "summary": "결혼을 진지하게 보고있는 상황입니다 순서대로 병술녀, 정미남입니다",
+      "views": 246,
+      "answers": 27,
       "askedAt": "2026.12.05"
     },
     {
       "rank": 5,
-      "title": "직업훈련 생계비 대출 가능한지 궁금합니다",
-      "link": "https://kin.naver.com/qna/detail.naver?d1id=4&dirId=40105&docId=496208191",
-      "summary": "제가 신용회복위원회에 돈을 갚고있는상황인데 오늘 신청하는곳에 신용보증 적격 판정에 들어가서 확인해보니 적격이라고 뜨고 보증사고도 비해당으로 뜨는데 가능한건가요?아직 확실하지가 않아서 신청은 안했습니다",
-      "views": 449,
-      "answers": 11,
-      "askedAt": "2026.12.04"
-    },
-    {
-      "rank": 6,
-      "title": "흑염소진액요.",
-      "link": "https://kin.naver.com/qna/detail.naver?d1id=7&dirId=70601&docId=496150142",
-      "summary": "홍성호울릉도마가목흑염소진액 맛이 원래 이렇게 안쓰나요?",
-      "views": 2344,
-      "answers": 7,
-      "askedAt": "2026.11.29"
-    },
-    {
-      "rank": 7,
-      "title": "A형 독감 질문",
-      "link": "https://kin.naver.com/qna/detail.naver?d1id=7&dirId=7010101&docId=496181394",
-      "summary": "제가 최근에 A형 독감 걸렸던 지인이랑 붙어 있었는데 그 뒤로 처음에 몸이 이상하다가 갑자기 오한 근육통 까지 심해지는데 열은 크게 안 나요 원래 증상 순서가 이런가요 잘 아시는 분들 자세히 설명 부탁드려요 지금 3일째? 됐는데 저런 증상이 나오기 시작했습니다",
-      "views": 2584,
-      "answers": 11,
-      "askedAt": "2026.12.02"
-    },
-    {
-      "rank": 8,
-      "title": "피싱문자 사기 cj대한통운 국외발신",
-      "link": "https://kin.naver.com/qna/detail.naver?d1id=6&dirId=602060402&docId=496193295",
-      "summary": "제가 오늘 뭘 시켰는데 이 문자가 왔길래 링크 눌러서 이름이랑 전번 입력했는데 갑자기 카드번호도 입력하라길래 바로 링크 나와서 창 닫고 검색기록 다 삭제하고 문자 차단,삭제 했거든요ㅠㅠ 혹시 털릴까요? 미성년자라서 신용카드도 없는데ㅠ…..",
-      "views": 1497,
-      "answers": 11,
-      "askedAt": "2026.12.02"
-    },
-    {
-      "rank": 9,
-      "title": "직장 여자 탈의실 무단 촬영·사내 유포, 형사 고소 없이 민사 손해배상(위자료) 청구 가능",
-      "link": "https://kin.naver.com/qna/detail.naver?d1id=6&dirId=60213&docId=496220419",
-      "summary": "1. 사건 경위 사내 여자 탈의실에서 동료 A가 저와 다른 피해 동료의 모습을 동의 없이 무단 촬영하였습니다. (당시 냄새나지 않는 간단한 간식은 현장 관리자도 허용한 상태였고, 회사로부터 별도 징계도 없었습니다.) 동료 A는 촬영한 사진을 상급자인 책임 B에게 전송하였고, 이후 관리자 단체 대화방에 공유된 뒤 현장 반장 C가 이를 출력해 현장에서 회람하는...",
-      "views": 288,
+      "title": "11년 근무 후 권고사직 예정인데 프리랜서 중간관리 위촉계약이 있으면 실업급여를 받",
+      "link": "https://kin.naver.com/qna/detail.naver?d1id=6&dirId=6080402&docId=496229550",
+      "summary": "안녕하세요. 실업급여 수급 관련하여 궁금한 점이 있어 질문드립니다. 한 회사에서 약 11년간 계속 근무하고 있으며, 현재 4대 보험에 가입되어 있습니다. 회사 사정으로 권고사직을 앞두고 있습니다. 그런데 본업 외에 별도로 패션업체와 개인 명의의 중간관리 판매대행 위촉계약을 체결한 상태입니다. 해당 계약은 사업자등록 없이 개인 명의로 체결했으며, 매장 매출 ...",
+      "views": 315,
       "answers": 5,
       "askedAt": "2026.12.05"
     },
     {
-      "rank": 10,
-      "title": "유방암 항암 방사 끝난지 한달됐는데 a형 독감이 걸렸다고 하는데 심각한 증상인가요?",
-      "link": "https://kin.naver.com/qna/detail.naver?d1id=7&dirId=70116&docId=496213170",
-      "summary": "어머니가 75세시고 삼중음성유방암 수술. 항암. 방사마치고 요양병원에 있다가 나오셨는데 어제부터 감기기운 있으셨는데 열이 나기 시작해서 다시 병원갔는데 a형 독감이라고 합니다. 종합병원에 입원하라고해서 지금 종합병원 간다고 하는데요 이거 심각한 상황인가요? 어떻게 대처해야 할까요? 방사 끝난지 한달됐습니다",
-      "views": 412,
+      "rank": 6,
+      "title": "사주에 용신 희신 기신 알려주세요",
+      "link": "https://kin.naver.com/qna/detail.naver?d1id=3&dirId=31501&docId=496229358",
+      "summary": "목이 엄청많은데 어디는 토 어디는 화 어디는 수 보는데마다 달라서요.. 용신에 따라 좋은 색깔 방향 물건 사람 장소 등등 가까이 하면 좋은것, 멀리해야할것 도 알려주시면 감사할것같아요 만세력본거 첨부해요",
+      "views": 183,
+      "answers": 21,
+      "askedAt": "2026.12.05"
+    },
+    {
+      "rank": 7,
+      "title": "조기면책 가능여부 비용",
+      "link": "https://kin.naver.com/qna/detail.naver?d1id=4&dirId=40106&docId=496213230",
+      "summary": "서울회생법원 조건부 X 36회차중 19회납부 잔여17회 미납x 월 74.6 성실상환자 공공기록삭제 신용카듸1장 발급 한도100 신용점수 상승 가족도움으로 조기면책 가능한가요? 의뢰해서 할시에 조기면책 비용은 어느정도 드나요? 면책까지 3개월이상 걸리나요?",
+      "views": 389,
+      "answers": 11,
+      "askedAt": "2026.12.04"
+    },
+    {
+      "rank": 8,
+      "title": "살이 계속 찌는 이유",
+      "link": "https://kin.naver.com/qna/detail.naver?d1id=7&dirId=706&docId=496229905",
+      "summary": "제가 7월중순부터 9월초까지 다이어트 한다고 하루에 600칼로리 정도만 먹고 지방도 20내외로 먹을려고 했거든요 식사는 닭가슴살이나 계란 위주로 하고 그이후론 개강하고 나서 공부랑 과제 한다고 스트레스 받아서 빵도 원래 안먹다가 먹기 시작했고 뭐 간식을 늦은 시간에 공부하면서 좀 먹었어요. 그러다 최근엔 그냥 다이어트 포기하고 살이 너무 많이 쪘어요 ㅠㅠ ...",
+      "views": 176,
+      "answers": 2,
+      "askedAt": "2026.12.05"
+    },
+    {
+      "rank": 9,
+      "title": "개닌회생 채권자집회 후 인가결정",
+      "link": "https://kin.naver.com/qna/detail.naver?d1id=4&dirId=40106&docId=496216039",
+      "summary": "12 월8일 채권자 집회있고 개시결정은 10/19 일 현제 진행상황은 이렇습니다.. 채권자집회후 인가결정까지 기간은 대략 얼마정도 소요될까요? 대구회생법원입니다",
+      "views": 356,
       "answers": 4,
       "askedAt": "2026.12.04"
     },
     {
+      "rank": 10,
+      "title": "궁과 십성 그 자체 중에 뭐가 더 중요한가요?",
+      "link": "https://kin.naver.com/qna/detail.naver?d1id=3&dirId=31501&docId=496231221",
+      "summary": "자리에 무슨 십성이 있는게 중요한가요? 아니면 그냥 그 십성 그 자체가 더 중요한가요? 예를 들어 일지에 정인이 용신이면 배우자가 용신인지 아니면 엄마가 용신인지 모르겠어요(제일 궁금한거에요) 그리고 만약 십성과 궁을 함께 본다면 그 둘의 관계로만 파악하는지 아니면 그 글자 옆의 합이나 충이나 이런걸 보는지도 궁금해요",
+      "views": 199,
+      "answers": 19,
+      "askedAt": "2026.12.06"
+    },
+    {
       "rank": 11,
-      "title": "정년연장법안확정난건가요?",
-      "link": "https://kin.naver.com/qna/detail.naver?d1id=6&dirId=60804&docId=496203711",
-      "summary": "합의안되어도법으로그냥만들고끝내려고하는건가요?",
-      "views": 1238,
-      "answers": 13,
-      "askedAt": "2026.12.03"
+      "title": "올해 말과 내년 초 중 연애운이 언제 제일 강할까요?",
+      "link": "https://kin.naver.com/qna/detail.naver?d1id=3&dirId=31501&docId=496230233",
+      "summary": "여성이고 양력 2005년 12월 9일 태어난 시간은 오후 12시 30분입니다!!",
+      "views": 191,
+      "answers": 19,
+      "askedAt": "2026.12.05"
     },
     {
       "rank": 12,
-      "title": "중고차구매시 차량주소지 등록",
-      "link": "https://kin.naver.com/qna/detail.naver?d1id=8&dirId=8110201&docId=496206124",
-      "summary": "저는 개인회생중이라서 중고차구입시 여자친구 명의로 차량을 구입하고 주소지는 우리집으로 가능한가요?? 그리고 차량 보험은 제앞으로 하고싶은데 가능한가요...?",
-      "views": 504,
-      "answers": 12,
+      "title": "정년연장몇년생부터적용받나요?",
+      "link": "https://kin.naver.com/qna/detail.naver?d1id=6&dirId=60802&docId=496204044",
+      "summary": "정년연장몇년생부터적용받나요",
+      "views": 602,
+      "answers": 9,
       "askedAt": "2026.12.03"
     },
     {
       "rank": 13,
-      "title": "상가 월세 미납",
-      "link": "https://kin.naver.com/qna/detail.naver?d1id=4&dirId=40106&docId=496207219",
-      "summary": "25년에 폐업을 했고 월세 미납이 천만원정도 있었는데 보증금 500제외하고 남은 미납이 500정도 남아있는 상태입니다. 폐업하면서 어떻게든 조금씩 변제한다고했지만 제대로된 직장도 잡지못했고 개인회생중였던터라 제대로 변제를 못하고 올해 7월부터 10만원씩이라도 보내고있는중입니다. 그러다 개인회생 미납이많아 폐지하고, 재신청을 할려고하는데 재신청할때 이 월세미...",
-      "views": 859,
-      "answers": 13,
-      "askedAt": "2026.12.04"
+      "title": "동생이 회피형이라 죽을것같아요",
+      "link": "https://kin.naver.com/qna/detail.naver?d1id=6&dirId=61303&docId=496194677",
+      "summary": "안녕하세요 동생이랑 같이 자취하는 언니인데 동생이랑 너무 안맞아요 동생은 회피형이고 저는 불안ㆍ통제형입니다 동생때문에 미치겠어요 동생은 자기행동으로 인해서 누군가 피해를 봐도 고의로 그런것이아니고 기억이안난다고하면 그걸 피해안준거라고 인식해요 기억이 나거나 좀 뜨끔한 고의적인 행동을 해서 누군가 피해를 봐야 사과를 하지 기억안나는 실수면 절대 사과를 안합니...",
+      "views": 827,
+      "answers": 11
     },
     {
       "rank": 14,
-      "title": "붉은 여우 꿈",
-      "link": "https://kin.naver.com/qna/detail.naver?d1id=3&dirId=31505&docId=496220389",
-      "summary": "꿈에서 작은 붉은 여우 한마리를 안고있다가 흰색 방문을 열었는데 그 방에 사이즈가 좀 있는 붉은 여우들이 7마리?8마리 정도 모여있었음 근데 방문이 열려있으니까 7,8마리 되는 여우들이 방문으로 나가서 못 잡아서 감당하기 힘들었고 여우들이 날 공격하진 않았음 걍 즐거움 살짝 당황 반? 해몽 부탁드립니다",
-      "views": 192,
-      "answers": 12,
+      "title": "디즈니 플러스 생년월일",
+      "link": "https://kin.naver.com/qna/detail.naver?d1id=7&dirId=71104&docId=496226808",
+      "summary": "디즈니 플러스 결제를 했는데 왜 생년월일을 올바르게 써도 생년월일 확인한 후 다시 시도해주세요. 라고 뜨나요? 나이는 만 17세인데 안되는건가요? 그럼 결제는 왜 되는 거고 환불은 못 하는건 가요?",
+      "views": 173,
+      "answers": 2,
       "askedAt": "2026.12.05"
     },
     {
       "rank": 15,
-      "title": "마인크래프트 영상찾아주세요 제발요 사람한명 죽어",
-      "link": "https://kin.naver.com/qna/detail.naver?d1id=1&dirId=10905&docId=496220528",
-      "summary": "일단 제가 지피티와 제미나이와 싸우면서 어떻게든 알아낼려고 2시간동안 찾아봤는데 안보여서 질문 올립니다. 일단 제목이랑 썸네일이 되게 플레이스트 같았고요 되게 몽환적인 쉐이더가 적용된느낌으로 썸네일이 되었었어요. 썸네일은 파스텔톤이고 흰색이 대부분이였던거 같아요. 구도는 저기 첨부된 사진이랑 비슷하고요.(사진글씨는 무시해도 됩니다) 썸네일에 꽃이런거 있었던...",
-      "views": 218,
-      "answers": 1,
-      "askedAt": "2026.12.05"
+      "title": "거지집안에서살아남기",
+      "link": "https://kin.naver.com/qna/detail.naver?d1id=8&dirId=814&docId=496231045",
+      "summary": "저는 지금 고딩이고 말그대로 집이 좀 많이 거지입니다 이번에 엄마가 일일 알바 느낌으로 공장 다녀와서 공장에서 일하시는 분이 엄마한테 그렇게 일할거면 나가라고 소리치는걸 엄마가 저한테 별일 아니라는 듯이 하하 웃으면서 말해서 좀 많이 심각함을 느꼈습니다 이게 인터넷에서 말로만 듣던 사회 패배자 집안인가 싶습니다....(너무 나간것같은 말이긴한데 저는 그렇게...",
+      "views": 257,
+      "answers": 7,
+      "askedAt": "2026.12.06"
     },
     {
       "rank": 16,
-      "title": "인터넷 티비 바꾸려 하는데요",
-      "link": "https://kin.naver.com/qna/detail.naver?d1id=1&dirId=106&docId=496161563",
-      "summary": "인타넷 티비 약정 다되서 바꾸려하는데 인스타 광고 보니까 어디는 40-60만원, 어디는 100만원 준다 하는데 100만원 주는거 진짜 일까요? 요금제를 올려야 하나요?",
-      "views": 941,
-      "answers": 9,
-      "askedAt": "2026.11.30"
-    },
-    {
-      "rank": 17,
-      "title": "소아과 독감검사 비용이 드나요?",
-      "link": "https://kin.naver.com/qna/detail.naver?d1id=7&dirId=70115&docId=496208957",
-      "summary": "소아과 독감검사 비용이 드나요? 후 ㅠㅠ",
-      "views": 365,
-      "answers": 5,
-      "askedAt": "2026.12.04"
-    },
-    {
-      "rank": 18,
-      "title": "박정수와 정을영의 관계, 주변 사람들은 어떻게 바라볼까요?",
-      "link": "https://kin.naver.com/qna/detail.naver?d1id=9&dirId=90205&docId=496211798",
-      "summary": "박정수 씨와 정을영 감독의 25년 인연이 많은 사람들에게 회자되고 있는데요. 두 분의 관계가 단순히 일적인 것을 넘어, 이제는 거의 가족 같은 느낌이 들 정도로 친밀해 보이더라고요. 방송 이후 주변 사람들이나 팬들의 반응이 어땠는지 궁금해요. 특히 연예계 동료들이나 가까운 지인들이 이 두 분을 어떻게 바라보는지, 그리고 그들의 관계에 대해 어떤 재미있는 이...",
-      "views": 1546,
-      "answers": 2,
-      "askedAt": "2026.12.04"
-    },
-    {
-      "rank": 19,
-      "title": "법무법인 평온 진짜 있는 곳 맞나요?",
-      "link": "https://kin.naver.com/qna/detail.naver?d1id=6&dirId=60216&docId=496216273",
-      "summary": "개인회생 상담을 1차로 전화로 먼저 하고 제가 시간이 안되서 사무장님이 직접 근처로 와서 상담을 했습니다 그 자리에서 계약서도 쓰고 그 계약서에는 변호사 이름이 써 있었고 선임료는 절반정도 먼저 결제를 했습니다. 법무법인평온으로 찍혔구요. 그런데 이후 분납하는 금액은 다달이 변호사님 이름의 계좌로 계좌이체를 해달라고 합니다. 다른 글을 보니까 계좌가 법무법...",
-      "views": 364,
-      "answers": 5,
-      "askedAt": "2026.12.04"
-    },
-    {
-      "rank": 20,
-      "title": "당근 갈아 마셨더니 대장암 안걸리나요?",
-      "link": "https://kin.naver.com/qna/detail.naver?d1id=7&dirId=70601&docId=496206353",
-      "summary": "3주간 당근 갈아 마셨더니 '깜짝'…대장암 진행 신호에 제동 걸렸다 당근 갈아 마셨더니 대장암 안걸리나요? 3주간 마시면",
-      "views": 523,
-      "answers": 9,
-      "askedAt": "2026.12.03"
-    },
-    {
-      "rank": 21,
-      "title": "조건부인가",
-      "link": "https://kin.naver.com/qna/detail.naver?d1id=4&dirId=40106&docId=496206147",
-      "summary": "제가 10월달에 개인회생을 신청해서 조건부 인가가 나왔는데 현재 보정명령 나와서 서류다내고 마지막 이직한지 2달되서 급여관련 서류 만 남아있는데 게시때 조건보인가 가 일반인가로 바뀌는 경우 도있을까요",
-      "views": 457,
-      "answers": 12,
-      "askedAt": "2026.12.03"
-    },
-    {
-      "rank": 22,
-      "title": "실업급여 받을수있나요?",
-      "link": "https://kin.naver.com/qna/detail.naver?d1id=6&dirId=6080401&docId=496221341",
-      "summary": "4대보헝 내지않으려고 격달로 7일근무로 일용직신고 하고있습니다 일급 10만원으로 한달 70만원 수령으로 신고 올해1월부터 일용직신고 1,3,5.7.9 이렇게 신고했어요 실업급여 받을수있나요?",
-      "views": 383,
+      "title": "현 고딩에게 해주고 싶은 조언",
+      "link": "https://kin.naver.com/qna/detail.naver?d1id=8&dirId=814&docId=496229719",
+      "summary": "현재 고등학생한테 가장 해주고 싶은 조언 해주세요 어른분들",
+      "views": 245,
       "answers": 8,
       "askedAt": "2026.12.05"
     },
     {
+      "rank": 17,
+      "title": "친구랑 루미큐브 하려고 했는데 안돼요 ㅍ",
+      "link": "https://kin.naver.com/qna/detail.naver?d1id=2&dirId=20202&docId=496227841",
+      "summary": "친구랑 루미큐브를 하려고 방 만들고 초대코드로 해도 안되고 그냥 초대로 해도 로딩 뜨다가 다시 나가지는데 어떻게 해야 하나요.. 해결책 알려주세요 플리즈",
+      "views": 299,
+      "answers": 3,
+      "askedAt": "2026.12.05"
+    },
+    {
+      "rank": 18,
+      "title": "사주 직업 봐주세요",
+      "link": "https://kin.naver.com/qna/detail.naver?d1id=3&dirId=31501&docId=496231176",
+      "summary": "누구는 전문성가진 직업하라하고 누구는 교육쪽으로 가라하고 누구는 빵집차리라하고 누구는 철학관차리라하고 대체 제대로 보는분은 누구인가요? 말이 다름.... ㅠㅠ제발 에이아이 돌려서 대충 보지말고요 팩트로 말해주세요 진짜 잘보시는분은 제가 돈 내고 보고싶으니까 제발. 20만원이든 얼마든 내고 볼테니까 저 진로에 뭐가 맞는지 사주상으로 봐주세요. 진지합니다......",
+      "views": 190,
+      "answers": 12,
+      "askedAt": "2026.12.06"
+    },
+    {
+      "rank": 19,
+      "title": "그냥 아무것도 안하고버티면 빚 다 없어지나요??",
+      "link": "https://kin.naver.com/qna/detail.naver?d1id=4&dirId=40106&docId=496225957",
+      "summary": "2012년도에 사업자금으로 대출했었다가 원금은 커녕 이자도 못내서 계속 쌓였어요 그전에는 인력사무소에서 일당으로 받으며 생활해오다가 26년도 9월2일부터 용인 sk하이닉스 반도체공장건설하는곳에서 비계공으로 일을 하고있어요 그런데 최근 변경한 업체에서 본인통장외엔 급여가 안되더라구요 회사에도 생계형압류방지통장(250만원)을 제출했구요 다음달5일에 월급이 들어...",
+      "views": 308,
+      "answers": 7,
+      "askedAt": "2026.12.05"
+    },
+    {
+      "rank": 20,
+      "title": "성인분들은 하루에 얼마정도 쓰시나요?",
+      "link": "https://kin.naver.com/qna/detail.naver?d1id=7&dirId=71104&docId=496230001",
+      "summary": "하루에 얼마정도가 써도 아깝지 않나요?",
+      "views": 168,
+      "answers": 2,
+      "askedAt": "2026.12.05"
+    },
+    {
+      "rank": 21,
+      "title": "꿈 해몽 부탁드립니다",
+      "link": "https://kin.naver.com/qna/detail.naver?d1id=3&dirId=31505&docId=496221010",
+      "summary": "몇달 전부터 주기적으로 같은 꿈을 꿉니다 바다나 물이 차올라 잠기는 꿈 파도가 세게 쳐서 집안에있는데도 창문을 뚫고 들어오려는 파도 갈수록 제가 점점 물에 잠기더니 바다 깊이 빠져 무언가에 쫓기고 있었습니다 숨이 막히는데 도망치는데 바빳고 바다위로 빛이라곤 보이지 않았습니다. 바다나 물이 나오는 꿈일때는 항상 빠질까 두려웠고 바람이 불어 제 물건이 날아가 ...",
+      "views": 339,
+      "answers": 11,
+      "askedAt": "2026.12.05"
+    },
+    {
+      "rank": 22,
+      "title": "사주에 수",
+      "link": "https://kin.naver.com/qna/detail.naver?d1id=3&dirId=31501&docId=496231740",
+      "summary": "사주에 수가 많으면 뭘 하는게 좋을까요??",
+      "views": 230,
+      "answers": 13,
+      "askedAt": "2026.12.06"
+    },
+    {
       "rank": 23,
-      "title": "쿠팡알바.",
-      "link": "https://kin.naver.com/qna/detail.naver?d1id=1&dirId=1061201&docId=496145469",
-      "summary": "수능끝난 고3남자인데요 내일부터 쿠팡 아무거나 뛰고싶은데 어떤 준비물같은게 필요한가요? 어떻게 신청하는지도 잘 모르겟어요. 그리고 복장같은거도 추천해주세요 감사합니다",
-      "views": 1776,
-      "answers": 9,
-      "askedAt": "2026.11.29"
+      "title": "자연유착 실밥 튀어나옴",
+      "link": "https://kin.naver.com/qna/detail.naver?d1id=7&dirId=71101&docId=496227740",
+      "summary": "자연유착 쌍수한지 이제 5일차인데요 라인 끝 쪽에 조그맣게 뭔가 튀어나와잇ㅇ요 ㅜ살살 만져봣는데 피딱지는 아닌거같아요 실밥이 튀어나온걸까요?뭘 어케해야하는거죠?재수술은아니겟됴 ㅠㅠ",
+      "views": 187,
+      "answers": 2,
+      "askedAt": "2026.12.05"
     },
     {
       "rank": 24,
-      "title": "백내장 수술 검사비용 문의",
-      "link": "https://kin.naver.com/qna/detail.naver?d1id=7&dirId=70306&docId=496160758",
-      "summary": "올해 팔순인 엄마가 눈염증으로 안과 갔다가 백내장 수술 해야한다고 수술 가능한 병원 소개 받았는데요. 며칠후 동네 다른 안과갔더니 초기이고 한쪽만 수술하면 될거같다며 수술비용 25만원 말씀하셨다네요. 이 비용이 맞는건가요? 작년에 임플란트 하다가 면역력저하로 한쪽 안면마비로 고생하셔서 최근까지 신경외과 한의원 치료 받으셨거는요. 동네에서 수술해도 가능한 수...",
-      "views": 1208,
-      "answers": 5,
-      "askedAt": "2026.11.30"
+      "title": "음주운전 2번째 처벌은 어떻게될까요?ㅠ",
+      "link": "https://kin.naver.com/qna/detail.naver?d1id=6&dirId=60201&docId=496230499",
+      "summary": "2018.7 음주 1번째 단속됐습니다 (대인 대물 사고없었고 단순 음주측정단속 0.123-&gt;면허취소, 벌금 300 2026.12.06 음주 2번째 단속입니다 (대인 대물 사고없었고 단순 음주측정단속 0.082-&gt;처벌이 어떻게 나올지 막막합니다...",
+      "views": 165,
+      "answers": 17,
+      "askedAt": "2026.12.06"
     },
     {
       "rank": 25,
-      "title": "형사 사기죄",
-      "link": "https://kin.naver.com/qna/detail.naver?d1id=4&dirId=40106&docId=496206415",
-      "summary": "제가 채무로 파신신청후 채권자가 형사 고소를 해였습니다 만약 사기죄가 인정되면 그빛은 개인회생 개인파산 뭘해도 변제기 원전 안되는건가요? 갚는 방법말고는",
-      "views": 592,
-      "answers": 14,
-      "askedAt": "2026.12.03"
+      "title": "악몽 안 꾸는 법",
+      "link": "https://kin.naver.com/qna/detail.naver?d1id=3&dirId=31505&docId=496220486",
+      "summary": "ㅈㄱㄴ 최근들어 잠잠해지긴 했는데 악몽 꾸면 최소 몇일은 이어짐. 내용도 이어지고 거기서 죽으면 현실에서도 개 아프면서 잠에서 깸. 한 번 쇼크 와서 새벽에 응급실 간 적도 있는 정도. 몽중몽같은거 꾸면 꿈속의 꿈 정도가 아니라 꿈속의꿈속의 꿈속의 꿈 정도가 기본.. 전에 있던 일 하나 말해보자면 몽중몽겸 자각몽을 꾼 적 있음. 자각몽인거 알아채고 마음대로...",
+      "views": 404,
+      "answers": 11,
+      "askedAt": "2026.12.05"
     },
     {
       "rank": 26,
-      "title": "피클AI비서는 뭔데 자꾸 전화오죠?",
-      "link": "https://kin.naver.com/qna/detail.naver?d1id=1&dirId=113&docId=496185092",
-      "summary": "피클AI비서가 뭐에요?",
-      "views": 1791,
-      "answers": 11,
-      "askedAt": "2026.12.02"
+      "title": "흑역사 잊는법",
+      "link": "https://kin.naver.com/qna/detail.naver?d1id=13&dirId=130707&docId=496231232",
+      "summary": "학교에서 다른 애들 얘기하는거 들으면서 그냥 별 생각없이 숨을 참고 있었는데 웃음터져서 소리 이상하게 나왔어요... 평소에 말없고 조용한 이미지인데 진짜ㅈ너무 창피해요ㅜㅜㅜㅜㅜ 날아갈 것 같아요 뭘해도 계속 생각나는데 어떻게하면 생각이 안 날까요",
+      "views": 416,
+      "answers": 2,
+      "askedAt": "2026.12.06"
     },
     {
       "rank": 27,
-      "title": "클린하게 식단하는데 살이 안빠짐",
-      "link": "https://kin.naver.com/qna/detail.naver?d1id=7&dirId=706&docId=496207039",
-      "summary": "176센티 60이고 원래 60에서 50까지 뺐다가 7개월동안 조금씩 찌더니 다시 60으로 요요가 왔어요 다이어트 한지 2주정도 됐는데 진짜 제가 먹는거라곤 현미밥, 닭가슴살, 단백질 쉐이크, 계란, 참치, 김치 이정도밖에 없어요 한끼에 현미밥 작은 공기 하나 닭가슴살 하나 이정도 양으로 먹고 평균 3끼먹고 시간은 상관쓰지않고 배고플때마다 먹으니 3끼정도 채...",
-      "views": 596,
-      "answers": 8,
+      "title": "실업급여 잘 아시는분? 4차 재취업활동 2회 후 (구직활동 1개 필수포함)",
+      "link": "https://kin.naver.com/qna/detail.naver?d1id=6&dirId=6080402&docId=496208075",
+      "summary": "안녕하세요! 이번에 실업급여를 처음 받아보는 사람입니다. 제가 실업급여가 5차까지만 받거든요 1차는 집체교육 2차, 3차는 온라인 취업특강 각 1회씩으로 인정받았습니다. 4차 조건에는 재취업활동 2회 후 (구직활동 1개 필수포함)이라고 적혀있더라구요. 그러면 직업심리검사 1회하고 구직활동 1개(입사지원서제출)만 해도 인정되나요? 재취업활동 2회후라고 되어 ...",
+      "views": 693,
+      "answers": 7,
       "askedAt": "2026.12.04"
     },
     {
       "rank": 28,
-      "title": "Sk인터넷",
-      "link": "https://kin.naver.com/qna/detail.naver?d1id=1&dirId=10802&docId=496168954",
-      "summary": "SK텔레콤/브로드밴드 상품 두개가 있던데. 품질은 장비와 회선이 다른게 아니기에 똑같다고 들었는데요. 요금적인 차이나 결합차이있는것 같은데 SK휴대폰3회선 가입시 T랑 b랑 어디가 더 유리한가요?",
-      "views": 659,
-      "answers": 8,
-      "askedAt": "2026.12.01"
+      "title": "안녕하세요. 사주팔자에 대해 궁금해서 올려봅니다.",
+      "link": "https://kin.naver.com/qna/detail.naver?d1id=3&dirId=31501&docId=496231859",
+      "summary": "제 사주가 좋은편인지 나쁜 편인지 대운? 의 흐름과 인생은 어떤지 궁금해서 글을 올려봅니다. 감사합니다.",
+      "views": 270,
+      "answers": 18,
+      "askedAt": "2026.12.06"
     },
     {
       "rank": 29,
-      "title": "독감 열40도",
-      "link": "https://kin.naver.com/qna/detail.naver?d1id=7&dirId=71103&docId=496218321",
-      "summary": "어제부터 목아프고 열이 38~9도까지 났는데 병원 갔더니 독감 가능성이 있대서 독감 검사하려고 했는데 그냥 안하고 약만 이틀치를 타왔거든요 근데 약을 먹어두 몇시간뒤면 열이 계속 나서 아까 낮에는 40.2?까지 올랐는데 그래도 조금 시간지나니깐 39도로 내려오긴 했거든요 근데 자는 사이에 막 열이 42~3도까지 오르면 어떡해요 왜냐면 추워서 전기장판틀고 이...",
-      "views": 469,
-      "answers": 2,
-      "askedAt": "2026.12.04"
+      "title": "꿈에 가족이 나오는건 무슨 꿈인가요?",
+      "link": "https://kin.naver.com/qna/detail.naver?d1id=3&dirId=31505&docId=496230730",
+      "summary": "동생이랑 엄마랑 서로 연락 안한지 1년 다되가는데 (모종의 사건 때문에 동생이 엄마 번호 다 차단 함.) 근데 요새 계속 엄마 꿈에 동생이 나온다던데 무슨 일 있어서 나오는건가요? 엄마가 걱정 하는거보니깐 좋은일로 나오는건 아닌것같아요.",
+      "views": 154,
+      "answers": 16,
+      "askedAt": "2026.12.06"
     },
     {
       "rank": 30,
-      "title": "모두의 AI, 무료로 쓸만한가요?",
-      "link": "https://kin.naver.com/qna/detail.naver?d1id=4&dirId=40404&docId=496198203",
-      "summary": "이제 곧 &#39;모두의 AI&#39;가 출시된다고 해서 엄청 기대 중이에요. 뉴스 보니까 유료 서비스의 90% 성능을 무료로 쓸 수 있다고 하던데, 실제로도 그 정도 퍼포먼스가 나올지 궁금해요. 혹시 사전 체험해볼 수 있는 방법이나, 무료 버전으로도 충분히 유용한 기능들이 있는지 알고 계신 분들 있으신가요? 완전 초보라 기본적인 질문이지만, 이런 AI 서...",
-      "views": 962,
-      "answers": 10,
-      "askedAt": "2026.12.03"
+      "title": "지금 날씨가",
+      "link": "https://kin.naver.com/qna/detail.naver?d1id=7&dirId=70117&docId=496225879",
+      "summary": "6일 계속 비만 내리는 예보가 맞나요? 헐 내 50년인생 이렇게 내린적은 없는거같은데? 아니겠죠?",
+      "views": 593,
+      "answers": 3,
+      "askedAt": "2026.12.05"
     }
   ],
   "rising": [
     {
-      "title": "흑염소진액요.",
-      "link": "https://kin.naver.com/qna/detail.naver?d1id=7&dirId=70601&docId=496150142",
-      "views": 2344,
-      "answers": 7,
-      "viewsDelta": 86,
-      "perHour": 15
-    },
-    {
-      "title": "인터넷 티비 바꾸려 하는데요",
-      "link": "https://kin.naver.com/qna/detail.naver?d1id=1&dirId=106&docId=496161563",
-      "views": 941,
-      "answers": 9,
-      "viewsDelta": 78,
-      "perHour": 13
-    },
-    {
       "title": "악몽 안 꾸는 법",
       "link": "https://kin.naver.com/qna/detail.naver?d1id=3&dirId=31505&docId=496220486",
-      "views": 353,
-      "answers": 10,
-      "viewsDelta": 55,
-      "perHour": 9
-    },
-    {
-      "title": "Sk인터넷",
-      "link": "https://kin.naver.com/qna/detail.naver?d1id=1&dirId=10802&docId=496168954",
-      "views": 659,
-      "answers": 8,
-      "viewsDelta": 56,
-      "perHour": 9
-    },
-    {
-      "title": "피싱문자 사기 cj대한통운 국외발신",
-      "link": "https://kin.naver.com/qna/detail.naver?d1id=6&dirId=602060402&docId=496193295",
-      "views": 1497,
+      "views": 404,
       "answers": 11,
-      "viewsDelta": 46,
-      "perHour": 8
-    },
-    {
-      "title": "피클AI비서는 뭔데 자꾸 전화오죠?",
-      "link": "https://kin.naver.com/qna/detail.naver?d1id=1&dirId=113&docId=496185092",
-      "views": 1791,
-      "answers": 11,
-      "viewsDelta": 48,
-      "perHour": 8
-    },
-    {
-      "title": "정년연장법안확정난건가요?",
-      "link": "https://kin.naver.com/qna/detail.naver?d1id=6&dirId=60804&docId=496203711",
-      "views": 1238,
-      "answers": 13,
-      "viewsDelta": 40,
+      "viewsDelta": 51,
       "perHour": 7
-    },
-    {
-      "title": "소아과 독감검사 비용이 드나요?",
-      "link": "https://kin.naver.com/qna/detail.naver?d1id=7&dirId=70115&docId=496208957",
-      "views": 365,
-      "answers": 5,
-      "viewsDelta": 41,
-      "perHour": 7
-    },
-    {
-      "title": "클린하게 식단하는데 살이 안빠짐",
-      "link": "https://kin.naver.com/qna/detail.naver?d1id=7&dirId=706&docId=496207039",
-      "views": 596,
-      "answers": 8,
-      "viewsDelta": 41,
-      "perHour": 7
-    },
-    {
-      "title": "독감 열40도",
-      "link": "https://kin.naver.com/qna/detail.naver?d1id=7&dirId=71103&docId=496218321",
-      "views": 469,
-      "answers": 2,
-      "viewsDelta": 39,
-      "perHour": 7
-    },
-    {
-      "title": "마운자로 맞은 다음 날 몸살처럼 아픈데 부작용일까요?",
-      "link": "https://kin.naver.com/qna/detail.naver?d1id=7&dirId=7010106&docId=496158994",
-      "views": 2310,
-      "answers": 15,
-      "viewsDelta": 38,
-      "perHour": 6
-    },
-    {
-      "title": "사람이 너무 질려요",
-      "link": "https://kin.naver.com/qna/detail.naver?d1id=3&dirId=31503&docId=496221576",
-      "views": 272,
-      "answers": 9,
-      "viewsDelta": 36,
-      "perHour": 6
-    },
-    {
-      "title": "중고차구매시 차량주소지 등록",
-      "link": "https://kin.naver.com/qna/detail.naver?d1id=8&dirId=8110201&docId=496206124",
-      "views": 504,
-      "answers": 12,
-      "viewsDelta": 27,
-      "perHour": 5
-    },
-    {
-      "title": "마인크래프트 영상찾아주세요 제발요 사람한명 죽어",
-      "link": "https://kin.naver.com/qna/detail.naver?d1id=1&dirId=10905&docId=496220528",
-      "views": 218,
-      "answers": 1,
-      "viewsDelta": 21,
-      "perHour": 4
     },
     {
       "title": "푸동공항 남방항공 셀프체크인",
-      "link": "https://kin.naver.com/qna/detail.naver?dirId=40310&docId=496214673&answerNo=1&qb=7IiY7ZWY66y8",
-      "views": 100,
+      "link": "https://kin.naver.com/qna/detail.naver?dirId=40310&docId=496214673&answerNo=1&qb=66m07IS47KCQ",
+      "views": 131,
+      "answers": 1,
+      "viewsDelta": 31,
+      "perHour": 4
+    },
+    {
+      "title": "코스트코에서 산 에르노 패딩, 정말 공식몰 ....",
+      "link": "https://kin.naver.com/qna/detail.naver?dirId=100502&docId=496210579&answerNo=1&qb=65Ox7IKw",
+      "views": 106,
       "answers": 1,
       "viewsDelta": 25,
-      "perHour": 4
+      "perHour": 3
+    },
+    {
+      "title": "리센느가 광고모델 브랜드 평판 1위라는데, ....",
+      "link": "https://kin.naver.com/qna/detail.naver?dirId=30104&docId=496212881&answerNo=1&qb=64Ka7Iuc",
+      "views": 89,
+      "answers": 1,
+      "viewsDelta": 20,
+      "perHour": 3
     }
   ],
   "hidden": [
     {
       "title": "푸동공항 남방항공 셀프체크인",
-      "link": "https://kin.naver.com/qna/detail.naver?dirId=40310&docId=496214673&answerNo=1&qb=7IiY7ZWY66y8",
+      "link": "https://kin.naver.com/qna/detail.naver?dirId=40310&docId=496214673&answerNo=1&qb=66m07IS47KCQ",
       "answers": 1,
-      "summary": "위탁 수하물이 없더라도 보안 검색대로 바로 이동할 수 있는 실물 탑승권 발권이... 위탁 수하물이 없더라도 국제선은 서류 확인 절차가 엄격하여 카운터 방문이 필수적일 수...",
+      "summary": "공항에 아주 일찍 도착하여 면세 구역에 빨리 들어가고 싶다면 남방항공 공식 모바일 앱이나 웹사이트에서 온라인 체크인을 미리 시도해 보시기 바랍니다. 온라인으로 QR코드...",
       "askedAt": "2026.12.04",
       "askedAtVerified": true,
-      "views": 100,
+      "views": 131,
+      "viewsDelta": 31,
+      "staleRuns": 0
+    },
+    {
+      "title": "코스트코에서 산 에르노 패딩, 정말 공식몰 ....",
+      "link": "https://kin.naver.com/qna/detail.naver?dirId=100502&docId=496210579&answerNo=1&qb=65Ox7IKw",
+      "answers": 1,
+      "summary": "코스트코에서 산 에르노 패딩이 공식몰 제품과 완전히 같은지 궁금하신 거죠 보통 코스트코에서 파는 제품도 정식 유통품인 경우가 많아서 큰 틀에서는 같은 모델일 가능성이...",
+      "askedAt": "2026.12.04",
+      "askedAtVerified": true,
+      "views": 106,
       "viewsDelta": 25,
+      "staleRuns": 0
+    },
+    {
+      "title": "리센느가 광고모델 브랜드 평판 1위라는데, ....",
+      "link": "https://kin.naver.com/qna/detail.naver?dirId=30104&docId=496212881&answerNo=1&qb=64Ka7Iuc",
+      "answers": 1,
+      "summary": "여자 아이돌이 츄리닝에 크록스 차림으로 거제라는 지방에서 갸루를 데리고 돌아다니며 옷 입고 바다에 들어가고 줄낚시하고 맨발로 걸어다니는 그림은 처음 봤죠. 그리고...",
+      "askedAt": "2026.12.04",
+      "askedAtVerified": true,
+      "views": 89,
+      "viewsDelta": 20,
+      "staleRuns": 0
+    },
+    {
+      "title": "호빵, 전자레인지로 빠르게 찌려면 몇 초가 ....",
+      "link": "https://kin.naver.com/qna/detail.naver?dirId=8020204&docId=496212809&answerNo=2&qb=7KCE7J6Q66CI7J247KeA",
+      "answers": 2,
+      "summary": "가정용(700W) 기준 1개당 35~40초가 적당합니다. 물 반 컵을 함께 넣거나 젖은 키친타월을 덮고 돌리면 수분이 날아가지 않아 찜기에서 갓 찐 것처럼 촉촉하게 드실 수 있습니다.",
+      "askedAt": "2026.12.04",
+      "askedAtVerified": true,
+      "views": 86,
+      "viewsDelta": 19,
+      "staleRuns": 0
+    },
+    {
+      "title": "로우클래식 비니 사이즈, 머리 큰 사람도 괜....",
+      "link": "https://kin.naver.com/qna/detail.naver?dirId=100502&docId=496211736&answerNo=1&qb=65Ox7IKw",
+      "answers": 1,
+      "summary": "로우클래식 비니는 보통 너무 딱 붙는 스타일보다 여유 있게 떨어지는 핏으로 많이 봐요 그래서 머리가 큰 편이셔도 일반 비니보다 답답함이 덜할 가능성이 있어요 다만 비니는...",
+      "askedAt": "2026.12.04",
+      "askedAtVerified": true,
+      "views": 77,
+      "viewsDelta": 19,
       "staleRuns": 0
     },
     {
@@ -419,6 +374,17 @@
       "askedAt": "2026.12.04",
       "askedAtVerified": true,
       "views": 110,
+      "viewsDelta": 17,
+      "staleRuns": 0
+    },
+    {
+      "title": "나리타 몬치치",
+      "link": "https://kin.naver.com/qna/detail.naver?dirId=9020101&docId=496207142&answerNo=1&qb=66m07IS47KCQ",
+      "answers": 1,
+      "summary": "나리타공항 제1터미널에서 몬치치를 판매하는 매장을 찾아보니 세 곳 정도 확인되네요. 출국심사 전 4층 중앙빌딩: 하쿠힌칸 TOY PARK 출국심사 후 3층 남쪽 구역: Fa-So-La...",
+      "askedAt": "2026.12.04",
+      "askedAtVerified": true,
+      "views": 101,
       "viewsDelta": 17,
       "staleRuns": 0
     },
@@ -445,6 +411,50 @@
       "staleRuns": 0
     },
     {
+      "title": "여행갈 때 짐",
+      "link": "https://kin.naver.com/qna/detail.naver?dirId=902&docId=496215693&answerNo=2&qb=7IiY7ZWY66y8",
+      "answers": 2,
+      "summary": "위탁수하물 중 원하는 곳에 모두 넣을 수 있습니다.... 홈페이지에서 수하물 규정을 미리 확인하시기 바랍니다.... 위탁수하물 반입은 금지됩니다. 배터리가 포함된 기기는...",
+      "askedAt": "2026.12.04",
+      "askedAtVerified": true,
+      "views": 93,
+      "viewsDelta": 16,
+      "staleRuns": 0
+    },
+    {
+      "title": "소니 A7M5, 일본에서 사는 게 국내보다 메리트 ....",
+      "link": "https://kin.naver.com/qna/detail.naver?dirId=9020101&docId=496211150&answerNo=0&qb=66m07IS47KCQ",
+      "answers": 0,
+      "summary": "면세 혜택 받아도 큰 차이가 없는 것 같아서 굳이 일본에서 살 필요가 있을까 싶어요. 혹시 최근에 일본에서 직접 구매하신 분 있으면 가격 메리트나 구매 과정에서 주의할 점...",
+      "askedAt": "2026.12.04",
+      "askedAtVerified": true,
+      "views": 91,
+      "viewsDelta": 16,
+      "staleRuns": 0
+    },
+    {
+      "title": "진에어/에어서울 인천-일본 기내용 캐리어",
+      "link": "https://kin.naver.com/qna/detail.naver?dirId=81205&docId=496217295&answerNo=1&qb=7IiY7ZWY66y8",
+      "answers": 2,
+      "summary": "위탁 수하물 요금을 낼 각오는 하셔야 합니다. 저비용 항공사는 수하물 요금이 주요 수익이라 무게와 크기를 꼼꼼히... 1) 먼저 진에어나 에어서울 홈페이지의 휴대 수하물...",
+      "askedAt": "2026.12.04",
+      "askedAtVerified": true,
+      "views": 84,
+      "viewsDelta": 16,
+      "staleRuns": 0
+    },
+    {
+      "title": "학교 앞 설문조사",
+      "link": "https://kin.naver.com/qna/detail.naver?dirId=50503&docId=496214976&answerNo=1&qb=7Lqg7ZWR",
+      "answers": 1,
+      "summary": "추첨이나 캠핑 같은 말로 관심을 끄는 방식은 조심하는 게 좋아요 앞으로는 이런 경우 소속이 어디인지 왜 정보가 필요한지 먼저 확인하고 애매하면 개인정보를 주지 않는 게...",
+      "askedAt": "2026.12.04",
+      "askedAtVerified": true,
+      "views": 76,
+      "viewsDelta": 16,
+      "staleRuns": 0
+    },
+    {
       "title": "노트북 vs 아이패드+애플매직키보드",
       "link": "https://kin.naver.com/qna/detail.naver?dirId=10303&docId=496214555&answerNo=2&qb=7Zi47ZmY",
       "answers": 2,
@@ -453,6 +463,50 @@
       "askedAtVerified": true,
       "views": 73,
       "viewsDelta": 16,
+      "staleRuns": 0
+    },
+    {
+      "title": "텐트 찢어졌을 때, 수리 키트로 가능할까요?",
+      "link": "https://kin.naver.com/qna/detail.naver?dirId=50503&docId=496210798&answerNo=2&qb=7Lqg7ZWR",
+      "answers": 2,
+      "summary": "텐트가 어떤 종류를 말씀하시는지 모르겠지만 경험상 면종류는 박음질 하고 방수처리하면 괜찮게 사용이 가능합니다 그런데 면이 아니라 일반 얇은 재질이면 셀프키트는 패치가...",
+      "askedAt": "2026.12.04",
+      "askedAtVerified": true,
+      "views": 74,
+      "viewsDelta": 15,
+      "staleRuns": 0
+    },
+    {
+      "title": "겨울철 캠핑용 냉장고, 효율적으로 쓰는 방법....",
+      "link": "https://kin.naver.com/qna/detail.naver?dirId=50104&docId=496210782&answerNo=1&qb=7Lqg7ZWR",
+      "answers": 2,
+      "summary": "겨울 캠핑에서는 냉장고가 필요 없을 것 같지만, 낮에는 햇볕에 차 안이나 텐트 안이... 캠핑용 냉장고는 겨울에는 냉장보다 보온 상자로 쓰는 것이 유리합니다. 온도 설정을...",
+      "askedAt": "2026.12.04",
+      "askedAtVerified": true,
+      "views": 73,
+      "viewsDelta": 15,
+      "staleRuns": 0
+    },
+    {
+      "title": "넷숏 Netshort 드라마 인스타그램 광고 작품 리....",
+      "link": "https://kin.naver.com/qna/detail.naver?dirId=30101&docId=496208317&answerNo=1&qb=64Ka7Iuc",
+      "answers": 1,
+      "summary": "결론부터 먼저 말씀드리면, ① 광고에서 본 작품이 사라진 것이 아니라 넷숏 앱의 '지역·언어(한국어 자막 vs 영어 원어)' 필터 설정과 '광고용 낚시(미끼) 제목과 실제 앱 내...",
+      "askedAt": "2026.12.04",
+      "askedAtVerified": true,
+      "views": 83,
+      "viewsDelta": 14,
+      "staleRuns": 0
+    },
+    {
+      "title": "모바일티머니 환승",
+      "link": "https://kin.naver.com/qna/detail.naver?dirId=814&docId=496211867&answerNo=2&qb=7ZmY7Iq5",
+      "answers": 2,
+      "summary": "모바일티머니 환승에 관한 질문 주셨군요. 모바일티머니로 환승하는 경우, 지하철에서... 이렇게 해야 환승 할인 혜택이 적용되므로, 꼭 하차 태그를 잊지 마세요. 환승 할인은...",
+      "askedAt": "2026.12.04",
+      "askedAtVerified": true,
+      "views": 81,
+      "viewsDelta": 14,
       "staleRuns": 0
     },
     {
@@ -467,13 +521,79 @@
       "staleRuns": 0
     },
     {
-      "title": "코스트코에서 산 에르노 패딩, 정말 공식몰 ....",
-      "link": "https://kin.naver.com/qna/detail.naver?dirId=100502&docId=496210579&answerNo=1&qb=65Ox7IKw",
+      "title": "컴퓨터 하드 누가 그랬죠?...",
+      "link": "https://kin.naver.com/qna/detail.naver?dirId=208&docId=496212513&answerNo=1&qb=7KCE7J6Q66CI7J247KeA",
       "answers": 1,
-      "summary": "코스트코에서 산 에르노 패딩이 공식몰 제품과 완전히 같은지 궁금하신 거죠 보통 코스트코에서 파는 제품도 정식 유통품인 경우가 많아서 큰 틀에서는 같은 모델일 가능성이...",
+      "summary": "컴퓨터로 돈 벌수 있는게 없습니다. 모바일 게임에서 쌀먹할 수 있는 게임들이 좀 있는데 사실상 쌀먹이 가능한 정도가 되려면 시간이 많이 필요합니다. 리니지 같은 것도...",
       "askedAt": "2026.12.04",
       "askedAtVerified": true,
-      "views": 81,
+      "views": 75,
+      "viewsDelta": 14,
+      "staleRuns": 0
+    },
+    {
+      "title": "젠틀몬스터 안경 공항에서 걸리나요",
+      "link": "https://kin.naver.com/qna/detail.naver?dirId=30402&docId=496207967&answerNo=2&qb=66m07IS47KCQ",
+      "answers": 2,
+      "summary": "면세 여부는 나중에 한국으로 다시 들어올 때 따지는... 엔까지 면세로 반입할 수 있습니다. 30만 원은 환율에 따라... 입국할 때 휴대품 신고서나 Visit Japan Web에는 면세 범위를...",
+      "askedAt": "2026.12.04",
+      "askedAtVerified": true,
+      "views": 98,
+      "viewsDelta": 13,
+      "staleRuns": 0
+    },
+    {
+      "title": "4~500ml 정도의 손잡이 있는 전자렌지 용기 추....",
+      "link": "https://kin.naver.com/qna/detail.naver?dirId=50503&docId=496187162&answerNo=0&qb=7KCE7J6Q66CI7J247KeA",
+      "answers": 2,
+      "summary": "제가 매주마다 반찬하고 국종류를 지원받고 있는데요 반찬이 들어있는 통에 물을 채워서 측정해보니까 330ml정도 되네요 전자렌지에 돌리거나 할려면 조금 여유는 있어야...",
+      "askedAt": "2026.12.04",
+      "askedAtVerified": true,
+      "views": 91,
+      "viewsDelta": 13,
+      "staleRuns": 0
+    },
+    {
+      "title": "테슬라 모델Y, 승차감과 편의 기능은 어떤가....",
+      "link": "https://kin.naver.com/qna/detail.naver?dirId=1126&docId=496210414&answerNo=2&qb=7Lqg7ZWR",
+      "answers": 2,
+      "summary": "편의 기능은 화면 하나에 거의 다 모여 있어서 처음엔 낯설지만, 휴대폰을 키로 쓰는 것, 앱으로 미리 냉난방을 켜 두는 것, 캠핑 모드나 반려동물 모드처럼 차를 세워 둔 채...",
+      "askedAt": "2026.12.04",
+      "askedAtVerified": true,
+      "views": 80,
+      "viewsDelta": 13,
+      "staleRuns": 0
+    },
+    {
+      "title": "서울역 버스",
+      "link": "https://kin.naver.com/qna/detail.naver?dirId=90103&docId=496218532&answerNo=1&qb=7ZmY7Iq5",
+      "answers": 1,
+      "summary": "서울역에서 에버랜드로 가는 방법은 환승 없는 직행 광역버스(4105번), 강남역 경유 버스 환승, 전철 이용, 사전... 버스환승센터 (5번 승강장) 07:30 ~ 07:40경 약 1시간 10분 환승...",
+      "askedAt": "2026.12.04",
+      "askedAtVerified": true,
+      "views": 79,
+      "viewsDelta": 13,
+      "staleRuns": 0
+    },
+    {
+      "title": "루어낚시대 로드 추천부탁드려요..(광어,농어....",
+      "link": "https://kin.naver.com/qna/detail.naver?dirId=100503&docId=496207756&answerNo=1&qb=64Ka7Iuc",
+      "answers": 1,
+      "summary": "다이와 루어리스트 83M은 워킹용으로 충분히 괜찮은 편이에요 지금 상황이면 하나로 두루 쓰는 로드로는 좋은 방법이고 광어 중심이면 특히 잘 맞습니다 즐거운 루어낚시...",
+      "askedAt": "2026.12.04",
+      "askedAtVerified": true,
+      "views": 73,
+      "viewsDelta": 13,
+      "staleRuns": 0
+    },
+    {
+      "title": "대학교 자취할 지 통학할 지 고민돼요",
+      "link": "https://kin.naver.com/qna/detail.naver?dirId=110502&docId=496211464&answerNo=1&qb=7ZmY7Iq5",
+      "answers": 1,
+      "summary": "환승도 많아 체력적으로 상당히 부담될 수 있습니다. 주 2~3일 등교: 통학 추천 주 4~5일 등교: 자취 추천 공강이 많거나 조별 과제, 동아리 활동이 많다면 자취가 유리 방배동의...",
+      "askedAt": "2026.12.04",
+      "askedAtVerified": true,
+      "views": 70,
       "viewsDelta": 13,
       "staleRuns": 0
     },
@@ -489,14 +609,47 @@
       "staleRuns": 0
     },
     {
-      "title": "젠틀몬스터 안경 공항에서 걸리나요",
-      "link": "https://kin.naver.com/qna/detail.naver?dirId=30402&docId=496207967&answerNo=2&qb=66m07IS47KCQ",
+      "title": "동신대자취",
+      "link": "https://kin.naver.com/qna/detail.naver?dirId=111001&docId=496212076&answerNo=1&qb=7ZmY7Iq5",
       "answers": 2,
-      "summary": "면세 여부는 나중에 한국으로 다시 들어올 때 따지는... 엔까지 면세로 반입할 수 있습니다. 30만 원은 환율에 따라... 입국할 때 휴대품 신고서나 Visit Japan Web에는 면세 범위를...",
+      "summary": "자차나 동신대 통학버스(스쿨버스)를 이용하면 20~30분 내외로 통학이 가능하지만, 대중교통 환승 시 시간이 더 걸릴 수 있습니다. 4. 한눈에 보는 지역별 비교 구분 나주혁신도시...",
       "askedAt": "2026.12.04",
       "askedAtVerified": true,
-      "views": 85,
+      "views": 67,
       "viewsDelta": 12,
+      "staleRuns": 0
+    },
+    {
+      "title": "아부지 생신선물",
+      "link": "https://kin.naver.com/qna/detail.naver?dirId=100503&docId=496211313&answerNo=2&qb=64Ka7Iuc",
+      "answers": 2,
+      "summary": "아버지께서 선상 낚시를 좋아하시니 10만 원대 입문용 베이트릴인 시마노 염월 드라그 소리 제품이나 다이와 타툴라 시리즈를 100번에서 150번 크기로 준비하시면 아주 좋습니다.",
+      "askedAt": "2026.12.04",
+      "askedAtVerified": true,
+      "views": 77,
+      "viewsDelta": 11,
+      "staleRuns": 0
+    },
+    {
+      "title": "무인양품 제품, 일본 현지와 한국 가격 차이 ....",
+      "link": "https://kin.naver.com/qna/detail.naver?dirId=50501&docId=496210057&answerNo=1&qb=7IiY7ZWY66y8",
+      "answers": 2,
+      "summary": "다만 부피가 큰 가구나 깨지기 쉬운 소품, 기내 반입이 제한되는 가위류 등은 배송·수하물 비용을 감안하면 한국 매장에서 구매하는 편이 실용적이니 의류와 가벼운 생활용품...",
+      "askedAt": "2026.12.04",
+      "askedAtVerified": true,
+      "views": 68,
+      "viewsDelta": 11,
+      "staleRuns": 0
+    },
+    {
+      "title": "겨울 캠핑 시 냉장고 관리, 꼭 알아야 할 점 ....",
+      "link": "https://kin.naver.com/qna/detail.naver?dirId=50104&docId=496210784&answerNo=2&qb=7Lqg7ZWR",
+      "answers": 2,
+      "summary": "겨울 캠핑에선 냉장고보다 '전원(배터리) 관리'와 '음식 얼지 않게 하기'가 더 중요해요 ✅ 1) 차량용·캠핑용 냉장고는... 4) 파워뱅크(캠핑용 배터리)는 추우면 용량이 줄어드니...",
+      "askedAt": "2026.12.04",
+      "askedAtVerified": true,
+      "views": 67,
+      "viewsDelta": 11,
       "staleRuns": 0
     },
     {
@@ -507,17 +660,6 @@
       "askedAt": "2026.12.04",
       "askedAtVerified": true,
       "views": 85,
-      "viewsDelta": 10,
-      "staleRuns": 0
-    },
-    {
-      "title": "나리타 몬치치",
-      "link": "https://kin.naver.com/qna/detail.naver?dirId=9020101&docId=496207142&answerNo=1&qb=66m07IS47KCQ",
-      "answers": 1,
-      "summary": "나리타공항 제1터미널에서 몬치치를 판매하는 매장을 찾아보니 세 곳 정도 확인되네요. 출국심사 전 4층 중앙빌딩: 하쿠힌칸 TOY PARK 출국심사 후 3층 남쪽 구역: Fa-So-La...",
-      "askedAt": "2026.12.04",
-      "askedAtVerified": true,
-      "views": 84,
       "viewsDelta": 10,
       "staleRuns": 0
     },
@@ -533,6 +675,17 @@
       "staleRuns": 0
     },
     {
+      "title": "커터칼이나 인위적으로...",
+      "link": "https://kin.naver.com/qna/detail.naver?dirId=61404&docId=496166160&answerNo=1&qb=65Ox7IKw",
+      "answers": 1,
+      "summary": "정치인들이 대중에게 보이는 대부분의 행동들은 쇼입니다. 그러니 감안하고 보세요",
+      "askedAt": "2026.12.04",
+      "askedAtVerified": true,
+      "views": 99,
+      "viewsDelta": 9,
+      "staleRuns": 0
+    },
+    {
       "title": "공군 예비군 질문",
       "link": "https://kin.naver.com/qna/detail.naver?dirId=6030501&docId=496207629&answerNo=1&qb=7JiI67mE6rWw",
       "answers": 1,
@@ -540,6 +693,17 @@
       "askedAt": "2026.12.04",
       "askedAtVerified": true,
       "views": 80,
+      "viewsDelta": 9,
+      "staleRuns": 0
+    },
+    {
+      "title": "가조도 실전방파제 마루 높이",
+      "link": "https://kin.naver.com/qna/detail.naver?dirId=80901&docId=496214360&answerNo=1&qb=64Ka7Iuc",
+      "answers": 1,
+      "summary": "때 파도가 넘는지 발판 높이가 얼마나 되는지도 같이 봐야 해요 낚시나 진입 목적이라면 안전을 위해 물때 확인도 꼭 같이 하시는 게 좋아요 안전하게 확인하시면 좋겠습니다 ^^...",
+      "askedAt": "2026.12.04",
+      "askedAtVerified": true,
+      "views": 64,
       "viewsDelta": 9,
       "staleRuns": 0
     },
@@ -555,17 +719,6 @@
       "staleRuns": 0
     },
     {
-      "title": "커터칼이나 인위적으로...",
-      "link": "https://kin.naver.com/qna/detail.naver?dirId=61404&docId=496166160&answerNo=1&qb=65Ox7IKw",
-      "answers": 1,
-      "summary": "정치인들이 대중에게 보이는 대부분의 행동들은 쇼입니다. 그러니 감안하고 보세요",
-      "askedAt": "2026.12.04",
-      "askedAtVerified": true,
-      "views": 90,
-      "viewsDelta": 8,
-      "staleRuns": 0
-    },
-    {
       "title": "일본 항공권",
       "link": "https://kin.naver.com/qna/detail.naver?dirId=81205&docId=496212303&answerNo=1&qb=7IiY7ZWY66y8",
       "answers": 2,
@@ -574,6 +727,17 @@
       "askedAtVerified": true,
       "views": 83,
       "viewsDelta": 8,
+      "staleRuns": 0
+    },
+    {
+      "title": "번개장터 배송 안해줌",
+      "link": "https://kin.naver.com/qna/detail.naver?dirId=40701&docId=496218103&answerNo=2&qb=7JiI7JW97Leo7IaM",
+      "answers": 2,
+      "summary": "가능 예약완료 취소요청 가능 (요청 후 3일 경과 시 자동취소) Open image-20240807-065737.png [주문 취소 방법] ▶ 경로 : MY → 구매 → 구매내역 → 주문서 선택 → 거래 취소 클릭 아래의...",
+      "askedAt": "2026.12.04",
+      "askedAtVerified": true,
+      "views": 105,
+      "viewsDelta": null,
       "staleRuns": 0
     },
     {
@@ -621,6 +785,17 @@
       "staleRuns": 0
     },
     {
+      "title": "코레일 파업",
+      "link": "https://kin.naver.com/qna/detail.naver?dirId=60801&docId=496226838&answerNo=2&qb=7ZWt6rO16raM",
+      "answers": 2,
+      "summary": "파업 기간에는 열차 지연이 빈번하게 발생할 수 있으므로, 중요한 일정이라면 고속버스나 항공편 등 대체 교통수단을 미리 확보해 두는 것이 안전합니다. 구체적인 열차별 운행...",
+      "askedAt": "2026.12.05",
+      "askedAtVerified": true,
+      "views": 80,
+      "viewsDelta": null,
+      "staleRuns": 0
+    },
+    {
       "title": "아이폰 스크린타임 암호 까먹음 도와주세요 ....",
       "link": "https://kin.naver.com/qna/detail.naver?dirId=5010603&docId=496215893&answerNo=1&qb=67Cx7JeF",
       "answers": 1,
@@ -632,28 +807,6 @@
       "staleRuns": 0
     },
     {
-      "title": "4~500ml 정도의 손잡이 있는 전자렌지 용기 추....",
-      "link": "https://kin.naver.com/qna/detail.naver?dirId=50503&docId=496187162&answerNo=0&qb=7KCE7J6Q66CI7J247KeA",
-      "answers": 2,
-      "summary": "제가 매주마다 반찬하고 국종류를 지원받고 있는데요 반찬이 들어있는 통에 물을 채워서 측정해보니까 330ml정도 되네요 전자렌지에 돌리거나 할려면 조금 여유는 있어야...",
-      "askedAt": "2026.12.04",
-      "askedAtVerified": true,
-      "views": 78,
-      "viewsDelta": null,
-      "staleRuns": 0
-    },
-    {
-      "title": "여행갈 때 짐",
-      "link": "https://kin.naver.com/qna/detail.naver?dirId=902&docId=496215693&answerNo=2&qb=7IiY7ZWY66y8",
-      "answers": 2,
-      "summary": "위탁수하물 중 원하는 곳에 모두 넣을 수 있습니다.... 홈페이지에서 수하물 규정을 미리 확인하시기 바랍니다.... 위탁수하물 반입은 금지됩니다. 배터리가 포함된 기기는...",
-      "askedAt": "2026.12.04",
-      "askedAtVerified": true,
-      "views": 77,
-      "viewsDelta": null,
-      "staleRuns": 0
-    },
-    {
       "title": "계속 해외전화가 오는데 스팸인가요?",
       "link": "https://kin.naver.com/qna/detail.naver?dirId=107&docId=496211998&answerNo=2&qb=7Iqk7Yy4",
       "answers": 2,
@@ -661,17 +814,6 @@
       "askedAt": "2026.12.04",
       "askedAtVerified": true,
       "views": 76,
-      "viewsDelta": null,
-      "staleRuns": 0
-    },
-    {
-      "title": "소니 A7M5, 일본에서 사는 게 국내보다 메리트 ....",
-      "link": "https://kin.naver.com/qna/detail.naver?dirId=9020101&docId=496211150&answerNo=0&qb=66m07IS47KCQ",
-      "answers": 0,
-      "summary": "면세 혜택 받아도 큰 차이가 없는 것 같아서 굳이 일본에서 살 필요가 있을까 싶어요. 혹시 최근에 일본에서 직접 구매하신 분 있으면 가격 메리트나 구매 과정에서 주의할 점...",
-      "askedAt": "2026.12.04",
-      "askedAtVerified": true,
-      "views": 75,
       "viewsDelta": null,
       "staleRuns": 0
     },
@@ -720,6 +862,17 @@
       "staleRuns": 0
     },
     {
+      "title": "클라이밍 ㅇ",
+      "link": "https://kin.naver.com/qna/detail.naver?dirId=100502&docId=496216083&answerNo=0&qb=65Ox7IKw",
+      "answers": 0,
+      "summary": "https://youtube.com/shorts/9YSpFvo-Ofs?si=XNv8KMG0_RB00FqY 저거 줄 어떻게감는건가요?",
+      "askedAt": "2026.12.04",
+      "askedAtVerified": true,
+      "views": 70,
+      "viewsDelta": null,
+      "staleRuns": 0
+    },
+    {
       "title": "KETA 러시아",
       "link": "https://kin.naver.com/qna/detail.naver?dirId=816&docId=496216141&answerNo=1&qb=6rWt7KCB",
       "answers": 2,
@@ -742,28 +895,6 @@
       "staleRuns": 0
     },
     {
-      "title": "리센느가 광고모델 브랜드 평판 1위라는데, ....",
-      "link": "https://kin.naver.com/qna/detail.naver?dirId=30104&docId=496212881&answerNo=1&qb=64Ka7Iuc",
-      "answers": 1,
-      "summary": "여자 아이돌이 츄리닝에 크록스 차림으로 거제라는 지방에서 갸루를 데리고 돌아다니며 옷 입고 바다에 들어가고 줄낚시하고 맨발로 걸어다니는 그림은 처음 봤죠. 그리고...",
-      "askedAt": "2026.12.04",
-      "askedAtVerified": true,
-      "views": 69,
-      "viewsDelta": null,
-      "staleRuns": 0
-    },
-    {
-      "title": "넷숏 Netshort 드라마 인스타그램 광고 작품 리....",
-      "link": "https://kin.naver.com/qna/detail.naver?dirId=30101&docId=496208317&answerNo=1&qb=64Ka7Iuc",
-      "answers": 1,
-      "summary": "결론부터 먼저 말씀드리면, ① 광고에서 본 작품이 사라진 것이 아니라 넷숏 앱의 '지역·언어(한국어 자막 vs 영어 원어)' 필터 설정과 '광고용 낚시(미끼) 제목과 실제 앱 내...",
-      "askedAt": "2026.12.04",
-      "askedAtVerified": true,
-      "views": 69,
-      "viewsDelta": null,
-      "staleRuns": 0
-    },
-    {
       "title": "번개장터 정가품유무x 판매시",
       "link": "https://kin.naver.com/qna/detail.naver?dirId=81302&docId=496207832&answerNo=1&qb=7YOI7Ye0",
       "answers": 1,
@@ -775,10 +906,10 @@
       "staleRuns": 0
     },
     {
-      "title": "진에어/에어서울 인천-일본 기내용 캐리어",
-      "link": "https://kin.naver.com/qna/detail.naver?dirId=81205&docId=496217295&answerNo=1&qb=7IiY7ZWY66y8",
+      "title": "항공서비스학과 관련 질문이 있습니다",
+      "link": "https://kin.naver.com/qna/detail.naver?dirId=61303&docId=496216013&answerNo=2&qb=66m07IS47KCQ",
       "answers": 2,
-      "summary": "위탁 수하물 요금을 낼 각오는 하셔야 합니다. 저비용 항공사는 수하물 요금이 주요 수익이라 무게와 크기를 꼼꼼히... 1) 먼저 진에어나 에어서울 홈페이지의 휴대 수하물...",
+      "summary": "주요 진출 분야: 항공·여행업계: 항공사 지상직(예약·발권·탑승수속), 공항 면세점, 대형 여행사, 크루즈 승무원 호텔·리조트·F&B: 특급 호텔 프론트·컨시어지, VIP 라운지 매니저...",
       "askedAt": "2026.12.04",
       "askedAtVerified": true,
       "views": 68,
@@ -786,35 +917,13 @@
       "staleRuns": 0
     },
     {
-      "title": "모바일티머니 환승",
-      "link": "https://kin.naver.com/qna/detail.naver?dirId=814&docId=496211867&answerNo=2&qb=7ZmY7Iq5",
+      "title": "일본 돈키 면세",
+      "link": "https://kin.naver.com/qna/detail.naver?dirId=9020101&docId=496220721&answerNo=1&qb=66m07IS47KCQ",
       "answers": 2,
-      "summary": "모바일티머니 환승에 관한 질문 주셨군요. 모바일티머니로 환승하는 경우, 지하철에서... 이렇게 해야 환승 할인 혜택이 적용되므로, 꼭 하차 태그를 잊지 마세요. 환승 할인은...",
-      "askedAt": "2026.12.04",
+      "summary": "큰 숫자(세전), 작은 숫자(세후) 가격입니다 기존에는 구매현장에서 면세 처리가 가능했지만 이제는 세후가격으로 선지불 후 공항에서 일괄 면세 받는 시스템으로 변경되었습니다...",
+      "askedAt": "2026.12.05",
       "askedAtVerified": true,
-      "views": 67,
-      "viewsDelta": null,
-      "staleRuns": 0
-    },
-    {
-      "title": "테슬라 모델Y, 승차감과 편의 기능은 어떤가....",
-      "link": "https://kin.naver.com/qna/detail.naver?dirId=1126&docId=496210414&answerNo=2&qb=7Lqg7ZWR",
-      "answers": 2,
-      "summary": "편의 기능은 화면 하나에 거의 다 모여 있어서 처음엔 낯설지만, 휴대폰을 키로 쓰는 것, 앱으로 미리 냉난방을 켜 두는 것, 캠핑 모드나 반려동물 모드처럼 차를 세워 둔 채...",
-      "askedAt": "2026.12.04",
-      "askedAtVerified": true,
-      "views": 67,
-      "viewsDelta": null,
-      "staleRuns": 0
-    },
-    {
-      "title": "호빵, 전자레인지로 빠르게 찌려면 몇 초가 ....",
-      "link": "https://kin.naver.com/qna/detail.naver?dirId=8020204&docId=496212809&answerNo=2&qb=7KCE7J6Q66CI7J247KeA",
-      "answers": 2,
-      "summary": "가정용(700W) 기준 1개당 35~40초가 적당합니다. 물 반 컵을 함께 넣거나 젖은 키친타월을 덮고 돌리면 수분이 날아가지 않아 찜기에서 갓 찐 것처럼 촉촉하게 드실 수 있습니다.",
-      "askedAt": "2026.12.04",
-      "askedAtVerified": true,
-      "views": 67,
+      "views": 68,
       "viewsDelta": null,
       "staleRuns": 0
     },
@@ -826,28 +935,6 @@
       "askedAt": "2026.12.04",
       "askedAtVerified": true,
       "views": 67,
-      "viewsDelta": null,
-      "staleRuns": 0
-    },
-    {
-      "title": "서울역 버스",
-      "link": "https://kin.naver.com/qna/detail.naver?dirId=90103&docId=496218532&answerNo=1&qb=7ZmY7Iq5",
-      "answers": 1,
-      "summary": "서울역에서 에버랜드로 가는 방법은 환승 없는 직행 광역버스(4105번), 강남역 경유 버스 환승, 전철 이용, 사전... 버스환승센터 (5번 승강장) 07:30 ~ 07:40경 약 1시간 10분 환승...",
-      "askedAt": "2026.12.04",
-      "askedAtVerified": true,
-      "views": 66,
-      "viewsDelta": null,
-      "staleRuns": 0
-    },
-    {
-      "title": "아부지 생신선물",
-      "link": "https://kin.naver.com/qna/detail.naver?dirId=100503&docId=496211313&answerNo=2&qb=64Ka7Iuc",
-      "answers": 2,
-      "summary": "아버지께서 선상 낚시를 좋아하시니 10만 원대 입문용 베이트릴인 시마노 염월 드라그 소리 제품이나 다이와 타툴라 시리즈를 100번에서 150번 크기로 준비하시면 아주 좋습니다.",
-      "askedAt": "2026.12.04",
-      "askedAtVerified": true,
-      "views": 66,
       "viewsDelta": null,
       "staleRuns": 0
     },
@@ -874,189 +961,13 @@
       "staleRuns": 0
     },
     {
-      "title": "항공권 관련 질문",
-      "link": "https://kin.naver.com/qna/detail.naver?dirId=51003&docId=496214892&answerNo=2&qb=7IiY7ZWY66y8",
+      "title": "성격 어떻게 고치나요?",
+      "link": "https://kin.naver.com/qna/detail.naver?dirId=1111&docId=496215992&answerNo=1&qb=65Ox7IKw",
       "answers": 2,
-      "summary": "* 위탁수하물과 유류할증료를 포함한 최종 가격을 비교하세요. * 가격 변동 알림을 설정해 두세요. 출발 공항과 일본 내 목적지가 어디인지 알 수 없어 왕복 50만원이 적정...",
+      "summary": "상대방을 이해하는 노력이 필요하며 기분이 상하거나 나쁠때는 마음을 추스르고 스스로 타이르면서 나도 완벽한 사람이 아니라는걸 알도록 노력해보시기 바랍니다.",
       "askedAt": "2026.12.04",
       "askedAtVerified": true,
-      "views": 62,
-      "viewsDelta": null,
-      "staleRuns": 0
-    },
-    {
-      "title": "코레일톡 갑자기 예약대기",
-      "link": "https://kin.naver.com/qna/detail.naver?dirId=81204&docId=496217817&answerNo=1&qb=7JiI7JW97Leo7IaM",
-      "answers": 1,
-      "summary": "",
-      "askedAt": "2026.12.04",
-      "askedAtVerified": true,
-      "views": 62,
-      "viewsDelta": null,
-      "staleRuns": 0
-    },
-    {
-      "title": "컴퓨터 하드 누가 그랬죠?...",
-      "link": "https://kin.naver.com/qna/detail.naver?dirId=208&docId=496212513&answerNo=1&qb=7KCE7J6Q66CI7J247KeA",
-      "answers": 1,
-      "summary": "컴퓨터로 돈 벌수 있는게 없습니다. 모바일 게임에서 쌀먹할 수 있는 게임들이 좀 있는데 사실상 쌀먹이 가능한 정도가 되려면 시간이 많이 필요합니다. 리니지 같은 것도...",
-      "askedAt": "2026.12.04",
-      "askedAtVerified": true,
-      "views": 61,
-      "viewsDelta": null,
-      "staleRuns": 0
-    },
-    {
-      "title": "학교 앞 설문조사",
-      "link": "https://kin.naver.com/qna/detail.naver?dirId=50503&docId=496214976&answerNo=1&qb=7Lqg7ZWR",
-      "answers": 1,
-      "summary": "추첨이나 캠핑 같은 말로 관심을 끄는 방식은 조심하는 게 좋아요 앞으로는 이런 경우 소속이 어디인지 왜 정보가 필요한지 먼저 확인하고 애매하면 개인정보를 주지 않는 게...",
-      "askedAt": "2026.12.04",
-      "askedAtVerified": true,
-      "views": 60,
-      "viewsDelta": null,
-      "staleRuns": 0
-    },
-    {
-      "title": "루어낚시대 로드 추천부탁드려요..(광어,농어....",
-      "link": "https://kin.naver.com/qna/detail.naver?dirId=100503&docId=496207756&answerNo=1&qb=64Ka7Iuc",
-      "answers": 1,
-      "summary": "다이와 루어리스트 83M은 워킹용으로 충분히 괜찮은 편이에요 지금 상황이면 하나로 두루 쓰는 로드로는 좋은 방법이고 광어 중심이면 특히 잘 맞습니다 즐거운 루어낚시...",
-      "askedAt": "2026.12.04",
-      "askedAtVerified": true,
-      "views": 60,
-      "viewsDelta": null,
-      "staleRuns": 0
-    },
-    {
-      "title": "텐트 찢어졌을 때, 수리 키트로 가능할까요?",
-      "link": "https://kin.naver.com/qna/detail.naver?dirId=50503&docId=496210798&answerNo=2&qb=7Lqg7ZWR",
-      "answers": 2,
-      "summary": "텐트가 어떤 종류를 말씀하시는지 모르겠지만 경험상 면종류는 박음질 하고 방수처리하면 괜찮게 사용이 가능합니다 그런데 면이 아니라 일반 얇은 재질이면 셀프키트는 패치가...",
-      "askedAt": "2026.12.04",
-      "askedAtVerified": true,
-      "views": 59,
-      "viewsDelta": null,
-      "staleRuns": 0
-    },
-    {
-      "title": "겨울철 캠핑용 냉장고, 효율적으로 쓰는 방법....",
-      "link": "https://kin.naver.com/qna/detail.naver?dirId=50104&docId=496210782&answerNo=1&qb=7Lqg7ZWR",
-      "answers": 2,
-      "summary": "겨울 캠핑에서는 냉장고가 필요 없을 것 같지만, 낮에는 햇볕에 차 안이나 텐트 안이... 캠핑용 냉장고는 겨울에는 냉장보다 보온 상자로 쓰는 것이 유리합니다. 온도 설정을...",
-      "askedAt": "2026.12.04",
-      "askedAtVerified": true,
-      "views": 58,
-      "viewsDelta": null,
-      "staleRuns": 0
-    },
-    {
-      "title": "로우클래식 비니 사이즈, 머리 큰 사람도 괜....",
-      "link": "https://kin.naver.com/qna/detail.naver?dirId=100502&docId=496211736&answerNo=1&qb=65Ox7IKw",
-      "answers": 1,
-      "summary": "로우클래식 비니는 보통 너무 딱 붙는 스타일보다 여유 있게 떨어지는 핏으로 많이 봐요 그래서 머리가 큰 편이셔도 일반 비니보다 답답함이 덜할 가능성이 있어요 다만 비니는...",
-      "askedAt": "2026.12.04",
-      "askedAtVerified": true,
-      "views": 58,
-      "viewsDelta": null,
-      "staleRuns": 0
-    },
-    {
-      "title": "WWE 창립자가 누굴까요.",
-      "link": "https://kin.naver.com/qna/detail.naver?dirId=20602&docId=496217991&answerNo=1&qb=6rWt7KCB",
-      "answers": 1,
-      "summary": "현재 우리가 잘 알고 있는 WWE 프로레슬링 단체를 전 세계적인 스포츠 엔터테인먼트로 키워낸 창립자는 빈스 맥마흔이며, 그의 국적은 미국이에요. 경기는 주로 미국 전역의 대형...",
-      "askedAt": "2026.12.04",
-      "askedAtVerified": true,
-      "views": 57,
-      "viewsDelta": null,
-      "staleRuns": 0
-    },
-    {
-      "title": "동원 훈련 예비군 2형 1차 소집 통지서",
-      "link": "https://kin.naver.com/qna/detail.naver?dirId=6030501&docId=496215383&answerNo=2&qb=7JiI67mE6rWw",
-      "answers": 2,
-      "summary": "동원훈련1형이면 무단불참시 바로 고발조치되고 처벌받게됩니다만, 동원훈련2형은 1~3차까지 훈련기회주어지고 3차안에만 훈련받으면 됩니다. 3차안에만 받으면 되므로 1...",
-      "askedAt": "2026.12.04",
-      "askedAtVerified": true,
-      "views": 57,
-      "viewsDelta": null,
-      "staleRuns": 0
-    },
-    {
-      "title": "특목고 사회통합전형",
-      "link": "https://kin.naver.com/qna/detail.naver?dirId=6010103&docId=496217159&answerNo=0&qb=7ZS867aA7JaR7J6Q",
-      "answers": 1,
-      "summary": "근데 저희 아버지가 친할머니의 피부양자로 되어있어서 가족 관계 증명서에서는 6인이 나오거든요. 혹시 이럴 경우에는 6인 가구로 계산해서 지원해도 되는 걸까요? 주민 등록...",
-      "askedAt": "2026.12.04",
-      "askedAtVerified": true,
-      "views": 57,
-      "viewsDelta": null,
-      "staleRuns": 0
-    },
-    {
-      "title": "무인양품 제품, 일본 현지와 한국 가격 차이 ....",
-      "link": "https://kin.naver.com/qna/detail.naver?dirId=50501&docId=496210057&answerNo=1&qb=7IiY7ZWY66y8",
-      "answers": 2,
-      "summary": "다만 부피가 큰 가구나 깨지기 쉬운 소품, 기내 반입이 제한되는 가위류 등은 배송·수하물 비용을 감안하면 한국 매장에서 구매하는 편이 실용적이니 의류와 가벼운 생활용품...",
-      "askedAt": "2026.12.04",
-      "askedAtVerified": true,
-      "views": 57,
-      "viewsDelta": null,
-      "staleRuns": 0
-    },
-    {
-      "title": "대학교 자취할 지 통학할 지 고민돼요",
-      "link": "https://kin.naver.com/qna/detail.naver?dirId=110502&docId=496211464&answerNo=1&qb=7ZmY7Iq5",
-      "answers": 1,
-      "summary": "환승도 많아 체력적으로 상당히 부담될 수 있습니다. 주 2~3일 등교: 통학 추천 주 4~5일 등교: 자취 추천 공강이 많거나 조별 과제, 동아리 활동이 많다면 자취가 유리 방배동의...",
-      "askedAt": "2026.12.04",
-      "askedAtVerified": true,
-      "views": 57,
-      "viewsDelta": null,
-      "staleRuns": 0
-    },
-    {
-      "title": "겨울 캠핑 시 냉장고 관리, 꼭 알아야 할 점 ....",
-      "link": "https://kin.naver.com/qna/detail.naver?dirId=50104&docId=496210784&answerNo=2&qb=7Lqg7ZWR",
-      "answers": 2,
-      "summary": "겨울 캠핑에선 냉장고보다 '전원(배터리) 관리'와 '음식 얼지 않게 하기'가 더 중요해요 ✅ 1) 차량용·캠핑용 냉장고는... 4) 파워뱅크(캠핑용 배터리)는 추우면 용량이 줄어드니...",
-      "askedAt": "2026.12.04",
-      "askedAtVerified": true,
-      "views": 56,
-      "viewsDelta": null,
-      "staleRuns": 0
-    },
-    {
-      "title": "동신대자취",
-      "link": "https://kin.naver.com/qna/detail.naver?dirId=111001&docId=496212076&answerNo=1&qb=7ZmY7Iq5",
-      "answers": 2,
-      "summary": "자차나 동신대 통학버스(스쿨버스)를 이용하면 20~30분 내외로 통학이 가능하지만, 대중교통 환승 시 시간이 더 걸릴 수 있습니다. 4. 한눈에 보는 지역별 비교 구분 나주혁신도시...",
-      "askedAt": "2026.12.04",
-      "askedAtVerified": true,
-      "views": 55,
-      "viewsDelta": null,
-      "staleRuns": 0
-    },
-    {
-      "title": "가조도 실전방파제 마루 높이",
-      "link": "https://kin.naver.com/qna/detail.naver?dirId=80901&docId=496214360&answerNo=1&qb=64Ka7Iuc",
-      "answers": 1,
-      "summary": "때 파도가 넘는지 발판 높이가 얼마나 되는지도 같이 봐야 해요 낚시나 진입 목적이라면 안전을 위해 물때 확인도 꼭 같이 하시는 게 좋아요 안전하게 확인하시면 좋겠습니다 ^^...",
-      "askedAt": "2026.12.04",
-      "askedAtVerified": true,
-      "views": 55,
-      "viewsDelta": null,
-      "staleRuns": 0
-    },
-    {
-      "title": "외벽에 있는 에어컨호수가 떨어졌어요",
-      "link": "https://kin.naver.com/qna/detail.naver?dirId=50104&docId=496213673&answerNo=2&qb=7JeQ7Ja07Luo",
-      "answers": 2,
-      "summary": "우측에 호스랑 연결부위가 떨어진것 같습니다. 다시 끼운후 전기테이프 등으로 감아주시면 됩니다. 물 호스 처짐이 없도록하여 전기테이프로 감아주시기만 하면 됩니다.",
-      "askedAt": "2026.12.04",
-      "askedAtVerified": true,
-      "views": 54,
+      "views": 64,
       "viewsDelta": null,
       "staleRuns": 0
     }
