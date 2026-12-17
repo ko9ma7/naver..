@@ -29,184 +29,191 @@
         {
           "id": "naver-2",
           "rank": 2,
-          "keyword": "한준호 장관 이해충돌 회피",
-          "title": "한준호 장관 이해충돌 회피",
-          "rawKeyword": "한준호 장관 이해충돌 회피",
+          "keyword": "조희대 탄핵 규탄 총회 무산 위기",
+          "title": "조희대 탄핵 규탄 총회 무산 위기",
+          "rawKeyword": "조희대 탄핵 규탄 총회 무산 위기",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 99,
           "source": "naver",
           "expansions": [
-            "행안부장관 한준호",
-            "한준호 나무위키",
-            "한준호 아나운서",
-            "한준호의원",
-            "한준호 학력",
-            "한준호 프로필",
-            "한준호 국회의원",
-            "한준호 가족"
+            "조희대 탄핵 이유",
+            "조희대 탄핵",
+            "조희대 탄핵안",
+            "조희대 탄핵 반대",
+            "조희대 대법원장",
+            "조희대 나무위키",
+            "조희대 윤석열",
+            "조희대 임기"
           ],
-          "expansionSeed": "한준호"
+          "expansionSeed": "조희대"
         },
         {
           "id": "naver-3",
           "rank": 3,
-          "keyword": "미중 무역휴전 연장",
-          "title": "미중 무역휴전 연장",
-          "rawKeyword": "미중 무역휴전 연장",
+          "keyword": "박웅 사별 후 슬픈 근황",
+          "title": "박웅 사별 후 슬픈 근황",
+          "rawKeyword": "박웅 사별 후 슬픈 근황",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 98,
           "source": "naver",
           "expansions": [
-            "미중 무역 휴전 연장"
+            "박웅현",
+            "박웅양",
+            "사별 뜻",
+            "사별 가사",
+            "사별 노래",
+            "사별 노래방 번호",
+            "사별 악보",
+            "샤논 사별"
           ],
-          "expansionSeed": "미중 무역휴전 연장"
+          "expansionSeed": "박웅"
         },
         {
           "id": "naver-4",
           "rank": 4,
-          "keyword": "현대차 기아 광주 자율주행 실증 200대",
-          "title": "현대차 기아 광주 자율주행 실증 200대",
-          "rawKeyword": "현대차 기아 광주 자율주행 실증 200대",
+          "keyword": "ECB 금리 인상",
+          "title": "ECB 금리 인상",
+          "rawKeyword": "ECB 금리 인상",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 97,
           "source": "naver",
           "expansions": [
-            "현대차 주가",
-            "현대차 종류",
-            "현대차 배당금",
-            "현대차2우b",
-            "현대차 채용",
-            "현대차 견적내기",
-            "현대차 주가전망",
-            "현대차우"
+            "금리 인상",
+            "ECBKEXT10625",
+            "ecb 금리",
+            "ECB-2300HR",
+            "ECBD",
+            "자동차세 인상",
+            "미국 금리",
+            "금리계산기"
           ],
-          "expansionSeed": "현대차"
+          "expansionSeed": "ECB"
         },
         {
           "id": "naver-5",
           "rank": 5,
-          "keyword": "티머니모빌리티 개인정보 유출",
-          "title": "티머니모빌리티 개인정보 유출",
-          "rawKeyword": "티머니모빌리티 개인정보 유출",
+          "keyword": "트럼프 엡스타인 거부권",
+          "title": "트럼프 엡스타인 거부권",
+          "rawKeyword": "트럼프 엡스타인 거부권",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 96,
           "source": "naver",
           "expansions": [
-            "개인정보유출",
-            "개인정보포털",
-            "개인정보보호위원회",
-            "개인정보보호법",
-            "개인정보배움터",
-            "개인정보노출자",
-            "정부24 개인정보",
-            "페이코 개인정보"
+            "트럼프 엡스타인",
+            "트럼프 임기",
+            "트럼프 탄핵",
+            "트럼프 나무위키",
+            "트럼프 젠슨황",
+            "트럼프 이란",
+            "트럼프카드",
+            "트럼프 김정은"
           ],
-          "expansionSeed": "개인정보"
+          "expansionSeed": "트럼프"
         },
         {
           "id": "naver-6",
           "rank": 6,
-          "keyword": "어벤져스 둠스데이 100만 돌파",
-          "title": "어벤져스 둠스데이 100만 돌파",
-          "rawKeyword": "어벤져스 둠스데이 100만 돌파",
+          "keyword": "미스터 트롯4",
+          "title": "미스터 트롯4",
+          "rawKeyword": "미스터 트롯4",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 95,
           "source": "naver",
           "expansions": [
-            "어벤져스 둠스데이",
-            "중독자들 어벤져스",
-            "어벤져스 엔드게임",
-            "어벤져스 시리즈 순서",
-            "어벤져스5",
-            "어벤져스 인피니티 워",
-            "어벤져스 등장인물",
-            "어벤져스 개봉일"
+            "미스터트롯4",
+            "미스터 트롯40방영일자",
+            "미스터트롯4 참가자명단",
+            "미스터트롯4 참가자",
+            "미스터트롯4방송날짜",
+            "미스터트롯4 심사위원",
+            "미스터트롯4 최종순위",
+            "미스터트롯4 방청"
           ],
-          "expansionSeed": "어벤져스"
+          "expansionSeed": "미스터 트롯4"
         },
         {
           "id": "naver-7",
           "rank": 7,
-          "keyword": "투표록 변조 구속영장",
-          "title": "투표록 변조 구속영장",
-          "rawKeyword": "투표록 변조 구속영장",
+          "keyword": "혼인관계증명서",
+          "title": "혼인",
+          "rawKeyword": "혼인",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 94,
           "source": "naver",
           "expansions": [
-            "투표록 수정",
-            "변조 뜻",
-            "음성변조",
-            "변좌",
-            "변종",
-            "코로나 변종",
-            "비데 변좌",
-            "변종수"
+            "혼인관계증명서",
+            "혼인신고서",
+            "혼인신고 하는법",
+            "혼인신고 100만원",
+            "혼인신고",
+            "혼인서약서",
+            "혼인신고 혜택",
+            "혼인세액공제"
           ],
-          "expansionSeed": "투표록"
+          "expansionSeed": "혼인"
         },
         {
           "id": "naver-8",
           "rank": 8,
-          "keyword": "앤트로픽",
-          "title": "앤트로픽",
-          "rawKeyword": "앤트로픽",
+          "keyword": "EU 틱톡 벌금",
+          "title": "EU 틱톡 벌금",
+          "rawKeyword": "EU 틱톡 벌금",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 93,
           "source": "naver",
           "expansions": [
-            "앤트로픽 주가",
-            "앤트로픽 ceo",
-            "앤트로픽 ai",
-            "앤트로픽 클로드",
-            "앤트로픽 상장",
-            "앤트로픽 etf",
-            "앤트로픽 대표",
-            "앤트로픽 보호예수"
+            "EU 뜻",
+            "EU피자",
+            "넥시 5EUTP",
+            "넥시 5EUTP 300M",
+            "벌금조회",
+            "벌금 분할납부",
+            "자동차 벌금 조회",
+            "벌금 미납"
           ],
-          "expansionSeed": "앤트로픽"
+          "expansionSeed": "EU"
         },
         {
           "id": "naver-9",
           "rank": 9,
-          "keyword": "주식시장",
-          "title": "주식시장",
-          "rawKeyword": "주식시장",
+          "keyword": "김우석",
+          "title": "김우석",
+          "rawKeyword": "김우석",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 92,
           "source": "naver",
           "expansions": [
-            "주식시장 마감시간",
-            "주식시장 거래시간",
-            "포차주식시장",
-            "주식시장 개장시간",
-            "오늘 주식시장",
-            "미국주식시장",
-            "오늘 주식시장 현황",
-            "중국 주식시장"
+            "김우석 강나언",
+            "배우 김우석",
+            "김우석 나무위키",
+            "강나언 김우석",
+            "엑스원 김우석",
+            "김우석 팬미팅",
+            "이현주 김우석",
+            "닥터x 김우석"
           ],
-          "expansionSeed": "주식시장"
+          "expansionSeed": "김우석"
         },
         {
           "id": "naver-10",
           "rank": 10,
-          "keyword": "필리핀 부통령 탄핵",
-          "title": "필리핀 부통령 탄핵",
-          "rawKeyword": "필리핀 부통령 탄핵",
+          "keyword": "어벤져스:둠스데이 100만 관객 돌파",
+          "title": "어벤져스:둠스데이 100만 관객 돌파",
+          "rawKeyword": "어벤져스:둠스데이 100만 관객 돌파",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 91,
           "source": "naver",
           "expansions": [
-            "필리핀 환율",
-            "필리핀 시간",
-            "필리핀 여행",
-            "필리핀 보홀",
-            "필리핀 이트래블",
-            "필리핀 클락",
-            "필리핀 세부",
-            "필리핀 날씨"
+            "100만달러",
+            "100만엔",
+            "100만동",
+            "100만불",
+            "100만위안",
+            "100만원",
+            "혼인신고 100만원",
+            "100만원 달러"
           ],
-          "expansionSeed": "필리핀"
+          "expansionSeed": "100만"
         }
       ]
     },
@@ -433,107 +440,107 @@
         {
           "id": "nate-1",
           "rank": 1,
-          "keyword": "평택 위험물 붕괴",
-          "title": "평택 위험물 붕괴",
-          "rawKeyword": "평택 위험물 붕괴",
+          "keyword": "페이커 E스포츠 대상",
+          "title": "페이커 E스포츠 대상",
+          "rawKeyword": "페이커 E스포츠 대상",
           "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
           "priority": 100,
           "source": "nate",
           "expansions": [
-            "평택 날씨",
-            "평택역",
-            "평택 가볼만한곳",
-            "평택 cgv",
-            "평택 맛집",
-            "평택 카페",
-            "평택 오썸플렉스",
-            "평택시청"
+            "페이커 나무위키",
+            "페이커 연봉",
+            "페이커 뜻",
+            "페이커 게임",
+            "페이커 우표",
+            "페이커 쉿",
+            "페이커 마우스",
+            "대상포진"
           ],
-          "expansionSeed": "평택"
+          "expansionSeed": "페이커"
         },
         {
           "id": "nate-2",
           "rank": 2,
-          "keyword": "어벤져스 둠스데이 100만",
-          "title": "어벤져스 둠스데이 100만",
-          "rawKeyword": "어벤져스 둠스데이 100만",
+          "keyword": "서울라이트 DDP 2026 겨울",
+          "title": "서울라이트 DDP 2026 겨울",
+          "rawKeyword": "서울라이트 DDP 2026 겨울",
           "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
           "priority": 99,
           "source": "nate",
           "expansions": [
-            "어벤져스 둠스데이",
-            "중독자들 어벤져스",
-            "어벤져스 엔드게임",
-            "어벤져스 시리즈 순서",
-            "어벤져스5",
-            "어벤져스 인피니티 워",
-            "어벤져스 등장인물",
-            "어벤져스 개봉일"
+            "서울라이트 광화문 2026",
+            "서울라이트 광화문",
+            "서울라이트 ddp",
+            "fc서울라이트",
+            "광화문 서울라이트",
+            "서울라이트 광화문 시간",
+            "ddp 서울라이트",
+            "광화문 서울라이트 시간"
           ],
-          "expansionSeed": "어벤져스"
+          "expansionSeed": "서울라이트"
         },
         {
           "id": "nate-3",
           "rank": 3,
-          "keyword": "현대차 기아 자율주행",
-          "title": "현대차 기아 자율주행",
-          "rawKeyword": "현대차 기아 자율주행",
+          "keyword": "김병주 기소 권고",
+          "title": "김병주 기소 권고",
+          "rawKeyword": "김병주 기소 권고",
           "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
           "priority": 98,
           "source": "nate",
           "expansions": [
-            "현대차 자율주행",
-            "현대차 주가",
-            "현대차 종류",
-            "현대차 배당금",
-            "현대차2우b",
-            "현대차 채용",
-            "현대차 견적내기",
-            "현대차 주가전망"
+            "기소 뜻",
+            "기소유예 뜻",
+            "기소유예",
+            "기소야",
+            "기소유",
+            "조작기소 특검",
+            "김병준",
+            "김병준레다스"
           ],
-          "expansionSeed": "현대차"
+          "expansionSeed": "김병주"
         },
         {
           "id": "nate-4",
           "rank": 4,
-          "keyword": "인기상 구마유시 이민형",
-          "title": "인기상 구마유시 이민형",
-          "rawKeyword": "인기상 구마유시 이민형",
+          "keyword": "김정일 15주기 중앙추모대회",
+          "title": "김정일 15주기 중앙추모대회",
+          "rawKeyword": "김정일 15주기 중앙추모대회",
           "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
           "priority": 97,
           "source": "nate",
           "expansions": [
-            "이민형이비인후과",
-            "LED 작업등 인기상품",
-            "멜론 주간인기상",
-            "코스트코 인기상품",
-            "다이소 인기상품",
-            "골든디스크 인기상",
-            "군마트 인기상품",
-            "인기상품 라이트"
+            "김정일 사망일",
+            "김정일 정신과",
+            "김정일 나무위키",
+            "북한 김정일",
+            "김정일 가계도",
+            "김정일 생일",
+            "중년탐정 김정일",
+            "김일성 김정일"
           ],
-          "expansionSeed": "이민형"
+          "expansionSeed": "김정일"
         },
         {
           "id": "nate-5",
           "rank": 5,
-          "keyword": "엔씨 플랫폼 인수",
-          "title": "엔씨 플랫폼 인수",
-          "rawKeyword": "엔씨 플랫폼 인수",
+          "keyword": "2026 대한민국 수상",
+          "title": "2026 대한민국 수상",
+          "rawKeyword": "2026 대한민국 수상",
           "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
           "priority": 96,
           "source": "nate",
           "expansions": [
-            "엔씨백화점",
-            "엔씨소프트",
-            "엔씨다이노스",
-            "엔씨소프트 주가",
-            "엔씨다이노스갤",
-            "엔씨갤",
-            "엔씨 원태인",
-            "엔씨티"
+            "2026 최저시급",
+            "2026년 띠",
+            "2026년 달력",
+            "2026 골든글러브",
+            "2026 가요대제전",
+            "2026 aaa",
+            "2026 근로장려금",
+            "2026 mama"
           ],
-          "expansionSeed": "엔씨"
+          "expansionSeed": "2026"
         }
       ]
     },
@@ -1455,40 +1462,40 @@
         {
           "id": "policy-1",
           "rank": 1,
-          "keyword": "모바일 장애인등록증으로 무정차 하이패스 통행료 감면 더 편리하게",
-          "title": "모바일 장애인등록증으로 무정차 하이패스 통행료 감면 더 편리하게",
-          "rawKeyword": "모바일 장애인등록증으로 무정차 하이패스 통행료 감면 더 편리하게",
-          "description": "2026.12.17 공식 발표 · 모바일 장애인등록증으로 무정차 하이패스 통행료 감면 더 편리하게- 12월 21일부터 장애인도 선·후불 하이패스 카드로 통행료 감면 -- 휴대전화가 없는 18세 미만 장애인은 법정대리인 휴대전화 이용 -- '통합 장애인등록증'은 2027년 1월 1일부터 신규 발급 중단 - 보건복지부(장관",
+          "keyword": "외교안보 4개 국책연구기관 대체불가 대한민국 위한 국가안보전략 좌표 제시",
+          "title": "외교안보 4개 국책연구기관 대체불가 대한민국 위한 국가안보전략 좌표 제시",
+          "rawKeyword": "외교안보 4개 국책연구기관 대체불가 대한민국 위한 국가안보전략 좌표 제시",
+          "description": "2026.12.17 공식 발표 · 외교안보 분야 4개 국책연구기관인 국립외교원(원장 김흥규), 국가안보전략연구원(원장 김성배), 통일연구원(원장 권만학), 한국국방연구원(원장 김정수)은 12월 17일(목) 서울 포시즌스 호텔 누리볼룸에서 「대체불가 대한민국, 국가안보전략의 좌표와 과제」를 주제로 '외교안보 4개 국책연구",
           "priority": 100,
           "source": "policy",
-          "officialUrl": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794236&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-17&endDate=2026-12-17&srchWord=&period=",
+          "officialUrl": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794328&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-18&endDate=2026-12-18&srchWord=&period=",
           "expansions": [
-            "모바일 신분증",
-            "모바일 신분증 발급",
-            "모바일 운전면허증",
-            "모바일 건강보험증",
-            "모바일 로또",
-            "ktm모바일",
-            "마비노기 모바일",
-            "헬로모바일"
+            "외교안보연구소",
+            "외교안보수석실",
+            "외교안보라인",
+            "외교안보포럼",
+            "외교안보센터",
+            "외교안보수장",
+            "외교안보전문가",
+            "외교안보연구소 채용"
           ],
-          "expansionSeed": "모바일",
+          "expansionSeed": "외교안보",
           "insight": {
             "titles": {
-              "seo": "모바일 장애인등록증으로 무정차 하이패스 통행료 감면 더 편리하게 최신 이슈와 핵심 내용 정리",
-              "home": "모바일 장애인등록증으로 무정차 하이패스 통행료 감면 더 편리하게, 모바일 장애인등록증으로 무정차 하이패스 통행료 감면 더 편리하게 관련 확인할 점",
-              "topic": "모바일 장애인등록증으로 무정차 하이패스 통행료 감면 더 편리하게",
+              "seo": "외교안보 4개 국책연구기관 대체불가 대한민국 위한 국가안보전략 좌표 제시 최신 이슈와 핵심 내용 정리",
+              "home": "외교안보 4개 국책연구기관 대체불가 대한민국 위한 국가안보전략 좌표 제시, 외교안보 4개 국책연구기관 대체불가 대한민국 위한 국가안보전략 좌표 제시 관련 확인할 점",
+              "topic": "외교안보 4개 국책연구기관 대체불가 대한민국 위한 국가안보전략 좌표 제시",
               "topicGroup": "정책 실시간 검색어"
             },
             "facts": [
               {
-                "text": "2026.12.17 공식 발표 · 모바일 장애인등록증으로 무정차 하이패스 통행료 감면 더 편리하게- 12월 21일부터 장애인도 선·후불 하이패스 카드로 통행료 감면 -- 휴대전화가 없는 18세 미만 장애인은 법정대리인 휴대전화 이용 -- '통합 장애인등록증'은 2027년 1월 1일부터 신규 발급 중단 - 보건복지부(장관",
+                "text": "2026.12.17 공식 발표 · 외교안보 분야 4개 국책연구기관인 국립외교원(원장 김흥규), 국가안보전략연구원(원장 김성배), 통일연구원(원장 권만학), 한국국방연구원(원장 김정수)은 12월 17일(목) 서울 포시즌스 호텔 누리볼룸에서 「대체불가 대한민국, 국가안보전략의 좌표와 과제」를 주제로 '외교안보 4개 국책연구",
                 "sourceIndex": 0
               }
             ],
             "links": [
               {
-                "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794236&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-17&endDate=2026-12-17&srchWord=&period=",
+                "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794328&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-18&endDate=2026-12-18&srchWord=&period=",
                 "press": "대한민국 정책브리핑"
               }
             ],
@@ -1497,49 +1504,49 @@
               "대한민국 정책브리핑"
             ],
             "headlines": [
-              "모바일 장애인등록증으로 무정차 하이패스 통행료 감면 더 편리하게"
+              "외교안보 4개 국책연구기관 대체불가 대한민국 위한 국가안보전략 좌표 제시"
             ],
-            "extraction": "search-card",
-            "collectedAt": "2026-12-17T09:54:34.090Z"
+            "extraction": "playwright",
+            "collectedAt": "2026-12-17T16:21:44.194Z"
           }
         },
         {
           "id": "policy-2",
           "rank": 2,
-          "keyword": "세상을 바꾸는 연구 미래를 여는 기술 2026년 국가연구개발 우수성과 1",
-          "title": "세상을 바꾸는 연구 미래를 여는 기술 2026년 국가연구개발 우수성과 1",
-          "rawKeyword": "세상을 바꾸는 연구 미래를 여는 기술 2026년 국가연구개발 우수성과 1",
-          "description": "2026.12.17 공식 발표 · 세상을 바꾸는 연구 미래를 여는 기술 2026년 국가연구개발 우수성과 100선 선정 관련 보도자료 내용입니다. 자세한 내용은 첨부파일을 참고하시기 바랍니다.※ 대용량 첨부파일은 바로보기가 지원되지 않으니, 첨부파일명을 클릭하여 확인하시기 바랍니다.",
+          "keyword": "알레르기 유발물질 미표시 체중조절용 조제식품 회수 조치",
+          "title": "알레르기 유발물질 미표시 체중조절용 조제식품 회수 조치",
+          "rawKeyword": "알레르기 유발물질 미표시 체중조절용 조제식품 회수 조치",
+          "description": "2026.12.17 공식 발표 · [보도참고] 알레르기 유발물질 미표시 체중조절용 조제식품 회수 조치",
           "priority": 99,
           "source": "policy",
-          "officialUrl": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794234&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-17&endDate=2026-12-17&srchWord=&period=",
+          "officialUrl": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794327&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-18&endDate=2026-12-18&srchWord=&period=",
           "expansions": [
-            "우수성과 100선",
-            "우수성과 50선",
-            "세상에 이런일이",
-            "배달세상",
-            "굴세상",
-            "이편한세상",
-            "e편한세상",
-            "세상의 모든 아침"
+            "알레르기 유발물질",
+            "알레르기 검사",
+            "알레르기 두드러기",
+            "알레르기 증상",
+            "알레르기비염",
+            "알레르기 병원",
+            "알레르기 약",
+            "알레르기 검사 비용"
           ],
-          "expansionSeed": "세상",
+          "expansionSeed": "알레르기",
           "insight": {
             "titles": {
-              "seo": "세상을 바꾸는 연구 미래를 여는 기술 2026년 국가연구개발 우수성과 1 최신 이슈와 핵심 내용 정리",
-              "home": "세상을 바꾸는 연구 미래를 여는 기술 2026년 국가연구개발 우수성과 1, 세상을 바꾸는 연구 미래를 여는 기술 2026년 국가연구개발 우수성과 1 관련 확인할 점",
-              "topic": "세상을 바꾸는 연구 미래를 여는 기술 2026년 국가연구개발 우수성과 1",
+              "seo": "알레르기 유발물질 미표시 체중조절용 조제식품 회수 조치 최신 이슈와 핵심 내용 정리",
+              "home": "알레르기 유발물질 미표시 체중조절용 조제식품 회수 조치, 알레르기 유발물질 미표시 체중조절용 조제식품 회수 조치 관련 확인할 점",
+              "topic": "알레르기 유발물질 미표시 체중조절용 조제식품 회수 조치",
               "topicGroup": "정책 실시간 검색어"
             },
             "facts": [
               {
-                "text": "2026.12.17 공식 발표 · 세상을 바꾸는 연구 미래를 여는 기술 2026년 국가연구개발 우수성과 100선 선정 관련 보도자료 내용입니다. 자세한 내용은 첨부파일을 참고하시기 바랍니다.※ 대용량 첨부파일은 바로보기가 지원되지 않으니, 첨부파일명을 클릭하여 확인하시기 바랍니다.",
+                "text": "2026.12.17 공식 발표 · [보도참고] 알레르기 유발물질 미표시 체중조절용 조제식품 회수 조치",
                 "sourceIndex": 0
               }
             ],
             "links": [
               {
-                "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794234&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-17&endDate=2026-12-17&srchWord=&period=",
+                "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794327&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-18&endDate=2026-12-18&srchWord=&period=",
                 "press": "대한민국 정책브리핑"
               }
             ],
@@ -1548,49 +1555,49 @@
               "대한민국 정책브리핑"
             ],
             "headlines": [
-              "세상을 바꾸는 연구 미래를 여는 기술 2026년 국가연구개발 우수성과 1"
+              "알레르기 유발물질 미표시 체중조절용 조제식품 회수 조치"
             ],
-            "extraction": "search-card",
-            "collectedAt": "2026-12-17T09:54:34.090Z"
+            "extraction": "playwright",
+            "collectedAt": "2026-12-17T16:21:44.194Z"
           }
         },
         {
           "id": "policy-3",
           "rank": 3,
-          "keyword": "선문대학교 재정지원사업 선정 과정 및 운영 실태에 대한 감사",
-          "title": "선문대학교 재정지원사업 선정 과정 및 운영 실태에 대한 감사",
-          "rawKeyword": "선문대학교 재정지원사업 선정 과정 및 운영 실태에 대한 감사",
-          "description": "2026.12.17 공식 발표 · 선문대학교 재정지원사업 선정 과정 및 운영 실태에 대한 감사 자세한 내용은 첨부파일 확인해주세요.",
+          "keyword": "온라인도매시장 이용자가 직접 이야기하는 농산물 유통의 진짜 변화",
+          "title": "온라인도매시장 이용자가 직접 이야기하는 농산물 유통의 진짜 변화",
+          "rawKeyword": "온라인도매시장 이용자가 직접 이야기하는 농산물 유통의 진짜 변화",
+          "description": "2026.12.17 공식 발표 · &nbsp;&nbsp;농림축산식품부(장관 송미령, 이하 '농식품부')는 12월 17일 서울 aT센터에서 농산물 유통 혁신 성과를 공유하고 우수 거래모델의 현장 확산을 위해 '온라인도매시장 활용 농산물 유통 혁신사례 발표회'를 개최했다.&nbsp;&nbsp;&nbsp;2023년 11월 출",
           "priority": 98,
           "source": "policy",
-          "officialUrl": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794235&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-17&endDate=2026-12-17&srchWord=&period=",
+          "officialUrl": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794326&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-18&endDate=2026-12-18&srchWord=&period=",
           "expansions": [
-            "선문대학교 포털",
-            "선문대학교 통일교",
-            "아산 선문대학교",
-            "천안 선문대학교",
-            "선문대학교 성화학숙",
-            "선문대학교 입결",
-            "선문대학교 채용",
-            "선문대학교 셔틀"
+            "직접 뜻",
+            "직접빌리루빈",
+            "직접적",
+            "직접세",
+            "배민 직접결제",
+            "직접 민주주의",
+            "직접인용",
+            "직접선거"
           ],
-          "expansionSeed": "선문대학교",
+          "expansionSeed": "직접",
           "insight": {
             "titles": {
-              "seo": "선문대학교 재정지원사업 선정 과정 및 운영 실태에 대한 감사 최신 이슈와 핵심 내용 정리",
-              "home": "선문대학교 재정지원사업 선정 과정 및 운영 실태에 대한 감사, 선문대학교 재정지원사업 선정 과정 및 운영 실태에 대한 감사 관련 확인할 점",
-              "topic": "선문대학교 재정지원사업 선정 과정 및 운영 실태에 대한 감사",
+              "seo": "온라인도매시장 이용자가 직접 이야기하는 농산물 유통의 진짜 변화 최신 이슈와 핵심 내용 정리",
+              "home": "온라인도매시장 이용자가 직접 이야기하는 농산물 유통의 진짜 변화, 온라인도매시장 이용자가 직접 이야기하는 농산물 유통의 진짜 변화 관련 확인할 점",
+              "topic": "온라인도매시장 이용자가 직접 이야기하는 농산물 유통의 진짜 변화",
               "topicGroup": "정책 실시간 검색어"
             },
             "facts": [
               {
-                "text": "2026.12.17 공식 발표 · 선문대학교 재정지원사업 선정 과정 및 운영 실태에 대한 감사 자세한 내용은 첨부파일 확인해주세요.",
+                "text": "2026.12.17 공식 발표 · &nbsp;&nbsp;농림축산식품부(장관 송미령, 이하 '농식품부')는 12월 17일 서울 aT센터에서 농산물 유통 혁신 성과를 공유하고 우수 거래모델의 현장 확산을 위해 '온라인도매시장 활용 농산물 유통 혁신사례 발표회'를 개최했다.&nbsp;&nbsp;&nbsp;2023년 11월 출",
                 "sourceIndex": 0
               }
             ],
             "links": [
               {
-                "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794235&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-17&endDate=2026-12-17&srchWord=&period=",
+                "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794326&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-18&endDate=2026-12-18&srchWord=&period=",
                 "press": "대한민국 정책브리핑"
               }
             ],
@@ -1599,49 +1606,49 @@
               "대한민국 정책브리핑"
             ],
             "headlines": [
-              "선문대학교 재정지원사업 선정 과정 및 운영 실태에 대한 감사"
+              "온라인도매시장 이용자가 직접 이야기하는 농산물 유통의 진짜 변화"
             ],
-            "extraction": "search-card",
-            "collectedAt": "2026-12-17T09:54:34.090Z"
+            "extraction": "playwright",
+            "collectedAt": "2026-12-17T16:21:44.194Z"
           }
         },
         {
           "id": "policy-4",
           "rank": 4,
-          "keyword": "석유화학산업 지역의 고용안정을 위한 노사정 합의문 도출",
-          "title": "석유화학산업 지역의 고용안정을 위한 노사정 합의문 도출",
-          "rawKeyword": "석유화학산업 지역의 고용안정을 위한 노사정 합의문 도출",
-          "description": "2026.12.17 공식 발표 · 석유화학산업 지역의 고용안정을 위한 노사정 합의문 도출 - 이번 정부 업종 사회적 대화 첫 합의 -- 중앙정부와 지자체, 대기업과 협력기업, 지역 내 협력 촉진 -- 석유화학 생산 협력업체, 플랜트·건설 노동자, 화물운송 종사자 우선 지원 - 경제사회노동위원회(위원장 김지형, 이하 '경",
+          "keyword": "경제외교조정관 한-이집트 정상회담 후속조치 논의 위해 이집트 방문",
+          "title": "경제외교조정관 한-이집트 정상회담 후속조치 논의 위해 이집트 방문",
+          "rawKeyword": "경제외교조정관 한-이집트 정상회담 후속조치 논의 위해 이집트 방문",
+          "description": "2026.12.17 공식 발표 · 박종한 경제외교조정관은 12.15(화)-17(목) 간 이집트 카이로를 방문하여 이집트 주요 인사와 한-이집트 정상회담(10.8) 후속조치 가속화 방안을 논의하였다. 박 조정관은 모하메드 파리드 살레(Mohamed Farid Saleh) 투자통상부 장관을 만나 중동·유럽·아프리카를 잇는 ",
           "priority": 97,
           "source": "policy",
-          "officialUrl": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794233&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-17&endDate=2026-12-17&srchWord=&period=",
+          "officialUrl": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794325&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-18&endDate=2026-12-18&srchWord=&period=",
           "expansions": [
-            "노사정위원회",
-            "노콘 노사정",
-            "노사정 뜻",
-            "노사정 위원회 뜻",
-            "노사정 위원회 출범",
-            "노사정 협의체",
-            "노사정 합의",
-            "노사정위원회 발족"
+            "이집트 여행",
+            "이집트 시간",
+            "이집트 패키지",
+            "이집트 환율",
+            "이집트 수도",
+            "이집트 날씨",
+            "이집트 전시",
+            "이집트 다합"
           ],
-          "expansionSeed": "노사정",
+          "expansionSeed": "이집트",
           "insight": {
             "titles": {
-              "seo": "석유화학산업 지역의 고용안정을 위한 노사정 합의문 도출 최신 이슈와 핵심 내용 정리",
-              "home": "석유화학산업 지역의 고용안정을 위한 노사정 합의문 도출, 석유화학산업 지역의 고용안정을 위한 노사정 합의문 도출 관련 확인할 점",
-              "topic": "석유화학산업 지역의 고용안정을 위한 노사정 합의문 도출",
+              "seo": "경제외교조정관 한-이집트 정상회담 후속조치 논의 위해 이집트 방문 최신 이슈와 핵심 내용 정리",
+              "home": "경제외교조정관 한-이집트 정상회담 후속조치 논의 위해 이집트 방문, 경제외교조정관 한-이집트 정상회담 후속조치 논의 위해 이집트 방문 관련 확인할 점",
+              "topic": "경제외교조정관 한-이집트 정상회담 후속조치 논의 위해 이집트 방문",
               "topicGroup": "정책 실시간 검색어"
             },
             "facts": [
               {
-                "text": "2026.12.17 공식 발표 · 석유화학산업 지역의 고용안정을 위한 노사정 합의문 도출 - 이번 정부 업종 사회적 대화 첫 합의 -- 중앙정부와 지자체, 대기업과 협력기업, 지역 내 협력 촉진 -- 석유화학 생산 협력업체, 플랜트·건설 노동자, 화물운송 종사자 우선 지원 - 경제사회노동위원회(위원장 김지형, 이하 '경",
+                "text": "2026.12.17 공식 발표 · 박종한 경제외교조정관은 12.15(화)-17(목) 간 이집트 카이로를 방문하여 이집트 주요 인사와 한-이집트 정상회담(10.8) 후속조치 가속화 방안을 논의하였다. 박 조정관은 모하메드 파리드 살레(Mohamed Farid Saleh) 투자통상부 장관을 만나 중동·유럽·아프리카를 잇는 ",
                 "sourceIndex": 0
               }
             ],
             "links": [
               {
-                "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794233&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-17&endDate=2026-12-17&srchWord=&period=",
+                "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794325&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-18&endDate=2026-12-18&srchWord=&period=",
                 "press": "대한민국 정책브리핑"
               }
             ],
@@ -1650,49 +1657,49 @@
               "대한민국 정책브리핑"
             ],
             "headlines": [
-              "석유화학산업 지역의 고용안정을 위한 노사정 합의문 도출"
+              "경제외교조정관 한-이집트 정상회담 후속조치 논의 위해 이집트 방문"
             ],
-            "extraction": "search-card",
-            "collectedAt": "2026-12-17T09:54:34.090Z"
+            "extraction": "playwright",
+            "collectedAt": "2026-12-17T16:21:44.194Z"
           }
         },
         {
           "id": "policy-5",
           "rank": 5,
-          "keyword": "휴대전화 유통시장 건전하게 경쟁하고 이용자의 권익을 보호한다",
-          "title": "휴대전화 유통시장 건전하게 경쟁하고 이용자의 권익을 보호한다",
-          "rawKeyword": "휴대전화 유통시장 건전하게 경쟁하고 이용자의 권익을 보호한다",
-          "description": "2026.12.17 공식 발표 · 휴대전화 유통시장 건전하게 경쟁하고 이용자의 권익을 보호한다- 통신사&middot;단말기 제조사&middot;업계 등이 함께하는 '유통환경개선협의체' 첫 회의 개최 - 이동통신 단말기 유통시장의 건전한 발전 방안을 논의하고 이용자 권익을 보호하기 위해 정부와 사업자, 분야별 전문가가 한",
+          "keyword": "폐교재산 활용 문턱 낮춰 지역의 새로운 자산으로",
+          "title": "폐교재산 활용 문턱 낮춰 지역의 새로운 자산으로",
+          "rawKeyword": "폐교재산 활용 문턱 낮춰 지역의 새로운 자산으로",
+          "description": "2026.12.17 공식 발표 · 폐교재산 활용 문턱 낮춰, 지역의 새로운 자산으로- 법제처, 폐교재산 활용촉진을 위한 법·제도 개선 현장간담회 개최법제처(처장 조원철)는 12월 17일(목), 전북 부안군의 '닥나무 한지체험관 콩닥콩닥'을 방문하여 '폐교재산 활용 촉진을 위한 법·제도 개선 현장간담회'를 개최했다. 이번",
           "priority": 96,
           "source": "policy",
-          "officialUrl": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794231&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-17&endDate=2026-12-17&srchWord=&period=",
+          "officialUrl": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794324&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-18&endDate=2026-12-18&srchWord=&period=",
           "expansions": [
-            "휴대전화 영어로",
-            "휴대전화 검사중",
-            "휴대전화 찾기",
-            "휴대전화성지",
-            "휴대전화 포렌식",
-            "휴대전화 준비중 로딩",
-            "휴대전화 해석학",
-            "휴대전화 한자"
+            "활용하다",
+            "컴퓨터활용능력",
+            "피클 활용법",
+            "쯔유 활용",
+            "ai활용갤",
+            "크림치즈 활용",
+            "ai 활용법",
+            "남은 치킨 활용법"
           ],
-          "expansionSeed": "휴대전화",
+          "expansionSeed": "자산",
           "insight": {
             "titles": {
-              "seo": "휴대전화 유통시장 건전하게 경쟁하고 이용자의 권익을 보호한다 최신 이슈와 핵심 내용 정리",
-              "home": "휴대전화 유통시장 건전하게 경쟁하고 이용자의 권익을 보호한다, 휴대전화 유통시장 건전하게 경쟁하고 이용자의 권익을 보호한다 관련 확인할 점",
-              "topic": "휴대전화 유통시장 건전하게 경쟁하고 이용자의 권익을 보호한다",
+              "seo": "폐교재산 활용 문턱 낮춰 지역의 새로운 자산으로 최신 이슈와 핵심 내용 정리",
+              "home": "폐교재산 활용 문턱 낮춰 지역의 새로운 자산으로, 폐교재산 활용 문턱 낮춰 지역의 새로운 자산으로 관련 확인할 점",
+              "topic": "폐교재산 활용 문턱 낮춰 지역의 새로운 자산으로",
               "topicGroup": "정책 실시간 검색어"
             },
             "facts": [
               {
-                "text": "2026.12.17 공식 발표 · 휴대전화 유통시장 건전하게 경쟁하고 이용자의 권익을 보호한다- 통신사&middot;단말기 제조사&middot;업계 등이 함께하는 '유통환경개선협의체' 첫 회의 개최 - 이동통신 단말기 유통시장의 건전한 발전 방안을 논의하고 이용자 권익을 보호하기 위해 정부와 사업자, 분야별 전문가가 한",
+                "text": "2026.12.17 공식 발표 · 폐교재산 활용 문턱 낮춰, 지역의 새로운 자산으로- 법제처, 폐교재산 활용촉진을 위한 법·제도 개선 현장간담회 개최법제처(처장 조원철)는 12월 17일(목), 전북 부안군의 '닥나무 한지체험관 콩닥콩닥'을 방문하여 '폐교재산 활용 촉진을 위한 법·제도 개선 현장간담회'를 개최했다. 이번",
                 "sourceIndex": 0
               }
             ],
             "links": [
               {
-                "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794231&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-17&endDate=2026-12-17&srchWord=&period=",
+                "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794324&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-18&endDate=2026-12-18&srchWord=&period=",
                 "press": "대한민국 정책브리핑"
               }
             ],
@@ -1701,49 +1708,49 @@
               "대한민국 정책브리핑"
             ],
             "headlines": [
-              "휴대전화 유통시장 건전하게 경쟁하고 이용자의 권익을 보호한다"
+              "폐교재산 활용 문턱 낮춰 지역의 새로운 자산으로"
             ],
-            "extraction": "search-card",
-            "collectedAt": "2026-12-17T09:54:34.090Z"
+            "extraction": "playwright",
+            "collectedAt": "2026-12-17T16:21:44.194Z"
           }
         },
         {
           "id": "policy-6",
           "rank": 6,
-          "keyword": "국방부 「대한민국의 미래 국군사관학교」 전자책(e-book) 발간",
-          "title": "국방부 「대한민국의 미래 국군사관학교」 전자책(e-book) 발간",
-          "rawKeyword": "국방부 「대한민국의 미래 국군사관학교」 전자책(e-book) 발간",
-          "description": "2026.12.17 공식 발표 · 국방부, 「대한민국의 미래, 국군사관학교」 전자책(e-book) 발간□국방부는 12월 17일(목) 오전, 국군사관학교의 추진 배경과 주요 정책, 미래 장교 양성체계에 대한 국민의 이해를 돕기 위해 「대한민국의 미래, 국군사관학교(ESSENCE BOOK)」를 전자책(e-book)으로 발간",
+          "keyword": "제 26회 광역두만개발계획(GTI) 총회 참석",
+          "title": "제 26회 광역두만개발계획(GTI) 총회 참석",
+          "rawKeyword": "제 26회 광역두만개발계획(GTI) 총회 참석",
+          "description": "2026.12.17 공식 발표 · 12월 17일 몽골(울란바토르)에서 제 26회 광역두만개발계획(GTI) 총회가 개최되었습니다. 자세한 내용은 첨부파일 참고 바랍니다.문의. 재정경제부 대외경제국 남북경제과 박재영 (044-215-7753)",
           "priority": 95,
           "source": "policy",
-          "officialUrl": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794230&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-17&endDate=2026-12-17&srchWord=&period=",
+          "officialUrl": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794321&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-18&endDate=2026-12-18&srchWord=&period=",
           "expansions": [
-            "국방부 나라배움터",
-            "국방부장관",
-            "국방부 홈페이지",
-            "국방부 대변인",
-            "국방부 채용",
-            "전 국방부장관",
-            "역대 국방부장관",
-            "국방부 이전"
+            "26회 맥심커피배",
+            "26회 lg배",
+            "26회 청룡영화상",
+            "참석 뜻",
+            "참석률",
+            "참석 반대말",
+            "참석율",
+            "참석하다"
           ],
-          "expansionSeed": "국방부",
+          "expansionSeed": "26회",
           "insight": {
             "titles": {
-              "seo": "국방부 「대한민국의 미래 국군사관학교」 전자책(e-book) 발간 최신 이슈와 핵심 내용 정리",
-              "home": "국방부 「대한민국의 미래 국군사관학교」 전자책(e-book) 발간, 국방부 「대한민국의 미래 국군사관학교」 전자책(e-book) 발간 관련 확인할 점",
-              "topic": "국방부 「대한민국의 미래 국군사관학교」 전자책(e-book) 발간",
+              "seo": "제 26회 광역두만개발계획(GTI) 총회 참석 최신 이슈와 핵심 내용 정리",
+              "home": "제 26회 광역두만개발계획(GTI) 총회 참석, 제 26회 광역두만개발계획(GTI) 총회 참석 관련 확인할 점",
+              "topic": "제 26회 광역두만개발계획(GTI) 총회 참석",
               "topicGroup": "정책 실시간 검색어"
             },
             "facts": [
               {
-                "text": "2026.12.17 공식 발표 · 국방부, 「대한민국의 미래, 국군사관학교」 전자책(e-book) 발간□국방부는 12월 17일(목) 오전, 국군사관학교의 추진 배경과 주요 정책, 미래 장교 양성체계에 대한 국민의 이해를 돕기 위해 「대한민국의 미래, 국군사관학교(ESSENCE BOOK)」를 전자책(e-book)으로 발간",
+                "text": "2026.12.17 공식 발표 · 12월 17일 몽골(울란바토르)에서 제 26회 광역두만개발계획(GTI) 총회가 개최되었습니다. 자세한 내용은 첨부파일 참고 바랍니다.문의. 재정경제부 대외경제국 남북경제과 박재영 (044-215-7753)",
                 "sourceIndex": 0
               }
             ],
             "links": [
               {
-                "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794230&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-17&endDate=2026-12-17&srchWord=&period=",
+                "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794321&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-18&endDate=2026-12-18&srchWord=&period=",
                 "press": "대한민국 정책브리핑"
               }
             ],
@@ -1752,49 +1759,49 @@
               "대한민국 정책브리핑"
             ],
             "headlines": [
-              "국방부 「대한민국의 미래 국군사관학교」 전자책(e-book) 발간"
+              "제 26회 광역두만개발계획(GTI) 총회 참석"
             ],
-            "extraction": "search-card",
-            "collectedAt": "2026-12-17T09:54:34.090Z"
+            "extraction": "playwright",
+            "collectedAt": "2026-12-17T16:21:44.194Z"
           }
         },
         {
           "id": "policy-7",
           "rank": 7,
-          "keyword": "법제처 자치입법권 강화를 실현하는 자치입법 활동 우수 지방정부 10곳 선",
-          "title": "법제처 자치입법권 강화를 실현하는 자치입법 활동 우수 지방정부 10곳 선",
-          "rawKeyword": "법제처 자치입법권 강화를 실현하는 자치입법 활동 우수 지방정부 10곳 선",
-          "description": "2026.12.17 공식 발표 · 법제처, 자치입법권 강화를 실현하는 자치입법 활동 우수 지방정부 10곳 선정- 17일, 대전광역시의회·광주특별시 화순군의회 등 10개 기관'2026년도 우수 자치입법 활동 지방정부' 시상법제처(처장 조원철)는 12월 17일(목), 정부세종컨벤션센터에서 '2026년도 우수 자치입법 활동 ",
+          "keyword": "중앙부처 장관의 사적이해관계자 신고·회피 관련 안내사항 보도참고자료",
+          "title": "중앙부처 장관의 사적이해관계자 신고·회피 관련 안내사항 보도참고자료",
+          "rawKeyword": "중앙부처 장관의 사적이해관계자 신고·회피 관련 안내사항 보도참고자료",
+          "description": "2026.12.17 공식 발표 · \"중앙부처 장관의 사적이해관계자 신고·회피 관련 안내사항\" 보도참고자료 □ 설명내용 ○ 중앙부처 장관의 이해충돌방지법 상 사적이해관계자 신고·회피 의무와 관련하여 다음과 같이 안내하여 드립니다. ○ 중앙부처 장관이 본인이나 가족 관련 사건을 외청에서 수사·감사·조사함을 장관 임명 전에 ",
           "priority": 94,
           "source": "policy",
-          "officialUrl": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794229&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-17&endDate=2026-12-17&srchWord=&period=",
+          "officialUrl": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794320&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-18&endDate=2026-12-18&srchWord=&period=",
           "expansions": [
-            "자치입법권 뜻",
-            "법제처 국가법령",
-            "법제처장",
-            "법제처 mcp",
-            "어린이 법제처",
-            "법제처 입법예고",
-            "법제처 법령해석",
-            "법제처 교육"
+            "중앙부처 뜻",
+            "중앙부처 공무원",
+            "중앙부처 과장",
+            "중앙부처 공무직",
+            "중앙부처 조직도",
+            "중앙부처 이전",
+            "중앙부처 순위",
+            "중앙부처 인턴"
           ],
-          "expansionSeed": "법제처",
+          "expansionSeed": "중앙부처",
           "insight": {
             "titles": {
-              "seo": "법제처 자치입법권 강화를 실현하는 자치입법 활동 우수 지방정부 10곳 선 최신 이슈와 핵심 내용 정리",
-              "home": "법제처 자치입법권 강화를 실현하는 자치입법 활동 우수 지방정부 10곳 선, 법제처 자치입법권 강화를 실현하는 자치입법 활동 우수 지방정부 10곳 선 관련 확인할 점",
-              "topic": "법제처 자치입법권 강화를 실현하는 자치입법 활동 우수 지방정부 10곳 선",
+              "seo": "중앙부처 장관의 사적이해관계자 신고·회피 관련 안내사항 보도참고자료 최신 이슈와 핵심 내용 정리",
+              "home": "중앙부처 장관의 사적이해관계자 신고·회피 관련 안내사항 보도참고자료, 중앙부처 장관의 사적이해관계자 신고·회피 관련 안내사항 보도참고자료 관련 확인할 점",
+              "topic": "중앙부처 장관의 사적이해관계자 신고·회피 관련 안내사항 보도참고자료",
               "topicGroup": "정책 실시간 검색어"
             },
             "facts": [
               {
-                "text": "2026.12.17 공식 발표 · 법제처, 자치입법권 강화를 실현하는 자치입법 활동 우수 지방정부 10곳 선정- 17일, 대전광역시의회·광주특별시 화순군의회 등 10개 기관'2026년도 우수 자치입법 활동 지방정부' 시상법제처(처장 조원철)는 12월 17일(목), 정부세종컨벤션센터에서 '2026년도 우수 자치입법 활동 ",
+                "text": "2026.12.17 공식 발표 · \"중앙부처 장관의 사적이해관계자 신고·회피 관련 안내사항\" 보도참고자료 □ 설명내용 ○ 중앙부처 장관의 이해충돌방지법 상 사적이해관계자 신고·회피 의무와 관련하여 다음과 같이 안내하여 드립니다. ○ 중앙부처 장관이 본인이나 가족 관련 사건을 외청에서 수사·감사·조사함을 장관 임명 전에 ",
                 "sourceIndex": 0
               }
             ],
             "links": [
               {
-                "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794229&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-17&endDate=2026-12-17&srchWord=&period=",
+                "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794320&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-18&endDate=2026-12-18&srchWord=&period=",
                 "press": "대한민국 정책브리핑"
               }
             ],
@@ -1803,49 +1810,49 @@
               "대한민국 정책브리핑"
             ],
             "headlines": [
-              "법제처 자치입법권 강화를 실현하는 자치입법 활동 우수 지방정부 10곳 선"
+              "중앙부처 장관의 사적이해관계자 신고·회피 관련 안내사항 보도참고자료"
             ],
-            "extraction": "search-card",
-            "collectedAt": "2026-12-17T09:54:34.090Z"
+            "extraction": "playwright",
+            "collectedAt": "2026-12-17T16:21:44.194Z"
           }
         },
         {
           "id": "policy-8",
           "rank": 8,
-          "keyword": "법무부 유엔 인권조약기구와 함께 국제인권규범의 실효적 국내 이행 방안 모",
-          "title": "법무부 유엔 인권조약기구와 함께 국제인권규범의 실효적 국내 이행 방안 모",
-          "rawKeyword": "법무부 유엔 인권조약기구와 함께 국제인권규범의 실효적 국내 이행 방안 모",
-          "description": "2026.12.17 공식 발표 · 법무부, 유엔 인권조약기구와 함께 국제인권규범의 실효적 국내 이행 방안 모색- ｢2026년 국제인권 컨퍼런스｣ 개최 - 법무부(장관 이용철)는 2026. 12. 17.(목) 10:00 서울 중구 앰배서더 풀만 호텔에서 대법원, 외교부, 국가인권위원회, 서울대학교 인권센터와 공동으로 20",
+          "keyword": "현장에서 함께 길을 찾다 김성환 기후부 장관 순창 햇빛소득마을 방문",
+          "title": "현장에서 함께 길을 찾다 김성환 기후부 장관 순창 햇빛소득마을 방문",
+          "rawKeyword": "현장에서 함께 길을 찾다 김성환 기후부 장관 순창 햇빛소득마을 방문",
+          "description": "2026.12.17 공식 발표 · ▷ 김성환 장관, 유촌·지산마을 주민 만나 현장 애로사항과 지원방안 논의기후에너지환경부(장관 김성환)는 12월 17일 오후 김성환 장관이 전북특별자치도 순창군 유촌마을 마을회관을 방문하여, 순창군 햇빛소득마을(유촌마을·지산마을) 대표 등과 현장 간담회를 갖고, 주민들이 사업을 추진하면서",
           "priority": 93,
           "source": "policy",
-          "officialUrl": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794226&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-17&endDate=2026-12-17&srchWord=&period=",
+          "officialUrl": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794319&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-18&endDate=2026-12-18&srchWord=&period=",
           "expansions": [
-            "법무부장관",
-            "법무부온라인민원",
-            "법무부 접견예약",
-            "법무부 교정본부",
-            "법무부 홈페이지",
-            "법무부 채용",
-            "전 법무부장관",
-            "법무부차관"
+            "배우김성환별세",
+            "가수김성환",
+            "배우김성환",
+            "김성환가수",
+            "방문택배 신청",
+            "방문 손잡이",
+            "방문교체",
+            "방문 틈새막이"
           ],
-          "expansionSeed": "법무부",
+          "expansionSeed": "김성환",
           "insight": {
             "titles": {
-              "seo": "법무부 유엔 인권조약기구와 함께 국제인권규범의 실효적 국내 이행 방안 모 최신 이슈와 핵심 내용 정리",
-              "home": "법무부 유엔 인권조약기구와 함께 국제인권규범의 실효적 국내 이행 방안 모, 법무부 유엔 인권조약기구와 함께 국제인권규범의 실효적 국내 이행 방안 모 관련 확인할 점",
-              "topic": "법무부 유엔 인권조약기구와 함께 국제인권규범의 실효적 국내 이행 방안 모",
+              "seo": "현장에서 함께 길을 찾다 김성환 기후부 장관 순창 햇빛소득마을 방문 최신 이슈와 핵심 내용 정리",
+              "home": "현장에서 함께 길을 찾다 김성환 기후부 장관 순창 햇빛소득마을 방문, 현장에서 함께 길을 찾다 김성환 기후부 장관 순창 햇빛소득마을 방문 관련 확인할 점",
+              "topic": "현장에서 함께 길을 찾다 김성환 기후부 장관 순창 햇빛소득마을 방문",
               "topicGroup": "정책 실시간 검색어"
             },
             "facts": [
               {
-                "text": "2026.12.17 공식 발표 · 법무부, 유엔 인권조약기구와 함께 국제인권규범의 실효적 국내 이행 방안 모색- ｢2026년 국제인권 컨퍼런스｣ 개최 - 법무부(장관 이용철)는 2026. 12. 17.(목) 10:00 서울 중구 앰배서더 풀만 호텔에서 대법원, 외교부, 국가인권위원회, 서울대학교 인권센터와 공동으로 20",
+                "text": "2026.12.17 공식 발표 · ▷ 김성환 장관, 유촌·지산마을 주민 만나 현장 애로사항과 지원방안 논의기후에너지환경부(장관 김성환)는 12월 17일 오후 김성환 장관이 전북특별자치도 순창군 유촌마을 마을회관을 방문하여, 순창군 햇빛소득마을(유촌마을·지산마을) 대표 등과 현장 간담회를 갖고, 주민들이 사업을 추진하면서",
                 "sourceIndex": 0
               }
             ],
             "links": [
               {
-                "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794226&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-17&endDate=2026-12-17&srchWord=&period=",
+                "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794319&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-18&endDate=2026-12-18&srchWord=&period=",
                 "press": "대한민국 정책브리핑"
               }
             ],
@@ -1854,49 +1861,49 @@
               "대한민국 정책브리핑"
             ],
             "headlines": [
-              "법무부 유엔 인권조약기구와 함께 국제인권규범의 실효적 국내 이행 방안 모"
+              "현장에서 함께 길을 찾다 김성환 기후부 장관 순창 햇빛소득마을 방문"
             ],
-            "extraction": "search-card",
-            "collectedAt": "2026-12-17T09:54:34.090Z"
+            "extraction": "playwright",
+            "collectedAt": "2026-12-17T16:21:44.194Z"
           }
         },
         {
           "id": "policy-9",
           "rank": 9,
-          "keyword": "건설근로자공제회",
-          "title": "건설근로자공제회",
-          "rawKeyword": "건설근로자공제회",
-          "description": "2026.12.17 공식 발표 · - 반도체·AI 데이터센터 등 첨단산업시설 건설 수요 대응...기능등급제 활성화 기반 마련- '26.12.17. 한국폴리텍Ⅴ대학 광주캠퍼스에서 업무협약 체결건설근로자공제회(이사장 장건)와 한국폴리텍Ⅴ대학(학장 박영기)은 12월 17일(목), 한국폴리텍Ⅴ대학 광주캠퍼스에서「호남권 첨단산업",
+          "keyword": "2026년은 명실상부 K-푸드+의 해! 수출 새 역사 쓴 기업&middo",
+          "title": "2026년은 명실상부 K-푸드+의 해! 수출 새 역사 쓴 기업&middo",
+          "rawKeyword": "2026년은 명실상부 K-푸드+의 해! 수출 새 역사 쓴 기업&middo",
+          "description": "2026.12.17 공식 발표 · &nbsp;&nbsp;&nbsp;농림축산식품부(장관 송미령, 이하 '농식품부')는 12월 17일(목) 서울 aT센터에서 '제4회 K-푸드+ 수출탑 시상식'을 개최하고, 올해 농식품&middot;농산업 수출 확대에 기여한 기업과 농가 50곳에 'K-푸드+ 수출탑(이하 '수출탑')'을 수여",
           "priority": 92,
           "source": "policy",
-          "officialUrl": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794225&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-17&endDate=2026-12-17&srchWord=&period=",
+          "officialUrl": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794316&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-18&endDate=2026-12-18&srchWord=&period=",
           "expansions": [
-            "건설근로자공제회 퇴직금",
-            "건설근로자공제회 위치",
-            "건설근로자공제회 카드",
-            "건설근로자공제회 인천지사",
-            "건설근로자공제회 고객센터",
-            "건설근로자공제회 앱",
-            "건설근로자공제회 전화번호",
-            "건설근로자공제회 채용"
+            "서울역사박물관",
+            "중2 역사 교과서",
+            "역사스페셜",
+            "고백의 역사",
+            "명실상부 뜻",
+            "명실상부김치",
+            "명실상부한",
+            "명실상부 예문"
           ],
-          "expansionSeed": "건설근로자공제회",
+          "expansionSeed": "2026년",
           "insight": {
             "titles": {
-              "seo": "건설근로자공제회 최신 이슈와 핵심 내용 정리",
-              "home": "건설근로자공제회, 건설근로자공제회 관련 확인할 점",
-              "topic": "건설근로자공제회",
+              "seo": "2026년은 명실상부 K-푸드+의 해! 수출 새 역사 쓴 기업&middo 최신 이슈와 핵심 내용 정리",
+              "home": "2026년은 명실상부 K-푸드+의 해! 수출 새 역사 쓴 기업&middo, 2026년은 명실상부 K-푸드+의 해! 수출 새 역사 쓴 기업&middo 관련 확인할 점",
+              "topic": "2026년은 명실상부 K-푸드+의 해! 수출 새 역사 쓴 기업&middo",
               "topicGroup": "정책 실시간 검색어"
             },
             "facts": [
               {
-                "text": "2026.12.17 공식 발표 · - 반도체·AI 데이터센터 등 첨단산업시설 건설 수요 대응...기능등급제 활성화 기반 마련- '26.12.17. 한국폴리텍Ⅴ대학 광주캠퍼스에서 업무협약 체결건설근로자공제회(이사장 장건)와 한국폴리텍Ⅴ대학(학장 박영기)은 12월 17일(목), 한국폴리텍Ⅴ대학 광주캠퍼스에서「호남권 첨단산업",
+                "text": "2026.12.17 공식 발표 · &nbsp;&nbsp;&nbsp;농림축산식품부(장관 송미령, 이하 '농식품부')는 12월 17일(목) 서울 aT센터에서 '제4회 K-푸드+ 수출탑 시상식'을 개최하고, 올해 농식품&middot;농산업 수출 확대에 기여한 기업과 농가 50곳에 'K-푸드+ 수출탑(이하 '수출탑')'을 수여",
                 "sourceIndex": 0
               }
             ],
             "links": [
               {
-                "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794225&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-17&endDate=2026-12-17&srchWord=&period=",
+                "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794316&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-18&endDate=2026-12-18&srchWord=&period=",
                 "press": "대한민국 정책브리핑"
               }
             ],
@@ -1905,49 +1912,49 @@
               "대한민국 정책브리핑"
             ],
             "headlines": [
-              "건설근로자공제회"
+              "2026년은 명실상부 K-푸드+의 해! 수출 새 역사 쓴 기업&middo"
             ],
-            "extraction": "search-card",
-            "collectedAt": "2026-12-17T09:54:34.090Z"
+            "extraction": "playwright",
+            "collectedAt": "2026-12-17T16:21:44.194Z"
           }
         },
         {
           "id": "policy-10",
           "rank": 10,
-          "keyword": "안심신탁 월세도 받고 주택연금도 받으세요. 전월세 안심신탁-주택연금 연계",
-          "title": "안심신탁 월세도 받고 주택연금도 받으세요. 전월세 안심신탁-주택연금 연계",
-          "rawKeyword": "안심신탁 월세도 받고 주택연금도 받으세요. 전월세 안심신탁-주택연금 연계",
-          "description": "2026.12.17 공식 발표 · 안심신탁 월세도 받고 주택연금도 받으세요. 전월세 안심신탁-주택연금 연계, '27.1.1일부터 시행 관련 보도자료 내용입니다. 자세한 내용은 첨부파일을 참고하시기 바랍니다.",
+          "keyword": "식량정책실장 충남도 및 보령시 고병원성 조류인플루엔자 방역실태 현장 점검",
+          "title": "식량정책실장 충남도 및 보령시 고병원성 조류인플루엔자 방역실태 현장 점검",
+          "rawKeyword": "식량정책실장 충남도 및 보령시 고병원성 조류인플루엔자 방역실태 현장 점검",
+          "description": "2026.12.17 공식 발표 · 김정욱 농림축산식품부 식량정책실장은 12월 17일(목) 오후, 보령시 재난상황실과 거점 세척&middot;소독시설을 방문해 충남도와 보령시의 가축전염병 방역관리 추진 상황을 점검하였다.&nbsp;&nbsp;&nbsp;이번 현장 점검은 금년 동절기 들어 고병원성 조류인플루엔자 발생이 지속",
           "priority": 91,
           "source": "policy",
-          "officialUrl": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794222&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-17&endDate=2026-12-17&srchWord=&period=",
+          "officialUrl": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794315&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-18&endDate=2026-12-18&srchWord=&period=",
           "expansions": [
-            "전월세 안심신탁",
-            "전월세보증금대출",
-            "전월세신고",
-            "전월세 전환율",
-            "전월세 계산기",
-            "전월세 임대차 신고",
-            "전월세대출",
-            "청년 전월세대출"
+            "은행 점검시간",
+            "농협 점검시간",
+            "esc점검",
+            "롤 점검",
+            "롤체 점검",
+            "배그 점검",
+            "점검구",
+            "롤토체스 점검"
           ],
-          "expansionSeed": "전월세",
+          "expansionSeed": "점검",
           "insight": {
             "titles": {
-              "seo": "안심신탁 월세도 받고 주택연금도 받으세요. 전월세 안심신탁-주택연금 연계 최신 이슈와 핵심 내용 정리",
-              "home": "안심신탁 월세도 받고 주택연금도 받으세요. 전월세 안심신탁-주택연금 연계, 안심신탁 월세도 받고 주택연금도 받으세요. 전월세 안심신탁-주택연금 연계 관련 확인할 점",
-              "topic": "안심신탁 월세도 받고 주택연금도 받으세요. 전월세 안심신탁-주택연금 연계",
+              "seo": "식량정책실장 충남도 및 보령시 고병원성 조류인플루엔자 방역실태 현장 점검 최신 이슈와 핵심 내용 정리",
+              "home": "식량정책실장 충남도 및 보령시 고병원성 조류인플루엔자 방역실태 현장 점검, 식량정책실장 충남도 및 보령시 고병원성 조류인플루엔자 방역실태 현장 점검 관련 확인할 점",
+              "topic": "식량정책실장 충남도 및 보령시 고병원성 조류인플루엔자 방역실태 현장 점검",
               "topicGroup": "정책 실시간 검색어"
             },
             "facts": [
               {
-                "text": "2026.12.17 공식 발표 · 안심신탁 월세도 받고 주택연금도 받으세요. 전월세 안심신탁-주택연금 연계, '27.1.1일부터 시행 관련 보도자료 내용입니다. 자세한 내용은 첨부파일을 참고하시기 바랍니다.",
+                "text": "2026.12.17 공식 발표 · 김정욱 농림축산식품부 식량정책실장은 12월 17일(목) 오후, 보령시 재난상황실과 거점 세척&middot;소독시설을 방문해 충남도와 보령시의 가축전염병 방역관리 추진 상황을 점검하였다.&nbsp;&nbsp;&nbsp;이번 현장 점검은 금년 동절기 들어 고병원성 조류인플루엔자 발생이 지속",
                 "sourceIndex": 0
               }
             ],
             "links": [
               {
-                "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794222&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-17&endDate=2026-12-17&srchWord=&period=",
+                "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794315&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-18&endDate=2026-12-18&srchWord=&period=",
                 "press": "대한민국 정책브리핑"
               }
             ],
@@ -1956,10 +1963,10 @@
               "대한민국 정책브리핑"
             ],
             "headlines": [
-              "안심신탁 월세도 받고 주택연금도 받으세요. 전월세 안심신탁-주택연금 연계"
+              "식량정책실장 충남도 및 보령시 고병원성 조류인플루엔자 방역실태 현장 점검"
             ],
-            "extraction": "search-card",
-            "collectedAt": "2026-12-17T09:54:34.090Z"
+            "extraction": "playwright",
+            "collectedAt": "2026-12-17T16:21:44.194Z"
           }
         }
       ]
@@ -1971,582 +1978,579 @@
         {
           "id": "issue-1",
           "rank": 1,
-          "keyword": "박서준, 영화 '반딧불이' 촬영장서 맞은 38번째 생일 소감",
-          "title": "박서준, 영화 '반딧불이' 촬영장서 맞은 38번째 생일 소감",
-          "rawKeyword": "박서준, 영화 '반딧불이' 촬영장서 맞은 38번째 생일 소감",
-          "description": "스타뉴스 최신 기사 · 박서준, 영화 '반딧불이' 촬영장서 맞은 38번째 생일 소감",
+          "keyword": "고윤정, 강렬한 레드 재킷도 찰떡..차 안에서도 화보 같은 미모",
+          "title": "고윤정, 강렬한 레드 재킷도 찰떡..차 안에서도 화보 같은 미모",
+          "rawKeyword": "고윤정, 강렬한 레드 재킷도 찰떡..차 안에서도 화보 같은 미모",
+          "description": "스타뉴스 최신 기사 · 고윤정, 강렬한 레드 재킷도 찰떡..차 안에서도 화보 같은 미모",
           "priority": 100,
           "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/star/2026/12/17/2026121718310252647",
+          "officialUrl": "https://www.starnewskorea.com/star/2026/12/18/2026121800463693492",
           "sourceLabel": "스타뉴스",
           "expansions": [
-            "소감헤어",
-            "소감 뜻",
-            "소감문",
-            "김혜자 수상소감",
-            "수상소감",
-            "다정소감",
-            "카페소감",
-            "구자욱 수상소감"
+            "강렬한 영어로",
+            "강렬한 소음 데시벨",
+            "강렬한시",
+            "강렬한 색",
+            "강렬한 소음작업",
+            "강렬한 기억",
+            "강렬한 태양",
+            "미모사"
           ],
-          "expansionSeed": "박서준",
-          "ago": "4분 전",
-          "agoMinutes": 4,
-          "publishedLabel": "2026-12-17T09:48:37.000Z",
-          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121718310252647_1.jpg",
+          "expansionSeed": "고윤정",
+          "ago": "16분 전",
+          "agoMinutes": 16,
+          "publishedLabel": "2026-12-17T16:03:21.000Z",
+          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121800463693492_1.jpg",
           "insight": {
             "titles": {
-              "seo": "박서준, 영화 '반딧불이' 촬영장서 맞은 38번째 생일 소감 최신 이슈와 핵심 내용 정리",
-              "home": "박서준, 영화 '반딧불이' 촬영장서 맞은 38번째 생일 소감, 박서준, 영화 '반딧불이' 촬영장서 맞은 38번째 생일 소감 관련 확인할 점",
-              "topic": "박서준, 영화 '반딧불이' 촬영장서 맞은 38번째 생일 소감",
+              "seo": "고윤정, 강렬한 레드 재킷도 찰떡..차 안에서도 화보 같은 미모 최신 이슈와 핵심 내용 정리",
+              "home": "고윤정, 강렬한 레드 재킷도 찰떡..차 안에서도 화보 같은 미모, 고윤정, 강렬한 레드 재킷도 찰떡..차 안에서도 화보 같은 미모 관련 확인할 점",
+              "topic": "고윤정, 강렬한 레드 재킷도 찰떡..차 안에서도 화보 같은 미모",
               "topicGroup": "이슈 실시간 검색어"
             },
             "facts": [
               {
-                "text": "스타뉴스 최신 기사 · 박서준, 영화 '반딧불이' 촬영장서 맞은 38번째 생일 소감",
+                "text": "스타뉴스 최신 기사 · 고윤정, 강렬한 레드 재킷도 찰떡..차 안에서도 화보 같은 미모",
                 "sourceIndex": 0
               }
             ],
             "links": [
               {
-                "url": "https://www.starnewskorea.com/star/2026/12/17/2026121718310252647",
+                "url": "https://www.starnewskorea.com/star/2026/12/18/2026121800463693492",
                 "press": "스타뉴스"
               }
             ],
             "images": [
-              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121718310252647_1.jpg"
+              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121800463693492_1.jpg"
             ],
             "press": [
               "스타뉴스"
             ],
             "headlines": [
-              "박서준, 영화 '반딧불이' 촬영장서 맞은 38번째 생일 소감"
+              "고윤정, 강렬한 레드 재킷도 찰떡..차 안에서도 화보 같은 미모"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-17T09:54:34.090Z"
+            "collectedAt": "2026-12-17T16:21:44.194Z"
           }
         },
         {
           "id": "issue-2",
           "rank": 2,
-          "keyword": "이영지 \"이거 마지막임, 꼭 와\"..앙코르 콘서트 앞두고 간절한 호소",
-          "title": "이영지 \"이거 마지막임, 꼭 와\"..앙코르 콘서트 앞두고 간절한 호소",
-          "rawKeyword": "이영지 \"이거 마지막임, 꼭 와\"..앙코르 콘서트 앞두고 간절한 호소",
-          "description": "스타뉴스 최신 기사 · 이영지 \"이거 마지막임, 꼭 와\"..앙코르 콘서트 앞두고 간절한 호소",
+          "keyword": "'서울대' 아내, 남편에 10시 반 통금..1분이라도 어기면 취미 횟수 차감까지?",
+          "title": "'서울대' 아내, 남편에 10시 반 통금..1분이라도 어기면 취미 횟수 차감까지?",
+          "rawKeyword": "'서울대' 아내, 남편에 10시 반 통금..1분이라도 어기면 취미 횟수 차감까지?",
+          "description": "스타뉴스 최신 기사 · '서울대' 아내, 남편에 10시 반 통금..1분이라도 어기면 취미 횟수 차감까지?",
           "priority": 99,
           "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/star/2026/12/17/2026121718062219516",
+          "officialUrl": "https://www.starnewskorea.com/broadcast-show/2026/12/18/2026121800111779672",
           "sourceLabel": "스타뉴스",
           "expansions": [
-            "이영지 콘서트",
-            "이영지 나무위키",
-            "이영지 눈밑지",
-            "이영지 싸이퍼 가사",
-            "이영지소스",
-            "이영지 곱창",
-            "호소 뜻",
-            "호소하다"
+            "10시출근제",
+            "10시 예식",
+            "10시간 수면",
+            "10시 오픈 식당",
+            "10시58분",
+            "문초희10시50분",
+            "서울대학교병원",
+            "서울대학교"
           ],
-          "expansionSeed": "이영지",
-          "ago": "6분 전",
-          "agoMinutes": 6,
-          "publishedLabel": "2026-12-17T09:46:11.000Z",
-          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121718062219516_1.jpg",
+          "expansionSeed": "서울대",
+          "ago": "28분 전",
+          "agoMinutes": 28,
+          "publishedLabel": "2026-12-17T15:51:38.000Z",
+          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121800111779672_1.jpg",
           "insight": {
             "titles": {
-              "seo": "이영지 \"이거 마지막임, 꼭 와\"..앙코르 콘서트 앞두고 간절한 호소 최신 이슈와 핵심 내용 정리",
-              "home": "이영지 \"이거 마지막임, 꼭 와\"..앙코르 콘서트 앞두고 간절한 호소, 이영지 \"이거 마지막임, 꼭 와\"..앙코르 콘서트 앞두고 간절한 호소 관련 확인할 점",
-              "topic": "이영지 \"이거 마지막임, 꼭 와\"..앙코르 콘서트 앞두고 간절한 호소",
+              "seo": "'서울대' 아내, 남편에 10시 반 통금..1분이라도 어기면 취미 횟수 차감까지? 최신 이슈와 핵심 내용 정리",
+              "home": "'서울대' 아내, 남편에 10시 반 통금..1분이라도 어기면 취미 횟수 차감까지?, '서울대' 아내, 남편에 10시 반 통금..1분이라도 어기면 취미 횟수 차감까지? 관련 확인할 점",
+              "topic": "'서울대' 아내, 남편에 10시 반 통금..1분이라도 어기면 취미 횟수 차감까지?",
               "topicGroup": "이슈 실시간 검색어"
             },
             "facts": [
               {
-                "text": "스타뉴스 최신 기사 · 이영지 \"이거 마지막임, 꼭 와\"..앙코르 콘서트 앞두고 간절한 호소",
+                "text": "스타뉴스 최신 기사 · '서울대' 아내, 남편에 10시 반 통금..1분이라도 어기면 취미 횟수 차감까지?",
                 "sourceIndex": 0
               }
             ],
             "links": [
               {
-                "url": "https://www.starnewskorea.com/star/2026/12/17/2026121718062219516",
+                "url": "https://www.starnewskorea.com/broadcast-show/2026/12/18/2026121800111779672",
                 "press": "스타뉴스"
               }
             ],
             "images": [
-              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121718062219516_1.jpg"
+              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121800111779672_1.jpg"
             ],
             "press": [
               "스타뉴스"
             ],
             "headlines": [
-              "이영지 \"이거 마지막임, 꼭 와\"..앙코르 콘서트 앞두고 간절한 호소"
+              "'서울대' 아내, 남편에 10시 반 통금..1분이라도 어기면 취미 횟수 차감까지?"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-17T09:54:34.090Z"
+            "collectedAt": "2026-12-17T16:21:44.194Z"
           }
         },
         {
           "id": "issue-3",
           "rank": 3,
-          "keyword": "변우석 측, 악플에 칼 빼 들었다 \"어떠한 합의·선처NO..끝까지 처벌할 것\"",
-          "title": "변우석 측, 악플에 칼 빼 들었다 \"어떠한 합의·선처NO..끝까지 처벌할 것\"",
-          "rawKeyword": "변우석 측, 악플에 칼 빼 들었다 \"어떠한 합의·선처NO..끝까지 처벌할 것\"",
-          "description": "스타뉴스 최신 기사 · 변우석 측, 악플에 칼 빼 들었다 \"어떠한 합의·선처NO..끝까지 처벌할 것\"",
+          "keyword": "최화정, 붕어빵 기계까지 빌렸다..겨울 홈파티 간식 8종 공개",
+          "title": "최화정, 붕어빵 기계까지 빌렸다..겨울 홈파티 간식 8종 공개",
+          "rawKeyword": "최화정, 붕어빵 기계까지 빌렸다..겨울 홈파티 간식 8종 공개",
+          "description": "스타뉴스 최신 기사 · 최화정, 붕어빵 기계까지 빌렸다..겨울 홈파티 간식 8종 공개",
           "priority": 98,
           "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/star/2026/12/17/2026121718285813839",
+          "officialUrl": "https://www.starnewskorea.com/star/2026/12/18/2026121800093090192",
           "sourceLabel": "스타뉴스",
           "expansions": [
-            "변우석 나무위키",
-            "변우석 팬미팅",
-            "변우석 김혜윤",
-            "변우석 갤러리",
-            "변우석 아이유",
-            "변우석 드라마",
-            "변우석 김유정",
-            "변우석 한남더힐"
+            "붕어빵 지도",
+            "붕어빵 기계",
+            "붕어빵 기계 대여",
+            "붕어빵 반죽",
+            "붕어빵 칼로리",
+            "붕어빵 차은우",
+            "붕어빵 장사",
+            "참붕어빵"
           ],
-          "expansionSeed": "변우석",
-          "ago": "9분 전",
-          "agoMinutes": 9,
-          "publishedLabel": "2026-12-17T09:43:36.000Z",
-          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121718285813839_1.jpg",
+          "expansionSeed": "최화정",
+          "ago": "47분 전",
+          "agoMinutes": 47,
+          "publishedLabel": "2026-12-17T15:32:39.000Z",
+          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121800093090192_1.jpg",
           "insight": {
             "titles": {
-              "seo": "변우석 측, 악플에 칼 빼 들었다 \"어떠한 합의·선처NO..끝까지 처벌할 것\" 최신 이슈와 핵심 내용 정리",
-              "home": "변우석 측, 악플에 칼 빼 들었다 \"어떠한 합의·선처NO..끝까지 처벌할 것\", 변우석 측, 악플에 칼 빼 들었다 \"어떠한 합의·선처NO..끝까지 처벌할 것\" 관련 확인할 점",
-              "topic": "변우석 측, 악플에 칼 빼 들었다 \"어떠한 합의·선처NO..끝까지 처벌할 것\"",
+              "seo": "최화정, 붕어빵 기계까지 빌렸다..겨울 홈파티 간식 8종 공개 최신 이슈와 핵심 내용 정리",
+              "home": "최화정, 붕어빵 기계까지 빌렸다..겨울 홈파티 간식 8종 공개, 최화정, 붕어빵 기계까지 빌렸다..겨울 홈파티 간식 8종 공개 관련 확인할 점",
+              "topic": "최화정, 붕어빵 기계까지 빌렸다..겨울 홈파티 간식 8종 공개",
               "topicGroup": "이슈 실시간 검색어"
             },
             "facts": [
               {
-                "text": "스타뉴스 최신 기사 · 변우석 측, 악플에 칼 빼 들었다 \"어떠한 합의·선처NO..끝까지 처벌할 것\"",
+                "text": "스타뉴스 최신 기사 · 최화정, 붕어빵 기계까지 빌렸다..겨울 홈파티 간식 8종 공개",
                 "sourceIndex": 0
               }
             ],
             "links": [
               {
-                "url": "https://www.starnewskorea.com/star/2026/12/17/2026121718285813839",
+                "url": "https://www.starnewskorea.com/star/2026/12/18/2026121800093090192",
                 "press": "스타뉴스"
               }
             ],
             "images": [
-              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121718285813839_1.jpg"
+              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121800093090192_1.jpg"
             ],
             "press": [
               "스타뉴스"
             ],
             "headlines": [
-              "변우석 측, 악플에 칼 빼 들었다 \"어떠한 합의·선처NO..끝까지 처벌할 것\""
+              "최화정, 붕어빵 기계까지 빌렸다..겨울 홈파티 간식 8종 공개"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-17T09:54:34.090Z"
+            "collectedAt": "2026-12-17T16:21:44.194Z"
           }
         },
         {
           "id": "issue-4",
           "rank": 4,
-          "keyword": "MC몽, 내년 1월 깜짝 결혼발표 속..예비 신부 정체는 '홍대 미대' 출신?",
-          "title": "MC몽, 내년 1월 깜짝 결혼발표 속..예비 신부 정체는 '홍대 미대' 출신?",
-          "rawKeyword": "MC몽, 내년 1월 깜짝 결혼발표 속..예비 신부 정체는 '홍대 미대' 출신?",
-          "description": "스타뉴스 최신 기사 · MC몽, 내년 1월 깜짝 결혼발표 속..예비 신부 정체는 '홍대 미대' 출신?",
+          "keyword": "'박주호♥' 안나, 넷째 딸 출산 후 韓조리원에 감탄 \"서구권도 있다면\"",
+          "title": "'박주호♥' 안나, 넷째 딸 출산 후 韓조리원에 감탄 \"서구권도 있다면\"",
+          "rawKeyword": "'박주호♥' 안나, 넷째 딸 출산 후 韓조리원에 감탄 \"서구권도 있다면\"",
+          "description": "스타뉴스 최신 기사 · '박주호♥' 안나, 넷째 딸 출산 후 韓조리원에 감탄 \"서구권도 있다면\"",
           "priority": 97,
           "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/star/2026/12/17/2026121717515614251",
+          "officialUrl": "https://www.starnewskorea.com/star/2026/12/18/2026121723494021756",
           "sourceLabel": "스타뉴스",
           "expansions": [
-            "내년 띠",
-            "내년 무슨해",
-            "내년 최저임금",
-            "내년 무슨띠",
-            "내년 운세",
-            "내년 달력",
-            "내년 삼재띠",
-            "내년시급"
+            "박주호 넷째 성별",
+            "박주호 넷째",
+            "박주호 안나",
+            "박주호 나무위키",
+            "박주호 박나은",
+            "박주호 와이프",
+            "박주홍",
+            "박주호 자녀"
           ],
-          "expansionSeed": "MC몽",
-          "ago": "29분 전",
-          "agoMinutes": 29,
-          "publishedLabel": "2026-12-17T09:23:25.000Z",
-          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121717515614251_1.jpg",
+          "expansionSeed": "박주호",
+          "ago": "1시간 전",
+          "agoMinutes": 60,
+          "publishedLabel": "2026-12-17T15:19:56.000Z",
+          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121723494021756_1.jpg",
           "insight": {
             "titles": {
-              "seo": "MC몽, 내년 1월 깜짝 결혼발표 속..예비 신부 정체는 '홍대 미대' 출신? 최신 이슈와 핵심 내용 정리",
-              "home": "MC몽, 내년 1월 깜짝 결혼발표 속..예비 신부 정체는 '홍대 미대' 출신?, MC몽, 내년 1월 깜짝 결혼발표 속..예비 신부 정체는 '홍대 미대' 출신? 관련 확인할 점",
-              "topic": "MC몽, 내년 1월 깜짝 결혼발표 속..예비 신부 정체는 '홍대 미대' 출신?",
+              "seo": "'박주호♥' 안나, 넷째 딸 출산 후 韓조리원에 감탄 \"서구권도 있다면\" 최신 이슈와 핵심 내용 정리",
+              "home": "'박주호♥' 안나, 넷째 딸 출산 후 韓조리원에 감탄 \"서구권도 있다면\", '박주호♥' 안나, 넷째 딸 출산 후 韓조리원에 감탄 \"서구권도 있다면\" 관련 확인할 점",
+              "topic": "'박주호♥' 안나, 넷째 딸 출산 후 韓조리원에 감탄 \"서구권도 있다면\"",
               "topicGroup": "이슈 실시간 검색어"
             },
             "facts": [
               {
-                "text": "스타뉴스 최신 기사 · MC몽, 내년 1월 깜짝 결혼발표 속..예비 신부 정체는 '홍대 미대' 출신?",
+                "text": "스타뉴스 최신 기사 · '박주호♥' 안나, 넷째 딸 출산 후 韓조리원에 감탄 \"서구권도 있다면\"",
                 "sourceIndex": 0
               }
             ],
             "links": [
               {
-                "url": "https://www.starnewskorea.com/star/2026/12/17/2026121717515614251",
+                "url": "https://www.starnewskorea.com/star/2026/12/18/2026121723494021756",
                 "press": "스타뉴스"
               }
             ],
             "images": [
-              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121717515614251_1.jpg"
+              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121723494021756_1.jpg"
             ],
             "press": [
               "스타뉴스"
             ],
             "headlines": [
-              "MC몽, 내년 1월 깜짝 결혼발표 속..예비 신부 정체는 '홍대 미대' 출신?"
+              "'박주호♥' 안나, 넷째 딸 출산 후 韓조리원에 감탄 \"서구권도 있다면\""
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-17T09:54:34.090Z"
+            "collectedAt": "2026-12-17T16:21:44.194Z"
           }
         },
         {
           "id": "issue-5",
           "rank": 5,
-          "keyword": "브아걸 미료, 원룸 생활→국방부 출근 근황 \"게임 인터넷 방송 쉽지 않아\"",
-          "title": "브아걸 미료, 원룸 생활→국방부 출근 근황 \"게임 인터넷 방송 쉽지 않아\"",
-          "rawKeyword": "브아걸 미료, 원룸 생활→국방부 출근 근황 \"게임 인터넷 방송 쉽지 않아\"",
-          "description": "스타뉴스 최신 기사 · 브아걸 미료, 원룸 생활→국방부 출근 근황 \"게임 인터넷 방송 쉽지 않아\"",
+          "keyword": "김준형, 학교폭력 상처 딛고 올하트..황신혜 눈물 쏟은 무대",
+          "title": "김준형, 학교폭력 상처 딛고 올하트..황신혜 눈물 쏟은 무대",
+          "rawKeyword": "김준형, 학교폭력 상처 딛고 올하트..황신혜 눈물 쏟은 무대",
+          "description": "스타뉴스 최신 기사 · 김준형, 학교폭력 상처 딛고 올하트..황신혜 눈물 쏟은 무대",
           "priority": 96,
           "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/star/2026/12/17/2026121717332214720",
+          "officialUrl": "https://www.starnewskorea.com/broadcast-show/2026/12/17/2026121720185439305",
           "sourceLabel": "스타뉴스",
           "expansions": [
-            "브아걸 가인",
-            "브아걸 미료",
-            "브아걸 나무위키",
-            "브아걸 제아",
-            "브아걸 love",
-            "브아걸 유정",
-            "브아걸 나르샤",
-            "브아걸 어쩌다"
+            "무대뽀",
+            "가요무대",
+            "가요무대출연진",
+            "연말무대",
+            "가요무대김동건",
+            "신병 무대인사",
+            "무대의상",
+            "학교폭력 처분 단계"
           ],
-          "expansionSeed": "브아걸",
-          "ago": "1시간 전",
-          "agoMinutes": 60,
-          "publishedLabel": "2026-12-17T08:52:47.000Z",
-          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121717332214720_1.jpg",
+          "expansionSeed": "무대",
+          "ago": "2026.12.17 ・ 23:49",
+          "publishedLabel": "2026-12-17T14:49:17.000Z",
+          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121720185439305_1.jpg",
           "insight": {
             "titles": {
-              "seo": "브아걸 미료, 원룸 생활→국방부 출근 근황 \"게임 인터넷 방송 쉽지 않아\" 최신 이슈와 핵심 내용 정리",
-              "home": "브아걸 미료, 원룸 생활→국방부 출근 근황 \"게임 인터넷 방송 쉽지 않아\", 브아걸 미료, 원룸 생활→국방부 출근 근황 \"게임 인터넷 방송 쉽지 않아\" 관련 확인할 점",
-              "topic": "브아걸 미료, 원룸 생활→국방부 출근 근황 \"게임 인터넷 방송 쉽지 않아\"",
+              "seo": "김준형, 학교폭력 상처 딛고 올하트..황신혜 눈물 쏟은 무대 최신 이슈와 핵심 내용 정리",
+              "home": "김준형, 학교폭력 상처 딛고 올하트..황신혜 눈물 쏟은 무대, 김준형, 학교폭력 상처 딛고 올하트..황신혜 눈물 쏟은 무대 관련 확인할 점",
+              "topic": "김준형, 학교폭력 상처 딛고 올하트..황신혜 눈물 쏟은 무대",
               "topicGroup": "이슈 실시간 검색어"
             },
             "facts": [
               {
-                "text": "스타뉴스 최신 기사 · 브아걸 미료, 원룸 생활→국방부 출근 근황 \"게임 인터넷 방송 쉽지 않아\"",
+                "text": "스타뉴스 최신 기사 · 김준형, 학교폭력 상처 딛고 올하트..황신혜 눈물 쏟은 무대",
                 "sourceIndex": 0
               }
             ],
             "links": [
               {
-                "url": "https://www.starnewskorea.com/star/2026/12/17/2026121717332214720",
+                "url": "https://www.starnewskorea.com/broadcast-show/2026/12/17/2026121720185439305",
                 "press": "스타뉴스"
               }
             ],
             "images": [
-              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121717332214720_1.jpg"
+              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121720185439305_1.jpg"
             ],
             "press": [
               "스타뉴스"
             ],
             "headlines": [
-              "브아걸 미료, 원룸 생활→국방부 출근 근황 \"게임 인터넷 방송 쉽지 않아\""
+              "김준형, 학교폭력 상처 딛고 올하트..황신혜 눈물 쏟은 무대"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-17T09:54:34.090Z"
+            "collectedAt": "2026-12-17T16:21:44.194Z"
           }
         },
         {
           "id": "issue-6",
           "rank": 6,
-          "keyword": "\"할많하않\" 하정우♥차정원, 나란히 결혼식 사진 올리더니 유부초밥까지",
-          "title": "\"할많하않\" 하정우♥차정원, 나란히 결혼식 사진 올리더니 유부초밥까지",
-          "rawKeyword": "\"할많하않\" 하정우♥차정원, 나란히 결혼식 사진 올리더니 유부초밥까지",
-          "description": "스타뉴스 최신 기사 · \"할많하않\" 하정우♥차정원, 나란히 결혼식 사진 올리더니 유부초밥까지",
+          "keyword": "기억 부부, '8년 게임 중독' 자녀까지 방치..이호선 \"제정신이에요?\"",
+          "title": "기억 부부, '8년 게임 중독' 자녀까지 방치..이호선 \"제정신이에요?\"",
+          "rawKeyword": "기억 부부, '8년 게임 중독' 자녀까지 방치..이호선 \"제정신이에요?\"",
+          "description": "스타뉴스 최신 기사 · 기억 부부, '8년 게임 중독' 자녀까지 방치..이호선 \"제정신이에요?\"",
           "priority": 95,
           "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/star/2026/12/17/2026121717244399856",
+          "officialUrl": "https://www.starnewskorea.com/broadcast-show/2026/12/17/2026121723010581334",
           "sourceLabel": "스타뉴스",
           "expansions": [
-            "나란히 나란이",
-            "나란히 뜻",
-            "나란히연합치과",
-            "나란히한의원",
-            "나란히가게",
-            "손님용 나란히 이불",
-            "나란이 나란히",
-            "침실용 나란히 이불"
+            "기억의 습작",
+            "기억을 걷는 시간",
+            "기억부부",
+            "기억의밤",
+            "살인자의 기억법",
+            "너를 기억해",
+            "기억하리",
+            "매운기억"
           ],
-          "expansionSeed": "할많하않",
-          "ago": "1시간 전",
-          "agoMinutes": 60,
-          "publishedLabel": "2026-12-17T08:47:58.000Z",
-          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121717244399856_1.jpg",
+          "expansionSeed": "기억",
+          "ago": "2026.12.17 ・ 23:36",
+          "publishedLabel": "2026-12-17T14:36:06.000Z",
+          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121723010581334_1.jpg",
           "insight": {
             "titles": {
-              "seo": "\"할많하않\" 하정우♥차정원, 나란히 결혼식 사진 올리더니 유부초밥까지 최신 이슈와 핵심 내용 정리",
-              "home": "\"할많하않\" 하정우♥차정원, 나란히 결혼식 사진 올리더니 유부초밥까지, \"할많하않\" 하정우♥차정원, 나란히 결혼식 사진 올리더니 유부초밥까지 관련 확인할 점",
-              "topic": "\"할많하않\" 하정우♥차정원, 나란히 결혼식 사진 올리더니 유부초밥까지",
+              "seo": "기억 부부, '8년 게임 중독' 자녀까지 방치..이호선 \"제정신이에요?\" 최신 이슈와 핵심 내용 정리",
+              "home": "기억 부부, '8년 게임 중독' 자녀까지 방치..이호선 \"제정신이에요?\", 기억 부부, '8년 게임 중독' 자녀까지 방치..이호선 \"제정신이에요?\" 관련 확인할 점",
+              "topic": "기억 부부, '8년 게임 중독' 자녀까지 방치..이호선 \"제정신이에요?\"",
               "topicGroup": "이슈 실시간 검색어"
             },
             "facts": [
               {
-                "text": "스타뉴스 최신 기사 · \"할많하않\" 하정우♥차정원, 나란히 결혼식 사진 올리더니 유부초밥까지",
+                "text": "스타뉴스 최신 기사 · 기억 부부, '8년 게임 중독' 자녀까지 방치..이호선 \"제정신이에요?\"",
                 "sourceIndex": 0
               }
             ],
             "links": [
               {
-                "url": "https://www.starnewskorea.com/star/2026/12/17/2026121717244399856",
+                "url": "https://www.starnewskorea.com/broadcast-show/2026/12/17/2026121723010581334",
                 "press": "스타뉴스"
               }
             ],
             "images": [
-              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121717244399856_1.jpg"
+              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121723010581334_1.jpg"
             ],
             "press": [
               "스타뉴스"
             ],
             "headlines": [
-              "\"할많하않\" 하정우♥차정원, 나란히 결혼식 사진 올리더니 유부초밥까지"
+              "기억 부부, '8년 게임 중독' 자녀까지 방치..이호선 \"제정신이에요?\""
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-17T09:54:34.090Z"
+            "collectedAt": "2026-12-17T16:21:44.194Z"
           }
         },
         {
           "id": "issue-7",
           "rank": 7,
-          "keyword": "한승연, 만성 두드러기 고통 \"2주에 한 번 응급실 行..외출도 포기\"",
-          "title": "한승연, 만성 두드러기 고통 \"2주에 한 번 응급실 行..외출도 포기\"",
-          "rawKeyword": "한승연, 만성 두드러기 고통 \"2주에 한 번 응급실 行..외출도 포기\"",
-          "description": "스타뉴스 최신 기사 · 한승연, 만성 두드러기 고통 \"2주에 한 번 응급실 行..외출도 포기\"",
+          "keyword": "'목 조른' 남편에 두려움 호소한 아내..이호선 \"살아 있지 않은 상태\"",
+          "title": "'목 조른' 남편에 두려움 호소한 아내..이호선 \"살아 있지 않은 상태\"",
+          "rawKeyword": "'목 조른' 남편에 두려움 호소한 아내..이호선 \"살아 있지 않은 상태\"",
+          "description": "스타뉴스 최신 기사 · '목 조른' 남편에 두려움 호소한 아내..이호선 \"살아 있지 않은 상태\"",
           "priority": 94,
           "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/star/2026/12/17/2026121716512465449",
+          "officialUrl": "https://www.starnewskorea.com/broadcast-show/2026/12/17/2026121722351239345",
           "sourceLabel": "스타뉴스",
           "expansions": [
-            "만성두드러기",
-            "만성염증",
-            "만성피로",
-            "만성위염",
-            "만성 표재성 위염",
-            "만성 뜻",
-            "만성동",
-            "만성적인"
+            "두려움 영어로",
+            "두려움 뜻",
+            "듄 두려움",
+            "두려움 없는 조직",
+            "두려움의멍에벗네",
+            "두려움과 떨림",
+            "두려움 없는 삶에",
+            "두려움 없는 사랑"
           ],
-          "expansionSeed": "한승연",
-          "ago": "1시간 전",
-          "agoMinutes": 60,
-          "publishedLabel": "2026-12-17T08:23:45.000Z",
-          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121716512465449_1.jpg",
+          "expansionSeed": "조른",
+          "ago": "2026.12.17 ・ 23:22",
+          "publishedLabel": "2026-12-17T14:22:53.000Z",
+          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121722351239345_1.jpg",
           "insight": {
             "titles": {
-              "seo": "한승연, 만성 두드러기 고통 \"2주에 한 번 응급실 行..외출도 포기\" 최신 이슈와 핵심 내용 정리",
-              "home": "한승연, 만성 두드러기 고통 \"2주에 한 번 응급실 行..외출도 포기\", 한승연, 만성 두드러기 고통 \"2주에 한 번 응급실 行..외출도 포기\" 관련 확인할 점",
-              "topic": "한승연, 만성 두드러기 고통 \"2주에 한 번 응급실 行..외출도 포기\"",
+              "seo": "'목 조른' 남편에 두려움 호소한 아내..이호선 \"살아 있지 않은 상태\" 최신 이슈와 핵심 내용 정리",
+              "home": "'목 조른' 남편에 두려움 호소한 아내..이호선 \"살아 있지 않은 상태\", '목 조른' 남편에 두려움 호소한 아내..이호선 \"살아 있지 않은 상태\" 관련 확인할 점",
+              "topic": "'목 조른' 남편에 두려움 호소한 아내..이호선 \"살아 있지 않은 상태\"",
               "topicGroup": "이슈 실시간 검색어"
             },
             "facts": [
               {
-                "text": "스타뉴스 최신 기사 · 한승연, 만성 두드러기 고통 \"2주에 한 번 응급실 行..외출도 포기\"",
+                "text": "스타뉴스 최신 기사 · '목 조른' 남편에 두려움 호소한 아내..이호선 \"살아 있지 않은 상태\"",
                 "sourceIndex": 0
               }
             ],
             "links": [
               {
-                "url": "https://www.starnewskorea.com/star/2026/12/17/2026121716512465449",
+                "url": "https://www.starnewskorea.com/broadcast-show/2026/12/17/2026121722351239345",
                 "press": "스타뉴스"
               }
             ],
             "images": [
-              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121716512465449_1.jpg"
+              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121722351239345_1.jpg"
             ],
             "press": [
               "스타뉴스"
             ],
             "headlines": [
-              "한승연, 만성 두드러기 고통 \"2주에 한 번 응급실 行..외출도 포기\""
+              "'목 조른' 남편에 두려움 호소한 아내..이호선 \"살아 있지 않은 상태\""
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-17T09:54:34.090Z"
+            "collectedAt": "2026-12-17T16:21:44.194Z"
           }
         },
         {
           "id": "issue-8",
           "rank": 8,
-          "keyword": "강은영(한국일보 뉴스룸국 신문에디터)씨 부친상",
-          "title": "강은영(한국일보 뉴스룸국 신문에디터)씨 부친상",
-          "rawKeyword": "강은영(한국일보 뉴스룸국 신문에디터)씨 부친상",
-          "description": "스타뉴스 최신 기사 · 강은영(한국일보 뉴스룸국 신문에디터)씨 부친상",
+          "keyword": "'김용건 며느리' 차정원, 소통 논란 의식했나..♥하정우와 결혼 후 뒤늦은 인사",
+          "title": "'김용건 며느리' 차정원, 소통 논란 의식했나..♥하정우와 결혼 후 뒤늦은 인사",
+          "rawKeyword": "'김용건 며느리' 차정원, 소통 논란 의식했나..♥하정우와 결혼 후 뒤늦은 인사",
+          "description": "스타뉴스 최신 기사 · '김용건 며느리' 차정원, 소통 논란 의식했나..♥하정우와 결혼 후 뒤늦은 인사",
           "priority": 93,
           "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/star/2026/12/17/2026121717151354678",
+          "officialUrl": "https://www.starnewskorea.com/star/2026/12/17/2026121723052478625",
           "sourceLabel": "스타뉴스",
           "expansions": [
-            "부친상 위로말",
-            "부친상 뜻",
-            "엄지원 부친상",
-            "부친상 휴가",
-            "친구 부친상 조의금",
-            "공유 부친상",
-            "서현진 부친상",
-            "친구 부친상"
+            "인사돌",
+            "디시인사이드",
+            "디시인사이드갤",
+            "dc인사이드",
+            "인사이드아웃2",
+            "인사동",
+            "인사 뜻",
+            "김용건 와이프"
           ],
-          "expansionSeed": "부친상",
-          "ago": "1시간 전",
-          "agoMinutes": 60,
-          "publishedLabel": "2026-12-17T08:21:41.000Z",
+          "expansionSeed": "김용건",
+          "ago": "2026.12.17 ・ 23:22",
+          "publishedLabel": "2026-12-17T14:22:11.000Z",
+          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121723052478625_1.jpg",
           "insight": {
             "titles": {
-              "seo": "강은영(한국일보 뉴스룸국 신문에디터)씨 부친상 최신 이슈와 핵심 내용 정리",
-              "home": "강은영(한국일보 뉴스룸국 신문에디터)씨 부친상, 강은영(한국일보 뉴스룸국 신문에디터)씨 부친상 관련 확인할 점",
-              "topic": "강은영(한국일보 뉴스룸국 신문에디터)씨 부친상",
+              "seo": "'김용건 며느리' 차정원, 소통 논란 의식했나..♥하정우와 결혼 후 뒤늦은 인사 최신 이슈와 핵심 내용 정리",
+              "home": "'김용건 며느리' 차정원, 소통 논란 의식했나..♥하정우와 결혼 후 뒤늦은 인사, '김용건 며느리' 차정원, 소통 논란 의식했나..♥하정우와 결혼 후 뒤늦은 인사 관련 확인할 점",
+              "topic": "'김용건 며느리' 차정원, 소통 논란 의식했나..♥하정우와 결혼 후 뒤늦은 인사",
               "topicGroup": "이슈 실시간 검색어"
             },
             "facts": [
               {
-                "text": "스타뉴스 최신 기사 · 강은영(한국일보 뉴스룸국 신문에디터)씨 부친상",
+                "text": "스타뉴스 최신 기사 · '김용건 며느리' 차정원, 소통 논란 의식했나..♥하정우와 결혼 후 뒤늦은 인사",
                 "sourceIndex": 0
               }
             ],
             "links": [
               {
-                "url": "https://www.starnewskorea.com/star/2026/12/17/2026121717151354678",
+                "url": "https://www.starnewskorea.com/star/2026/12/17/2026121723052478625",
                 "press": "스타뉴스"
               }
             ],
-            "images": [],
+            "images": [
+              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121723052478625_1.jpg"
+            ],
             "press": [
               "스타뉴스"
             ],
             "headlines": [
-              "강은영(한국일보 뉴스룸국 신문에디터)씨 부친상"
+              "'김용건 며느리' 차정원, 소통 논란 의식했나..♥하정우와 결혼 후 뒤늦은 인사"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-17T09:54:34.090Z"
+            "collectedAt": "2026-12-17T16:21:44.194Z"
           }
         },
         {
           "id": "issue-9",
           "rank": 9,
-          "keyword": "장민호, 스타랭킹 男트롯 3위..변함없는 존재감",
-          "title": "장민호, 스타랭킹 男트롯 3위..변함없는 존재감",
-          "rawKeyword": "장민호, 스타랭킹 男트롯 3위..변함없는 존재감",
-          "description": "스타뉴스 최신 기사 · 장민호, 스타랭킹 男트롯 3위..변함없는 존재감",
+          "keyword": "'사기캐' 이원빈, 첫 번째 올하트..훈훈한 외모에 반전 저음까지",
+          "title": "'사기캐' 이원빈, 첫 번째 올하트..훈훈한 외모에 반전 저음까지",
+          "rawKeyword": "'사기캐' 이원빈, 첫 번째 올하트..훈훈한 외모에 반전 저음까지",
+          "description": "스타뉴스 최신 기사 · '사기캐' 이원빈, 첫 번째 올하트..훈훈한 외모에 반전 저음까지",
           "priority": 92,
           "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/star/2026/12/17/2026121717043059683",
+          "officialUrl": "https://www.starnewskorea.com/broadcast-show/2026/12/17/2026121720182079402",
           "sourceLabel": "스타뉴스",
           "expansions": [
-            "존재감 뜻",
-            "존재감 없다",
-            "존재감 영어로",
-            "존재감 뿜뿜",
-            "존재감 있는 사람",
-            "존재감을",
-            "존재감이없다 뜻",
-            "존재감 드러내다"
+            "사기캐 뜻",
+            "사기캐 노래",
+            "사기캐 가사",
+            "사기 캐릭터 뜻",
+            "사기캐 웹툰",
+            "남자 저음 노래",
+            "카페저음",
+            "저음노래"
           ],
-          "expansionSeed": "장민호",
-          "ago": "1시간 전",
-          "agoMinutes": 60,
-          "publishedLabel": "2026-12-17T08:20:32.000Z",
-          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121717043059683_1.jpg",
+          "expansionSeed": "사기캐",
+          "ago": "2026.12.17 ・ 22:58",
+          "publishedLabel": "2026-12-17T13:58:14.000Z",
+          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121720182079402_1.jpg",
           "insight": {
             "titles": {
-              "seo": "장민호, 스타랭킹 男트롯 3위..변함없는 존재감 최신 이슈와 핵심 내용 정리",
-              "home": "장민호, 스타랭킹 男트롯 3위..변함없는 존재감, 장민호, 스타랭킹 男트롯 3위..변함없는 존재감 관련 확인할 점",
-              "topic": "장민호, 스타랭킹 男트롯 3위..변함없는 존재감",
+              "seo": "'사기캐' 이원빈, 첫 번째 올하트..훈훈한 외모에 반전 저음까지 최신 이슈와 핵심 내용 정리",
+              "home": "'사기캐' 이원빈, 첫 번째 올하트..훈훈한 외모에 반전 저음까지, '사기캐' 이원빈, 첫 번째 올하트..훈훈한 외모에 반전 저음까지 관련 확인할 점",
+              "topic": "'사기캐' 이원빈, 첫 번째 올하트..훈훈한 외모에 반전 저음까지",
               "topicGroup": "이슈 실시간 검색어"
             },
             "facts": [
               {
-                "text": "스타뉴스 최신 기사 · 장민호, 스타랭킹 男트롯 3위..변함없는 존재감",
+                "text": "스타뉴스 최신 기사 · '사기캐' 이원빈, 첫 번째 올하트..훈훈한 외모에 반전 저음까지",
                 "sourceIndex": 0
               }
             ],
             "links": [
               {
-                "url": "https://www.starnewskorea.com/star/2026/12/17/2026121717043059683",
+                "url": "https://www.starnewskorea.com/broadcast-show/2026/12/17/2026121720182079402",
                 "press": "스타뉴스"
               }
             ],
             "images": [
-              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121717043059683_1.jpg"
+              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121720182079402_1.jpg"
             ],
             "press": [
               "스타뉴스"
             ],
             "headlines": [
-              "장민호, 스타랭킹 男트롯 3위..변함없는 존재감"
+              "'사기캐' 이원빈, 첫 번째 올하트..훈훈한 외모에 반전 저음까지"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-17T09:54:34.090Z"
+            "collectedAt": "2026-12-17T16:21:44.194Z"
           }
         },
         {
           "id": "issue-10",
           "rank": 10,
-          "keyword": "이찬원, 스타랭킹 男트롯 2위..식지 않는 '찬또' 인기",
-          "title": "이찬원, 스타랭킹 男트롯 2위..식지 않는 '찬또' 인기",
-          "rawKeyword": "이찬원, 스타랭킹 男트롯 2위..식지 않는 '찬또' 인기",
-          "description": "스타뉴스 최신 기사 · 이찬원, 스타랭킹 男트롯 2위..식지 않는 '찬또' 인기",
+          "keyword": "조영수·황신혜·안정환, 새 마스터 합류..김용빈 향한 팬심부터 입담까지",
+          "title": "조영수·황신혜·안정환, 새 마스터 합류..김용빈 향한 팬심부터 입담까지",
+          "rawKeyword": "조영수·황신혜·안정환, 새 마스터 합류..김용빈 향한 팬심부터 입담까지",
+          "description": "스타뉴스 최신 기사 · 조영수·황신혜·안정환, 새 마스터 합류..김용빈 향한 팬심부터 입담까지",
           "priority": 91,
           "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/star/2026/12/17/2026121717042530761",
+          "officialUrl": "https://www.starnewskorea.com/broadcast-show/2026/12/17/2026121720175585664",
           "sourceLabel": "스타뉴스",
           "expansions": [
-            "인기가요",
-            "SBS 인기가요",
-            "인기가요 1위",
-            "인기통",
-            "인기 드라마 순위",
-            "인기차트",
-            "노래방 인기차트",
-            "인기영화"
+            "마스터 뜻",
+            "마스터카드",
+            "마스터욱",
+            "마스터바니",
+            "워드마스터",
+            "마스터키",
+            "디지몬 마스터즈",
+            "레이싱마스터"
           ],
-          "expansionSeed": "이찬원",
-          "ago": "1시간 전",
-          "agoMinutes": 60,
-          "publishedLabel": "2026-12-17T08:18:26.000Z",
-          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121717042530761_1.jpg",
+          "expansionSeed": "마스터",
+          "ago": "2026.12.17 ・ 22:33",
+          "publishedLabel": "2026-12-17T13:33:56.000Z",
+          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121720175585664_1.jpg",
           "insight": {
             "titles": {
-              "seo": "이찬원, 스타랭킹 男트롯 2위..식지 않는 '찬또' 인기 최신 이슈와 핵심 내용 정리",
-              "home": "이찬원, 스타랭킹 男트롯 2위..식지 않는 '찬또' 인기, 이찬원, 스타랭킹 男트롯 2위..식지 않는 '찬또' 인기 관련 확인할 점",
-              "topic": "이찬원, 스타랭킹 男트롯 2위..식지 않는 '찬또' 인기",
+              "seo": "조영수·황신혜·안정환, 새 마스터 합류..김용빈 향한 팬심부터 입담까지 최신 이슈와 핵심 내용 정리",
+              "home": "조영수·황신혜·안정환, 새 마스터 합류..김용빈 향한 팬심부터 입담까지, 조영수·황신혜·안정환, 새 마스터 합류..김용빈 향한 팬심부터 입담까지 관련 확인할 점",
+              "topic": "조영수·황신혜·안정환, 새 마스터 합류..김용빈 향한 팬심부터 입담까지",
               "topicGroup": "이슈 실시간 검색어"
             },
             "facts": [
               {
-                "text": "스타뉴스 최신 기사 · 이찬원, 스타랭킹 男트롯 2위..식지 않는 '찬또' 인기",
+                "text": "스타뉴스 최신 기사 · 조영수·황신혜·안정환, 새 마스터 합류..김용빈 향한 팬심부터 입담까지",
                 "sourceIndex": 0
               }
             ],
             "links": [
               {
-                "url": "https://www.starnewskorea.com/star/2026/12/17/2026121717042530761",
+                "url": "https://www.starnewskorea.com/broadcast-show/2026/12/17/2026121720175585664",
                 "press": "스타뉴스"
               }
             ],
             "images": [
-              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121717042530761_1.jpg"
+              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121720175585664_1.jpg"
             ],
             "press": [
               "스타뉴스"
             ],
             "headlines": [
-              "이찬원, 스타랭킹 男트롯 2위..식지 않는 '찬또' 인기"
+              "조영수·황신혜·안정환, 새 마스터 합류..김용빈 향한 팬심부터 입담까지"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-17T09:54:34.090Z"
+            "collectedAt": "2026-12-17T16:21:44.194Z"
           }
         }
       ]
     }
   ],
-  "updatedAt": "2026-12-17T09:57:20.192Z"
+  "updatedAt": "2026-12-17T16:23:58.715Z"
 }
