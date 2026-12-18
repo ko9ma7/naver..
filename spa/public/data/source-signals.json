@@ -8,9 +8,9 @@
         {
           "id": "naver-1",
           "rank": 1,
-          "keyword": "조희대 탄핵 규탄 총회 개최",
-          "title": "조희대 탄핵 규탄 총회 개최",
-          "rawKeyword": "조희대 탄핵 규탄 총회 개최",
+          "keyword": "대학가 조희대 탄핵 규탄",
+          "title": "대학가 조희대 탄핵 규탄",
+          "rawKeyword": "대학가 조희대 탄핵 규탄",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 100,
           "source": "naver",
@@ -18,22 +18,85 @@
             "조희대 탄핵 이유",
             "조희대 탄핵",
             "조희대 탄핵안",
-            "조희대 탄핵 반대",
+            "탄핵규탄 뜻",
+            "탄핵규탄",
             "조희대 대법원장",
             "조희대 나무위키",
-            "조희대 윤석열",
-            "조희대 임기"
+            "조희대 윤석열"
           ],
           "expansionSeed": "조희대"
         },
         {
           "id": "naver-2",
           "rank": 2,
+          "keyword": "트롯뮤직어워즈 2026 레드카펫 참석자들",
+          "title": "트롯뮤직어워즈 2026 레드카펫 참석자들",
+          "rawKeyword": "트롯뮤직어워즈 2026 레드카펫 참석자들",
+          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
+          "priority": 99,
+          "source": "naver",
+          "expansions": [
+            "2026 최저시급",
+            "2026년 띠",
+            "2026년 달력",
+            "2026 가요대축제",
+            "2026 aaa",
+            "2026 근로장려금",
+            "2026 가요대전",
+            "2026 골든글러브"
+          ],
+          "expansionSeed": "2026"
+        },
+        {
+          "id": "naver-3",
+          "rank": 3,
+          "keyword": "베스티 4900일 만에 1위.",
+          "title": "베스티 4900일 만에 1위.",
+          "rawKeyword": "베스티 4900일 만에 1위.",
+          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
+          "priority": 98,
+          "source": "naver",
+          "expansions": [
+            "베스티 다혜",
+            "베스티 연예의조건",
+            "베스티 혜연",
+            "베스티 해령",
+            "베스티 나무위키",
+            "베스티 유지",
+            "베스티 역주행",
+            "베스티 멤버"
+          ],
+          "expansionSeed": "베스티"
+        },
+        {
+          "id": "naver-4",
+          "rank": 4,
+          "keyword": "트럼프",
+          "title": "트럼프",
+          "rawKeyword": "트럼프",
+          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
+          "priority": 97,
+          "source": "naver",
+          "expansions": [
+            "트럼프 임기",
+            "트럼프 탄핵",
+            "트럼프 나무위키",
+            "트럼프 이란",
+            "트럼프 김정은",
+            "트럼프 젠슨황",
+            "트럼프카드",
+            "이재명 트럼프"
+          ],
+          "expansionSeed": "트럼프"
+        },
+        {
+          "id": "naver-5",
+          "rank": 5,
           "keyword": "일본 비핵 3원칙 유지",
           "title": "일본 비핵 3원칙 유지",
           "rawKeyword": "일본 비핵 3원칙 유지",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 99,
+          "priority": 96,
           "source": "naver",
           "expansions": [
             "비핵3원칙",
@@ -48,13 +111,13 @@
           "expansionSeed": "일본"
         },
         {
-          "id": "naver-3",
-          "rank": 3,
+          "id": "naver-6",
+          "rank": 6,
           "keyword": "굿파트너 2",
           "title": "굿파트너 2",
           "rawKeyword": "굿파트너 2",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 98,
+          "priority": 95,
           "source": "naver",
           "expansions": [
             "굿파트너 2회 등장인물",
@@ -69,145 +132,88 @@
           "expansionSeed": "굿파트너 2"
         },
         {
-          "id": "naver-4",
-          "rank": 4,
-          "keyword": "서울광장 스케이트장 개장",
-          "title": "서울광장 스케이트장 개장",
-          "rawKeyword": "서울광장 스케이트장 개장",
-          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 97,
-          "source": "naver",
-          "expansions": [
-            "서울광장 스케이트장 개장식",
-            "서울광장 스케이트장 개장일"
-          ],
-          "expansionSeed": "서울광장 스케이트장 개장"
-        },
-        {
-          "id": "naver-5",
-          "rank": 5,
-          "keyword": "크림대교 공격",
-          "title": "크림대교 공격",
-          "rawKeyword": "크림대교 공격",
-          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 96,
-          "source": "naver",
-          "expansions": [
-            "크림대교 파괴",
-            "크림대교 길이",
-            "크림대교 지도",
-            "크림대교 공습",
-            "크림대교 붕괴",
-            "크림대교 위치",
-            "인신공격",
-            "순살만공격"
-          ],
-          "expansionSeed": "크림대교"
-        },
-        {
-          "id": "naver-6",
-          "rank": 6,
-          "keyword": "정숙 영철 이혼설 주목",
-          "title": "정숙 영철 이혼설 주목",
-          "rawKeyword": "정숙 영철 이혼설 주목",
-          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 95,
-          "source": "naver",
-          "expansions": [
-            "34기 정숙 직업",
-            "34기 정숙",
-            "35기 정숙",
-            "주목나무",
-            "주목 뜻",
-            "행궁동 주목",
-            "천년주목숲길",
-            "천하명촌주목"
-          ],
-          "expansionSeed": "이혼설"
-        },
-        {
           "id": "naver-7",
           "rank": 7,
-          "keyword": "이재명 대통령 마이애미 도착",
-          "title": "이재명 대통령 마이애미 도착",
-          "rawKeyword": "이재명 대통령 마이애미 도착",
+          "keyword": "선관위 특검 구속영장",
+          "title": "선관위 특검 구속영장",
+          "rawKeyword": "선관위 특검 구속영장",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 94,
           "source": "naver",
           "expansions": [
-            "이재명 대통령",
-            "이재명 대통령 임기",
-            "이재명 탄핵",
-            "이재명 지지율",
-            "이재명 임기",
-            "이재명 재판",
-            "이재명 형",
-            "이재명 주식"
+            "선관위 특검",
+            "선관위 자살",
+            "선관위 직원 사망",
+            "선관위 부정선거",
+            "중앙선관위",
+            "여주 선관위",
+            "선관위원장",
+            "강동구선관위"
           ],
-          "expansionSeed": "이재명"
+          "expansionSeed": "선관위"
         },
         {
           "id": "naver-8",
           "rank": 8,
-          "keyword": "해병대 교육훈련단",
-          "title": "해병대 교육훈련단",
-          "rawKeyword": "해병대 교육훈련단",
+          "keyword": "이태성 류효영 커플 탄생",
+          "title": "이태성 류효영 커플 탄생",
+          "rawKeyword": "이태성 류효영 커플 탄생",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 93,
           "source": "naver",
           "expansions": [
-            "해병대 교육훈련단장",
-            "포항 해병대 교육훈련단",
-            "해병대 교육훈련단 사진",
-            "해병대 교육훈련단 홈페이지",
-            "해병대 교육훈련단 식당",
-            "해병대 교육훈련단 숙소",
-            "해병대 교육훈련단 카페",
-            "해병대 교육훈련단 맛집"
+            "이태성 류효영",
+            "류효영 이태성",
+            "이태성 자녀",
+            "이태성 아이",
+            "배우이태성",
+            "이태성 프로필",
+            "이태성 나무위키",
+            "이태성 수의사"
           ],
-          "expansionSeed": "해병대 교육훈련단"
+          "expansionSeed": "이태성"
         },
         {
           "id": "naver-9",
           "rank": 9,
-          "keyword": "홋카이도 규모 7.2 지진",
-          "title": "홋카이도 규모 7.2 지진",
-          "rawKeyword": "홋카이도 규모 7.2 지진",
+          "keyword": "통상본부장 방미 비관세장벽 논의",
+          "title": "통상본부장 방미 비관세장벽 논의",
+          "rawKeyword": "통상본부장 방미 비관세장벽 논의",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 92,
           "source": "naver",
           "expansions": [
-            "지진 규모",
-            "홋카이도",
-            "홋카이도 날씨",
-            "홋카이도 여행",
-            "홋카이도 항공권",
-            "홋카이도랩",
-            "홋카이도 지도",
-            "일본 홋카이도"
+            "김현종 통상본부장",
+            "비관세장벽 정의",
+            "비관세장벽 수출보조금",
+            "가수 방미",
+            "방미통위",
+            "비관세 장벽 종류",
+            "비관세 장벽 사례",
+            "방민아"
           ],
-          "expansionSeed": "홋카이"
+          "expansionSeed": "통상본부장"
         },
         {
           "id": "naver-10",
           "rank": 10,
-          "keyword": "AI기본법 개선안",
-          "title": "AI기본법 개선안",
-          "rawKeyword": "AI기본법 개선안",
+          "keyword": "라치오",
+          "title": "라치오",
+          "rawKeyword": "라치오",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 91,
           "source": "naver",
           "expansions": [
-            "개선안 뜻",
-            "개선안 개선방안",
-            "ai기본법",
-            "ai 기본법 시행",
-            "ai 기본법 시행일",
-            "ai 기본법 내용",
-            "ai 기본법 규제",
-            "ai기본법 계도기간"
+            "ss라치오",
+            "라치오 문정",
+            "라치오 로마",
+            "라치오 유니폼",
+            "라치오 감독",
+            "라치오비엘",
+            "라치오날",
+            "라치오 as로마"
           ],
-          "expansionSeed": "AI기본법"
+          "expansionSeed": "라치오"
         }
       ]
     },
@@ -434,11 +440,52 @@
         {
           "id": "nate-1",
           "rank": 1,
-          "keyword": "베스티 데뷔 1위",
-          "title": "베스티 데뷔 1위",
-          "rawKeyword": "베스티 데뷔 1위",
+          "keyword": "박웅 장미자",
+          "title": "박웅",
+          "rawKeyword": "박웅",
           "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
           "priority": 100,
+          "source": "nate",
+          "expansions": [
+            "박웅현",
+            "박우열",
+            "박우영",
+            "배우박웅",
+            "박우영 배구",
+            "우리카드 박우영",
+            "박웅 장미자",
+            "박웅배우"
+          ],
+          "expansionSeed": "박웅"
+        },
+        {
+          "id": "nate-2",
+          "rank": 2,
+          "keyword": "노재원",
+          "title": "노재원",
+          "rawKeyword": "노재원",
+          "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
+          "priority": 99,
+          "source": "nate",
+          "expansions": [
+            "배우 노재원",
+            "노재원 나무위키",
+            "노재원 권은비",
+            "구성환 노재원",
+            "노재원 해병대",
+            "노재원 카이스트",
+            "노재원 오징어게임"
+          ],
+          "expansionSeed": "노재원"
+        },
+        {
+          "id": "nate-3",
+          "rank": 3,
+          "keyword": "베스티 데뷔 첫 1위",
+          "title": "베스티 데뷔 첫 1위",
+          "rawKeyword": "베스티 데뷔 첫 1위",
+          "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
+          "priority": 98,
           "source": "nate",
           "expansions": [
             "베스티 1위",
@@ -453,88 +500,44 @@
           "expansionSeed": "베스티"
         },
         {
-          "id": "nate-2",
-          "rank": 2,
-          "keyword": "박홍근 기획예산처 장관",
-          "title": "박홍근 기획예산처 장관",
-          "rawKeyword": "박홍근 기획예산처 장관",
-          "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
-          "priority": 99,
-          "source": "nate",
-          "expansions": [
-            "박홍근 장관",
-            "기획예산처 장관",
-            "박홍근이불",
-            "박홍근 서영교",
-            "행안부장관",
-            "법무부장관",
-            "장관 연금",
-            "장관 뜻"
-          ],
-          "expansionSeed": "박홍근"
-        },
-        {
-          "id": "nate-3",
-          "rank": 3,
-          "keyword": "개인정보 유출",
-          "title": "개인정보 유출",
-          "rawKeyword": "개인정보 유출",
-          "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
-          "priority": 98,
-          "source": "nate",
-          "expansions": [
-            "개인정보 유출 조회",
-            "풀무원 개인정보 유출",
-            "롯데온 개인정보 유출",
-            "개인정보 유출 보상",
-            "쿠팡 개인정보 유출",
-            "삼성증권 개인정보 유출",
-            "티빙 개인정보 유출",
-            "개인정보 유출 신고"
-          ],
-          "expansionSeed": "개인정보 유출"
-        },
-        {
           "id": "nate-4",
           "rank": 4,
-          "keyword": "각성 드라마",
-          "title": "각성",
-          "rawKeyword": "각성",
+          "keyword": "탄핵 규탄",
+          "title": "탄핵 규탄",
+          "rawKeyword": "탄핵 규탄",
           "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
           "priority": 97,
           "source": "nate",
           "expansions": [
-            "각성 드라마",
-            "각성 뜻",
-            "각성헌터 오메가혼",
-            "각성상태",
-            "드라마 각성",
-            "각서 양식",
-            "이준혁 각성",
-            "각성하다"
+            "탄핵 규탄 뜻",
+            "탄핵 규탄 집회",
+            "탄핵 규탄 시위",
+            "탄핵 규탄대회",
+            "탄핵규탄의뜻",
+            "탄핵규탄대회 언제"
           ],
-          "expansionSeed": "각성"
+          "expansionSeed": "탄핵 규탄"
         },
         {
           "id": "nate-5",
           "rank": 5,
-          "keyword": "오드리 박",
-          "title": "오드리 박",
-          "rawKeyword": "오드리 박",
+          "keyword": "미스터 트롯4",
+          "title": "미스터 트롯4",
+          "rawKeyword": "미스터 트롯4",
           "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
           "priority": 96,
           "source": "nate",
           "expansions": [
-            "오드리박",
-            "오드리박 국적",
-            "배구선수 오드리박",
-            "오드리박 나무위키",
-            "오드리바게트",
-            "오드리박 연봉",
-            "여자배구 오드리박",
-            "ibk 오드리박"
+            "미스터트롯4",
+            "미스터 트롯40방영일자",
+            "미스터트롯4 참가자명단",
+            "미스터트롯4 참가자",
+            "미스터트롯4방송날짜",
+            "미스터트롯4 심사위원",
+            "미스터트롯4 나무위키",
+            "미스터트롯4 방청"
           ],
-          "expansionSeed": "오드리 박"
+          "expansionSeed": "미스터 트롯4"
         }
       ]
     },
@@ -1501,7 +1504,7 @@
               "제15차 한-국제원자력기구(IAEA) 고위급 정책협의회 개최"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-18T16:32:44.663Z"
+            "collectedAt": "2026-12-18T20:51:57.999Z"
           }
         },
         {
@@ -1552,7 +1555,7 @@
               "한성숙 국무총리 주재 생명지킴 유공 지방정부 포상 수여식 및 자살예방 우"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-18T16:32:44.663Z"
+            "collectedAt": "2026-12-18T20:51:57.999Z"
           }
         },
         {
@@ -1603,7 +1606,7 @@
               "일본 국가안전보장전략의 독도 기술에 대한 외교부 대변인 논평"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-18T16:32:44.663Z"
+            "collectedAt": "2026-12-18T20:51:57.999Z"
           }
         },
         {
@@ -1654,7 +1657,7 @@
               "2026년 제59차 위원회 결과"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-18T16:32:44.663Z"
+            "collectedAt": "2026-12-18T20:51:57.999Z"
           }
         },
         {
@@ -1705,7 +1708,7 @@
               "「모두의 AI」 국민적 관심과 참여 속에 첫걸음"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-18T16:32:44.663Z"
+            "collectedAt": "2026-12-18T20:51:57.999Z"
           }
         },
         {
@@ -1756,7 +1759,7 @@
               "「함안 아라가야」 여섯 번째 고도(古都)로 지정된다"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-18T16:32:44.663Z"
+            "collectedAt": "2026-12-18T20:51:57.999Z"
           }
         },
         {
@@ -1807,7 +1810,7 @@
               "법무부 주한 아세안 대사단과 인적교류 협력 강화"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-18T16:32:44.663Z"
+            "collectedAt": "2026-12-18T20:51:57.999Z"
           }
         },
         {
@@ -1858,7 +1861,7 @@
               "(참고자료)철강산업 위기 확산 방지를 위해 인천 제물포구를 산업위기 선제"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-18T16:32:44.663Z"
+            "collectedAt": "2026-12-18T20:51:57.999Z"
           }
         },
         {
@@ -1909,7 +1912,7 @@
               "(참고) 「(약칭)초광역특구법 관련 원포인트 사회적 대화」 제15차 실무"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-18T16:32:44.663Z"
+            "collectedAt": "2026-12-18T20:51:57.999Z"
           }
         },
         {
@@ -1959,8 +1962,8 @@
             "headlines": [
               "위례과천선&middot;CTX 민자철도사업 추진 본격화"
             ],
-            "extraction": "search-card",
-            "collectedAt": "2026-12-18T16:32:44.663Z"
+            "extraction": "playwright",
+            "collectedAt": "2026-12-18T20:51:57.999Z"
           }
         }
       ]
@@ -1991,8 +1994,8 @@
             "오랭관"
           ],
           "expansionSeed": "오래",
-          "ago": "39분 전",
-          "agoMinutes": 39,
+          "ago": "4시간 전",
+          "agoMinutes": 240,
           "publishedLabel": "2026-12-18T15:51:30.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121900391988313_1.jpg",
           "insight": {
@@ -2024,7 +2027,7 @@
               "오래 걸렸네..김재중, 18년만 '가요대축제' 소감 \"공중파 언급 감사\""
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-18T16:32:44.663Z"
+            "collectedAt": "2026-12-18T20:51:57.999Z"
           }
         },
         {
@@ -2049,8 +2052,8 @@
             "4년제 대학 순위"
           ],
           "expansionSeed": "김준수",
-          "ago": "56분 전",
-          "agoMinutes": 56,
+          "ago": "5시간 전",
+          "agoMinutes": 300,
           "publishedLabel": "2026-12-18T15:34:38.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121900243413015_1.jpg",
           "insight": {
@@ -2082,7 +2085,7 @@
               "김준수, 4년 만의 뮤지컬 콘서트 앞두고 반려견 츄와 근황 공개"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-18T16:32:44.663Z"
+            "collectedAt": "2026-12-18T20:51:57.999Z"
           }
         },
         {
@@ -2107,8 +2110,8 @@
             "이청아 안경"
           ],
           "expansionSeed": "이청아",
-          "ago": "1시간 전",
-          "agoMinutes": 60,
+          "ago": "5시간 전",
+          "agoMinutes": 300,
           "publishedLabel": "2026-12-18T15:26:00.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121823193229981_1.jpg",
           "insight": {
@@ -2140,7 +2143,7 @@
               "'교통사고 활동 중단' 이청아 \"근육 6kg 벌크업\" 회복 모습 보니"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-18T16:32:44.663Z"
+            "collectedAt": "2026-12-18T20:51:57.999Z"
           }
         },
         {
@@ -2165,8 +2168,8 @@
             "구성환 돈까스"
           ],
           "expansionSeed": "구성환",
-          "ago": "1시간 전",
-          "agoMinutes": 60,
+          "ago": "5시간 전",
+          "agoMinutes": 300,
           "publishedLabel": "2026-12-18T15:24:26.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121900080481157_1.jpg",
           "insight": {
@@ -2198,7 +2201,7 @@
               "46세 구성환, 아침부터 약만 한 움큼..혈압약에 식도염약까지 \"먹는 걸 조절하라고\""
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-18T16:32:44.663Z"
+            "collectedAt": "2026-12-18T20:51:57.999Z"
           }
         },
         {
@@ -2223,8 +2226,8 @@
             "김민교"
           ],
           "expansionSeed": "김민",
-          "ago": "1시간 전",
-          "agoMinutes": 60,
+          "ago": "5시간 전",
+          "agoMinutes": 300,
           "publishedLabel": "2026-12-18T15:07:59.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121823061648685_1.jpg",
           "insight": {
@@ -2256,7 +2259,7 @@
               "김민, 뇌경색으로 떠난 父 떠올리며 눈물..\"뭘 해도 잘했던 아빠\""
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-18T16:32:44.663Z"
+            "collectedAt": "2026-12-18T20:51:57.999Z"
           }
         },
         {
@@ -2281,8 +2284,8 @@
             "마크 nct"
           ],
           "expansionSeed": "라식",
-          "ago": "1시간 전",
-          "agoMinutes": 60,
+          "ago": "5시간 전",
+          "agoMinutes": 300,
           "publishedLabel": "2026-12-18T15:00:21.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121822082052762_1.jpg",
           "insight": {
@@ -2314,7 +2317,7 @@
               "\"데뷔 7~8년차 첫 휴가 4일\"..'NCT 탈퇴' 마크 \"지금도 라식 못 했다\""
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-18T16:32:44.663Z"
+            "collectedAt": "2026-12-18T20:51:57.999Z"
           }
         },
         {
@@ -2371,7 +2374,7 @@
               "'산불 진화' 김민, 도지사 표창 받고 담담 심경 \"누구라도 그렇게 했을 것\""
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-18T16:32:44.663Z"
+            "collectedAt": "2026-12-18T20:51:57.999Z"
           }
         },
         {
@@ -2428,7 +2431,7 @@
               "\"다른 팀에 잘하는 보컬\"..스윗소로우, 데뷔 전 케이윌 소문 공개"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-18T16:32:44.663Z"
+            "collectedAt": "2026-12-18T20:51:57.999Z"
           }
         },
         {
@@ -2485,7 +2488,7 @@
               "성시경 \"그냥 얘기하지 않는 게 좋다\"..스윗소로우와 '늙크크' 입담"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-18T16:32:44.663Z"
+            "collectedAt": "2026-12-18T20:51:57.999Z"
           }
         },
         {
@@ -2542,11 +2545,11 @@
               "장나라, 권해효에 15년 전에도 당했다..혼인 무효 판결에 또다시 참담"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-18T16:32:44.663Z"
+            "collectedAt": "2026-12-18T20:51:57.999Z"
           }
         }
       ]
     }
   ],
-  "updatedAt": "2026-12-18T16:35:03.048Z"
+  "updatedAt": "2026-12-18T20:54:07.210Z"
 }
