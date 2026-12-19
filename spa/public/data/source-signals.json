@@ -8,212 +8,212 @@
         {
           "id": "naver-1",
           "rank": 1,
-          "keyword": "대학가 조희대 탄핵 규탄",
-          "title": "대학가 조희대 탄핵 규탄",
-          "rawKeyword": "대학가 조희대 탄핵 규탄",
+          "keyword": "이재명 트럼프 대통령",
+          "title": "이재명 트럼프 대통령",
+          "rawKeyword": "이재명 트럼프 대통령",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 100,
           "source": "naver",
           "expansions": [
-            "조희대 탄핵 이유",
-            "조희대 탄핵",
-            "조희대 탄핵안",
-            "탄핵규탄 뜻",
-            "탄핵규탄",
-            "조희대 대법원장",
-            "조희대 나무위키",
-            "조희대 윤석열"
+            "이재명 대통령",
+            "이재명 대통령 임기",
+            "트럼프 이재명",
+            "이재명 지지율",
+            "이재명 탄핵",
+            "이재명 임기",
+            "이재명 재판",
+            "이재명 형"
           ],
-          "expansionSeed": "조희대"
+          "expansionSeed": "이재명"
         },
         {
           "id": "naver-2",
           "rank": 2,
-          "keyword": "트롯뮤직어워즈 2026 레드카펫 참석자들",
-          "title": "트롯뮤직어워즈 2026 레드카펫 참석자들",
-          "rawKeyword": "트롯뮤직어워즈 2026 레드카펫 참석자들",
+          "keyword": "한미 정상 대화",
+          "title": "한미 정상 대화",
+          "rawKeyword": "한미 정상 대화",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 99,
           "source": "naver",
           "expansions": [
-            "2026 최저시급",
-            "2026년 띠",
-            "2026년 달력",
-            "2026 가요대축제",
-            "2026 aaa",
-            "2026 근로장려금",
-            "2026 가요대전",
-            "2026 골든글러브"
+            "한미정상회담",
+            "한미약품",
+            "한미반도체",
+            "한미반도체 주가",
+            "한미사이언스",
+            "한미약품 주가",
+            "한미약품 에페",
+            "대화숯불가든"
           ],
-          "expansionSeed": "2026"
+          "expansionSeed": "한미"
         },
         {
           "id": "naver-3",
           "rank": 3,
-          "keyword": "베스티 4900일 만에 1위.",
-          "title": "베스티 4900일 만에 1위.",
-          "rawKeyword": "베스티 4900일 만에 1위.",
+          "keyword": "한은 지방이전 반발",
+          "title": "한은 지방이전 반발",
+          "rawKeyword": "한은 지방이전 반발",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 98,
           "source": "naver",
           "expansions": [
-            "베스티 다혜",
-            "베스티 연예의조건",
-            "베스티 혜연",
-            "베스티 해령",
-            "베스티 나무위키",
-            "베스티 유지",
-            "베스티 역주행",
-            "베스티 멤버"
+            "한은 지방이전",
+            "공공기관 지방이전",
+            "2차 지방이전 발표",
+            "지방이전 발표",
+            "한국은행 지방이전",
+            "2차 지방이전",
+            "공기업 지방이전",
+            "농협 지방이전"
           ],
-          "expansionSeed": "베스티"
+          "expansionSeed": "지방이전"
         },
         {
           "id": "naver-4",
           "rank": 4,
-          "keyword": "트럼프",
-          "title": "트럼프",
-          "rawKeyword": "트럼프",
+          "keyword": "한국배구연맹",
+          "title": "한국배구연맹",
+          "rawKeyword": "한국배구연맹",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 97,
           "source": "naver",
           "expansions": [
-            "트럼프 임기",
-            "트럼프 탄핵",
-            "트럼프 나무위키",
-            "트럼프 이란",
-            "트럼프 김정은",
-            "트럼프 젠슨황",
-            "트럼프카드",
-            "이재명 트럼프"
+            "한국배구연맹 홈페이지",
+            "한국배구연맹 티켓",
+            "한국배구연맹 예매",
+            "한국배구연맹 채용",
+            "한국배구연맹 kovo",
+            "한국배구연맹 티켓 예매",
+            "한국배구연맹전화번호",
+            "한국배구연맹예매처"
           ],
-          "expansionSeed": "트럼프"
+          "expansionSeed": "한국배구연맹"
         },
         {
           "id": "naver-5",
           "rank": 5,
-          "keyword": "일본 비핵 3원칙 유지",
-          "title": "일본 비핵 3원칙 유지",
-          "rawKeyword": "일본 비핵 3원칙 유지",
-          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 96,
-          "source": "naver",
-          "expansions": [
-            "비핵3원칙",
-            "일본 환율",
-            "일본 항공권",
-            "일본 날씨",
-            "일본 여행",
-            "일본 오사카",
-            "일본 나고야",
-            "일본 마운자로"
-          ],
-          "expansionSeed": "일본"
-        },
-        {
-          "id": "naver-6",
-          "rank": 6,
           "keyword": "굿파트너 2",
           "title": "굿파트너 2",
           "rawKeyword": "굿파트너 2",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 95,
+          "priority": 96,
           "source": "naver",
           "expansions": [
-            "굿파트너 2회 등장인물",
             "굿파트너 2 시간",
             "굿파트너 2화",
             "굿파트너 2 10회 줄거리",
             "굿파트너 2화 배우",
             "굿파트너 2화 줄거리",
             "굿파트너 2 한변",
-            "굿파트너 2화 조연"
+            "굿파트너 2화 조연",
+            "굿파트너 2회"
           ],
           "expansionSeed": "굿파트너 2"
         },
         {
+          "id": "naver-6",
+          "rank": 6,
+          "keyword": "천소윤 치어리더 귀여워요",
+          "title": "천소윤 치어리더 귀여워요",
+          "rawKeyword": "천소윤 치어리더 귀여워요",
+          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
+          "priority": 95,
+          "source": "naver",
+          "expansions": [
+            "천소윤 치어리더",
+            "천소윤 나무위키",
+            "귀여워요 영어",
+            "귀여워요 일본어로",
+            "귀여워요 뜻",
+            "치어리더 갤러리",
+            "이주은 치어리더",
+            "하지원 치어리더"
+          ],
+          "expansionSeed": "천소윤"
+        },
+        {
           "id": "naver-7",
           "rank": 7,
-          "keyword": "선관위 특검 구속영장",
-          "title": "선관위 특검 구속영장",
-          "rawKeyword": "선관위 특검 구속영장",
+          "keyword": "2025 kbs 연예대상",
+          "title": "2025 kbs 연예대상",
+          "rawKeyword": "2025 kbs 연예대상",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 94,
           "source": "naver",
           "expansions": [
-            "선관위 특검",
-            "선관위 자살",
-            "선관위 직원 사망",
-            "선관위 부정선거",
-            "중앙선관위",
-            "여주 선관위",
-            "선관위원장",
-            "강동구선관위"
+            "2025 kbs 연예대상 후보",
+            "2025 kbs 연예대상 수상자",
+            "2025 KBS 연예대상 수상 정보",
+            "2025 kbs 연예대상 mc",
+            "2025 kbs 연예대상 방청신청",
+            "2025 kbs 연예대상 대상",
+            "2025 kbs 연예대상 사회",
+            "2025 kbs 연예대상 라인업"
           ],
-          "expansionSeed": "선관위"
+          "expansionSeed": "2025 kbs 연예대상"
         },
         {
           "id": "naver-8",
           "rank": 8,
-          "keyword": "이태성 류효영 커플 탄생",
-          "title": "이태성 류효영 커플 탄생",
-          "rawKeyword": "이태성 류효영 커플 탄생",
+          "keyword": "북한 노동당 전원회의",
+          "title": "북한 노동당 전원회의",
+          "rawKeyword": "북한 노동당 전원회의",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 93,
           "source": "naver",
           "expansions": [
-            "이태성 류효영",
-            "류효영 이태성",
-            "이태성 자녀",
-            "이태성 아이",
-            "배우이태성",
-            "이태성 프로필",
-            "이태성 나무위키",
-            "이태성 수의사"
+            "북한 노동당",
+            "노동당사",
+            "철원 노동당사",
+            "민주노동당",
+            "조선노동당",
+            "남조선노동당",
+            "노동당 로고",
+            "노동당 깃발"
           ],
-          "expansionSeed": "이태성"
+          "expansionSeed": "노동당"
         },
         {
           "id": "naver-9",
           "rank": 9,
-          "keyword": "통상본부장 방미 비관세장벽 논의",
-          "title": "통상본부장 방미 비관세장벽 논의",
-          "rawKeyword": "통상본부장 방미 비관세장벽 논의",
+          "keyword": "임찬규 오늘 결혼",
+          "title": "임찬규 오늘 결혼",
+          "rawKeyword": "임찬규 오늘 결혼",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 92,
           "source": "naver",
           "expansions": [
-            "김현종 통상본부장",
-            "비관세장벽 정의",
-            "비관세장벽 수출보조금",
-            "가수 방미",
-            "방미통위",
-            "비관세 장벽 종류",
-            "비관세 장벽 사례",
-            "방민아"
+            "임찬규 결혼식",
+            "임찬규 손새은",
+            "임찬규 fa",
+            "임찬규 나무위키",
+            "임찬규 연봉",
+            "임찬규 손세은",
+            "임찬규 손나은",
+            "임찬규 계약"
           ],
-          "expansionSeed": "통상본부장"
+          "expansionSeed": "임찬규"
         },
         {
           "id": "naver-10",
           "rank": 10,
-          "keyword": "라치오",
-          "title": "라치오",
-          "rawKeyword": "라치오",
+          "keyword": "이현중",
+          "title": "이현중",
+          "rawKeyword": "이현중",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 91,
           "source": "naver",
           "expansions": [
-            "ss라치오",
-            "라치오 문정",
-            "라치오 로마",
-            "라치오 유니폼",
-            "라치오 감독",
-            "라치오비엘",
-            "라치오날",
-            "라치오 as로마"
+            "농구 이현중",
+            "이현중 g리그",
+            "이현중 nba",
+            "이현중 나무위키",
+            "이현중학교",
+            "이현중 일정",
+            "이현중 경기일정",
+            "이현주 에이프릴"
           ],
-          "expansionSeed": "라치오"
+          "expansionSeed": "이현중"
         }
       ]
     },
@@ -224,212 +224,212 @@
         {
           "id": "daum-1",
           "rank": 1,
-          "keyword": "비서진 장한나 사장",
-          "title": "비서진 장한나 사장",
-          "rawKeyword": "비서진 장한나 사장",
+          "keyword": "윤석화 별세 1주기",
+          "title": "윤석화 별세 1주기",
+          "rawKeyword": "윤석화 별세 1주기",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
           "priority": 100,
+          "source": "daum",
+          "expansions": [
+            "윤석화 별세",
+            "배우윤석화",
+            "윤석화유치원",
+            "1주기 뜻",
+            "1주기 제사",
+            "1주기 꽃",
+            "1주기 제사상",
+            "1주기 추모방법"
+          ],
+          "expansionSeed": "윤석화"
+        },
+        {
+          "id": "daum-2",
+          "rank": 2,
+          "keyword": "트럼프 주한미군 철수 압박",
+          "title": "트럼프 주한미군 철수 압박",
+          "rawKeyword": "트럼프 주한미군 철수 압박",
+          "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
+          "priority": 99,
+          "source": "daum",
+          "expansions": [
+            "주한미군 철수",
+            "트럼프 주한미군",
+            "트럼프 임기",
+            "트럼프 탄핵",
+            "트럼프 나무위키",
+            "트럼프 이란",
+            "트럼프카드",
+            "트럼프 김정은"
+          ],
+          "expansionSeed": "트럼프"
+        },
+        {
+          "id": "daum-3",
+          "rank": 3,
+          "keyword": "비서진 장한나 연애 경험 고백",
+          "title": "비서진 장한나 연애 경험 고백",
+          "rawKeyword": "비서진 장한나 연애 경험 고백",
+          "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
+          "priority": 98,
           "source": "daum",
           "expansions": [
             "비서진 장한나",
             "예술의전당 장한나",
             "장한나 가족",
+            "장한나 나무위키",
             "장한나 첼로",
             "장한나 예술의전당",
             "비서진 시즌2",
-            "무엇이든 해줄지니 - 비서진",
-            "비서진 재방송"
+            "무엇이든 해줄지니 - 비서진"
           ],
           "expansionSeed": "장한나"
         },
         {
-          "id": "daum-2",
-          "rank": 2,
-          "keyword": "나 혼자 산다 노재원 구성환",
-          "title": "나 혼자 산다 노재원 구성환",
-          "rawKeyword": "나 혼자 산다 노재원 구성환",
-          "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
-          "priority": 99,
-          "source": "daum",
-          "expansions": [
-            "나혼자산다 구성환",
-            "구성환 노재원",
-            "배우 노재원",
-            "노재원 나무위키",
-            "노재원 권은비",
-            "노재원 해병대",
-            "노재원 카이스트",
-            "노재원 오징어게임"
-          ],
-          "expansionSeed": "노재원"
-        },
-        {
-          "id": "daum-3",
-          "rank": 3,
-          "keyword": "일본 지진",
-          "title": "일본 지진",
-          "rawKeyword": "일본 지진",
-          "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
-          "priority": 98,
-          "source": "daum",
-          "expansions": [
-            "일본 지진 예측",
-            "일본 지진 오사카",
-            "일본 지진 9.0",
-            "일본 지진 안전 도시",
-            "최근 일본 지진",
-            "일본 지진 어플",
-            "일본 지진판",
-            "일본 지진대"
-          ],
-          "expansionSeed": "일본 지진"
-        },
-        {
           "id": "daum-4",
           "rank": 4,
-          "keyword": "홍보하러 온 건 맞는데 설현",
-          "title": "홍보하러 온 건 맞는데 설현",
-          "rawKeyword": "홍보하러 온 건 맞는데 설현",
+          "keyword": "한혜진 축구 수업",
+          "title": "한혜진 축구 수업",
+          "rawKeyword": "한혜진 축구 수업",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
           "priority": 97,
           "source": "daum",
           "expansions": [
-            "홍보하러 온 건 맞는데",
-            "설현 나락",
-            "설현 나무위키",
-            "설현 근황",
-            "aoa 설현",
-            "설현 포즈",
-            "설현 입간판",
-            "설현아역"
+            "한혜진 가수",
+            "한혜진 기성용",
+            "한혜진 형부",
+            "한혜진 나무위키",
+            "한혜진 모델",
+            "한혜진 옷",
+            "기성용 한혜진",
+            "한혜진 자매"
           ],
-          "expansionSeed": "홍보하러"
+          "expansionSeed": "한혜진"
         },
         {
           "id": "daum-5",
           "rank": 5,
-          "keyword": "차승원 차줌마 별명 발언",
-          "title": "차승원 차줌마 별명 발언",
-          "rawKeyword": "차승원 차줌마 별명 발언",
+          "keyword": "고려대생 총회",
+          "title": "고려대생 총회",
+          "rawKeyword": "고려대생 총회",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
           "priority": 96,
           "source": "daum",
           "expansions": [
-            "차승원 나무위키",
-            "차승원 와이프",
-            "차승원 영화",
-            "차승원 자녀",
-            "차승원 드라마",
-            "차승원 성대모사",
-            "차승원 어느날",
-            "차승원 샐러드"
+            "고려대생수",
+            "총회 뜻",
+            "학생총회",
+            "고려대 학생총회",
+            "고대 학생총회",
+            "고려대 총회",
+            "고대 총회",
+            "주주총회"
           ],
-          "expansionSeed": "차승원"
+          "expansionSeed": "고려대생"
         },
         {
           "id": "daum-6",
           "rank": 6,
-          "keyword": "더시즌즈 곽진언 성시경 디스랩",
-          "title": "더시즌즈 곽진언 성시경 디스랩",
-          "rawKeyword": "더시즌즈 곽진언 성시경 디스랩",
+          "keyword": "홋카이도",
+          "title": "홋카이도",
+          "rawKeyword": "홋카이도",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
           "priority": 95,
           "source": "daum",
           "expansions": [
-            "더시즌즈 성시경",
-            "성시경 더시즌즈",
-            "곽진언 나무위키",
-            "곽진언 동생",
-            "곽진언 노래",
-            "곽진언 슈스케",
-            "곽진언 랩",
-            "곽진언 mbti"
+            "홋카이도 날씨",
+            "홋카이도 항공권",
+            "홋카이도 여행",
+            "홋카이도 삿포로",
+            "홋카이도 지진",
+            "홋카이도 지도",
+            "홋카이도 패키지",
+            "홋카이도랩"
           ],
-          "expansionSeed": "곽진언"
+          "expansionSeed": "홋카이도"
         },
         {
           "id": "daum-7",
           "rank": 7,
-          "keyword": "LG 박민 보상선수 지명",
-          "title": "LG 박민 보상선수 지명",
-          "rawKeyword": "LG 박민 보상선수 지명",
+          "keyword": "이혜영 40억 채무 공방",
+          "title": "이혜영 40억 채무 공방",
+          "rawKeyword": "이혜영 40억 채무 공방",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
           "priority": 94,
           "source": "daum",
           "expansions": [
-            "LG 트윈스",
-            "지명 뜻",
-            "지명수배",
-            "지명타자",
-            "지명원",
-            "선경지명뜻",
-            "지명고",
-            "지명성"
+            "이혜영 40억",
+            "이혜영 배우",
+            "이혜영 나무위키",
+            "이혜영 이상민 빚",
+            "이혜영 부재훈",
+            "이혜영 빚",
+            "이혜영 리즈",
+            "이혜영 자녀"
           ],
-          "expansionSeed": "LG"
+          "expansionSeed": "이혜영"
         },
         {
           "id": "daum-8",
           "rank": 8,
-          "keyword": "가족계획 시즌2 박병은 합류",
-          "title": "가족계획 시즌2 박병은 합류",
-          "rawKeyword": "가족계획 시즌2 박병은 합류",
+          "keyword": "김용건 나이",
+          "title": "김용건 나이",
+          "rawKeyword": "김용건 나이",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
           "priority": 93,
           "source": "daum",
           "expansions": [
-            "가족계획 시즌2",
-            "가족계획 시즌1",
-            "가족계획 류승범",
-            "가족계획 등장인물",
-            "가족계획 ott",
-            "가족계획2",
-            "가족계획1",
-            "가족계획 결말"
+            "김용건 와이프",
+            "김용건 늦둥이",
+            "김용건 나무위키",
+            "김용건 전와이프",
+            "김용건 족보",
+            "김용건 하정우",
+            "김용건 황보라",
+            "김용건 박정수"
           ],
-          "expansionSeed": "가족계획"
+          "expansionSeed": "김용건"
         },
         {
           "id": "daum-9",
           "rank": 9,
-          "keyword": "송혜교 파트2 공개",
-          "title": "송혜교 파트2 공개",
-          "rawKeyword": "송혜교 파트2 공개",
+          "keyword": "그냥사람친구 한지민",
+          "title": "그냥사람친구 한지민",
+          "rawKeyword": "그냥사람친구 한지민",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
           "priority": 92,
           "source": "daum",
           "expansions": [
-            "송혜교 공유",
-            "송혜교 나무위키",
-            "송혜교 송중기",
-            "송혜교 드라마",
-            "송혜교 단발",
-            "송혜교 리즈",
-            "송혜교 화장품",
-            "공유 송혜교"
+            "그냥사람친구 한지민 옷",
+            "그냥사람친구 한지민 자켓",
+            "그냥사람친구 한지민 가방",
+            "그냥사람친구 한지민 목걸이",
+            "그냥사람친구 한지민 모자",
+            "그냥사람친구 한지민 니트",
+            "그냥사람친구 한지민 백팩",
+            "그냥사람친구 한지민 반지"
           ],
-          "expansionSeed": "송혜교"
+          "expansionSeed": "그냥사람친구 한지민"
         },
         {
           "id": "daum-10",
           "rank": 10,
-          "keyword": "고흥군 장애인복지위원회 위촉식",
-          "title": "고흥군 장애인복지위원회 위촉식",
-          "rawKeyword": "고흥군 장애인복지위원회 위촉식",
+          "keyword": "정은채 김충재 결별",
+          "title": "정은채 김충재 결별",
+          "rawKeyword": "정은채 김충재 결별",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
           "priority": 91,
           "source": "daum",
           "expansions": [
-            "고흥군청",
-            "고흥군 날씨",
-            "고흥군 기본소득",
-            "고흥군 인구",
-            "고흥군수",
-            "고흥군의회",
-            "고흥군청 홈페이지",
-            "고흥군민신문"
+            "정은채 김충재",
+            "김충재 정은채",
+            "정은채 나무위키",
+            "정은채 배우",
+            "정은채 가방",
+            "배우 정은채",
+            "정은채 사주",
+            "정은채 갤러리"
           ],
-          "expansionSeed": "고흥군"
+          "expansionSeed": "정은채"
         }
       ]
     },
@@ -440,104 +440,107 @@
         {
           "id": "nate-1",
           "rank": 1,
-          "keyword": "박웅 장미자",
-          "title": "박웅",
-          "rawKeyword": "박웅",
+          "keyword": "이재명 트럼프 대통령",
+          "title": "이재명 트럼프 대통령",
+          "rawKeyword": "이재명 트럼프 대통령",
           "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
           "priority": 100,
           "source": "nate",
           "expansions": [
-            "박웅현",
-            "박우열",
-            "박우영",
-            "배우박웅",
-            "박우영 배구",
-            "우리카드 박우영",
-            "박웅 장미자",
-            "박웅배우"
+            "이재명 대통령",
+            "이재명 대통령 임기",
+            "트럼프 이재명",
+            "이재명 지지율",
+            "이재명 탄핵",
+            "이재명 임기",
+            "이재명 재판",
+            "이재명 형"
           ],
-          "expansionSeed": "박웅"
+          "expansionSeed": "이재명"
         },
         {
           "id": "nate-2",
           "rank": 2,
-          "keyword": "노재원",
-          "title": "노재원",
-          "rawKeyword": "노재원",
+          "keyword": "굿파트너 2",
+          "title": "굿파트너 2",
+          "rawKeyword": "굿파트너 2",
           "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
           "priority": 99,
           "source": "nate",
           "expansions": [
-            "배우 노재원",
-            "노재원 나무위키",
-            "노재원 권은비",
-            "구성환 노재원",
-            "노재원 해병대",
-            "노재원 카이스트",
-            "노재원 오징어게임"
+            "굿파트너 2 시간",
+            "굿파트너 2화",
+            "굿파트너 2 10회 줄거리",
+            "굿파트너 2화 배우",
+            "굿파트너 2화 줄거리",
+            "굿파트너 2 한변",
+            "굿파트너 2화 조연",
+            "굿파트너 2회"
           ],
-          "expansionSeed": "노재원"
+          "expansionSeed": "굿파트너 2"
         },
         {
           "id": "nate-3",
           "rank": 3,
-          "keyword": "베스티 데뷔 첫 1위",
-          "title": "베스티 데뷔 첫 1위",
-          "rawKeyword": "베스티 데뷔 첫 1위",
+          "keyword": "트럼프 무역적자 주한미군",
+          "title": "트럼프 무역적자 주한미군",
+          "rawKeyword": "트럼프 무역적자 주한미군",
           "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
           "priority": 98,
           "source": "nate",
           "expansions": [
-            "베스티 1위",
-            "베스티 다혜",
-            "베스티 연예의조건",
-            "베스티 혜연",
-            "베스티 해령",
-            "베스티 나무위키",
-            "베스티 유지",
-            "베스티 역주행"
+            "트럼프 주한미군",
+            "트럼프 임기",
+            "트럼프 탄핵",
+            "트럼프 나무위키",
+            "트럼프 이란",
+            "트럼프카드",
+            "트럼프 김정은",
+            "트럼프 젠슨황"
           ],
-          "expansionSeed": "베스티"
+          "expansionSeed": "트럼프"
         },
         {
           "id": "nate-4",
           "rank": 4,
-          "keyword": "탄핵 규탄",
-          "title": "탄핵 규탄",
-          "rawKeyword": "탄핵 규탄",
+          "keyword": "천소윤 치어리더",
+          "title": "천소윤 치어리더",
+          "rawKeyword": "천소윤 치어리더",
           "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
           "priority": 97,
           "source": "nate",
           "expansions": [
-            "탄핵 규탄 뜻",
-            "탄핵 규탄 집회",
-            "탄핵 규탄 시위",
-            "탄핵 규탄대회",
-            "탄핵규탄의뜻",
-            "탄핵규탄대회 언제"
+            "천소윤 치어리더",
+            "천소윤 나무위키",
+            "치어리더 갤러리",
+            "이주은 치어리더",
+            "하지원 치어리더",
+            "치어리더 순위",
+            "치어리더 하지원",
+            "최희원 치어리더"
           ],
-          "expansionSeed": "탄핵 규탄"
+          "expansionSeed": "천소윤"
         },
         {
           "id": "nate-5",
           "rank": 5,
-          "keyword": "미스터 트롯4",
-          "title": "미스터 트롯4",
-          "rawKeyword": "미스터 트롯4",
+          "keyword": "임찬규 오늘 결혼",
+          "title": "임찬규 오늘 결혼",
+          "rawKeyword": "임찬규 오늘 결혼",
           "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
           "priority": 96,
           "source": "nate",
           "expansions": [
-            "미스터트롯4",
-            "미스터 트롯40방영일자",
-            "미스터트롯4 참가자명단",
-            "미스터트롯4 참가자",
-            "미스터트롯4방송날짜",
-            "미스터트롯4 심사위원",
-            "미스터트롯4 나무위키",
-            "미스터트롯4 방청"
+            "임찬규 결혼식",
+            "임찬규 손새은",
+            "임찬규 fa",
+            "임찬규 나무위키",
+            "임찬규 연봉",
+            "임찬규 손세은",
+            "임찬규 손나은",
+            "임찬규 계약"
           ],
-          "expansionSeed": "미스터 트롯4"
+          "expansionSeed": "임찬규"
         }
       ]
     },
@@ -1459,22 +1462,73 @@
         {
           "id": "policy-1",
           "rank": 1,
+          "keyword": "국방부 일 국가안전보장전략 독도 영유권 기술 관련 항의",
+          "title": "국방부 일 국가안전보장전략 독도 영유권 기술 관련 항의",
+          "rawKeyword": "국방부 일 국가안전보장전략 독도 영유권 기술 관련 항의",
+          "description": "2026.12.19 공식 발표 · □ 국방부 류윤상 국제정책관 직무대리는 12월 18일(금), 일본 국가안전보장전략에 우리의 고유 영토인 독도를 양국 간 분쟁지역으로 기술한 것에 대해 주한 방위주재관(나가요시 타케시 항공자위대 자위관)을 국방부로 초치하여 강력히 항의하였다.□ 또한, 독도에는 영유권 분쟁이 존재하지 않으",
+          "priority": 100,
+          "source": "policy",
+          "officialUrl": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794559&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-19&endDate=2026-12-19&srchWord=&period=",
+          "expansions": [
+            "국방부 나라배움터",
+            "국방부장관",
+            "국방부 홈페이지",
+            "국방부 대변인",
+            "국방부 채용",
+            "역대 국방부장관",
+            "전 국방부장관",
+            "국방부 이전"
+          ],
+          "expansionSeed": "국방부",
+          "insight": {
+            "titles": {
+              "seo": "국방부 일 국가안전보장전략 독도 영유권 기술 관련 항의 최신 이슈와 핵심 내용 정리",
+              "home": "국방부 일 국가안전보장전략 독도 영유권 기술 관련 항의, 국방부 일 국가안전보장전략 독도 영유권 기술 관련 항의 관련 확인할 점",
+              "topic": "국방부 일 국가안전보장전략 독도 영유권 기술 관련 항의",
+              "topicGroup": "정책 실시간 검색어"
+            },
+            "facts": [
+              {
+                "text": "2026.12.19 공식 발표 · □ 국방부 류윤상 국제정책관 직무대리는 12월 18일(금), 일본 국가안전보장전략에 우리의 고유 영토인 독도를 양국 간 분쟁지역으로 기술한 것에 대해 주한 방위주재관(나가요시 타케시 항공자위대 자위관)을 국방부로 초치하여 강력히 항의하였다.□ 또한, 독도에는 영유권 분쟁이 존재하지 않으",
+                "sourceIndex": 0
+              }
+            ],
+            "links": [
+              {
+                "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794559&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-19&endDate=2026-12-19&srchWord=&period=",
+                "press": "대한민국 정책브리핑"
+              }
+            ],
+            "images": [],
+            "press": [
+              "대한민국 정책브리핑"
+            ],
+            "headlines": [
+              "국방부 일 국가안전보장전략 독도 영유권 기술 관련 항의"
+            ],
+            "extraction": "playwright",
+            "collectedAt": "2026-12-19T00:11:20.117Z"
+          }
+        },
+        {
+          "id": "policy-2",
+          "rank": 2,
           "keyword": "제15차 한-국제원자력기구(IAEA) 고위급 정책협의회 개최",
           "title": "제15차 한-국제원자력기구(IAEA) 고위급 정책협의회 개최",
           "rawKeyword": "제15차 한-국제원자력기구(IAEA) 고위급 정책협의회 개최",
           "description": "2026.12.18 공식 발표 · 최원석 외교부 국제기구·원자력국장은 12.18.(금) 오스트리아 비엔나 국제원자력기구(IAEA) 본부에서 마시모 아파로(Massimo Aparo) IAEA 안전조치 사무차장과 제15차 한-IAEA 고위급 정책협의회(ROK-IAEA High-level Policy Consultation)",
-          "priority": 100,
+          "priority": 99,
           "source": "policy",
           "officialUrl": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794558&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-19&endDate=2026-12-19&srchWord=&period=",
           "expansions": [
-            "고위급 뜻",
             "고위급간부",
+            "고위급 뜻",
             "고위급탈북",
             "고위급 회담 뜻",
             "개최 뜻",
             "개최하다",
             "2028 G20 개최국",
-            "노는개최고양"
+            "2027 g20 개최국"
           ],
           "expansionSeed": "고위급",
           "insight": {
@@ -1504,28 +1558,28 @@
               "제15차 한-국제원자력기구(IAEA) 고위급 정책협의회 개최"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-18T20:51:57.999Z"
+            "collectedAt": "2026-12-19T00:11:20.117Z"
           }
         },
         {
-          "id": "policy-2",
-          "rank": 2,
+          "id": "policy-3",
+          "rank": 3,
           "keyword": "한성숙 국무총리 주재 생명지킴 유공 지방정부 포상 수여식 및 자살예방 우",
           "title": "한성숙 국무총리 주재 생명지킴 유공 지방정부 포상 수여식 및 자살예방 우",
           "rawKeyword": "한성숙 국무총리 주재 생명지킴 유공 지방정부 포상 수여식 및 자살예방 우",
           "description": "2026.12.18 공식 발표 · 자살사망자 줄인 지방정부에첫 정부포상, 우수정책은 전국 확산- 지난해 대비 자살률 가장 큰 폭으로 낮춘 제주(31.7%)와 대전(30.5%), 우수 정책 펼친 충북(통합안내 및 상담)과 경남 양산(CU투모로우)에 국무총리표창- 한 총리 \"주민의 삶과 가까운 지방정부의 역할이 무엇보다 중",
-          "priority": 99,
+          "priority": 98,
           "source": "policy",
           "officialUrl": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794547&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-19&endDate=2026-12-19&srchWord=&period=",
           "expansions": [
             "한성숙 국무총리",
             "자살예방교육",
             "자살예방 상담번호",
-            "자살예방센터",
             "자살예방교육 누리집",
+            "자살예방센터",
             "자살예방의날",
             "서울시자살예방센터",
-            "자살예방법"
+            "자살예방상담"
           ],
           "expansionSeed": "한성숙",
           "insight": {
@@ -1555,17 +1609,17 @@
               "한성숙 국무총리 주재 생명지킴 유공 지방정부 포상 수여식 및 자살예방 우"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-18T20:51:57.999Z"
+            "collectedAt": "2026-12-19T00:11:20.117Z"
           }
         },
         {
-          "id": "policy-3",
-          "rank": 3,
+          "id": "policy-4",
+          "rank": 4,
           "keyword": "일본 국가안전보장전략의 독도 기술에 대한 외교부 대변인 논평",
           "title": "일본 국가안전보장전략의 독도 기술에 대한 외교부 대변인 논평",
           "rawKeyword": "일본 국가안전보장전략의 독도 기술에 대한 외교부 대변인 논평",
           "description": "2026.12.18 공식 발표 · 정부는 일본 정부가 12.18.(금) 발표한 개정 「국가안전보장전략」에 역사적·지리적·국제법적으로 명백한 우리 고유의 영토인 독도에 대한 부당한 영유권 주장을 다시 포함시킨 데 대해 강력히 항의하며, 이를 즉각 철회할 것을 촉구한다. 정부는 일본 정부의 부당한 주장이 대한민국 고유 영토",
-          "priority": 98,
+          "priority": 97,
           "source": "policy",
           "officialUrl": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794546&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-19&endDate=2026-12-19&srchWord=&period=",
           "expansions": [
@@ -1606,17 +1660,17 @@
               "일본 국가안전보장전략의 독도 기술에 대한 외교부 대변인 논평"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-18T20:51:57.999Z"
+            "collectedAt": "2026-12-19T00:11:20.117Z"
           }
         },
         {
-          "id": "policy-4",
-          "rank": 4,
+          "id": "policy-5",
+          "rank": 5,
           "keyword": "2026년 제59차 위원회 결과",
           "title": "2026년 제59차 위원회 결과",
           "rawKeyword": "2026년 제59차 위원회 결과",
           "description": "2026.12.18 공식 발표 · 2026년 제59차 위원회 결과[의결 안건]가. 방송채널사용사업자 변경등록 및 변경신고에 관한 건 o 방송채널사용사업자의 변경등록 및 대표자 변경신고 등 30건의 신청에 대한 수리 여부를 심의&middot;의결했습니다. o 향후 신청 사업자의 신고 수리 통지 및 갱신등록증 교부 등 후속",
-          "priority": 97,
+          "priority": 96,
           "source": "policy",
           "officialUrl": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794544&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-19&endDate=2026-12-19&srchWord=&period=",
           "expansions": [
@@ -1626,8 +1680,8 @@
             "2026년 최저시급",
             "2026년 달력",
             "2026년 동지 날짜",
-            "2026년 해",
-            "2026년 동지 시간"
+            "2026년 동지 시간",
+            "2026년 해"
           ],
           "expansionSeed": "2026년",
           "insight": {
@@ -1657,17 +1711,17 @@
               "2026년 제59차 위원회 결과"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-18T20:51:57.999Z"
+            "collectedAt": "2026-12-19T00:11:20.117Z"
           }
         },
         {
-          "id": "policy-5",
-          "rank": 5,
+          "id": "policy-6",
+          "rank": 6,
           "keyword": "「모두의 AI」 국민적 관심과 참여 속에 첫걸음",
           "title": "「모두의 AI」 국민적 관심과 참여 속에 첫걸음",
           "rawKeyword": "「모두의 AI」 국민적 관심과 참여 속에 첫걸음",
           "description": "2026.12.18 공식 발표 · - 출시 후 3일간 일일 평균 이용자 203.3만명, 활성 이용자 63.1만 명,누적 앱 내려받기 수 120.1만 건 기록 -- 국민체험단 활용 사례 2,500여 건 접수, 오류·이용 불편 개선에 속도 -",
-          "priority": 96,
+          "priority": 95,
           "source": "policy",
           "officialUrl": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794540&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-19&endDate=2026-12-19&srchWord=&period=",
           "expansions": [
@@ -1708,17 +1762,17 @@
               "「모두의 AI」 국민적 관심과 참여 속에 첫걸음"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-18T20:51:57.999Z"
+            "collectedAt": "2026-12-19T00:11:20.117Z"
           }
         },
         {
-          "id": "policy-6",
-          "rank": 6,
+          "id": "policy-7",
+          "rank": 7,
           "keyword": "「함안 아라가야」 여섯 번째 고도(古都)로 지정된다",
           "title": "「함안 아라가야」 여섯 번째 고도(古都)로 지정된다",
           "rawKeyword": "「함안 아라가야」 여섯 번째 고도(古都)로 지정된다",
           "description": "2026.12.18 공식 발표 · 국가유산청(청장 허민)은 12월 18일 개최된 고도보존육성중앙심의위원회(이하 '고도중심위')에서 '함안 아라가야'를 신규 고도로 지정하는 안건을 의결하였다. 이에 따라 함안은 경주·부여·공주·익산·고령에 이어 우리나라의 여섯 번째 고도가 된다. * 고도(古都): 과거 우리 민족의 정치·",
-          "priority": 95,
+          "priority": 94,
           "source": "policy",
           "officialUrl": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794541&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-19&endDate=2026-12-19&srchWord=&period=",
           "expansions": [
@@ -1758,18 +1812,18 @@
             "headlines": [
               "「함안 아라가야」 여섯 번째 고도(古都)로 지정된다"
             ],
-            "extraction": "playwright",
-            "collectedAt": "2026-12-18T20:51:57.999Z"
+            "extraction": "search-card",
+            "collectedAt": "2026-12-19T00:11:20.117Z"
           }
         },
         {
-          "id": "policy-7",
-          "rank": 7,
+          "id": "policy-8",
+          "rank": 8,
           "keyword": "법무부 주한 아세안 대사단과 인적교류 협력 강화",
           "title": "법무부 주한 아세안 대사단과 인적교류 협력 강화",
           "rawKeyword": "법무부 주한 아세안 대사단과 인적교류 협력 강화",
           "description": "2026.12.18 공식 발표 · 법무부, 주한 아세안 대사단과 인적교류 협력 강화- 2027년 상반기 정례협의체 구축 MOU 체결, 대사 포럼 추진 등 논의 - 법무부(장관 이용철)는 12월 17일(목) 서울 용산구 국립중앙박물관에서 차용호 출입국·외국인정책본부장 주재로 주한 아세안 대사단(ASEAN Committee",
-          "priority": 94,
+          "priority": 93,
           "source": "policy",
           "officialUrl": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794538&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-19&endDate=2026-12-19&srchWord=&period=",
           "expansions": [
@@ -1779,8 +1833,8 @@
             "법무부 교정본부",
             "법무부 채용",
             "법무부 홈페이지",
-            "이용철 법무부장관",
-            "전 법무부장관"
+            "전 법무부장관",
+            "법무부차관"
           ],
           "expansionSeed": "법무부",
           "insight": {
@@ -1810,17 +1864,17 @@
               "법무부 주한 아세안 대사단과 인적교류 협력 강화"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-18T20:51:57.999Z"
+            "collectedAt": "2026-12-19T00:11:20.117Z"
           }
         },
         {
-          "id": "policy-8",
-          "rank": 8,
+          "id": "policy-9",
+          "rank": 9,
           "keyword": "(참고자료)철강산업 위기 확산 방지를 위해 인천 제물포구를 산업위기 선제",
           "title": "(참고자료)철강산업 위기 확산 방지를 위해 인천 제물포구를 산업위기 선제",
           "rawKeyword": "(참고자료)철강산업 위기 확산 방지를 위해 인천 제물포구를 산업위기 선제",
           "description": "2026.12.18 공식 발표 · 철강산업 위기 확산 방지를 위해 인천 제물포구를 '산업위기 선제대응지역'으로 신규 지정 산업통상부(장관 김정관)는 산업위기대응 심의위원회(위원장: 산업통상부 장관)를 개최(서면)하고, 인천 제물포구를 2026년 12월 18일부터 2028년 12월 17일까지 2년간 산업위기선제대응지역으로",
-          "priority": 93,
+          "priority": 92,
           "source": "policy",
           "officialUrl": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794543&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-19&endDate=2026-12-19&srchWord=&period=",
           "expansions": [
@@ -1861,28 +1915,28 @@
               "(참고자료)철강산업 위기 확산 방지를 위해 인천 제물포구를 산업위기 선제"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-18T20:51:57.999Z"
+            "collectedAt": "2026-12-19T00:11:20.117Z"
           }
         },
         {
-          "id": "policy-9",
-          "rank": 9,
+          "id": "policy-10",
+          "rank": 10,
           "keyword": "(참고) 「(약칭)초광역특구법 관련 원포인트 사회적 대화」 제15차 실무",
           "title": "(참고) 「(약칭)초광역특구법 관련 원포인트 사회적 대화」 제15차 실무",
           "rawKeyword": "(참고) 「(약칭)초광역특구법 관련 원포인트 사회적 대화」 제15차 실무",
           "description": "2026.12.18 공식 발표 · 고용노동부(장관 김영훈)는 12.18.(금) 이해당사자인 노 사와 관계부처가 모두 참여하는 「(약칭)초광역특구법 관련 원포인트 사회적 대화」 제15차 실무협의체(실장급)*를 개최했다고 밝혔다.* 실무협의체 참석자 (노동계) 한국노총 정책본부장, 민주노총 정책실장 (경영계) 경총 이사, ",
-          "priority": 92,
+          "priority": 91,
           "source": "policy",
           "officialUrl": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794537&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-19&endDate=2026-12-19&srchWord=&period=",
           "expansions": [
             "보안관련주",
             "양자 관련주",
-            "로봇 관련주",
-            "리벨리온 관련주",
             "양자 보안 관련주",
+            "ai보안관련주",
+            "로봇 관련주",
             "오세훈 관련주",
-            "모두의 ai 관련주",
-            "사물관련이모지"
+            "금융관련이모지",
+            "핵융합 관련주"
           ],
           "expansionSeed": "관련",
           "insight": {
@@ -1912,58 +1966,7 @@
               "(참고) 「(약칭)초광역특구법 관련 원포인트 사회적 대화」 제15차 실무"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-18T20:51:57.999Z"
-          }
-        },
-        {
-          "id": "policy-10",
-          "rank": 10,
-          "keyword": "위례과천선&middot;CTX 민자철도사업 추진 본격화",
-          "title": "위례과천선&middot;CTX 민자철도사업 추진 본격화",
-          "rawKeyword": "위례과천선&middot;CTX 민자철도사업 추진 본격화",
-          "description": "2026.12.18 공식 발표 · [참고] 위례과천선·CTX 민자철도사업 추진 본격화 관련 보도자료 내용입니다. 자세한 내용은 첨부파일을 참고하시기 바랍니다.",
-          "priority": 91,
-          "source": "policy",
-          "officialUrl": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794535&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-19&endDate=2026-12-19&srchWord=&period=",
-          "expansions": [
-            "본격화 뜻",
-            "본격화되다 뜻",
-            "추진 뜻",
-            "추진하다",
-            "추진력",
-            "핵추진잠수함",
-            "업무추진비",
-            "핵추진"
-          ],
-          "expansionSeed": "본격화",
-          "insight": {
-            "titles": {
-              "seo": "위례과천선&middot;CTX 민자철도사업 추진 본격화 최신 이슈와 핵심 내용 정리",
-              "home": "위례과천선&middot;CTX 민자철도사업 추진 본격화, 위례과천선&middot;CTX 민자철도사업 추진 본격화 관련 확인할 점",
-              "topic": "위례과천선&middot;CTX 민자철도사업 추진 본격화",
-              "topicGroup": "정책 실시간 검색어"
-            },
-            "facts": [
-              {
-                "text": "2026.12.18 공식 발표 · [참고] 위례과천선·CTX 민자철도사업 추진 본격화 관련 보도자료 내용입니다. 자세한 내용은 첨부파일을 참고하시기 바랍니다.",
-                "sourceIndex": 0
-              }
-            ],
-            "links": [
-              {
-                "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794535&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-19&endDate=2026-12-19&srchWord=&period=",
-                "press": "대한민국 정책브리핑"
-              }
-            ],
-            "images": [],
-            "press": [
-              "대한민국 정책브리핑"
-            ],
-            "headlines": [
-              "위례과천선&middot;CTX 민자철도사업 추진 본격화"
-            ],
-            "extraction": "playwright",
-            "collectedAt": "2026-12-18T20:51:57.999Z"
+            "collectedAt": "2026-12-19T00:11:20.117Z"
           }
         }
       ]
@@ -1975,581 +1978,585 @@
         {
           "id": "issue-1",
           "rank": 1,
-          "keyword": "오래 걸렸네..김재중, 18년만 '가요대축제' 소감 \"공중파 언급 감사\"",
-          "title": "오래 걸렸네..김재중, 18년만 '가요대축제' 소감 \"공중파 언급 감사\"",
-          "rawKeyword": "오래 걸렸네..김재중, 18년만 '가요대축제' 소감 \"공중파 언급 감사\"",
-          "description": "스타뉴스 최신 기사 · 오래 걸렸네..김재중, 18년만 '가요대축제' 소감 \"공중파 언급 감사\"",
+          "keyword": "한지민, 이서진 꺾으니 시청률도 대박..\"너무 좋아\" 최고 7.4%",
+          "title": "한지민, 이서진 꺾으니 시청률도 대박..\"너무 좋아\" 최고 7.4%",
+          "rawKeyword": "한지민, 이서진 꺾으니 시청률도 대박..\"너무 좋아\" 최고 7.4%",
+          "description": "스타뉴스 최신 기사 · 한지민, 이서진 꺾으니 시청률도 대박..\"너무 좋아\" 최고 7.4%",
           "priority": 100,
           "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/star/2026/12/19/2026121900391988313",
+          "officialUrl": "https://www.starnewskorea.com/broadcast-show/2026/12/19/2026121908391060737",
           "sourceLabel": "스타뉴스",
           "expansions": [
-            "오래된 노래",
-            "오래오",
-            "오랜만에",
-            "오랜즈",
-            "오랫동안",
-            "오랜만",
-            "오랜",
-            "오랭관"
+            "한지민 이서진",
+            "이서진 나무위키",
+            "이서진 한지민",
+            "이서진 여자",
+            "이서진 집안",
+            "이서진 양모이불",
+            "이서진 mbti",
+            "이서진 하지원"
           ],
-          "expansionSeed": "오래",
-          "ago": "4시간 전",
-          "agoMinutes": 240,
-          "publishedLabel": "2026-12-18T15:51:30.000Z",
-          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121900391988313_1.jpg",
+          "expansionSeed": "한지민",
+          "ago": "22분 전",
+          "agoMinutes": 22,
+          "publishedLabel": "2026-12-18T23:47:16.000Z",
+          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121908391060737_1.jpg",
           "insight": {
             "titles": {
-              "seo": "오래 걸렸네..김재중, 18년만 '가요대축제' 소감 \"공중파 언급 감사\" 최신 이슈와 핵심 내용 정리",
-              "home": "오래 걸렸네..김재중, 18년만 '가요대축제' 소감 \"공중파 언급 감사\", 오래 걸렸네..김재중, 18년만 '가요대축제' 소감 \"공중파 언급 감사\" 관련 확인할 점",
-              "topic": "오래 걸렸네..김재중, 18년만 '가요대축제' 소감 \"공중파 언급 감사\"",
+              "seo": "한지민, 이서진 꺾으니 시청률도 대박..\"너무 좋아\" 최고 7.4% 최신 이슈와 핵심 내용 정리",
+              "home": "한지민, 이서진 꺾으니 시청률도 대박..\"너무 좋아\" 최고 7.4%, 한지민, 이서진 꺾으니 시청률도 대박..\"너무 좋아\" 최고 7.4% 관련 확인할 점",
+              "topic": "한지민, 이서진 꺾으니 시청률도 대박..\"너무 좋아\" 최고 7.4%",
               "topicGroup": "이슈 실시간 검색어"
             },
             "facts": [
               {
-                "text": "스타뉴스 최신 기사 · 오래 걸렸네..김재중, 18년만 '가요대축제' 소감 \"공중파 언급 감사\"",
+                "text": "스타뉴스 최신 기사 · 한지민, 이서진 꺾으니 시청률도 대박..\"너무 좋아\" 최고 7.4%",
                 "sourceIndex": 0
               }
             ],
             "links": [
               {
-                "url": "https://www.starnewskorea.com/star/2026/12/19/2026121900391988313",
+                "url": "https://www.starnewskorea.com/broadcast-show/2026/12/19/2026121908391060737",
                 "press": "스타뉴스"
               }
             ],
             "images": [
-              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121900391988313_1.jpg"
+              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121908391060737_1.jpg"
             ],
             "press": [
               "스타뉴스"
             ],
             "headlines": [
-              "오래 걸렸네..김재중, 18년만 '가요대축제' 소감 \"공중파 언급 감사\""
+              "한지민, 이서진 꺾으니 시청률도 대박..\"너무 좋아\" 최고 7.4%"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-18T20:51:57.999Z"
+            "collectedAt": "2026-12-19T00:11:20.117Z"
           }
         },
         {
           "id": "issue-2",
           "rank": 2,
-          "keyword": "김준수, 4년 만의 뮤지컬 콘서트 앞두고 반려견 츄와 근황 공개",
-          "title": "김준수, 4년 만의 뮤지컬 콘서트 앞두고 반려견 츄와 근황 공개",
-          "rawKeyword": "김준수, 4년 만의 뮤지컬 콘서트 앞두고 반려견 츄와 근황 공개",
-          "description": "스타뉴스 최신 기사 · 김준수, 4년 만의 뮤지컬 콘서트 앞두고 반려견 츄와 근황 공개",
+          "keyword": "마마무, 4년 만 완전체로 무대 달궜다..'KBS 가요대축제' 출격",
+          "title": "마마무, 4년 만 완전체로 무대 달궜다..'KBS 가요대축제' 출격",
+          "rawKeyword": "마마무, 4년 만 완전체로 무대 달궜다..'KBS 가요대축제' 출격",
+          "description": "스타뉴스 최신 기사 · 마마무, 4년 만 완전체로 무대 달궜다..'KBS 가요대축제' 출격",
           "priority": 99,
           "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/star/2026/12/19/2026121900243413015",
+          "officialUrl": "https://www.starnewskorea.com/music/2026/12/19/2026121908332010934",
           "sourceLabel": "스타뉴스",
           "expansions": [
-            "김준수 콘서트",
-            "김준수 뮤지컬",
-            "4년분급제",
-            "4년제대학갤",
-            "4년제 대학",
-            "4년제",
-            "아시아나 4년제",
-            "4년제 대학 순위"
+            "출격 뜻",
+            "출격캡틴로봇",
+            "출격대기",
+            "킹샷 전군출격",
+            "출격하다뜻",
+            "출격 준비",
+            "출격캡틴",
+            "출격명령"
           ],
-          "expansionSeed": "김준수",
-          "ago": "5시간 전",
-          "agoMinutes": 300,
-          "publishedLabel": "2026-12-18T15:34:38.000Z",
-          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121900243413015_1.jpg",
+          "expansionSeed": "마마무",
+          "ago": "31분 전",
+          "agoMinutes": 31,
+          "publishedLabel": "2026-12-18T23:37:47.000Z",
+          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121908332010934_1.jpg",
           "insight": {
             "titles": {
-              "seo": "김준수, 4년 만의 뮤지컬 콘서트 앞두고 반려견 츄와 근황 공개 최신 이슈와 핵심 내용 정리",
-              "home": "김준수, 4년 만의 뮤지컬 콘서트 앞두고 반려견 츄와 근황 공개, 김준수, 4년 만의 뮤지컬 콘서트 앞두고 반려견 츄와 근황 공개 관련 확인할 점",
-              "topic": "김준수, 4년 만의 뮤지컬 콘서트 앞두고 반려견 츄와 근황 공개",
+              "seo": "마마무, 4년 만 완전체로 무대 달궜다..'KBS 가요대축제' 출격 최신 이슈와 핵심 내용 정리",
+              "home": "마마무, 4년 만 완전체로 무대 달궜다..'KBS 가요대축제' 출격, 마마무, 4년 만 완전체로 무대 달궜다..'KBS 가요대축제' 출격 관련 확인할 점",
+              "topic": "마마무, 4년 만 완전체로 무대 달궜다..'KBS 가요대축제' 출격",
               "topicGroup": "이슈 실시간 검색어"
             },
             "facts": [
               {
-                "text": "스타뉴스 최신 기사 · 김준수, 4년 만의 뮤지컬 콘서트 앞두고 반려견 츄와 근황 공개",
+                "text": "스타뉴스 최신 기사 · 마마무, 4년 만 완전체로 무대 달궜다..'KBS 가요대축제' 출격",
                 "sourceIndex": 0
               }
             ],
             "links": [
               {
-                "url": "https://www.starnewskorea.com/star/2026/12/19/2026121900243413015",
+                "url": "https://www.starnewskorea.com/music/2026/12/19/2026121908332010934",
                 "press": "스타뉴스"
               }
             ],
             "images": [
-              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121900243413015_1.jpg"
+              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121908332010934_1.jpg"
             ],
             "press": [
               "스타뉴스"
             ],
             "headlines": [
-              "김준수, 4년 만의 뮤지컬 콘서트 앞두고 반려견 츄와 근황 공개"
+              "마마무, 4년 만 완전체로 무대 달궜다..'KBS 가요대축제' 출격"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-18T20:51:57.999Z"
+            "collectedAt": "2026-12-19T00:11:20.117Z"
           }
         },
         {
           "id": "issue-3",
           "rank": 3,
-          "keyword": "'교통사고 활동 중단' 이청아 \"근육 6kg 벌크업\" 회복 모습 보니",
-          "title": "'교통사고 활동 중단' 이청아 \"근육 6kg 벌크업\" 회복 모습 보니",
-          "rawKeyword": "'교통사고 활동 중단' 이청아 \"근육 6kg 벌크업\" 회복 모습 보니",
-          "description": "스타뉴스 최신 기사 · '교통사고 활동 중단' 이청아 \"근육 6kg 벌크업\" 회복 모습 보니",
+          "keyword": "\"일주일을 살더라도 나답게\" 故 윤석화, 뇌종양 투병 끝 별세..오늘 1주기",
+          "title": "\"일주일을 살더라도 나답게\" 故 윤석화, 뇌종양 투병 끝 별세..오늘 1주기",
+          "rawKeyword": "\"일주일을 살더라도 나답게\" 故 윤석화, 뇌종양 투병 끝 별세..오늘 1주기",
+          "description": "스타뉴스 최신 기사 · \"일주일을 살더라도 나답게\" 故 윤석화, 뇌종양 투병 끝 별세..오늘 1주기",
           "priority": 98,
           "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/star/2026/12/19/2026121823193229981",
+          "officialUrl": "https://www.starnewskorea.com/star/2026/12/19/2026121908161386995",
           "sourceLabel": "스타뉴스",
           "expansions": [
-            "이청아 이기우",
-            "이청아 나무위키",
-            "이청아 초콜릿",
-            "이청아 요가",
-            "이청아 사복",
-            "이기우 이청아",
-            "이청아 향수",
-            "이청아 안경"
+            "1주기 뜻",
+            "1주기 제사",
+            "1주기 꽃",
+            "1주기 제사상",
+            "1주기 추모방법",
+            "1주기 추모 문구",
+            "1주기 추도예배",
+            "윤석화 별세"
           ],
-          "expansionSeed": "이청아",
-          "ago": "5시간 전",
-          "agoMinutes": 300,
-          "publishedLabel": "2026-12-18T15:26:00.000Z",
-          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121823193229981_1.jpg",
+          "expansionSeed": "윤석화",
+          "ago": "37분 전",
+          "agoMinutes": 37,
+          "publishedLabel": "2026-12-18T23:32:14.000Z",
+          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121908161386995_1.jpg",
           "insight": {
             "titles": {
-              "seo": "'교통사고 활동 중단' 이청아 \"근육 6kg 벌크업\" 회복 모습 보니 최신 이슈와 핵심 내용 정리",
-              "home": "'교통사고 활동 중단' 이청아 \"근육 6kg 벌크업\" 회복 모습 보니, '교통사고 활동 중단' 이청아 \"근육 6kg 벌크업\" 회복 모습 보니 관련 확인할 점",
-              "topic": "'교통사고 활동 중단' 이청아 \"근육 6kg 벌크업\" 회복 모습 보니",
+              "seo": "\"일주일을 살더라도 나답게\" 故 윤석화, 뇌종양 투병 끝 별세..오늘 1주기 최신 이슈와 핵심 내용 정리",
+              "home": "\"일주일을 살더라도 나답게\" 故 윤석화, 뇌종양 투병 끝 별세..오늘 1주기, \"일주일을 살더라도 나답게\" 故 윤석화, 뇌종양 투병 끝 별세..오늘 1주기 관련 확인할 점",
+              "topic": "\"일주일을 살더라도 나답게\" 故 윤석화, 뇌종양 투병 끝 별세..오늘 1주기",
               "topicGroup": "이슈 실시간 검색어"
             },
             "facts": [
               {
-                "text": "스타뉴스 최신 기사 · '교통사고 활동 중단' 이청아 \"근육 6kg 벌크업\" 회복 모습 보니",
+                "text": "스타뉴스 최신 기사 · \"일주일을 살더라도 나답게\" 故 윤석화, 뇌종양 투병 끝 별세..오늘 1주기",
                 "sourceIndex": 0
               }
             ],
             "links": [
               {
-                "url": "https://www.starnewskorea.com/star/2026/12/19/2026121823193229981",
+                "url": "https://www.starnewskorea.com/star/2026/12/19/2026121908161386995",
                 "press": "스타뉴스"
               }
             ],
             "images": [
-              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121823193229981_1.jpg"
+              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121908161386995_1.jpg"
             ],
             "press": [
               "스타뉴스"
             ],
             "headlines": [
-              "'교통사고 활동 중단' 이청아 \"근육 6kg 벌크업\" 회복 모습 보니"
+              "\"일주일을 살더라도 나답게\" 故 윤석화, 뇌종양 투병 끝 별세..오늘 1주기"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-18T20:51:57.999Z"
+            "collectedAt": "2026-12-19T00:11:20.117Z"
           }
         },
         {
           "id": "issue-4",
           "rank": 4,
-          "keyword": "46세 구성환, 아침부터 약만 한 움큼..혈압약에 식도염약까지 \"먹는 걸 조절하라고\"",
-          "title": "46세 구성환, 아침부터 약만 한 움큼..혈압약에 식도염약까지 \"먹는 걸 조절하라고\"",
-          "rawKeyword": "46세 구성환, 아침부터 약만 한 움큼..혈압약에 식도염약까지 \"먹는 걸 조절하라고\"",
-          "description": "스타뉴스 최신 기사 · 46세 구성환, 아침부터 약만 한 움큼..혈압약에 식도염약까지 \"먹는 걸 조절하라고\"",
+          "keyword": "\"압도적\" 제로베이스원, 美 콤플렉스 선정 '올해 최고의 K팝 앨범' 선정",
+          "title": "\"압도적\" 제로베이스원, 美 콤플렉스 선정 '올해 최고의 K팝 앨범' 선정",
+          "rawKeyword": "\"압도적\" 제로베이스원, 美 콤플렉스 선정 '올해 최고의 K팝 앨범' 선정",
+          "description": "스타뉴스 최신 기사 · \"압도적\" 제로베이스원, 美 콤플렉스 선정 '올해 최고의 K팝 앨범' 선정",
           "priority": 97,
           "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/broadcast-show/2026/12/19/2026121900080481157",
+          "officialUrl": "https://www.starnewskorea.com/music/2026/12/19/2026121908121470176",
           "sourceLabel": "스타뉴스",
           "expansions": [
-            "46세 띠",
-            "46세 몇년생",
-            "46세 임신",
-            "46세 시험관",
-            "46세 출산",
-            "46세 폐경",
-            "구성환 꽃분이",
-            "구성환 돈까스"
+            "선정릉역",
+            "선정 뜻",
+            "선정릉",
+            "선정고등학교",
+            "선정고",
+            "선정리",
+            "올라선정산",
+            "선정적"
           ],
-          "expansionSeed": "구성환",
-          "ago": "5시간 전",
-          "agoMinutes": 300,
-          "publishedLabel": "2026-12-18T15:24:26.000Z",
-          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121900080481157_1.jpg",
+          "expansionSeed": "압도적",
+          "ago": "54분 전",
+          "agoMinutes": 54,
+          "publishedLabel": "2026-12-18T23:15:00.000Z",
+          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121908121470176_1.jpg",
           "insight": {
             "titles": {
-              "seo": "46세 구성환, 아침부터 약만 한 움큼..혈압약에 식도염약까지 \"먹는 걸 조절하라고\" 최신 이슈와 핵심 내용 정리",
-              "home": "46세 구성환, 아침부터 약만 한 움큼..혈압약에 식도염약까지 \"먹는 걸 조절하라고\", 46세 구성환, 아침부터 약만 한 움큼..혈압약에 식도염약까지 \"먹는 걸 조절하라고\" 관련 확인할 점",
-              "topic": "46세 구성환, 아침부터 약만 한 움큼..혈압약에 식도염약까지 \"먹는 걸 조절하라고\"",
+              "seo": "\"압도적\" 제로베이스원, 美 콤플렉스 선정 '올해 최고의 K팝 앨범' 선정 최신 이슈와 핵심 내용 정리",
+              "home": "\"압도적\" 제로베이스원, 美 콤플렉스 선정 '올해 최고의 K팝 앨범' 선정, \"압도적\" 제로베이스원, 美 콤플렉스 선정 '올해 최고의 K팝 앨범' 선정 관련 확인할 점",
+              "topic": "\"압도적\" 제로베이스원, 美 콤플렉스 선정 '올해 최고의 K팝 앨범' 선정",
               "topicGroup": "이슈 실시간 검색어"
             },
             "facts": [
               {
-                "text": "스타뉴스 최신 기사 · 46세 구성환, 아침부터 약만 한 움큼..혈압약에 식도염약까지 \"먹는 걸 조절하라고\"",
+                "text": "스타뉴스 최신 기사 · \"압도적\" 제로베이스원, 美 콤플렉스 선정 '올해 최고의 K팝 앨범' 선정",
                 "sourceIndex": 0
               }
             ],
             "links": [
               {
-                "url": "https://www.starnewskorea.com/broadcast-show/2026/12/19/2026121900080481157",
+                "url": "https://www.starnewskorea.com/music/2026/12/19/2026121908121470176",
                 "press": "스타뉴스"
               }
             ],
             "images": [
-              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121900080481157_1.jpg"
+              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121908121470176_1.jpg"
             ],
             "press": [
               "스타뉴스"
             ],
             "headlines": [
-              "46세 구성환, 아침부터 약만 한 움큼..혈압약에 식도염약까지 \"먹는 걸 조절하라고\""
+              "\"압도적\" 제로베이스원, 美 콤플렉스 선정 '올해 최고의 K팝 앨범' 선정"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-18T20:51:57.999Z"
+            "collectedAt": "2026-12-19T00:11:20.117Z"
           }
         },
         {
           "id": "issue-5",
           "rank": 5,
-          "keyword": "김민, 뇌경색으로 떠난 父 떠올리며 눈물..\"뭘 해도 잘했던 아빠\"",
-          "title": "김민, 뇌경색으로 떠난 父 떠올리며 눈물..\"뭘 해도 잘했던 아빠\"",
-          "rawKeyword": "김민, 뇌경색으로 떠난 父 떠올리며 눈물..\"뭘 해도 잘했던 아빠\"",
-          "description": "스타뉴스 최신 기사 · 김민, 뇌경색으로 떠난 父 떠올리며 눈물..\"뭘 해도 잘했던 아빠\"",
+          "keyword": "신성록, 목 아끼려 12시간 묵언 수행..\"가족들과 메신저로 대화\"",
+          "title": "신성록, 목 아끼려 12시간 묵언 수행..\"가족들과 메신저로 대화\"",
+          "rawKeyword": "신성록, 목 아끼려 12시간 묵언 수행..\"가족들과 메신저로 대화\"",
+          "description": "스타뉴스 최신 기사 · 신성록, 목 아끼려 12시간 묵언 수행..\"가족들과 메신저로 대화\"",
           "priority": 96,
           "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/broadcast-show/2026/12/19/2026121823061648685",
+          "officialUrl": "https://www.starnewskorea.com/broadcast-show/2026/12/19/2026121908023111286",
           "sourceLabel": "스타뉴스",
           "expansions": [
-            "김민석",
-            "김민 배우",
-            "멸종위기 김민",
-            "김민하",
-            "김민재",
-            "김민수",
-            "김민규",
-            "김민교"
+            "아끼려고",
+            "아끼려면",
+            "아끼려다가",
+            "신성록 카톡개",
+            "신성록 나무위키",
+            "신성록 뮤지컬",
+            "지승현 신성록",
+            "신성록 지승현"
           ],
-          "expansionSeed": "김민",
-          "ago": "5시간 전",
-          "agoMinutes": 300,
-          "publishedLabel": "2026-12-18T15:07:59.000Z",
-          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121823061648685_1.jpg",
+          "expansionSeed": "신성록",
+          "ago": "59분 전",
+          "agoMinutes": 59,
+          "publishedLabel": "2026-12-18T23:10:15.000Z",
+          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121908023111286_1.jpg",
           "insight": {
             "titles": {
-              "seo": "김민, 뇌경색으로 떠난 父 떠올리며 눈물..\"뭘 해도 잘했던 아빠\" 최신 이슈와 핵심 내용 정리",
-              "home": "김민, 뇌경색으로 떠난 父 떠올리며 눈물..\"뭘 해도 잘했던 아빠\", 김민, 뇌경색으로 떠난 父 떠올리며 눈물..\"뭘 해도 잘했던 아빠\" 관련 확인할 점",
-              "topic": "김민, 뇌경색으로 떠난 父 떠올리며 눈물..\"뭘 해도 잘했던 아빠\"",
+              "seo": "신성록, 목 아끼려 12시간 묵언 수행..\"가족들과 메신저로 대화\" 최신 이슈와 핵심 내용 정리",
+              "home": "신성록, 목 아끼려 12시간 묵언 수행..\"가족들과 메신저로 대화\", 신성록, 목 아끼려 12시간 묵언 수행..\"가족들과 메신저로 대화\" 관련 확인할 점",
+              "topic": "신성록, 목 아끼려 12시간 묵언 수행..\"가족들과 메신저로 대화\"",
               "topicGroup": "이슈 실시간 검색어"
             },
             "facts": [
               {
-                "text": "스타뉴스 최신 기사 · 김민, 뇌경색으로 떠난 父 떠올리며 눈물..\"뭘 해도 잘했던 아빠\"",
+                "text": "스타뉴스 최신 기사 · 신성록, 목 아끼려 12시간 묵언 수행..\"가족들과 메신저로 대화\"",
                 "sourceIndex": 0
               }
             ],
             "links": [
               {
-                "url": "https://www.starnewskorea.com/broadcast-show/2026/12/19/2026121823061648685",
+                "url": "https://www.starnewskorea.com/broadcast-show/2026/12/19/2026121908023111286",
                 "press": "스타뉴스"
               }
             ],
             "images": [
-              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121823061648685_1.jpg"
+              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121908023111286_1.jpg"
             ],
             "press": [
               "스타뉴스"
             ],
             "headlines": [
-              "김민, 뇌경색으로 떠난 父 떠올리며 눈물..\"뭘 해도 잘했던 아빠\""
+              "신성록, 목 아끼려 12시간 묵언 수행..\"가족들과 메신저로 대화\""
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-18T20:51:57.999Z"
+            "collectedAt": "2026-12-19T00:11:20.117Z"
           }
         },
         {
           "id": "issue-6",
           "rank": 6,
-          "keyword": "\"데뷔 7~8년차 첫 휴가 4일\"..'NCT 탈퇴' 마크 \"지금도 라식 못 했다\"",
-          "title": "\"데뷔 7~8년차 첫 휴가 4일\"..'NCT 탈퇴' 마크 \"지금도 라식 못 했다\"",
-          "rawKeyword": "\"데뷔 7~8년차 첫 휴가 4일\"..'NCT 탈퇴' 마크 \"지금도 라식 못 했다\"",
-          "description": "스타뉴스 최신 기사 · \"데뷔 7~8년차 첫 휴가 4일\"..'NCT 탈퇴' 마크 \"지금도 라식 못 했다\"",
+          "keyword": "\"며느리 인정\" 류효영♥이태성, 연예인 커플 또 탄생?..데이트 중 기습 뽀뽀",
+          "title": "\"며느리 인정\" 류효영♥이태성, 연예인 커플 또 탄생?..데이트 중 기습 뽀뽀",
+          "rawKeyword": "\"며느리 인정\" 류효영♥이태성, 연예인 커플 또 탄생?..데이트 중 기습 뽀뽀",
+          "description": "스타뉴스 최신 기사 · \"며느리 인정\" 류효영♥이태성, 연예인 커플 또 탄생?..데이트 중 기습 뽀뽀",
           "priority": 95,
           "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/broadcast-show/2026/12/19/2026121822082052762",
+          "officialUrl": "https://www.starnewskorea.com/broadcast-show/2026/12/19/2026121907514349562",
           "sourceLabel": "스타뉴스",
           "expansions": [
-            "강남역라식",
-            "라식수술후관리",
-            "라식비용",
-            "라식나이",
-            "라식라섹",
-            "스마일라식",
-            "라섹스마일라식",
-            "마크 nct"
+            "뽀뽀쪽갈비",
+            "뽀뽀통닭",
+            "뽀뽀뽀",
+            "뽀뽀뜨",
+            "뽀뽀 짤",
+            "뽀뽀라",
+            "뽀뽀남",
+            "참뽀뽀쪽갈비"
           ],
-          "expansionSeed": "라식",
-          "ago": "5시간 전",
-          "agoMinutes": 300,
-          "publishedLabel": "2026-12-18T15:00:21.000Z",
-          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121822082052762_1.jpg",
+          "expansionSeed": "며느리",
+          "ago": "1시간 전",
+          "agoMinutes": 60,
+          "publishedLabel": "2026-12-18T23:00:25.000Z",
+          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121907514349562_1.jpg",
           "insight": {
             "titles": {
-              "seo": "\"데뷔 7~8년차 첫 휴가 4일\"..'NCT 탈퇴' 마크 \"지금도 라식 못 했다\" 최신 이슈와 핵심 내용 정리",
-              "home": "\"데뷔 7~8년차 첫 휴가 4일\"..'NCT 탈퇴' 마크 \"지금도 라식 못 했다\", \"데뷔 7~8년차 첫 휴가 4일\"..'NCT 탈퇴' 마크 \"지금도 라식 못 했다\" 관련 확인할 점",
-              "topic": "\"데뷔 7~8년차 첫 휴가 4일\"..'NCT 탈퇴' 마크 \"지금도 라식 못 했다\"",
+              "seo": "\"며느리 인정\" 류효영♥이태성, 연예인 커플 또 탄생?..데이트 중 기습 뽀뽀 최신 이슈와 핵심 내용 정리",
+              "home": "\"며느리 인정\" 류효영♥이태성, 연예인 커플 또 탄생?..데이트 중 기습 뽀뽀, \"며느리 인정\" 류효영♥이태성, 연예인 커플 또 탄생?..데이트 중 기습 뽀뽀 관련 확인할 점",
+              "topic": "\"며느리 인정\" 류효영♥이태성, 연예인 커플 또 탄생?..데이트 중 기습 뽀뽀",
               "topicGroup": "이슈 실시간 검색어"
             },
             "facts": [
               {
-                "text": "스타뉴스 최신 기사 · \"데뷔 7~8년차 첫 휴가 4일\"..'NCT 탈퇴' 마크 \"지금도 라식 못 했다\"",
+                "text": "스타뉴스 최신 기사 · \"며느리 인정\" 류효영♥이태성, 연예인 커플 또 탄생?..데이트 중 기습 뽀뽀",
                 "sourceIndex": 0
               }
             ],
             "links": [
               {
-                "url": "https://www.starnewskorea.com/broadcast-show/2026/12/19/2026121822082052762",
+                "url": "https://www.starnewskorea.com/broadcast-show/2026/12/19/2026121907514349562",
                 "press": "스타뉴스"
               }
             ],
             "images": [
-              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121822082052762_1.jpg"
+              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121907514349562_1.jpg"
             ],
             "press": [
               "스타뉴스"
             ],
             "headlines": [
-              "\"데뷔 7~8년차 첫 휴가 4일\"..'NCT 탈퇴' 마크 \"지금도 라식 못 했다\""
+              "\"며느리 인정\" 류효영♥이태성, 연예인 커플 또 탄생?..데이트 중 기습 뽀뽀"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-18T20:51:57.999Z"
+            "collectedAt": "2026-12-19T00:11:20.117Z"
           }
         },
         {
           "id": "issue-7",
           "rank": 7,
-          "keyword": "'산불 진화' 김민, 도지사 표창 받고 담담 심경 \"누구라도 그렇게 했을 것\"",
-          "title": "'산불 진화' 김민, 도지사 표창 받고 담담 심경 \"누구라도 그렇게 했을 것\"",
-          "rawKeyword": "'산불 진화' 김민, 도지사 표창 받고 담담 심경 \"누구라도 그렇게 했을 것\"",
-          "description": "스타뉴스 최신 기사 · '산불 진화' 김민, 도지사 표창 받고 담담 심경 \"누구라도 그렇게 했을 것\"",
+          "keyword": "'굿파트너2' 장나라, 420장 '증거 무시' 권해효와 또 악연..시청률 하락 14.2%",
+          "title": "'굿파트너2' 장나라, 420장 '증거 무시' 권해효와 또 악연..시청률 하락 14.2%",
+          "rawKeyword": "'굿파트너2' 장나라, 420장 '증거 무시' 권해효와 또 악연..시청률 하락 14.2%",
+          "description": "스타뉴스 최신 기사 · '굿파트너2' 장나라, 420장 '증거 무시' 권해효와 또 악연..시청률 하락 14.2%",
           "priority": 94,
           "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/broadcast-show/2026/12/18/2026121823054182394",
+          "officialUrl": "https://www.starnewskorea.com/broadcast-drama/2026/12/19/2026121907364611208",
           "sourceLabel": "스타뉴스",
           "expansions": [
-            "그렇게 아빠가 된다",
-            "넌 그렇게 살지마",
-            "그렇게 살아가는 것",
-            "그렇게 됐다",
-            "그대로 그렇게",
-            "사랑이 그렇게 쉬워",
-            "세경씨 그렇게",
-            "산불상황관리원"
+            "집값 하락",
+            "유가하락",
+            "서울 집값 하락",
+            "부동산 하락",
+            "주식하락",
+            "장나라 신랑",
+            "장나라 나무위키",
+            "장나라 아기"
           ],
-          "expansionSeed": "산불",
-          "ago": "2026.12.18 ・ 23:46",
-          "publishedLabel": "2026-12-18T14:46:20.000Z",
-          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121823054182394_1.jpg",
+          "expansionSeed": "장나라",
+          "ago": "1시간 전",
+          "agoMinutes": 60,
+          "publishedLabel": "2026-12-18T22:49:53.000Z",
+          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121907364611208_1.jpg",
           "insight": {
             "titles": {
-              "seo": "'산불 진화' 김민, 도지사 표창 받고 담담 심경 \"누구라도 그렇게 했을 것\" 최신 이슈와 핵심 내용 정리",
-              "home": "'산불 진화' 김민, 도지사 표창 받고 담담 심경 \"누구라도 그렇게 했을 것\", '산불 진화' 김민, 도지사 표창 받고 담담 심경 \"누구라도 그렇게 했을 것\" 관련 확인할 점",
-              "topic": "'산불 진화' 김민, 도지사 표창 받고 담담 심경 \"누구라도 그렇게 했을 것\"",
+              "seo": "'굿파트너2' 장나라, 420장 '증거 무시' 권해효와 또 악연..시청률 하락 14.2% 최신 이슈와 핵심 내용 정리",
+              "home": "'굿파트너2' 장나라, 420장 '증거 무시' 권해효와 또 악연..시청률 하락 14.2%, '굿파트너2' 장나라, 420장 '증거 무시' 권해효와 또 악연..시청률 하락 14.2% 관련 확인할 점",
+              "topic": "'굿파트너2' 장나라, 420장 '증거 무시' 권해효와 또 악연..시청률 하락 14.2%",
               "topicGroup": "이슈 실시간 검색어"
             },
             "facts": [
               {
-                "text": "스타뉴스 최신 기사 · '산불 진화' 김민, 도지사 표창 받고 담담 심경 \"누구라도 그렇게 했을 것\"",
+                "text": "스타뉴스 최신 기사 · '굿파트너2' 장나라, 420장 '증거 무시' 권해효와 또 악연..시청률 하락 14.2%",
                 "sourceIndex": 0
               }
             ],
             "links": [
               {
-                "url": "https://www.starnewskorea.com/broadcast-show/2026/12/18/2026121823054182394",
+                "url": "https://www.starnewskorea.com/broadcast-drama/2026/12/19/2026121907364611208",
                 "press": "스타뉴스"
               }
             ],
             "images": [
-              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121823054182394_1.jpg"
+              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121907364611208_1.jpg"
             ],
             "press": [
               "스타뉴스"
             ],
             "headlines": [
-              "'산불 진화' 김민, 도지사 표창 받고 담담 심경 \"누구라도 그렇게 했을 것\""
+              "'굿파트너2' 장나라, 420장 '증거 무시' 권해효와 또 악연..시청률 하락 14.2%"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-18T20:51:57.999Z"
+            "collectedAt": "2026-12-19T00:11:20.117Z"
           }
         },
         {
           "id": "issue-8",
           "rank": 8,
-          "keyword": "\"다른 팀에 잘하는 보컬\"..스윗소로우, 데뷔 전 케이윌 소문 공개",
-          "title": "\"다른 팀에 잘하는 보컬\"..스윗소로우, 데뷔 전 케이윌 소문 공개",
-          "rawKeyword": "\"다른 팀에 잘하는 보컬\"..스윗소로우, 데뷔 전 케이윌 소문 공개",
-          "description": "스타뉴스 최신 기사 · \"다른 팀에 잘하는 보컬\"..스윗소로우, 데뷔 전 케이윌 소문 공개",
+          "keyword": "방탄소년단 '아리랑', 英 NME '올해 최고의 앨범' 선정 영예",
+          "title": "방탄소년단 '아리랑', 英 NME '올해 최고의 앨범' 선정 영예",
+          "rawKeyword": "방탄소년단 '아리랑', 英 NME '올해 최고의 앨범' 선정 영예",
+          "description": "스타뉴스 최신 기사 · 방탄소년단 '아리랑', 英 NME '올해 최고의 앨범' 선정 영예",
           "priority": 93,
           "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/broadcast-show/2026/12/18/2026121822074283918",
+          "officialUrl": "https://www.starnewskorea.com/music/2026/12/19/2026121907314946707",
           "sourceLabel": "스타뉴스",
           "expansions": [
-            "생리통 잘하는곳",
-            "성장 잘하는곳",
-            "임산부 잘하는곳",
-            "젤네일 잘하는곳",
-            "케이윌 콘서트",
-            "케이윌 노래",
-            "케이윌 나무위키",
-            "케이윌 성대"
+            "방탄소년단 진",
+            "방탄소년단 뷔",
+            "방탄소년단 나무위키",
+            "방탄소년단 지민",
+            "방탄소년단 정국",
+            "방탄소년단 슈가",
+            "방탄소년단 rm",
+            "방탄소년단 콘서트"
           ],
-          "expansionSeed": "다른",
-          "ago": "2026.12.18 ・ 23:36",
-          "publishedLabel": "2026-12-18T14:36:47.000Z",
-          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121822074283918_1.jpg",
+          "expansionSeed": "방탄소년단",
+          "ago": "1시간 전",
+          "agoMinutes": 60,
+          "publishedLabel": "2026-12-18T22:35:47.000Z",
+          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121907314946707_1.jpg",
           "insight": {
             "titles": {
-              "seo": "\"다른 팀에 잘하는 보컬\"..스윗소로우, 데뷔 전 케이윌 소문 공개 최신 이슈와 핵심 내용 정리",
-              "home": "\"다른 팀에 잘하는 보컬\"..스윗소로우, 데뷔 전 케이윌 소문 공개, \"다른 팀에 잘하는 보컬\"..스윗소로우, 데뷔 전 케이윌 소문 공개 관련 확인할 점",
-              "topic": "\"다른 팀에 잘하는 보컬\"..스윗소로우, 데뷔 전 케이윌 소문 공개",
+              "seo": "방탄소년단 '아리랑', 英 NME '올해 최고의 앨범' 선정 영예 최신 이슈와 핵심 내용 정리",
+              "home": "방탄소년단 '아리랑', 英 NME '올해 최고의 앨범' 선정 영예, 방탄소년단 '아리랑', 英 NME '올해 최고의 앨범' 선정 영예 관련 확인할 점",
+              "topic": "방탄소년단 '아리랑', 英 NME '올해 최고의 앨범' 선정 영예",
               "topicGroup": "이슈 실시간 검색어"
             },
             "facts": [
               {
-                "text": "스타뉴스 최신 기사 · \"다른 팀에 잘하는 보컬\"..스윗소로우, 데뷔 전 케이윌 소문 공개",
+                "text": "스타뉴스 최신 기사 · 방탄소년단 '아리랑', 英 NME '올해 최고의 앨범' 선정 영예",
                 "sourceIndex": 0
               }
             ],
             "links": [
               {
-                "url": "https://www.starnewskorea.com/broadcast-show/2026/12/18/2026121822074283918",
+                "url": "https://www.starnewskorea.com/music/2026/12/19/2026121907314946707",
                 "press": "스타뉴스"
               }
             ],
             "images": [
-              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121822074283918_1.jpg"
+              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121907314946707_1.jpg"
             ],
             "press": [
               "스타뉴스"
             ],
             "headlines": [
-              "\"다른 팀에 잘하는 보컬\"..스윗소로우, 데뷔 전 케이윌 소문 공개"
+              "방탄소년단 '아리랑', 英 NME '올해 최고의 앨범' 선정 영예"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-18T20:51:57.999Z"
+            "collectedAt": "2026-12-19T00:11:20.117Z"
           }
         },
         {
           "id": "issue-9",
           "rank": 9,
-          "keyword": "성시경 \"그냥 얘기하지 않는 게 좋다\"..스윗소로우와 '늙크크' 입담",
-          "title": "성시경 \"그냥 얘기하지 않는 게 좋다\"..스윗소로우와 '늙크크' 입담",
-          "rawKeyword": "성시경 \"그냥 얘기하지 않는 게 좋다\"..스윗소로우와 '늙크크' 입담",
-          "description": "스타뉴스 최신 기사 · 성시경 \"그냥 얘기하지 않는 게 좋다\"..스윗소로우와 '늙크크' 입담",
+          "keyword": "주진모♥민혜연, 삿포로 여행 중 자연 임신..\"여보랑 함께라 행복해\"",
+          "title": "주진모♥민혜연, 삿포로 여행 중 자연 임신..\"여보랑 함께라 행복해\"",
+          "rawKeyword": "주진모♥민혜연, 삿포로 여행 중 자연 임신..\"여보랑 함께라 행복해\"",
+          "description": "스타뉴스 최신 기사 · 주진모♥민혜연, 삿포로 여행 중 자연 임신..\"여보랑 함께라 행복해\"",
           "priority": 92,
           "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/broadcast-show/2026/12/18/2026121822070425724",
+          "officialUrl": "https://www.starnewskorea.com/star/2026/12/19/2026121907032140833",
           "sourceLabel": "스타뉴스",
           "expansions": [
-            "성시경 고막남친",
-            "성시경 콘서트",
-            "성시경 나무위키",
-            "성시경 바지락짬뽕",
-            "성시경 채령",
-            "성시경 노래",
-            "성시경 막걸리",
-            "성시경의 고막남친"
+            "삿포로 여행",
+            "삿포로 날씨",
+            "삿포로 항공권",
+            "삿포로 가볼만한곳",
+            "삿포로 쇼핑",
+            "삿포로 호텔",
+            "삿포로 맛집",
+            "삿포로 료칸"
           ],
-          "expansionSeed": "성시경",
-          "ago": "2026.12.18 ・ 23:26",
-          "publishedLabel": "2026-12-18T14:26:27.000Z",
-          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121822070425724_1.jpg",
+          "expansionSeed": "삿포로",
+          "ago": "1시간 전",
+          "agoMinutes": 60,
+          "publishedLabel": "2026-12-18T22:24:17.000Z",
+          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121907032140833_1.jpg",
           "insight": {
             "titles": {
-              "seo": "성시경 \"그냥 얘기하지 않는 게 좋다\"..스윗소로우와 '늙크크' 입담 최신 이슈와 핵심 내용 정리",
-              "home": "성시경 \"그냥 얘기하지 않는 게 좋다\"..스윗소로우와 '늙크크' 입담, 성시경 \"그냥 얘기하지 않는 게 좋다\"..스윗소로우와 '늙크크' 입담 관련 확인할 점",
-              "topic": "성시경 \"그냥 얘기하지 않는 게 좋다\"..스윗소로우와 '늙크크' 입담",
+              "seo": "주진모♥민혜연, 삿포로 여행 중 자연 임신..\"여보랑 함께라 행복해\" 최신 이슈와 핵심 내용 정리",
+              "home": "주진모♥민혜연, 삿포로 여행 중 자연 임신..\"여보랑 함께라 행복해\", 주진모♥민혜연, 삿포로 여행 중 자연 임신..\"여보랑 함께라 행복해\" 관련 확인할 점",
+              "topic": "주진모♥민혜연, 삿포로 여행 중 자연 임신..\"여보랑 함께라 행복해\"",
               "topicGroup": "이슈 실시간 검색어"
             },
             "facts": [
               {
-                "text": "스타뉴스 최신 기사 · 성시경 \"그냥 얘기하지 않는 게 좋다\"..스윗소로우와 '늙크크' 입담",
+                "text": "스타뉴스 최신 기사 · 주진모♥민혜연, 삿포로 여행 중 자연 임신..\"여보랑 함께라 행복해\"",
                 "sourceIndex": 0
               }
             ],
             "links": [
               {
-                "url": "https://www.starnewskorea.com/broadcast-show/2026/12/18/2026121822070425724",
+                "url": "https://www.starnewskorea.com/star/2026/12/19/2026121907032140833",
                 "press": "스타뉴스"
               }
             ],
             "images": [
-              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121822070425724_1.jpg"
+              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121907032140833_1.jpg"
             ],
             "press": [
               "스타뉴스"
             ],
             "headlines": [
-              "성시경 \"그냥 얘기하지 않는 게 좋다\"..스윗소로우와 '늙크크' 입담"
+              "주진모♥민혜연, 삿포로 여행 중 자연 임신..\"여보랑 함께라 행복해\""
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-18T20:51:57.999Z"
+            "collectedAt": "2026-12-19T00:11:20.117Z"
           }
         },
         {
           "id": "issue-10",
           "rank": 10,
-          "keyword": "장나라, 권해효에 15년 전에도 당했다..혼인 무효 판결에 또다시 참담",
-          "title": "장나라, 권해효에 15년 전에도 당했다..혼인 무효 판결에 또다시 참담",
-          "rawKeyword": "장나라, 권해효에 15년 전에도 당했다..혼인 무효 판결에 또다시 참담",
-          "description": "스타뉴스 최신 기사 · 장나라, 권해효에 15년 전에도 당했다..혼인 무효 판결에 또다시 참담",
+          "keyword": "여자친구 소원, 충격 고백 \"연습생 시절 아세톤 테러\" 경악 비하인드",
+          "title": "여자친구 소원, 충격 고백 \"연습생 시절 아세톤 테러\" 경악 비하인드",
+          "rawKeyword": "여자친구 소원, 충격 고백 \"연습생 시절 아세톤 테러\" 경악 비하인드",
+          "description": "스타뉴스 최신 기사 · 여자친구 소원, 충격 고백 \"연습생 시절 아세톤 테러\" 경악 비하인드",
           "priority": 91,
           "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/broadcast-drama/2026/12/18/2026121822422216177",
+          "officialUrl": "https://www.starnewskorea.com/star/2026/12/19/2026121821564276064",
           "sourceLabel": "스타뉴스",
           "expansions": [
-            "참담하다 뜻",
-            "참담하다",
-            "참담치",
-            "참담 뜻",
-            "참담함",
-            "참담치 섭",
-            "참담한 뜻",
-            "참담하다 유사어"
+            "여자친구 멤버",
+            "여자친구 생일선물",
+            "여자친구 선물",
+            "여자친구 100일 선물",
+            "여자친구 웹툰",
+            "여자친구 해체",
+            "만능발 여자친구",
+            "여자친구 목걸이"
           ],
-          "expansionSeed": "장나라",
-          "ago": "2026.12.18 ・ 23:05",
-          "publishedLabel": "2026-12-18T14:05:38.000Z",
-          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121822422216177_1.jpg",
+          "expansionSeed": "여자친구",
+          "ago": "2시간 전",
+          "agoMinutes": 120,
+          "publishedLabel": "2026-12-18T22:04:00.000Z",
+          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121821564276064_1.jpg",
           "insight": {
             "titles": {
-              "seo": "장나라, 권해효에 15년 전에도 당했다..혼인 무효 판결에 또다시 참담 최신 이슈와 핵심 내용 정리",
-              "home": "장나라, 권해효에 15년 전에도 당했다..혼인 무효 판결에 또다시 참담, 장나라, 권해효에 15년 전에도 당했다..혼인 무효 판결에 또다시 참담 관련 확인할 점",
-              "topic": "장나라, 권해효에 15년 전에도 당했다..혼인 무효 판결에 또다시 참담",
+              "seo": "여자친구 소원, 충격 고백 \"연습생 시절 아세톤 테러\" 경악 비하인드 최신 이슈와 핵심 내용 정리",
+              "home": "여자친구 소원, 충격 고백 \"연습생 시절 아세톤 테러\" 경악 비하인드, 여자친구 소원, 충격 고백 \"연습생 시절 아세톤 테러\" 경악 비하인드 관련 확인할 점",
+              "topic": "여자친구 소원, 충격 고백 \"연습생 시절 아세톤 테러\" 경악 비하인드",
               "topicGroup": "이슈 실시간 검색어"
             },
             "facts": [
               {
-                "text": "스타뉴스 최신 기사 · 장나라, 권해효에 15년 전에도 당했다..혼인 무효 판결에 또다시 참담",
+                "text": "스타뉴스 최신 기사 · 여자친구 소원, 충격 고백 \"연습생 시절 아세톤 테러\" 경악 비하인드",
                 "sourceIndex": 0
               }
             ],
             "links": [
               {
-                "url": "https://www.starnewskorea.com/broadcast-drama/2026/12/18/2026121822422216177",
+                "url": "https://www.starnewskorea.com/star/2026/12/19/2026121821564276064",
                 "press": "스타뉴스"
               }
             ],
             "images": [
-              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121822422216177_1.jpg"
+              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121821564276064_1.jpg"
             ],
             "press": [
               "스타뉴스"
             ],
             "headlines": [
-              "장나라, 권해효에 15년 전에도 당했다..혼인 무효 판결에 또다시 참담"
+              "여자친구 소원, 충격 고백 \"연습생 시절 아세톤 테러\" 경악 비하인드"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-18T20:51:57.999Z"
+            "collectedAt": "2026-12-19T00:11:20.117Z"
           }
         }
       ]
     }
   ],
-  "updatedAt": "2026-12-18T20:54:07.210Z"
+  "updatedAt": "2026-12-19T00:13:37.211Z"
 }
