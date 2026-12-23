@@ -8,208 +8,208 @@
         {
           "id": "naver-1",
           "rank": 1,
-          "keyword": "대법원장 깊은 유감",
-          "title": "대법원장 깊은 유감",
-          "rawKeyword": "대법원장 깊은 유감",
+          "keyword": "조희대 탄핵 규탄 대학생들",
+          "title": "조희대 탄핵 규탄 대학생들",
+          "rawKeyword": "조희대 탄핵 규탄 대학생들",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 100,
           "source": "naver",
           "expansions": [
-            "대법원장 탄핵",
-            "대법원장 탄핵 이유",
+            "조희대 탄핵 이유",
+            "조희대 탄핵",
+            "조희대 탄핵 반대",
             "조희대 대법원장",
-            "대법원장 임기",
-            "대법원장 임명",
-            "대법원장 임명 절차",
-            "대법원장 탄핵 반대",
-            "대법원장 탄핵 요건"
+            "조희대 나무위키",
+            "조희대 윤석열",
+            "조희대 임기",
+            "조희대프로필"
           ],
-          "expansionSeed": "대법원장"
+          "expansionSeed": "조희대"
         },
         {
           "id": "naver-2",
           "rank": 2,
-          "keyword": "대학생 탄핵규탄 집회",
-          "title": "대학생 탄핵규탄 집회",
-          "rawKeyword": "대학생 탄핵규탄 집회",
+          "keyword": "미국 11월 PCE 물가",
+          "title": "미국 11월 PCE 물가",
+          "rawKeyword": "미국 11월 PCE 물가",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 99,
           "source": "naver",
           "expansions": [
-            "대학생 시국선언",
-            "대학생 국민연금",
-            "애플 대학생 할인",
-            "대학생 가방",
-            "대학생 시위",
-            "대학생 용돈",
-            "대학생 노트북",
-            "대학생 대출"
+            "미국 환율",
+            "미국증시",
+            "미국시간",
+            "미국 금리",
+            "미국구글",
+            "미국 이란 전쟁",
+            "미국 이란",
+            "미국주식"
           ],
-          "expansionSeed": "대학생"
+          "expansionSeed": "미국"
         },
         {
           "id": "naver-3",
           "rank": 3,
-          "keyword": "FC서울 김기동 10년 재계약",
-          "title": "FC서울 김기동 10년 재계약",
-          "rawKeyword": "FC서울 김기동 10년 재계약",
+          "keyword": "트럼프 아이젠코트 회담",
+          "title": "트럼프 아이젠코트 회담",
+          "rawKeyword": "트럼프 아이젠코트 회담",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 98,
           "source": "naver",
           "expansions": [
-            "김기동 재계약",
-            "김기동감독",
-            "김기동 회계",
-            "김기동 카페",
-            "김기동 목사",
-            "김기동족발",
-            "김기동 회계사",
-            "김기동 나무위키"
+            "아이젠코트 트럼프",
+            "트럼프 아이젠코트",
+            "트럼프 임기",
+            "트럼프 탄핵",
+            "트럼프 나무위키",
+            "트럼프 이재명",
+            "트럼프 이란",
+            "트럼프 김정은"
           ],
-          "expansionSeed": "김기동"
+          "expansionSeed": "트럼프"
         },
         {
           "id": "naver-4",
           "rank": 4,
-          "keyword": "2차 공공기관 이전 논란",
-          "title": "2차 공공기관 이전 논란",
-          "rawKeyword": "2차 공공기관 이전 논란",
+          "keyword": "이세훈 농협금융 회장 내정",
+          "title": "이세훈 농협금융 회장 내정",
+          "rawKeyword": "이세훈 농협금융 회장 내정",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 97,
           "source": "naver",
           "expansions": [
-            "2차 공공기관 이전",
-            "2차 공공기관",
-            "2차 지방이전",
-            "공공기관 이전",
-            "공공기관 지방이전",
-            "2차 세계대전",
-            "2차전지",
-            "2차 영유아검진"
+            "농협금융지주 회장",
+            "이세훈 교수",
+            "이세훈 기자",
+            "내정 뜻",
+            "내정자",
+            "내정중",
+            "내정중학교",
+            "내정자 뜻"
           ],
-          "expansionSeed": "2차"
+          "expansionSeed": "이세훈"
         },
         {
           "id": "naver-5",
           "rank": 5,
-          "keyword": "서울중앙지법 판사회의",
-          "title": "서울중앙지법 판사회의",
-          "rawKeyword": "서울중앙지법 판사회의",
+          "keyword": "에이판 스타 레드카펫 참석",
+          "title": "에이판 스타 레드카펫 참석",
+          "rawKeyword": "에이판 스타 레드카펫 참석",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 96,
           "source": "naver",
           "expansions": [
-            "서울중앙지법원",
-            "서울중앙지법 부장판사",
-            "서울중앙지법 민원실",
-            "서울중앙지법 등기국",
-            "서울중앙지법 주차",
-            "서울중앙지법 서관",
-            "서울중앙지법 맛집",
-            "서울중앙지법 등기소"
+            "에이판스타어워즈",
+            "에이판 참석자",
+            "에이판 어워즈 2026",
+            "에이판어워즈",
+            "에이판 어워즈 2025",
+            "다날 에이판 시상식",
+            "에이판 대상",
+            "에이판 2026"
           ],
-          "expansionSeed": "서울중앙지법"
+          "expansionSeed": "에이판"
         },
         {
           "id": "naver-6",
           "rank": 6,
-          "keyword": "필릭스 A형 독감으로 불참",
-          "title": "필릭스 A형 독감으로 불참",
-          "rawKeyword": "필릭스 A형 독감으로 불참",
+          "keyword": "선관위 직원 구속영장 기각",
+          "title": "선관위 직원 구속영장 기각",
+          "rawKeyword": "선관위 직원 구속영장 기각",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 95,
           "source": "naver",
           "expansions": [
-            "필릭스 국적",
-            "필릭스 나무위키",
-            "필릭스컷",
-            "필릭스 본명",
-            "필릭스 혼혈",
-            "스키즈 필릭스",
-            "공차 필릭스",
-            "필릭스 공차"
+            "선관위 직원 사망",
+            "선관위 직원",
+            "선관위 특검",
+            "선관위 자살",
+            "선관위 부정선거",
+            "중앙선관위",
+            "선관위원장",
+            "선관위 구속"
           ],
-          "expansionSeed": "필릭스"
+          "expansionSeed": "선관위"
         },
         {
           "id": "naver-7",
           "rank": 7,
-          "keyword": "이진숙",
-          "title": "이진숙",
-          "rawKeyword": "이진숙",
+          "keyword": "피치 한국 AA- 등급 유지",
+          "title": "피치 한국 AA- 등급 유지",
+          "rawKeyword": "피치 한국 AA- 등급 유지",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 94,
           "source": "naver",
           "expansions": [
-            "이진숙의원",
-            "이진숙소아과",
-            "이진수계산",
-            "이진수값"
+            "피치항공",
+            "피치애플",
+            "피치 뜻",
+            "피치트리",
+            "피치기모 잠옷",
+            "웨딩피치",
+            "피치사과",
+            "유지 베스티"
           ],
-          "expansionSeed": "이진숙"
+          "expansionSeed": "피치"
         },
         {
           "id": "naver-8",
           "rank": 8,
-          "keyword": "헌재 재판소원 첫 인용",
-          "title": "헌재 재판소원 첫 인용",
-          "rawKeyword": "헌재 재판소원 첫 인용",
+          "keyword": "이언주",
+          "title": "이언주",
+          "rawKeyword": "이언주",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 93,
           "source": "naver",
           "expansions": [
-            "재판소원 인용",
-            "헌재소장",
-            "헌재 재판관",
-            "헌재 탄핵",
-            "헌재 재판관 수",
-            "헌재 뜻",
-            "김상환 헌재소장",
-            "이종석 헌재소장"
+            "이언주 보도국장",
+            "이언주 기자",
+            "이언주국회의원",
+            "이언중구 뜻"
           ],
-          "expansionSeed": "헌재"
+          "expansionSeed": "이언주"
         },
         {
           "id": "naver-9",
           "rank": 9,
-          "keyword": "유강남",
-          "title": "유강남",
-          "rawKeyword": "유강남",
+          "keyword": "강성형 감독 기쁨과 아쉬움",
+          "title": "강성형 감독 기쁨과 아쉬움",
+          "rawKeyword": "강성형 감독 기쁨과 아쉬움",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 92,
           "source": "naver",
           "expansions": [
-            "유강남 와이프",
-            "유강남 결혼식",
-            "유강남 fa",
-            "유강남 나무위키",
-            "유강남 엄지",
-            "유강남 연봉",
-            "롯데 유강남",
-            "유강남 트레이드"
+            "강성형 감독",
+            "강성형 선수시절",
+            "배구 강성형",
+            "아쉬움 영어로",
+            "신촌블루스 아쉬움",
+            "아쉬움이 있어야",
+            "아쉬움 뜻",
+            "아쉬움이"
           ],
-          "expansionSeed": "유강남"
+          "expansionSeed": "강성형"
         },
         {
           "id": "naver-10",
           "rank": 10,
-          "keyword": "전남광주 필수의료 542억",
-          "title": "전남광주 필수의료 542억",
-          "rawKeyword": "전남광주 필수의료 542억",
+          "keyword": "심형탁♥사야 쌍둥이 임신",
+          "title": "심형탁♥사야 쌍둥이 임신",
+          "rawKeyword": "심형탁♥사야 쌍둥이 임신",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 91,
           "source": "naver",
           "expansions": [
-            "전남광주통합특별시",
-            "전남광주교육청",
-            "전남광주특별시",
-            "전남광주시",
-            "전남광주시청",
-            "542억달러",
-            "지역필수의료법",
-            "필수의료 과"
+            "쌍둥이자리",
+            "쌍둥이 돼지국밥",
+            "쌍둥이",
+            "쌍둥이횟집",
+            "쌍둥이네",
+            "샴쌍둥이",
+            "쌍둥이마당",
+            "쌍둥이칼"
           ],
-          "expansionSeed": "전남광주"
+          "expansionSeed": "쌍둥"
         }
       ]
     },
@@ -220,206 +220,193 @@
         {
           "id": "daum-1",
           "rank": 1,
-          "keyword": "전남대학교",
-          "title": "전남대학교",
-          "rawKeyword": "전남대학교",
+          "keyword": "장항선 식당 폐업",
+          "title": "장항선 식당 폐업",
+          "rawKeyword": "장항선 식당 폐업",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
           "priority": 100,
           "source": "daum",
           "expansions": [
-            "전남대학교병원",
-            "전남대학교 입학처",
-            "전남대학교 여수캠퍼스",
-            "전남대학교 포털",
-            "전남대학교 채용",
-            "전남대학교 편입",
-            "전남대학교 생활관",
-            "전남대학교 기숙사"
+            "장항선 노선",
+            "장항선 배우",
+            "장항선열차시간표",
+            "장항선 ktx",
+            "장항선본가",
+            "장항선 갈비",
+            "장항선 본가갈비",
+            "반달섬 장항선"
           ],
-          "expansionSeed": "전남대학교"
+          "expansionSeed": "장항선"
         },
         {
           "id": "daum-2",
           "rank": 2,
-          "keyword": "차경은 배우",
-          "title": "차경은 배우",
-          "rawKeyword": "차경은 배우",
+          "keyword": "APAN 스타 어워즈",
+          "title": "APAN 스타 어워즈",
+          "rawKeyword": "APAN 스타 어워즈",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
           "priority": 99,
           "source": "daum",
           "expansions": [
-            "배우 차경은",
-            "차경은",
-            "이유진 차경은",
-            "차경은 나무위키",
-            "차경은 언니",
-            "차경은 snl",
-            "차경은 장동윤",
-            "배우 김혜숙 별세"
+            "APAN 스타 어워즈 선정방법"
           ],
-          "expansionSeed": "차경"
+          "expansionSeed": "APAN 스타 어워즈"
         },
         {
           "id": "daum-3",
           "rank": 3,
-          "keyword": "박지현 탄핵소추 철회 요구",
-          "title": "박지현 탄핵소추 철회 요구",
-          "rawKeyword": "박지현 탄핵소추 철회 요구",
+          "keyword": "유 퀴즈 온 더 블럭 수지 출연",
+          "title": "유 퀴즈 온 더 블럭 수지 출연",
+          "rawKeyword": "유 퀴즈 온 더 블럭 수지 출연",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
           "priority": 98,
           "source": "daum",
           "expansions": [
-            "박지현 트로트",
-            "박지현 가수",
-            "박지현 배우",
-            "박지현 콘서트",
-            "박지현 팬카페",
-            "박지현 나무위키",
-            "박지현 농구",
-            "박지현신곡"
+            "유 퀴즈 온 더 블럭",
+            "퀴즈노스",
+            "넌센스퀴즈",
+            "쏠퀴즈",
+            "유퀴즈",
+            "퀴즈앤",
+            "신한쏠퀴즈",
+            "상식퀴즈"
           ],
-          "expansionSeed": "박지현"
+          "expansionSeed": "퀴즈"
         },
         {
           "id": "daum-4",
           "rank": 4,
-          "keyword": "김주원 310억 계약",
-          "title": "김주원 310억 계약",
-          "rawKeyword": "김주원 310억 계약",
+          "keyword": "심형탁 사야 쌍둥이 임신",
+          "title": "심형탁 사야 쌍둥이 임신",
+          "rawKeyword": "심형탁 사야 쌍둥이 임신",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
           "priority": 97,
           "source": "daum",
           "expansions": [
-            "nc 김주원",
-            "김주원 발레리나",
-            "김주원 나무위키",
-            "김주원 fa",
-            "김주원 배우",
-            "김주원 글러브",
-            "엔씨 김주원",
-            "발레리나 김주원"
+            "심형탁 사야",
+            "심형탁 와이프",
+            "심형탁 아기",
+            "심형탁 나무위키",
+            "심형탁 하루",
+            "심형탁 부모",
+            "심형탁 둘째",
+            "심형탁 가족사"
           ],
-          "expansionSeed": "김주원"
+          "expansionSeed": "심형탁"
         },
         {
           "id": "daum-5",
           "rank": 5,
-          "keyword": "한동훈 제명 가처분",
-          "title": "한동훈 제명 가처분",
-          "rawKeyword": "한동훈 제명 가처분",
+          "keyword": "한국마사회",
+          "title": "한국마사회",
+          "rawKeyword": "한국마사회",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
           "priority": 96,
           "source": "daum",
           "expansions": [
-            "한동훈 가처분",
-            "한동훈 영남대",
-            "한동훈 복당",
-            "한동훈 봉변",
-            "한동훈 관련주",
-            "한동훈팬카페",
-            "한동훈프로필",
-            "한동훈서명"
+            "한국마사회 경마정보",
+            "한국마사회 채용",
+            "한국마사회 제주목장",
+            "한국마사회 연봉",
+            "한국마사회 더비온",
+            "한국마사회 이전",
+            "한국마사회장학관",
+            "한국마사회 본사"
           ],
-          "expansionSeed": "한동훈"
+          "expansionSeed": "한국마사회"
         },
         {
           "id": "daum-6",
           "rank": 6,
-          "keyword": "혜리 악플 법적 대응",
-          "title": "혜리 악플 법적 대응",
-          "rawKeyword": "혜리 악플 법적 대응",
+          "keyword": "허경영 불로유 실체 공개",
+          "title": "허경영 불로유 실체 공개",
+          "rawKeyword": "허경영 불로유 실체 공개",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
           "priority": 95,
           "source": "daum",
           "expansions": [
-            "혜리 음문석",
-            "혜리 나무위키",
-            "혜리 시상식",
-            "혜리 류준열",
-            "혜리 우태",
-            "혜리 드라마",
-            "혜리 시상식 자세",
-            "대응 뜻"
+            "허경영 불로유",
+            "허경영 근황",
+            "허경영 하늘궁",
+            "허경영 나무위키",
+            "허경영 감옥",
+            "허경영 징역",
+            "허경영 종교",
+            "허경영 우유"
           ],
-          "expansionSeed": "혜리"
+          "expansionSeed": "허경영"
         },
         {
           "id": "daum-7",
           "rank": 7,
-          "keyword": "삼권 분립이란",
-          "title": "삼권 분립이란",
-          "rawKeyword": "삼권 분립이란",
+          "keyword": "나는 솔로 35기 직업",
+          "title": "나는 솔로 35기 직업",
+          "rawKeyword": "나는 솔로 35기 직업",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
           "priority": 94,
           "source": "daum",
           "expansions": [
-            "삼권분립이란",
-            "삼권분립이란 뜻"
+            "나는솔로 35기 직업 스포"
           ],
-          "expansionSeed": "삼권 분립이란"
+          "expansionSeed": "나는 솔로 35기 직업"
         },
         {
           "id": "daum-8",
           "rank": 8,
-          "keyword": "코트라",
-          "title": "코트라",
-          "rawKeyword": "코트라",
+          "keyword": "스페이스 X",
+          "title": "스페이스 X",
+          "rawKeyword": "스페이스 X",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
           "priority": 93,
           "source": "daum",
           "expansions": [
-            "코트라 채용",
-            "코트라 지방이전",
-            "코트라 연봉",
-            "코트라 인턴",
-            "코트라스",
-            "코트라 이전",
-            "탄성코트란",
-            "코트라 본사"
+            "스페이스 x",
+            "스페이스 x 미래",
+            "스페이스 x 최대주주",
+            "스페이스 x 매출",
+            "스페이스 xyz 공략",
+            "스페이스 x 단 1주",
+            "스페이스 x 본사",
+            "스페이스 x 주식 장시간"
           ],
-          "expansionSeed": "코트라"
+          "expansionSeed": "스페이스 X"
         },
         {
           "id": "daum-9",
           "rank": 9,
-          "keyword": "헌재 재판소원 첫 인용",
-          "title": "헌재 재판소원 첫 인용",
-          "rawKeyword": "헌재 재판소원 첫 인용",
+          "keyword": "아일릿 모카 활동 재개",
+          "title": "아일릿 모카 활동 재개",
+          "rawKeyword": "아일릿 모카 활동 재개",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
           "priority": 92,
           "source": "daum",
           "expansions": [
-            "재판소원 인용",
-            "헌재소장",
-            "헌재 재판관",
-            "헌재 탄핵",
-            "헌재 재판관 수",
-            "헌재 뜻",
-            "김상환 헌재소장",
-            "이종석 헌재소장"
+            "아일릿 모카",
+            "모카 아일릿",
+            "아일릿 모카 병명",
+            "아일릿 원희",
+            "아일릿 4명",
+            "아일릿 나무위키",
+            "아일릿 민주",
+            "아일릿 체포하겠어"
           ],
-          "expansionSeed": "헌재"
+          "expansionSeed": "아일릿"
         },
         {
           "id": "daum-10",
           "rank": 10,
-          "keyword": "대학생 시국선언",
-          "title": "대학생 시국선언",
-          "rawKeyword": "대학생 시국선언",
+          "keyword": "소추 뜻",
+          "title": "소추 뜻",
+          "rawKeyword": "소추 뜻",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
           "priority": 91,
           "source": "daum",
           "expansions": [
-            "대학생 시국선언 이유",
-            "대학생 시국선언 뜻",
-            "대학생 시국선언 지도",
-            "대학생 시국선언 내용",
-            "대학생 시국선언 대학",
-            "전국 대학생 시국선언",
-            "대학생 시국선언 명단",
-            "대학생 시국선언 현황"
+            "탄핵소추 뜻",
+            "탄핵 소추 뜻 소추 뜻",
+            "탄핵안 소추 뜻"
           ],
-          "expansionSeed": "대학생 시국선언"
+          "expansionSeed": "소추 뜻"
         }
       ]
     },
@@ -430,107 +417,102 @@
         {
           "id": "nate-1",
           "rank": 1,
-          "keyword": "SK 800억원 출연",
-          "title": "SK 800억원 출연",
-          "rawKeyword": "SK 800억원 출연",
+          "keyword": "조희대 탄핵 대학생들",
+          "title": "조희대 탄핵 대학생들",
+          "rawKeyword": "조희대 탄핵 대학생들",
           "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
           "priority": 100,
           "source": "nate",
           "expansions": [
-            "sk하이닉스",
-            "sk엔카",
-            "sk 브로드밴드",
-            "sk텔레콤",
-            "sk스토아",
-            "sk렌터카",
-            "sk매직",
-            "sk"
+            "조희대 탄핵 이유",
+            "조희대 탄핵",
+            "조희대 탄핵 반대",
+            "조희대 대법원장",
+            "조희대 나무위키",
+            "조희대 윤석열",
+            "조희대 임기",
+            "조희대프로필"
           ],
-          "expansionSeed": "SK"
+          "expansionSeed": "조희대"
         },
         {
           "id": "nate-2",
           "rank": 2,
-          "keyword": "김정관 장관",
-          "title": "김정관 장관",
-          "rawKeyword": "김정관 장관",
+          "keyword": "이세훈 금감원 수석부원장",
+          "title": "이세훈 금감원 수석부원장",
+          "rawKeyword": "이세훈 금감원 수석부원장",
           "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
           "priority": 99,
           "source": "nate",
           "expansions": [
-            "행안부장관",
-            "법무부장관",
-            "장관 연금",
-            "장관 뜻",
-            "국방부장관",
-            "행정안전부 장관",
-            "교육부장관",
-            "외교부장관"
+            "금감원 수석부원장",
+            "이세훈 교수",
+            "이세훈 기자",
+            "금감원 민원",
+            "금감원 이전",
+            "금감원 채용",
+            "금감원 전자공시",
+            "금감원 연봉"
           ],
-          "expansionSeed": "장관"
+          "expansionSeed": "이세훈"
         },
         {
           "id": "nate-3",
           "rank": 3,
-          "keyword": "100일의 거짓말 K드라마",
-          "title": "100일의 거짓말 K드라마",
-          "rawKeyword": "100일의 거짓말 K드라마",
+          "keyword": "에이판 스타 어워즈",
+          "title": "에이판 스타 어워즈",
+          "rawKeyword": "에이판 스타 어워즈",
           "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
           "priority": 98,
           "source": "nate",
           "expansions": [
-            "100일의 거짓말",
-            "100일의 거짓말 ost",
-            "K드라마 전시",
-            "백일의 거짓말",
-            "KBS 드라마스페셜 2026 사운드:트랙 - 거짓말 거짓말 거짓말",
-            "거짓말 빅뱅",
-            "거짓말 영화",
-            "한준호 거짓말 정리"
+            "에이판 스타 어워즈 2026",
+            "2026 에이판 스타 어워즈",
+            "다날 에이판 스타 어워즈",
+            "에이판 스타 어워즈 티켓",
+            "에이판 스타 어워즈 투표",
+            "에이판 스타 어워즈 2025",
+            "에이판 스타 어워즈 라인업",
+            "에이판 스타 어워즈 레드카펫"
           ],
-          "expansionSeed": "100일"
+          "expansionSeed": "에이판 스타 어워즈"
         },
         {
           "id": "nate-4",
           "rank": 4,
-          "keyword": "아이유 선결제 댓글",
-          "title": "아이유 선결제 댓글",
-          "rawKeyword": "아이유 선결제 댓글",
+          "keyword": "AA 유지 전망",
+          "title": "AA 유지 전망",
+          "rawKeyword": "AA 유지 전망",
           "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
           "priority": 97,
           "source": "nate",
           "expansions": [
-            "아이유 선결제",
-            "아이유 이종석",
-            "아이유 나무위키",
-            "아이유베개",
-            "아이유 콘서트",
-            "아이유 드라마",
-            "아이유 변우석",
-            "아이유 노래"
+            "VR90F01AAG",
+            "AAA 시상식",
+            "전망좋은집",
+            "전망 뜻",
+            "63빌딩 전망대",
+            "엔화 환율 전망",
+            "고성 통일전망대",
+            "롯데타워 전망대"
           ],
-          "expansionSeed": "아이유"
+          "expansionSeed": "AA"
         },
         {
           "id": "nate-5",
           "rank": 5,
-          "keyword": "더 따뜻 구스다운 비교해",
-          "title": "더 따뜻 구스다운 비교해",
-          "rawKeyword": "더 따뜻 구스다운 비교해",
+          "keyword": "강성형 감독",
+          "title": "강성형 감독",
+          "rawKeyword": "강성형 감독",
           "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
           "priority": 96,
           "source": "nate",
           "expansions": [
-            "따뜻 따듯",
-            "따뜻하다",
-            "따뜻한밥상",
-            "따뜻한",
-            "따듯 따뜻",
-            "익산 따뜻한의원",
-            "따뜻한집밥",
-            "따뜻한자리"
+            "강성형 감독",
+            "강성형 선수시절",
+            "배구 강성형"
           ],
-          "expansionSeed": "따뜻"
+          "expansionSeed": "강성형"
         }
       ]
     },
@@ -1452,13 +1434,64 @@
         {
           "id": "policy-1",
           "rank": 1,
+          "keyword": "(참고) 「(약칭)초광역특구법 관련 원포인트 사회적 대화」 제16차 실무",
+          "title": "(참고) 「(약칭)초광역특구법 관련 원포인트 사회적 대화」 제16차 실무",
+          "rawKeyword": "(참고) 「(약칭)초광역특구법 관련 원포인트 사회적 대화」 제16차 실무",
+          "description": "2026.12.23 공식 발표 · 고용노동부(장관 김영훈)는 12.23.(수) 이해당사자인 노·사와 관계부처가 모두 참여하는 「(약칭)초광역특구법 관련 원포인트 사회적 대화」제16차 실무협의체(실장급)*를 개최했다고 밝혔다.* 실무협의체 참석자 (노동계) 한국노총 정책본부장, 민주노총 정책실장 (경영계) 경총 이사, 대",
+          "priority": 100,
+          "source": "policy",
+          "officialUrl": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795287&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-24&endDate=2026-12-24&srchWord=&period=",
+          "expansions": [
+            "양자 관련주",
+            "보안관련주",
+            "오세훈 관련주",
+            "로봇 관련주",
+            "모두의 ai 관련주",
+            "양자 보안 관련주",
+            "원전 관련주",
+            "메르스 관련주"
+          ],
+          "expansionSeed": "관련",
+          "insight": {
+            "titles": {
+              "seo": "(참고) 「(약칭)초광역특구법 관련 원포인트 사회적 대화」 제16차 실무 최신 이슈와 핵심 내용 정리",
+              "home": "(참고) 「(약칭)초광역특구법 관련 원포인트 사회적 대화」 제16차 실무, (참고) 「(약칭)초광역특구법 관련 원포인트 사회적 대화」 제16차 실무 관련 확인할 점",
+              "topic": "(참고) 「(약칭)초광역특구법 관련 원포인트 사회적 대화」 제16차 실무",
+              "topicGroup": "정책 실시간 검색어"
+            },
+            "facts": [
+              {
+                "text": "2026.12.23 공식 발표 · 고용노동부(장관 김영훈)는 12.23.(수) 이해당사자인 노·사와 관계부처가 모두 참여하는 「(약칭)초광역특구법 관련 원포인트 사회적 대화」제16차 실무협의체(실장급)*를 개최했다고 밝혔다.* 실무협의체 참석자 (노동계) 한국노총 정책본부장, 민주노총 정책실장 (경영계) 경총 이사, 대",
+                "sourceIndex": 0
+              }
+            ],
+            "links": [
+              {
+                "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795287&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-24&endDate=2026-12-24&srchWord=&period=",
+                "press": "대한민국 정책브리핑"
+              }
+            ],
+            "images": [],
+            "press": [
+              "대한민국 정책브리핑"
+            ],
+            "headlines": [
+              "(참고) 「(약칭)초광역특구법 관련 원포인트 사회적 대화」 제16차 실무"
+            ],
+            "extraction": "playwright",
+            "collectedAt": "2026-12-23T17:20:42.680Z"
+          }
+        },
+        {
+          "id": "policy-2",
+          "rank": 2,
           "keyword": "해양경찰청 현장 중심의 기구&middot;인력 확충으로 해양치안 대응 역",
           "title": "해양경찰청 현장 중심의 기구&middot;인력 확충으로 해양치안 대응 역",
           "rawKeyword": "해양경찰청 현장 중심의 기구&middot;인력 확충으로 해양치안 대응 역",
           "description": "2026.12.23 공식 발표 · 해경청, 현장 중심의 기구·인력 확충으로 해양치안 대응 역량 강화- '27년 해양영역인식과 등 4개 정규기구 신설, 인력 439명 증원 - 해양경찰청(청장 하만식)은 해양치안 환경변화에 신속히 대응하고 현장 역량을 강화하기 위해 ▲해양영역인식과 ▲해양경찰위성센터 ▲마약수사과 ▲중부해양특",
-          "priority": 100,
+          "priority": 99,
           "source": "policy",
-          "officialUrl": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795243&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-23&endDate=2026-12-23&srchWord=&period=",
+          "officialUrl": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795243&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-24&endDate=2026-12-24&srchWord=&period=",
           "expansions": [
             "해양경찰청 수상구조사",
             "해양경찰청장",
@@ -1485,7 +1518,7 @@
             ],
             "links": [
               {
-                "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795243&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-23&endDate=2026-12-23&srchWord=&period=",
+                "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795243&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-24&endDate=2026-12-24&srchWord=&period=",
                 "press": "대한민국 정책브리핑"
               }
             ],
@@ -1497,19 +1530,19 @@
               "해양경찰청 현장 중심의 기구&middot;인력 확충으로 해양치안 대응 역"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-23T10:04:16.046Z"
+            "collectedAt": "2026-12-23T17:20:42.680Z"
           }
         },
         {
-          "id": "policy-2",
-          "rank": 2,
+          "id": "policy-3",
+          "rank": 3,
           "keyword": "1급 응급구조사 아나필락시스 쇼크에 앰플 주사 중증외상 진료체계 개편 방",
           "title": "1급 응급구조사 아나필락시스 쇼크에 앰플 주사 중증외상 진료체계 개편 방",
           "rawKeyword": "1급 응급구조사 아나필락시스 쇼크에 앰플 주사 중증외상 진료체계 개편 방",
           "description": "2026.12.23 공식 발표 · 1급 응급구조사 아나필락시스 쇼크에 앰플 주사, 중증외상 진료체계 개편 방안 등 논의- 2026년 제6차 중앙응급의료위원회 개최 - 중앙응급의료위원회*(위원장: 정은경 보건복지부장관, 이하 응급위)는 12월 23일(수) 오후 4시 서울 중구 T타워에서 2026년도 제6차 회의를 개최하였",
-          "priority": 99,
+          "priority": 98,
           "source": "policy",
-          "officialUrl": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795241&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-23&endDate=2026-12-23&srchWord=&period=",
+          "officialUrl": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795241&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-24&endDate=2026-12-24&srchWord=&period=",
           "expansions": [
             "응급구조사 1급",
             "1급 공무원",
@@ -1536,7 +1569,7 @@
             ],
             "links": [
               {
-                "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795241&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-23&endDate=2026-12-23&srchWord=&period=",
+                "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795241&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-24&endDate=2026-12-24&srchWord=&period=",
                 "press": "대한민국 정책브리핑"
               }
             ],
@@ -1548,19 +1581,19 @@
               "1급 응급구조사 아나필락시스 쇼크에 앰플 주사 중증외상 진료체계 개편 방"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-23T10:04:16.046Z"
+            "collectedAt": "2026-12-23T17:20:42.680Z"
           }
         },
         {
-          "id": "policy-3",
-          "rank": 3,
+          "id": "policy-4",
+          "rank": 4,
           "keyword": "청년의 마음을 사로잡은 천원의 아침밥 대한민국 청년정책 어워즈 최우수상",
           "title": "청년의 마음을 사로잡은 천원의 아침밥 대한민국 청년정책 어워즈 최우수상 ",
           "rawKeyword": "청년의 마음을 사로잡은 천원의 아침밥 대한민국 청년정책 어워즈 최우수상 ",
           "description": "2026.12.23 공식 발표 · &nbsp;&nbsp;농림축산식품부(장관 송미령, 이하 '농식품부')는 12월 23일 국회 의원회관에서 개최된 「2026 대한민국 청년정책 어워즈」에서 '천원의 아침밥' 사업이 공공부문 최우수상을 수상 했다고 밝혔다. 아울러 2027년도에는 대학생의 식생활 돌봄을 한층 강화하는 정책 기",
-          "priority": 98,
+          "priority": 97,
           "source": "policy",
-          "officialUrl": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795240&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-23&endDate=2026-12-23&srchWord=&period=",
+          "officialUrl": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795240&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-24&endDate=2026-12-24&srchWord=&period=",
           "expansions": [
             "핑계고 최우수상",
             "대상 최우수상 차이",
@@ -1587,7 +1620,7 @@
             ],
             "links": [
               {
-                "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795240&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-23&endDate=2026-12-23&srchWord=&period=",
+                "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795240&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-24&endDate=2026-12-24&srchWord=&period=",
                 "press": "대한민국 정책브리핑"
               }
             ],
@@ -1599,19 +1632,19 @@
               "청년의 마음을 사로잡은 천원의 아침밥 대한민국 청년정책 어워즈 최우수상 "
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-23T10:04:16.046Z"
+            "collectedAt": "2026-12-23T17:20:42.680Z"
           }
         },
         {
-          "id": "policy-4",
-          "rank": 4,
+          "id": "policy-5",
+          "rank": 5,
           "keyword": "전국 지역인재 9급 259명 최종합격자 발표",
           "title": "전국 지역인재 9급 259명 최종합격자 발표",
           "rawKeyword": "전국 지역인재 9급 259명 최종합격자 발표",
           "description": "2026.12.23 공식 발표 · 올해 전국 지역인재 9급 수습직원 선발시험에서 259명이 최종 합격했다. 인사혁신처(처장 최동석)는 '2026년도 전국 지역인재 9급 수습직원 선발시험' 최종합격자 명단을 국가공무원채용시스템(gongmuwon.gosi.kr)에 23일 발표했다고 밝혔다. 최종합격자는 행정직군 208명, ",
-          "priority": 97,
+          "priority": 96,
           "source": "policy",
-          "officialUrl": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795239&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-23&endDate=2026-12-23&srchWord=&period=",
+          "officialUrl": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795239&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-24&endDate=2026-12-24&srchWord=&period=",
           "expansions": [
             "지역인재 9급",
             "지역인재전형",
@@ -1638,7 +1671,7 @@
             ],
             "links": [
               {
-                "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795239&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-23&endDate=2026-12-23&srchWord=&period=",
+                "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795239&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-24&endDate=2026-12-24&srchWord=&period=",
                 "press": "대한민국 정책브리핑"
               }
             ],
@@ -1650,19 +1683,19 @@
               "전국 지역인재 9급 259명 최종합격자 발표"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-23T10:04:16.046Z"
+            "collectedAt": "2026-12-23T17:20:42.680Z"
           }
         },
         {
-          "id": "policy-5",
-          "rank": 5,
+          "id": "policy-6",
+          "rank": 6,
           "keyword": "인공지능 시대 미디어 기본사회 함께 누린다",
           "title": "인공지능 시대 미디어 기본사회 함께 누린다",
           "rawKeyword": "인공지능 시대 미디어 기본사회 함께 누린다",
           "description": "2026.12.23 공식 발표 · 인공지능 시대, 미디어 기본사회 함께 누린다- '소외계층을 위한 미디어 기본사회 실현 종합계획' 발표 … 4대 전략&middot;12대 추진과제 담아-- 장애인부터 고령층, 저문해층까지 포괄, AI 기술 활용 미디어 접근성 강화- 인공지능(AI) 기술 확산과 미디어 환경변화에 대응해 장",
-          "priority": 96,
+          "priority": 95,
           "source": "policy",
-          "officialUrl": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795234&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-23&endDate=2026-12-23&srchWord=&period=",
+          "officialUrl": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795234&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-24&endDate=2026-12-24&srchWord=&period=",
           "expansions": [
             "인공지능 뜻",
             "인공지능 수학",
@@ -1689,7 +1722,7 @@
             ],
             "links": [
               {
-                "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795234&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-23&endDate=2026-12-23&srchWord=&period=",
+                "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795234&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-24&endDate=2026-12-24&srchWord=&period=",
                 "press": "대한민국 정책브리핑"
               }
             ],
@@ -1701,19 +1734,19 @@
               "인공지능 시대 미디어 기본사회 함께 누린다"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-23T10:04:16.046Z"
+            "collectedAt": "2026-12-23T17:20:42.680Z"
           }
         },
         {
-          "id": "policy-6",
-          "rank": 6,
+          "id": "policy-7",
+          "rank": 7,
           "keyword": "편성위원회 미구성 등 「방송법」 위반 및 시정명령 미이행 방송사에 대한",
           "title": "편성위원회 미구성 등 「방송법」 위반 및 시정명령 미이행 방송사에 대한 ",
           "rawKeyword": "편성위원회 미구성 등 「방송법」 위반 및 시정명령 미이행 방송사에 대한 ",
           "description": "2026.12.23 공식 발표 · 편성위원회 미구성 등 「방송법」 위반 및 시정명령 미이행 방송사에 대한 행정처분- 지역민방 8개 사에 과징금 부과, ㈜제주방송은 형사고발 병행 - 방송미디어통신위원회(위원장 김종철)는 23일 전체회의를 열고, 편성위원회 구성 및 방송편성규약 제&middot;개정 관련 「방송법」 위반사항",
-          "priority": 95,
+          "priority": 94,
           "source": "policy",
-          "officialUrl": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795232&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-23&endDate=2026-12-23&srchWord=&period=",
+          "officialUrl": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795232&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-24&endDate=2026-12-24&srchWord=&period=",
           "expansions": [
             "편성위원회 개최 주기",
             "대한통운",
@@ -1740,7 +1773,7 @@
             ],
             "links": [
               {
-                "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795232&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-23&endDate=2026-12-23&srchWord=&period=",
+                "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795232&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-24&endDate=2026-12-24&srchWord=&period=",
                 "press": "대한민국 정책브리핑"
               }
             ],
@@ -1752,19 +1785,19 @@
               "편성위원회 미구성 등 「방송법」 위반 및 시정명령 미이행 방송사에 대한 "
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-23T10:04:16.046Z"
+            "collectedAt": "2026-12-23T17:20:42.680Z"
           }
         },
         {
-          "id": "policy-7",
-          "rank": 7,
+          "id": "policy-8",
+          "rank": 8,
           "keyword": "유료방송 산업 시청데이터 활용과 인공지능 전환으로 성장동력 확보한다",
           "title": "유료방송 산업 시청데이터 활용과 인공지능 전환으로 성장동력 확보한다",
           "rawKeyword": "유료방송 산업 시청데이터 활용과 인공지능 전환으로 성장동력 확보한다",
           "description": "2026.12.23 공식 발표 · 유료방송 산업, 시청데이터 활용과 인공지능 전환으로 성장동력 확보한다- 유료방송미디어 경쟁력 강화 방안 … 지역&middot;중소방송 지원, 규제 합리화 등 지원방안도 담아 - 유료방송 산업에 시청데이터를 산업자산으로 활용하고, 인공지능(AI) 전환을 본격적으로 추진해 새로운 성장동력을",
-          "priority": 94,
+          "priority": 93,
           "source": "policy",
-          "officialUrl": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795230&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-23&endDate=2026-12-23&srchWord=&period=",
+          "officialUrl": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795230&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-24&endDate=2026-12-24&srchWord=&period=",
           "expansions": [
             "유료방송 미환급금",
             "유료방송법",
@@ -1791,7 +1824,7 @@
             ],
             "links": [
               {
-                "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795230&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-23&endDate=2026-12-23&srchWord=&period=",
+                "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795230&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-24&endDate=2026-12-24&srchWord=&period=",
                 "press": "대한민국 정책브리핑"
               }
             ],
@@ -1803,19 +1836,19 @@
               "유료방송 산업 시청데이터 활용과 인공지능 전환으로 성장동력 확보한다"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-23T10:04:16.046Z"
+            "collectedAt": "2026-12-23T17:20:42.680Z"
           }
         },
         {
-          "id": "policy-8",
-          "rank": 8,
+          "id": "policy-9",
+          "rank": 9,
           "keyword": "부정개통 등 「전기통신사업법」 위반 알뜰폰 8개 사에 과징금 등 제재",
           "title": "부정개통 등 「전기통신사업법」 위반 알뜰폰 8개 사에 과징금 등 제재",
           "rawKeyword": "부정개통 등 「전기통신사업법」 위반 알뜰폰 8개 사에 과징금 등 제재",
           "description": "2026.12.23 공식 발표 · 부정개통 등 「전기통신사업법」 위반 알뜰폰 8개 사에 과징금 등 제재- 총 5.66억 원의 과징금, 업무처리절차 개선 및 유통점 관리&middot;감독 강화 조치 명령 등 - 외국인 명의의 선불폰을 개통하면서 법령상 본인확인 절차를 지키지 않는 등「전기통신사업법」을 위반한 알뜰폰 사업자",
-          "priority": 93,
+          "priority": 92,
           "source": "policy",
-          "officialUrl": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795228&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-23&endDate=2026-12-23&srchWord=&period=",
+          "officialUrl": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795228&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-24&endDate=2026-12-24&srchWord=&period=",
           "expansions": [
             "제재하다",
             "제재 뜻",
@@ -1842,7 +1875,7 @@
             ],
             "links": [
               {
-                "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795228&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-23&endDate=2026-12-23&srchWord=&period=",
+                "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795228&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-24&endDate=2026-12-24&srchWord=&period=",
                 "press": "대한민국 정책브리핑"
               }
             ],
@@ -1854,19 +1887,19 @@
               "부정개통 등 「전기통신사업법」 위반 알뜰폰 8개 사에 과징금 등 제재"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-23T10:04:16.046Z"
+            "collectedAt": "2026-12-23T17:20:42.680Z"
           }
         },
         {
-          "id": "policy-9",
-          "rank": 9,
+          "id": "policy-10",
+          "rank": 10,
           "keyword": "2026년 제60차 위원회 결과",
           "title": "2026년 제60차 위원회 결과",
           "rawKeyword": "2026년 제60차 위원회 결과",
           "description": "2026.12.23 공식 발표 · 2026년 제60차 위원회 결과[의결 안건]가. 7개 알뜰폰 사업자(MVNO)의 「전기통신사업법」금지행위 위반 등 이용자 이익 저해행위 시정조치에 관한 건 o ㈜인스코비, ㈜토스모바일, ㈜스마텔, ㈜인스코리아, ㈜ 한패스인터내셔널, ㈜고고팩토리는 외국인 여권을 통한 선불 유심 서비스 개",
-          "priority": 92,
+          "priority": 91,
           "source": "policy",
-          "officialUrl": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795236&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-23&endDate=2026-12-23&srchWord=&period=",
+          "officialUrl": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795236&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-24&endDate=2026-12-24&srchWord=&period=",
           "expansions": [
             "2026년 띠",
             "2026년 무슨해",
@@ -1893,7 +1926,7 @@
             ],
             "links": [
               {
-                "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795236&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-23&endDate=2026-12-23&srchWord=&period=",
+                "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795236&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-24&endDate=2026-12-24&srchWord=&period=",
                 "press": "대한민국 정책브리핑"
               }
             ],
@@ -1905,58 +1938,7 @@
               "2026년 제60차 위원회 결과"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-23T10:04:16.046Z"
-          }
-        },
-        {
-          "id": "policy-10",
-          "rank": 10,
-          "keyword": "『5극3특 全권역별 현장행보 ➓』로봇산업 핵심축으로 도약하는 대구 산업부",
-          "title": "『5극3특 全권역별 현장행보 ➓』로봇산업 핵심축으로 도약하는 대구 산업부",
-          "rawKeyword": "『5극3특 全권역별 현장행보 ➓』로봇산업 핵심축으로 도약하는 대구 산업부",
-          "description": "2026.12.23 공식 발표 · 『5극3특 全권역별 현장행보 ➓』'로봇산업 핵심축'으로 도약하는 대구산업부장관, 10번째 5극3특 성장엔진 지역행보- 로봇기업 5개사 1.2조원 투자협력 MOU, 경북대 인력양성 MOU 체결 -- 기업 현장방문, 투자기업·청년 간담회, 대구광역시장과 미래전략 논의 등 - 산업통상부(이하",
-          "priority": 91,
-          "source": "policy",
-          "officialUrl": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795238&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-23&endDate=2026-12-23&srchWord=&period=",
-          "expansions": [
-            "산업부장관",
-            "산업부동산",
-            "산업부 차관",
-            "산업부 인사",
-            "권역별지도",
-            "권역별 비례대표제",
-            "권역별로",
-            "권역별 뜻"
-          ],
-          "expansionSeed": "권역별",
-          "insight": {
-            "titles": {
-              "seo": "『5극3특 全권역별 현장행보 ➓』로봇산업 핵심축으로 도약하는 대구 산업부 최신 이슈와 핵심 내용 정리",
-              "home": "『5극3특 全권역별 현장행보 ➓』로봇산업 핵심축으로 도약하는 대구 산업부, 『5극3특 全권역별 현장행보 ➓』로봇산업 핵심축으로 도약하는 대구 산업부 관련 확인할 점",
-              "topic": "『5극3특 全권역별 현장행보 ➓』로봇산업 핵심축으로 도약하는 대구 산업부",
-              "topicGroup": "정책 실시간 검색어"
-            },
-            "facts": [
-              {
-                "text": "2026.12.23 공식 발표 · 『5극3특 全권역별 현장행보 ➓』'로봇산업 핵심축'으로 도약하는 대구산업부장관, 10번째 5극3특 성장엔진 지역행보- 로봇기업 5개사 1.2조원 투자협력 MOU, 경북대 인력양성 MOU 체결 -- 기업 현장방문, 투자기업·청년 간담회, 대구광역시장과 미래전략 논의 등 - 산업통상부(이하",
-                "sourceIndex": 0
-              }
-            ],
-            "links": [
-              {
-                "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795238&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-23&endDate=2026-12-23&srchWord=&period=",
-                "press": "대한민국 정책브리핑"
-              }
-            ],
-            "images": [],
-            "press": [
-              "대한민국 정책브리핑"
-            ],
-            "headlines": [
-              "『5극3특 全권역별 현장행보 ➓』로봇산업 핵심축으로 도약하는 대구 산업부"
-            ],
-            "extraction": "playwright",
-            "collectedAt": "2026-12-23T10:04:16.046Z"
+            "collectedAt": "2026-12-23T17:20:42.680Z"
           }
         }
       ]
@@ -1968,585 +1950,576 @@
         {
           "id": "issue-1",
           "rank": 1,
-          "keyword": "23기 영숙, ♥27기 상철에 답 프러포즈..커다란 꽃다발 선물 \"매우 좋아하는 중\"",
-          "title": "23기 영숙, ♥27기 상철에 답 프러포즈..커다란 꽃다발 선물 \"매우 좋아하는 중\"",
-          "rawKeyword": "23기 영숙, ♥27기 상철에 답 프러포즈..커다란 꽃다발 선물 \"매우 좋아하는 중\"",
-          "description": "스타뉴스 최신 기사 · 23기 영숙, ♥27기 상철에 답 프러포즈..커다란 꽃다발 선물 \"매우 좋아하는 중\"",
+          "keyword": "'재연 배우' 김하영 \"AI에 밀렸다, '서프라이즈'서 어쩌다 불러줘\"",
+          "title": "'재연 배우' 김하영 \"AI에 밀렸다, '서프라이즈'서 어쩌다 불러줘\"",
+          "rawKeyword": "'재연 배우' 김하영 \"AI에 밀렸다, '서프라이즈'서 어쩌다 불러줘\"",
+          "description": "스타뉴스 최신 기사 · '재연 배우' 김하영 \"AI에 밀렸다, '서프라이즈'서 어쩌다 불러줘\"",
           "priority": 100,
           "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/star/2026/12/23/2026122318491051281",
+          "officialUrl": "https://www.starnewskorea.com/star/2026/12/24/2026122323565515300",
           "sourceLabel": "스타뉴스",
           "expansions": [
-            "23기 정숙",
-            "23기 영숙",
-            "23기 옥순",
-            "23기 순자",
-            "23기 영철",
-            "나솔 23기 정숙",
-            "23기 정수",
-            "23기 현숙"
+            "김하영 배우",
+            "서프라이즈 김하영",
+            "배우 김하영",
+            "김하영 성우",
+            "김하영 기자",
+            "재연 재현",
+            "재연하다",
+            "재연배우"
           ],
-          "expansionSeed": "23기",
-          "ago": "3분 전",
-          "agoMinutes": 3,
-          "publishedLabel": "2026-12-23T09:59:18.000Z",
-          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122318491051281_1.jpg",
+          "expansionSeed": "김하영",
+          "ago": "2시간 전",
+          "agoMinutes": 120,
+          "publishedLabel": "2026-12-23T15:00:05.000Z",
+          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122323565515300_1.jpg",
           "insight": {
             "titles": {
-              "seo": "23기 영숙, ♥27기 상철에 답 프러포즈..커다란 꽃다발 선물 \"매우 좋아하는 중\" 최신 이슈와 핵심 내용 정리",
-              "home": "23기 영숙, ♥27기 상철에 답 프러포즈..커다란 꽃다발 선물 \"매우 좋아하는 중\", 23기 영숙, ♥27기 상철에 답 프러포즈..커다란 꽃다발 선물 \"매우 좋아하는 중\" 관련 확인할 점",
-              "topic": "23기 영숙, ♥27기 상철에 답 프러포즈..커다란 꽃다발 선물 \"매우 좋아하는 중\"",
+              "seo": "'재연 배우' 김하영 \"AI에 밀렸다, '서프라이즈'서 어쩌다 불러줘\" 최신 이슈와 핵심 내용 정리",
+              "home": "'재연 배우' 김하영 \"AI에 밀렸다, '서프라이즈'서 어쩌다 불러줘\", '재연 배우' 김하영 \"AI에 밀렸다, '서프라이즈'서 어쩌다 불러줘\" 관련 확인할 점",
+              "topic": "'재연 배우' 김하영 \"AI에 밀렸다, '서프라이즈'서 어쩌다 불러줘\"",
               "topicGroup": "이슈 실시간 검색어"
             },
             "facts": [
               {
-                "text": "스타뉴스 최신 기사 · 23기 영숙, ♥27기 상철에 답 프러포즈..커다란 꽃다발 선물 \"매우 좋아하는 중\"",
+                "text": "스타뉴스 최신 기사 · '재연 배우' 김하영 \"AI에 밀렸다, '서프라이즈'서 어쩌다 불러줘\"",
                 "sourceIndex": 0
               }
             ],
             "links": [
               {
-                "url": "https://www.starnewskorea.com/star/2026/12/23/2026122318491051281",
+                "url": "https://www.starnewskorea.com/star/2026/12/24/2026122323565515300",
                 "press": "스타뉴스"
               }
             ],
             "images": [
-              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122318491051281_1.jpg"
+              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122323565515300_1.jpg"
             ],
             "press": [
               "스타뉴스"
             ],
             "headlines": [
-              "23기 영숙, ♥27기 상철에 답 프러포즈..커다란 꽃다발 선물 \"매우 좋아하는 중\""
+              "'재연 배우' 김하영 \"AI에 밀렸다, '서프라이즈'서 어쩌다 불러줘\""
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-23T10:04:16.046Z"
+            "collectedAt": "2026-12-23T17:20:42.680Z"
           }
         },
         {
           "id": "issue-2",
           "rank": 2,
-          "keyword": "'사별 9년' 송선미, 홀로 키운 11살 딸 근황 전했다..\"내게 의미 있는 일들\"",
-          "title": "'사별 9년' 송선미, 홀로 키운 11살 딸 근황 전했다..\"내게 의미 있는 일들\"",
-          "rawKeyword": "'사별 9년' 송선미, 홀로 키운 11살 딸 근황 전했다..\"내게 의미 있는 일들\"",
-          "description": "스타뉴스 최신 기사 · '사별 9년' 송선미, 홀로 키운 11살 딸 근황 전했다..\"내게 의미 있는 일들\"",
+          "keyword": "쌈디, 자택 강도 침입→수억대 명품 시계 도난..\"전 여친·로꼬까지 의심\"",
+          "title": "쌈디, 자택 강도 침입→수억대 명품 시계 도난..\"전 여친·로꼬까지 의심\"",
+          "rawKeyword": "쌈디, 자택 강도 침입→수억대 명품 시계 도난..\"전 여친·로꼬까지 의심\"",
+          "description": "스타뉴스 최신 기사 · 쌈디, 자택 강도 침입→수억대 명품 시계 도난..\"전 여친·로꼬까지 의심\"",
           "priority": 99,
           "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/star/2026/12/23/2026122318213261945",
+          "officialUrl": "https://www.starnewskorea.com/broadcast-show/2026/12/23/2026122323251511479",
           "sourceLabel": "스타뉴스",
           "expansions": [
-            "송선미 고우석",
-            "송선미 리즈",
-            "송선미 헤어롤",
-            "사별 뜻",
-            "사별 가사",
-            "사별 노래",
-            "사별 악보",
-            "사별 노래방 번호"
+            "자택 뜻",
+            "자택근무",
+            "이명희 자택",
+            "자택전화",
+            "자택번호 검색",
+            "왕의자택펜션",
+            "자택근무 알바",
+            "자택경비원"
           ],
-          "expansionSeed": "송선미",
-          "ago": "16분 전",
-          "agoMinutes": 16,
-          "publishedLabel": "2026-12-23T09:46:18.000Z",
-          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122318213261945_1.jpg",
+          "expansionSeed": "쌈디",
+          "ago": "2026.12.23 ・ 23:56",
+          "publishedLabel": "2026-12-23T14:56:39.000Z",
+          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122323251511479_1.jpg",
           "insight": {
             "titles": {
-              "seo": "'사별 9년' 송선미, 홀로 키운 11살 딸 근황 전했다..\"내게 의미 있는 일들\" 최신 이슈와 핵심 내용 정리",
-              "home": "'사별 9년' 송선미, 홀로 키운 11살 딸 근황 전했다..\"내게 의미 있는 일들\", '사별 9년' 송선미, 홀로 키운 11살 딸 근황 전했다..\"내게 의미 있는 일들\" 관련 확인할 점",
-              "topic": "'사별 9년' 송선미, 홀로 키운 11살 딸 근황 전했다..\"내게 의미 있는 일들\"",
+              "seo": "쌈디, 자택 강도 침입→수억대 명품 시계 도난..\"전 여친·로꼬까지 의심\" 최신 이슈와 핵심 내용 정리",
+              "home": "쌈디, 자택 강도 침입→수억대 명품 시계 도난..\"전 여친·로꼬까지 의심\", 쌈디, 자택 강도 침입→수억대 명품 시계 도난..\"전 여친·로꼬까지 의심\" 관련 확인할 점",
+              "topic": "쌈디, 자택 강도 침입→수억대 명품 시계 도난..\"전 여친·로꼬까지 의심\"",
               "topicGroup": "이슈 실시간 검색어"
             },
             "facts": [
               {
-                "text": "스타뉴스 최신 기사 · '사별 9년' 송선미, 홀로 키운 11살 딸 근황 전했다..\"내게 의미 있는 일들\"",
+                "text": "스타뉴스 최신 기사 · 쌈디, 자택 강도 침입→수억대 명품 시계 도난..\"전 여친·로꼬까지 의심\"",
                 "sourceIndex": 0
               }
             ],
             "links": [
               {
-                "url": "https://www.starnewskorea.com/star/2026/12/23/2026122318213261945",
+                "url": "https://www.starnewskorea.com/broadcast-show/2026/12/23/2026122323251511479",
                 "press": "스타뉴스"
               }
             ],
             "images": [
-              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122318213261945_1.jpg"
+              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122323251511479_1.jpg"
             ],
             "press": [
               "스타뉴스"
             ],
             "headlines": [
-              "'사별 9년' 송선미, 홀로 키운 11살 딸 근황 전했다..\"내게 의미 있는 일들\""
+              "쌈디, 자택 강도 침입→수억대 명품 시계 도난..\"전 여친·로꼬까지 의심\""
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-23T10:04:16.046Z"
+            "collectedAt": "2026-12-23T17:20:42.680Z"
           }
         },
         {
           "id": "issue-3",
           "rank": 3,
-          "keyword": "허경환, 많이 티났던 '혼전 임신'..\"아기 용품 버리지 마\" 애아빠 아모띠에 당부",
-          "title": "허경환, 많이 티났던 '혼전 임신'..\"아기 용품 버리지 마\" 애아빠 아모띠에 당부",
-          "rawKeyword": "허경환, 많이 티났던 '혼전 임신'..\"아기 용품 버리지 마\" 애아빠 아모띠에 당부",
-          "description": "스타뉴스 최신 기사 · 허경환, 많이 티났던 '혼전 임신'..\"아기 용품 버리지 마\" 애아빠 아모띠에 당부",
+          "keyword": "혜리, 악플에 칼 빼들었다 \"상시 모니터링·법적 대응 진행\"",
+          "title": "혜리, 악플에 칼 빼들었다 \"상시 모니터링·법적 대응 진행\"",
+          "rawKeyword": "혜리, 악플에 칼 빼들었다 \"상시 모니터링·법적 대응 진행\"",
+          "description": "스타뉴스 최신 기사 · 혜리, 악플에 칼 빼들었다 \"상시 모니터링·법적 대응 진행\"",
           "priority": 98,
           "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/star/2026/12/23/2026122318214620894",
+          "officialUrl": "https://www.starnewskorea.com/star/2026/12/23/2026122323201765363",
           "sourceLabel": "스타뉴스",
           "expansions": [
-            "당부 뜻",
-            "당부하다",
-            "당부쌤",
-            "당부하검사",
-            "허경환 나무위키",
-            "허경환 신부",
-            "허경환 와이프",
-            "허경환 닭가슴살"
+            "혜리 음문석",
+            "혜리 나무위키",
+            "혜리 시상식",
+            "혜리 류준열",
+            "혜리 우태",
+            "혜리 드라마",
+            "혜리 시상식 자세",
+            "혜린"
           ],
-          "expansionSeed": "허경환",
-          "ago": "28분 전",
-          "agoMinutes": 28,
-          "publishedLabel": "2026-12-23T09:34:26.000Z",
-          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122318214620894_1.jpg",
+          "expansionSeed": "혜리",
+          "ago": "2026.12.23 ・ 23:43",
+          "publishedLabel": "2026-12-23T14:43:32.000Z",
+          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122323201765363_1.jpg",
           "insight": {
             "titles": {
-              "seo": "허경환, 많이 티났던 '혼전 임신'..\"아기 용품 버리지 마\" 애아빠 아모띠에 당부 최신 이슈와 핵심 내용 정리",
-              "home": "허경환, 많이 티났던 '혼전 임신'..\"아기 용품 버리지 마\" 애아빠 아모띠에 당부, 허경환, 많이 티났던 '혼전 임신'..\"아기 용품 버리지 마\" 애아빠 아모띠에 당부 관련 확인할 점",
-              "topic": "허경환, 많이 티났던 '혼전 임신'..\"아기 용품 버리지 마\" 애아빠 아모띠에 당부",
+              "seo": "혜리, 악플에 칼 빼들었다 \"상시 모니터링·법적 대응 진행\" 최신 이슈와 핵심 내용 정리",
+              "home": "혜리, 악플에 칼 빼들었다 \"상시 모니터링·법적 대응 진행\", 혜리, 악플에 칼 빼들었다 \"상시 모니터링·법적 대응 진행\" 관련 확인할 점",
+              "topic": "혜리, 악플에 칼 빼들었다 \"상시 모니터링·법적 대응 진행\"",
               "topicGroup": "이슈 실시간 검색어"
             },
             "facts": [
               {
-                "text": "스타뉴스 최신 기사 · 허경환, 많이 티났던 '혼전 임신'..\"아기 용품 버리지 마\" 애아빠 아모띠에 당부",
+                "text": "스타뉴스 최신 기사 · 혜리, 악플에 칼 빼들었다 \"상시 모니터링·법적 대응 진행\"",
                 "sourceIndex": 0
               }
             ],
             "links": [
               {
-                "url": "https://www.starnewskorea.com/star/2026/12/23/2026122318214620894",
+                "url": "https://www.starnewskorea.com/star/2026/12/23/2026122323201765363",
                 "press": "스타뉴스"
               }
             ],
             "images": [
-              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122318214620894_1.jpg"
+              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122323201765363_1.jpg"
             ],
             "press": [
               "스타뉴스"
             ],
             "headlines": [
-              "허경환, 많이 티났던 '혼전 임신'..\"아기 용품 버리지 마\" 애아빠 아모띠에 당부"
+              "혜리, 악플에 칼 빼들었다 \"상시 모니터링·법적 대응 진행\""
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-23T10:04:16.046Z"
+            "collectedAt": "2026-12-23T17:20:42.680Z"
           }
         },
         {
           "id": "issue-4",
           "rank": 4,
-          "keyword": "허성태, SBS '미스터 바코드' 주연 합류..김무열·이선빈과 호흡",
-          "title": "허성태, SBS '미스터 바코드' 주연 합류..김무열·이선빈과 호흡",
-          "rawKeyword": "허성태, SBS '미스터 바코드' 주연 합류..김무열·이선빈과 호흡",
-          "description": "스타뉴스 최신 기사 · 허성태, SBS '미스터 바코드' 주연 합류..김무열·이선빈과 호흡",
+          "keyword": "42세 쌈디, 동안 외모에 시술 의혹 원천 차단 \"울쎄라·써마지 NO, 에스테틱만\"",
+          "title": "42세 쌈디, 동안 외모에 시술 의혹 원천 차단 \"울쎄라·써마지 NO, 에스테틱만\"",
+          "rawKeyword": "42세 쌈디, 동안 외모에 시술 의혹 원천 차단 \"울쎄라·써마지 NO, 에스테틱만\"",
+          "description": "스타뉴스 최신 기사 · 42세 쌈디, 동안 외모에 시술 의혹 원천 차단 \"울쎄라·써마지 NO, 에스테틱만\"",
           "priority": 97,
           "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/broadcast-drama/2026/12/23/2026122318051623299",
+          "officialUrl": "https://www.starnewskorea.com/broadcast-show/2026/12/23/2026122322593793964",
           "sourceLabel": "스타뉴스",
           "expansions": [
-            "호흡기내과",
-            "호흡곤란 증상",
-            "호흡곤란",
-            "세포호흡",
-            "산소호흡기",
-            "복식호흡",
-            "호흡기",
-            "인공호흡기"
+            "42세 띠",
+            "42세 몇년생",
+            "42세 임신",
+            "42세 출산",
+            "42세 띠 무슨 띠",
+            "42세 폐경",
+            "42센치 몇인치",
+            "42센치 인치"
           ],
-          "expansionSeed": "허성태",
-          "ago": "39분 전",
-          "agoMinutes": 39,
-          "publishedLabel": "2026-12-23T09:23:03.000Z",
-          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122318051623299_1.jpg",
+          "expansionSeed": "42세",
+          "ago": "2026.12.23 ・ 23:24",
+          "publishedLabel": "2026-12-23T14:24:43.000Z",
+          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122322593793964_1.jpg",
           "insight": {
             "titles": {
-              "seo": "허성태, SBS '미스터 바코드' 주연 합류..김무열·이선빈과 호흡 최신 이슈와 핵심 내용 정리",
-              "home": "허성태, SBS '미스터 바코드' 주연 합류..김무열·이선빈과 호흡, 허성태, SBS '미스터 바코드' 주연 합류..김무열·이선빈과 호흡 관련 확인할 점",
-              "topic": "허성태, SBS '미스터 바코드' 주연 합류..김무열·이선빈과 호흡",
+              "seo": "42세 쌈디, 동안 외모에 시술 의혹 원천 차단 \"울쎄라·써마지 NO, 에스테틱만\" 최신 이슈와 핵심 내용 정리",
+              "home": "42세 쌈디, 동안 외모에 시술 의혹 원천 차단 \"울쎄라·써마지 NO, 에스테틱만\", 42세 쌈디, 동안 외모에 시술 의혹 원천 차단 \"울쎄라·써마지 NO, 에스테틱만\" 관련 확인할 점",
+              "topic": "42세 쌈디, 동안 외모에 시술 의혹 원천 차단 \"울쎄라·써마지 NO, 에스테틱만\"",
               "topicGroup": "이슈 실시간 검색어"
             },
             "facts": [
               {
-                "text": "스타뉴스 최신 기사 · 허성태, SBS '미스터 바코드' 주연 합류..김무열·이선빈과 호흡",
+                "text": "스타뉴스 최신 기사 · 42세 쌈디, 동안 외모에 시술 의혹 원천 차단 \"울쎄라·써마지 NO, 에스테틱만\"",
                 "sourceIndex": 0
               }
             ],
             "links": [
               {
-                "url": "https://www.starnewskorea.com/broadcast-drama/2026/12/23/2026122318051623299",
+                "url": "https://www.starnewskorea.com/broadcast-show/2026/12/23/2026122322593793964",
                 "press": "스타뉴스"
               }
             ],
             "images": [
-              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122318051623299_1.jpg"
+              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122322593793964_1.jpg"
             ],
             "press": [
               "스타뉴스"
             ],
             "headlines": [
-              "허성태, SBS '미스터 바코드' 주연 합류..김무열·이선빈과 호흡"
+              "42세 쌈디, 동안 외모에 시술 의혹 원천 차단 \"울쎄라·써마지 NO, 에스테틱만\""
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-23T10:04:16.046Z"
+            "collectedAt": "2026-12-23T17:20:42.680Z"
           }
         },
         {
           "id": "issue-5",
           "rank": 5,
-          "keyword": "'3년째 난임' 서동주, 남편과 상의 끝에 내린 결정..\"임신 왜 이렇게 비싼 거냐\"",
-          "title": "'3년째 난임' 서동주, 남편과 상의 끝에 내린 결정..\"임신 왜 이렇게 비싼 거냐\"",
-          "rawKeyword": "'3년째 난임' 서동주, 남편과 상의 끝에 내린 결정..\"임신 왜 이렇게 비싼 거냐\"",
-          "description": "스타뉴스 최신 기사 · '3년째 난임' 서동주, 남편과 상의 끝에 내린 결정..\"임신 왜 이렇게 비싼 거냐\"",
+          "keyword": "이혜정 \"♥이희준, 아기 가지려 하면 부담스러워해..갑자기 체하거나 고열\"",
+          "title": "이혜정 \"♥이희준, 아기 가지려 하면 부담스러워해..갑자기 체하거나 고열\"",
+          "rawKeyword": "이혜정 \"♥이희준, 아기 가지려 하면 부담스러워해..갑자기 체하거나 고열\"",
+          "description": "스타뉴스 최신 기사 · 이혜정 \"♥이희준, 아기 가지려 하면 부담스러워해..갑자기 체하거나 고열\"",
           "priority": 96,
           "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/star/2026/12/23/2026122318030317729",
+          "officialUrl": "https://www.starnewskorea.com/star/2026/12/23/2026122322474967818",
           "sourceLabel": "스타뉴스",
           "expansions": [
-            "내남편과결혼해줘",
-            "내남편과결혼",
-            "남편과 관계 꿈해몽",
-            "남편과 이혼하는 꿈",
-            "남편과싸운꿈",
-            "남편과 다투는 꿈",
-            "남편과 결혼하는 꿈",
-            "남편과 싸웠을때"
+            "이혜정 요리연구가",
+            "빅마마이혜정",
+            "모델 이혜정",
+            "이희준 이혜정",
+            "이혜정 폭립",
+            "이혜정 영양밥",
+            "이혜정 모델",
+            "유한킴벌리 이혜정"
           ],
-          "expansionSeed": "서동주",
-          "ago": "42분 전",
-          "agoMinutes": 42,
-          "publishedLabel": "2026-12-23T09:20:25.000Z",
-          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122318030317729_1.jpg",
+          "expansionSeed": "이혜정",
+          "ago": "2026.12.23 ・ 23:06",
+          "publishedLabel": "2026-12-23T14:06:14.000Z",
+          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122322474967818_1.jpg",
           "insight": {
             "titles": {
-              "seo": "'3년째 난임' 서동주, 남편과 상의 끝에 내린 결정..\"임신 왜 이렇게 비싼 거냐\" 최신 이슈와 핵심 내용 정리",
-              "home": "'3년째 난임' 서동주, 남편과 상의 끝에 내린 결정..\"임신 왜 이렇게 비싼 거냐\", '3년째 난임' 서동주, 남편과 상의 끝에 내린 결정..\"임신 왜 이렇게 비싼 거냐\" 관련 확인할 점",
-              "topic": "'3년째 난임' 서동주, 남편과 상의 끝에 내린 결정..\"임신 왜 이렇게 비싼 거냐\"",
+              "seo": "이혜정 \"♥이희준, 아기 가지려 하면 부담스러워해..갑자기 체하거나 고열\" 최신 이슈와 핵심 내용 정리",
+              "home": "이혜정 \"♥이희준, 아기 가지려 하면 부담스러워해..갑자기 체하거나 고열\", 이혜정 \"♥이희준, 아기 가지려 하면 부담스러워해..갑자기 체하거나 고열\" 관련 확인할 점",
+              "topic": "이혜정 \"♥이희준, 아기 가지려 하면 부담스러워해..갑자기 체하거나 고열\"",
               "topicGroup": "이슈 실시간 검색어"
             },
             "facts": [
               {
-                "text": "스타뉴스 최신 기사 · '3년째 난임' 서동주, 남편과 상의 끝에 내린 결정..\"임신 왜 이렇게 비싼 거냐\"",
+                "text": "스타뉴스 최신 기사 · 이혜정 \"♥이희준, 아기 가지려 하면 부담스러워해..갑자기 체하거나 고열\"",
                 "sourceIndex": 0
               }
             ],
             "links": [
               {
-                "url": "https://www.starnewskorea.com/star/2026/12/23/2026122318030317729",
+                "url": "https://www.starnewskorea.com/star/2026/12/23/2026122322474967818",
                 "press": "스타뉴스"
               }
             ],
             "images": [
-              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122318030317729_1.jpg"
+              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122322474967818_1.jpg"
             ],
             "press": [
               "스타뉴스"
             ],
             "headlines": [
-              "'3년째 난임' 서동주, 남편과 상의 끝에 내린 결정..\"임신 왜 이렇게 비싼 거냐\""
+              "이혜정 \"♥이희준, 아기 가지려 하면 부담스러워해..갑자기 체하거나 고열\""
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-23T10:04:16.046Z"
+            "collectedAt": "2026-12-23T17:20:42.680Z"
           }
         },
         {
           "id": "issue-6",
           "rank": 6,
-          "keyword": "'43세' 장호준 셰프, 내년 결혼..♥15세 연하 여친 최초 공개 \"우리 김태희 양\"",
-          "title": "'43세' 장호준 셰프, 내년 결혼..♥15세 연하 여친 최초 공개 \"우리 김태희 양\"",
-          "rawKeyword": "'43세' 장호준 셰프, 내년 결혼..♥15세 연하 여친 최초 공개 \"우리 김태희 양\"",
-          "description": "스타뉴스 최신 기사 · '43세' 장호준 셰프, 내년 결혼..♥15세 연하 여친 최초 공개 \"우리 김태희 양\"",
+          "keyword": "'연매출 4000억' 여에스더, 쌈디 콘서트 티켓 구매 FLEX \"200장 사줄 수 있다\"",
+          "title": "'연매출 4000억' 여에스더, 쌈디 콘서트 티켓 구매 FLEX \"200장 사줄 수 있다\"",
+          "rawKeyword": "'연매출 4000억' 여에스더, 쌈디 콘서트 티켓 구매 FLEX \"200장 사줄 수 있다\"",
+          "description": "스타뉴스 최신 기사 · '연매출 4000억' 여에스더, 쌈디 콘서트 티켓 구매 FLEX \"200장 사줄 수 있다\"",
           "priority": 95,
           "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/star/2026/12/23/2026122318065037252",
+          "officialUrl": "https://www.starnewskorea.com/broadcast-show/2026/12/23/2026122322400736962",
           "sourceLabel": "스타뉴스",
           "expansions": [
-            "장호준 셰프",
-            "장호준 식당",
-            "장호준 마운자로",
-            "장호준 쭈꾸미",
-            "장호준 네기",
-            "장호준 쉐프",
-            "장호준 쥬이",
-            "장호준 전복죽"
+            "청소년 책 사줄게",
+            "성심당 연매출",
+            "이삭토스트 연매출",
+            "가보정 연매출",
+            "다이소 연매출",
+            "쿠팡 연매출",
+            "삼성전자 연매출",
+            "연매출 10억"
           ],
-          "expansionSeed": "장호준",
-          "ago": "46분 전",
-          "agoMinutes": 46,
-          "publishedLabel": "2026-12-23T09:16:05.000Z",
-          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122318065037252_1.jpg",
+          "expansionSeed": "연매출",
+          "ago": "2026.12.23 ・ 22:59",
+          "publishedLabel": "2026-12-23T13:59:35.000Z",
+          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122322400736962_1.jpg",
           "insight": {
             "titles": {
-              "seo": "'43세' 장호준 셰프, 내년 결혼..♥15세 연하 여친 최초 공개 \"우리 김태희 양\" 최신 이슈와 핵심 내용 정리",
-              "home": "'43세' 장호준 셰프, 내년 결혼..♥15세 연하 여친 최초 공개 \"우리 김태희 양\", '43세' 장호준 셰프, 내년 결혼..♥15세 연하 여친 최초 공개 \"우리 김태희 양\" 관련 확인할 점",
-              "topic": "'43세' 장호준 셰프, 내년 결혼..♥15세 연하 여친 최초 공개 \"우리 김태희 양\"",
+              "seo": "'연매출 4000억' 여에스더, 쌈디 콘서트 티켓 구매 FLEX \"200장 사줄 수 있다\" 최신 이슈와 핵심 내용 정리",
+              "home": "'연매출 4000억' 여에스더, 쌈디 콘서트 티켓 구매 FLEX \"200장 사줄 수 있다\", '연매출 4000억' 여에스더, 쌈디 콘서트 티켓 구매 FLEX \"200장 사줄 수 있다\" 관련 확인할 점",
+              "topic": "'연매출 4000억' 여에스더, 쌈디 콘서트 티켓 구매 FLEX \"200장 사줄 수 있다\"",
               "topicGroup": "이슈 실시간 검색어"
             },
             "facts": [
               {
-                "text": "스타뉴스 최신 기사 · '43세' 장호준 셰프, 내년 결혼..♥15세 연하 여친 최초 공개 \"우리 김태희 양\"",
+                "text": "스타뉴스 최신 기사 · '연매출 4000억' 여에스더, 쌈디 콘서트 티켓 구매 FLEX \"200장 사줄 수 있다\"",
                 "sourceIndex": 0
               }
             ],
             "links": [
               {
-                "url": "https://www.starnewskorea.com/star/2026/12/23/2026122318065037252",
+                "url": "https://www.starnewskorea.com/broadcast-show/2026/12/23/2026122322400736962",
                 "press": "스타뉴스"
               }
             ],
             "images": [
-              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122318065037252_1.jpg"
+              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122322400736962_1.jpg"
             ],
             "press": [
               "스타뉴스"
             ],
             "headlines": [
-              "'43세' 장호준 셰프, 내년 결혼..♥15세 연하 여친 최초 공개 \"우리 김태희 양\""
+              "'연매출 4000억' 여에스더, 쌈디 콘서트 티켓 구매 FLEX \"200장 사줄 수 있다\""
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-23T10:04:16.046Z"
+            "collectedAt": "2026-12-23T17:20:42.680Z"
           }
         },
         {
           "id": "issue-7",
           "rank": 7,
-          "keyword": "고은아가 저격한 여배우, 정체는? \"러블리한 분\"..4년만 다시 재조명된 '월세 도난' 사건",
-          "title": "고은아가 저격한 여배우, 정체는? \"러블리한 분\"..4년만 다시 재조명된 '월세 도난' 사건",
-          "rawKeyword": "고은아가 저격한 여배우, 정체는? \"러블리한 분\"..4년만 다시 재조명된 '월세 도난' 사건",
-          "description": "스타뉴스 최신 기사 · 고은아가 저격한 여배우, 정체는? \"러블리한 분\"..4년만 다시 재조명된 '월세 도난' 사건",
+          "keyword": "수지, 송혜교에 먼저 다가가고 제니에겐 러브콜 받았다…황금 인맥 비결",
+          "title": "수지, 송혜교에 먼저 다가가고 제니에겐 러브콜 받았다…황금 인맥 비결",
+          "rawKeyword": "수지, 송혜교에 먼저 다가가고 제니에겐 러브콜 받았다…황금 인맥 비결",
+          "description": "스타뉴스 최신 기사 · 수지, 송혜교에 먼저 다가가고 제니에겐 러브콜 받았다…황금 인맥 비결",
           "priority": 94,
           "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/star/2026/12/23/2026122317344314457",
+          "officialUrl": "https://www.starnewskorea.com/broadcast-show/2026/12/23/2026122322322561895",
           "sourceLabel": "스타뉴스",
           "expansions": [
-            "사건번호조회",
-            "나의사건검색",
-            "사건반장",
-            "대법원 나의사건",
-            "법원 사건조회",
-            "제천 살인사건",
-            "나의사건",
-            "내사건조회"
+            "토정비결",
+            "최고의 요리비결",
+            "2027 토정비결",
+            "주당의비결",
+            "무료토정비결",
+            "27년 토정비결",
+            "비결 뜻",
+            "장나라 동안비결"
           ],
-          "expansionSeed": "고은아",
-          "ago": "1시간 전",
-          "agoMinutes": 60,
-          "publishedLabel": "2026-12-23T08:54:40.000Z",
-          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122317344314457_1.jpg",
+          "expansionSeed": "송혜교",
+          "ago": "2026.12.23 ・ 22:42",
+          "publishedLabel": "2026-12-23T13:42:00.000Z",
+          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122322322561895_1.jpg",
           "insight": {
             "titles": {
-              "seo": "고은아가 저격한 여배우, 정체는? \"러블리한 분\"..4년만 다시 재조명된 '월세 도난' 사건 최신 이슈와 핵심 내용 정리",
-              "home": "고은아가 저격한 여배우, 정체는? \"러블리한 분\"..4년만 다시 재조명된 '월세 도난' 사건, 고은아가 저격한 여배우, 정체는? \"러블리한 분\"..4년만 다시 재조명된 '월세 도난' 사건 관련 확인할 점",
-              "topic": "고은아가 저격한 여배우, 정체는? \"러블리한 분\"..4년만 다시 재조명된 '월세 도난' 사건",
+              "seo": "수지, 송혜교에 먼저 다가가고 제니에겐 러브콜 받았다…황금 인맥 비결 최신 이슈와 핵심 내용 정리",
+              "home": "수지, 송혜교에 먼저 다가가고 제니에겐 러브콜 받았다…황금 인맥 비결, 수지, 송혜교에 먼저 다가가고 제니에겐 러브콜 받았다…황금 인맥 비결 관련 확인할 점",
+              "topic": "수지, 송혜교에 먼저 다가가고 제니에겐 러브콜 받았다…황금 인맥 비결",
               "topicGroup": "이슈 실시간 검색어"
             },
             "facts": [
               {
-                "text": "스타뉴스 최신 기사 · 고은아가 저격한 여배우, 정체는? \"러블리한 분\"..4년만 다시 재조명된 '월세 도난' 사건",
+                "text": "스타뉴스 최신 기사 · 수지, 송혜교에 먼저 다가가고 제니에겐 러브콜 받았다…황금 인맥 비결",
                 "sourceIndex": 0
               }
             ],
             "links": [
               {
-                "url": "https://www.starnewskorea.com/star/2026/12/23/2026122317344314457",
+                "url": "https://www.starnewskorea.com/broadcast-show/2026/12/23/2026122322322561895",
                 "press": "스타뉴스"
               }
             ],
             "images": [
-              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122317344314457_1.jpg"
+              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122322322561895_1.jpg"
             ],
             "press": [
               "스타뉴스"
             ],
             "headlines": [
-              "고은아가 저격한 여배우, 정체는? \"러블리한 분\"..4년만 다시 재조명된 '월세 도난' 사건"
+              "수지, 송혜교에 먼저 다가가고 제니에겐 러브콜 받았다…황금 인맥 비결"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-23T10:04:16.046Z"
+            "collectedAt": "2026-12-23T17:20:42.680Z"
           }
         },
         {
           "id": "issue-8",
           "rank": 8,
-          "keyword": "34기 영자, '공무원 의원면직' 영철에 여전한 호감..\"1% 정도\"",
-          "title": "34기 영자, '공무원 의원면직' 영철에 여전한 호감..\"1% 정도\"",
-          "rawKeyword": "34기 영자, '공무원 의원면직' 영철에 여전한 호감..\"1% 정도\"",
-          "description": "스타뉴스 최신 기사 · 34기 영자, '공무원 의원면직' 영철에 여전한 호감..\"1% 정도\"",
+          "keyword": "'쌍둥이 임신' 사야 D라인 공개..♥48세 심형탁, 애 셋 아빠 된다 \"기적 같은 나날\"",
+          "title": "'쌍둥이 임신' 사야 D라인 공개..♥48세 심형탁, 애 셋 아빠 된다 \"기적 같은 나날\"",
+          "rawKeyword": "'쌍둥이 임신' 사야 D라인 공개..♥48세 심형탁, 애 셋 아빠 된다 \"기적 같은 나날\"",
+          "description": "스타뉴스 최신 기사 · '쌍둥이 임신' 사야 D라인 공개..♥48세 심형탁, 애 셋 아빠 된다 \"기적 같은 나날\"",
           "priority": 93,
           "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/star/2026/12/23/2026122316381253916",
+          "officialUrl": "https://www.starnewskorea.com/star/2026/12/23/2026122322193047266",
           "sourceLabel": "스타뉴스",
           "expansions": [
-            "34기 영자",
-            "나는솔로 34기",
-            "34기 영숙",
-            "34기 옥순",
-            "34기 현숙",
-            "34기 영철",
-            "34기 순자",
-            "34기 영호"
+            "심형탁 사야",
+            "심형탁 와이프",
+            "심형탁 아기",
+            "심형탁 나무위키",
+            "심형탁 하루",
+            "심형탁 부모",
+            "심형탁 둘째",
+            "심형탁 가족사"
           ],
-          "expansionSeed": "34기",
-          "ago": "1시간 전",
-          "agoMinutes": 60,
-          "publishedLabel": "2026-12-23T08:33:00.000Z",
-          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122316381253916_1.jpg",
+          "expansionSeed": "심형탁",
+          "ago": "2026.12.23 ・ 22:32",
+          "publishedLabel": "2026-12-23T13:32:28.000Z",
+          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122322193047266_1.jpg",
           "insight": {
             "titles": {
-              "seo": "34기 영자, '공무원 의원면직' 영철에 여전한 호감..\"1% 정도\" 최신 이슈와 핵심 내용 정리",
-              "home": "34기 영자, '공무원 의원면직' 영철에 여전한 호감..\"1% 정도\", 34기 영자, '공무원 의원면직' 영철에 여전한 호감..\"1% 정도\" 관련 확인할 점",
-              "topic": "34기 영자, '공무원 의원면직' 영철에 여전한 호감..\"1% 정도\"",
+              "seo": "'쌍둥이 임신' 사야 D라인 공개..♥48세 심형탁, 애 셋 아빠 된다 \"기적 같은 나날\" 최신 이슈와 핵심 내용 정리",
+              "home": "'쌍둥이 임신' 사야 D라인 공개..♥48세 심형탁, 애 셋 아빠 된다 \"기적 같은 나날\", '쌍둥이 임신' 사야 D라인 공개..♥48세 심형탁, 애 셋 아빠 된다 \"기적 같은 나날\" 관련 확인할 점",
+              "topic": "'쌍둥이 임신' 사야 D라인 공개..♥48세 심형탁, 애 셋 아빠 된다 \"기적 같은 나날\"",
               "topicGroup": "이슈 실시간 검색어"
             },
             "facts": [
               {
-                "text": "스타뉴스 최신 기사 · 34기 영자, '공무원 의원면직' 영철에 여전한 호감..\"1% 정도\"",
+                "text": "스타뉴스 최신 기사 · '쌍둥이 임신' 사야 D라인 공개..♥48세 심형탁, 애 셋 아빠 된다 \"기적 같은 나날\"",
                 "sourceIndex": 0
               }
             ],
             "links": [
               {
-                "url": "https://www.starnewskorea.com/star/2026/12/23/2026122316381253916",
+                "url": "https://www.starnewskorea.com/star/2026/12/23/2026122322193047266",
                 "press": "스타뉴스"
               }
             ],
             "images": [
-              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122316381253916_1.jpg"
+              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122322193047266_1.jpg"
             ],
             "press": [
               "스타뉴스"
             ],
             "headlines": [
-              "34기 영자, '공무원 의원면직' 영철에 여전한 호감..\"1% 정도\""
+              "'쌍둥이 임신' 사야 D라인 공개..♥48세 심형탁, 애 셋 아빠 된다 \"기적 같은 나날\""
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-23T10:04:16.046Z"
+            "collectedAt": "2026-12-23T17:20:42.680Z"
           }
         },
         {
           "id": "issue-9",
           "rank": 9,
-          "keyword": "최시훈, 에일리보다 튀었던 결혼식 패션..이혼 후 파묘된 예복 스타일링",
-          "title": "최시훈, 에일리보다 튀었던 결혼식 패션..이혼 후 파묘된 예복 스타일링",
-          "rawKeyword": "최시훈, 에일리보다 튀었던 결혼식 패션..이혼 후 파묘된 예복 스타일링",
-          "description": "스타뉴스 최신 기사 · 최시훈, 에일리보다 튀었던 결혼식 패션..이혼 후 파묘된 예복 스타일링",
+          "keyword": "수지, 활동 얼마나 고됐길래..\"일주일 밤새우고 상가서 세수\"",
+          "title": "수지, 활동 얼마나 고됐길래..\"일주일 밤새우고 상가서 세수\"",
+          "rawKeyword": "수지, 활동 얼마나 고됐길래..\"일주일 밤새우고 상가서 세수\"",
+          "description": "스타뉴스 최신 기사 · 수지, 활동 얼마나 고됐길래..\"일주일 밤새우고 상가서 세수\"",
           "priority": 92,
           "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/star/2026/12/23/2026122317055791294",
+          "officialUrl": "https://www.starnewskorea.com/broadcast-show/2026/12/23/2026122320525453572",
           "sourceLabel": "스타뉴스",
           "expansions": [
-            "스타일링 컨설팅",
-            "남자 머리 스타일링",
-            "스타일링홈",
-            "홈스타일링",
-            "여자 머리 스타일링",
-            "단발머리 스타일링",
-            "헤어 스타일링",
-            "히피펌 스타일링"
+            "활동지원사",
+            "장애인활동지원",
+            "활동보조사",
+            "방과후 전쟁활동",
+            "봉사활동",
+            "대외활동",
+            "봉사활동1365",
+            "구직활동"
           ],
-          "expansionSeed": "최시훈",
-          "ago": "1시간 전",
-          "agoMinutes": 60,
-          "publishedLabel": "2026-12-23T08:23:15.000Z",
-          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122317055791294_1.jpg",
+          "expansionSeed": "수지",
+          "ago": "2026.12.23 ・ 22:32",
+          "publishedLabel": "2026-12-23T13:32:21.000Z",
+          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122320525453572_1.jpg",
           "insight": {
             "titles": {
-              "seo": "최시훈, 에일리보다 튀었던 결혼식 패션..이혼 후 파묘된 예복 스타일링 최신 이슈와 핵심 내용 정리",
-              "home": "최시훈, 에일리보다 튀었던 결혼식 패션..이혼 후 파묘된 예복 스타일링, 최시훈, 에일리보다 튀었던 결혼식 패션..이혼 후 파묘된 예복 스타일링 관련 확인할 점",
-              "topic": "최시훈, 에일리보다 튀었던 결혼식 패션..이혼 후 파묘된 예복 스타일링",
+              "seo": "수지, 활동 얼마나 고됐길래..\"일주일 밤새우고 상가서 세수\" 최신 이슈와 핵심 내용 정리",
+              "home": "수지, 활동 얼마나 고됐길래..\"일주일 밤새우고 상가서 세수\", 수지, 활동 얼마나 고됐길래..\"일주일 밤새우고 상가서 세수\" 관련 확인할 점",
+              "topic": "수지, 활동 얼마나 고됐길래..\"일주일 밤새우고 상가서 세수\"",
               "topicGroup": "이슈 실시간 검색어"
             },
             "facts": [
               {
-                "text": "스타뉴스 최신 기사 · 최시훈, 에일리보다 튀었던 결혼식 패션..이혼 후 파묘된 예복 스타일링",
+                "text": "스타뉴스 최신 기사 · 수지, 활동 얼마나 고됐길래..\"일주일 밤새우고 상가서 세수\"",
                 "sourceIndex": 0
               }
             ],
             "links": [
               {
-                "url": "https://www.starnewskorea.com/star/2026/12/23/2026122317055791294",
+                "url": "https://www.starnewskorea.com/broadcast-show/2026/12/23/2026122320525453572",
                 "press": "스타뉴스"
               }
             ],
             "images": [
-              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122317055791294_1.jpg"
+              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122320525453572_1.jpg"
             ],
             "press": [
               "스타뉴스"
             ],
             "headlines": [
-              "최시훈, 에일리보다 튀었던 결혼식 패션..이혼 후 파묘된 예복 스타일링"
+              "수지, 활동 얼마나 고됐길래..\"일주일 밤새우고 상가서 세수\""
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-23T10:04:16.046Z"
+            "collectedAt": "2026-12-23T17:20:42.680Z"
           }
         },
         {
           "id": "issue-10",
           "rank": 10,
-          "keyword": "'아린 소속사' ATRP, 첫 걸그룹 핍(PIPPP) 론칭..내년 1월 데뷔",
-          "title": "'아린 소속사' ATRP, 첫 걸그룹 핍(PIPPP) 론칭..내년 1월 데뷔",
-          "rawKeyword": "'아린 소속사' ATRP, 첫 걸그룹 핍(PIPPP) 론칭..내년 1월 데뷔",
-          "description": "스타뉴스 최신 기사 · '아린 소속사' ATRP, 첫 걸그룹 핍(PIPPP) 론칭..내년 1월 데뷔",
+          "keyword": "심형탁 눈물, ♥사야 쌍둥이 임신 발표 \"성별 곧 나와..가족 총 5명\"",
+          "title": "심형탁 눈물, ♥사야 쌍둥이 임신 발표 \"성별 곧 나와..가족 총 5명\"",
+          "rawKeyword": "심형탁 눈물, ♥사야 쌍둥이 임신 발표 \"성별 곧 나와..가족 총 5명\"",
+          "description": "스타뉴스 최신 기사 · 심형탁 눈물, ♥사야 쌍둥이 임신 발표 \"성별 곧 나와..가족 총 5명\"",
           "priority": 91,
           "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/music/2026/12/23/2026122316583717165",
+          "officialUrl": "https://www.starnewskorea.com/broadcast-show/2026/12/23/2026122322062460375",
           "sourceLabel": "스타뉴스",
           "expansions": [
-            "ATRP 데뷔",
-            "오마이걸 아린",
-            "아린 나무위키",
-            "아린이즘",
-            "밀양 아리나호텔",
-            "아린살롱",
-            "아리나",
-            "아리닝"
+            "심형탁 와이프",
+            "심형탁 아기",
+            "심형탁 나무위키",
+            "심형탁 하루",
+            "심형탁 부모",
+            "심형탁 둘째",
+            "심형탁 사야",
+            "심형탁 가족사"
           ],
-          "expansionSeed": "아린",
-          "ago": "1시간 전",
-          "agoMinutes": 60,
-          "publishedLabel": "2026-12-23T08:11:12.000Z",
-          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122316583717165_1.jpg",
+          "expansionSeed": "심형탁",
+          "ago": "2026.12.23 ・ 22:16",
+          "publishedLabel": "2026-12-23T13:16:41.000Z",
+          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122322062460375_1.jpg",
           "insight": {
             "titles": {
-              "seo": "'아린 소속사' ATRP, 첫 걸그룹 핍(PIPPP) 론칭..내년 1월 데뷔 최신 이슈와 핵심 내용 정리",
-              "home": "'아린 소속사' ATRP, 첫 걸그룹 핍(PIPPP) 론칭..내년 1월 데뷔, '아린 소속사' ATRP, 첫 걸그룹 핍(PIPPP) 론칭..내년 1월 데뷔 관련 확인할 점",
-              "topic": "'아린 소속사' ATRP, 첫 걸그룹 핍(PIPPP) 론칭..내년 1월 데뷔",
+              "seo": "심형탁 눈물, ♥사야 쌍둥이 임신 발표 \"성별 곧 나와..가족 총 5명\" 최신 이슈와 핵심 내용 정리",
+              "home": "심형탁 눈물, ♥사야 쌍둥이 임신 발표 \"성별 곧 나와..가족 총 5명\", 심형탁 눈물, ♥사야 쌍둥이 임신 발표 \"성별 곧 나와..가족 총 5명\" 관련 확인할 점",
+              "topic": "심형탁 눈물, ♥사야 쌍둥이 임신 발표 \"성별 곧 나와..가족 총 5명\"",
               "topicGroup": "이슈 실시간 검색어"
             },
             "facts": [
               {
-                "text": "스타뉴스 최신 기사 · '아린 소속사' ATRP, 첫 걸그룹 핍(PIPPP) 론칭..내년 1월 데뷔",
+                "text": "스타뉴스 최신 기사 · 심형탁 눈물, ♥사야 쌍둥이 임신 발표 \"성별 곧 나와..가족 총 5명\"",
                 "sourceIndex": 0
               }
             ],
             "links": [
               {
-                "url": "https://www.starnewskorea.com/music/2026/12/23/2026122316583717165",
+                "url": "https://www.starnewskorea.com/broadcast-show/2026/12/23/2026122322062460375",
                 "press": "스타뉴스"
               }
             ],
             "images": [
-              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122316583717165_1.jpg"
+              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122322062460375_1.jpg"
             ],
             "press": [
               "스타뉴스"
             ],
             "headlines": [
-              "'아린 소속사' ATRP, 첫 걸그룹 핍(PIPPP) 론칭..내년 1월 데뷔"
+              "심형탁 눈물, ♥사야 쌍둥이 임신 발표 \"성별 곧 나와..가족 총 5명\""
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-23T10:04:16.046Z"
+            "collectedAt": "2026-12-23T17:20:42.680Z"
           }
         }
       ]
     }
   ],
-  "updatedAt": "2026-12-23T10:06:35.576Z"
+  "updatedAt": "2026-12-23T17:22:52.045Z"
 }
