@@ -8,9 +8,9 @@
         {
           "id": "naver-1",
           "rank": 1,
-          "keyword": "북한 삼지연시 스키휴양지",
-          "title": "북한 삼지연시 스키휴양지",
-          "rawKeyword": "북한 삼지연시 스키휴양지",
+          "keyword": "북한 해커 AI 암호화폐 탈취",
+          "title": "북한 해커 AI 암호화폐 탈취",
+          "rawKeyword": "북한 해커 AI 암호화폐 탈취",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 100,
           "source": "naver",
@@ -29,100 +29,97 @@
         {
           "id": "naver-2",
           "rank": 2,
-          "keyword": "30주년 노브레인 인터뷰",
-          "title": "30주년 노브레인 인터뷰",
-          "rawKeyword": "30주년 노브레인 인터뷰",
+          "keyword": "엘레나 리바키나 공격",
+          "title": "엘레나 리바키나 공격",
+          "rawKeyword": "엘레나 리바키나 공격",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 99,
           "source": "naver",
           "expansions": [
-            "포켓몬 30주년 카드",
-            "포켓몬 30주년 박스",
-            "30주년 피카츄 카드",
-            "포켓몬카드 30주년",
-            "포켓몬 30주년",
-            "30주년 뮤",
-            "30주년포켓몬카드",
-            "가요대전 30주년"
+            "엘레나 리바키나",
+            "엘레나 유산균",
+            "엘레나퀸 질유산균",
+            "엘레나 여성유산균",
+            "엘레나하임",
+            "엘레나퀸",
+            "마블 엘레나",
+            "튜이드 엘레나"
           ],
-          "expansionSeed": "30주년"
+          "expansionSeed": "엘레나"
         },
         {
           "id": "naver-3",
           "rank": 3,
-          "keyword": "올겨울 최강 한파",
-          "title": "올겨울 최강 한파",
-          "rawKeyword": "올겨울 최강 한파",
+          "keyword": "이재명 공공기관 지방 이전",
+          "title": "이재명 공공기관 지방 이전",
+          "rawKeyword": "이재명 공공기관 지방 이전",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 98,
           "source": "naver",
           "expansions": [
-            "올겨울최강한파"
+            "공공기관 지방이전",
+            "지방이전",
+            "공공기관 이전",
+            "한은 지방이전",
+            "지방이전 발표",
+            "2차 공공기관 이전",
+            "공공기관 2차 이전",
+            "이재명 지지율"
           ],
-          "expansionSeed": "올겨울 최강 한파"
+          "expansionSeed": "이재명"
         },
         {
           "id": "naver-4",
           "rank": 4,
-          "keyword": "푸틴 징집령 서명",
-          "title": "푸틴 징집령 서명",
-          "rawKeyword": "푸틴 징집령 서명",
+          "keyword": "시국선언 만민공동회 한동훈",
+          "title": "시국선언 만민공동회 한동훈",
+          "rawKeyword": "시국선언 만민공동회 한동훈",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 97,
           "source": "naver",
           "expansions": [
-            "블라디미르 푸틴",
-            "푸틴 나무위키",
-            "푸틴 음식",
-            "푸틴 임기",
-            "푸틴 용인대",
-            "러시아 푸틴",
-            "캐나다 푸틴",
-            "베쓰푸틴"
+            "시국선언 만민공동회",
+            "한동훈 가처분",
+            "한동훈 복당",
+            "한동훈 영남대",
+            "한동훈 봉변",
+            "한동훈 관련주",
+            "한동훈 서명운동",
+            "한동훈프로필"
           ],
-          "expansionSeed": "푸틴"
+          "expansionSeed": "한동훈"
         },
         {
           "id": "naver-5",
           "rank": 5,
-          "keyword": "송혜교 공유 강렬하게 전편 공개",
-          "title": "송혜교 공유 강렬하게 전편 공개",
-          "rawKeyword": "송혜교 공유 강렬하게 전편 공개",
+          "keyword": "800억 대작 강렬한 세트장",
+          "title": "800억 대작 강렬한 세트장",
+          "rawKeyword": "800억 대작 강렬한 세트장",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 96,
           "source": "naver",
           "expansions": [
-            "송혜교 공유",
-            "공유 송혜교",
-            "송혜교 나무위키",
-            "송혜교 송중기",
-            "송혜교 드라마",
-            "송혜교 리즈",
-            "송혜교 단발",
-            "송혜교 화장품"
+            "강렬한 영어로",
+            "강렬한 뜻",
+            "강렬한 색",
+            "강렬한눈빛",
+            "강렬한 힘의 결정",
+            "강렬한시",
+            "강렬한 소음작업",
+            "800억달러"
           ],
-          "expansionSeed": "송혜교"
+          "expansionSeed": "강렬한"
         },
         {
           "id": "naver-6",
           "rank": 6,
-          "keyword": "대한민국 축구 국가대표팀",
-          "title": "대한민국 축구 국가대표팀",
-          "rawKeyword": "대한민국 축구 국가대표팀",
+          "keyword": "박충권",
+          "title": "박충권",
+          "rawKeyword": "박충권",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 95,
           "source": "naver",
-          "expansions": [
-            "대한민국 축구 국가대표팀 일정",
-            "대한민국 축구 국가대표팀 명단",
-            "대한민국 축구 국가대표팀 유니폼",
-            "대한민국 축구 국가대표팀 경기",
-            "대한민국 축구 국가대표팀 나무위키",
-            "대한민국 축구 국가대표팀 라인업",
-            "대한민국 축구 국가대표팀 엠블럼",
-            "대한민국 축구 국가대표팀 선수 프로필"
-          ],
-          "expansionSeed": "대한민국 축구 국가대표팀"
+          "expansions": []
         },
         {
           "id": "naver-7",
@@ -148,65 +145,65 @@
         {
           "id": "naver-8",
           "rank": 8,
-          "keyword": "삼수군 종합봉사소 준공",
-          "title": "삼수군 종합봉사소 준공",
-          "rawKeyword": "삼수군 종합봉사소 준공",
+          "keyword": "굿파트너 2",
+          "title": "굿파트너 2",
+          "rawKeyword": "굿파트너 2",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 93,
           "source": "naver",
           "expansions": [
-            "준공 뜻",
-            "준공 완공 차이",
-            "준공청소",
-            "준공계",
-            "준공식",
-            "준공무원",
-            "준공일",
-            "준공검사"
+            "굿파트너 2화 등장인물",
+            "굿파트너 2화",
+            "굿파트너 2화 조연",
+            "굿파트너 2 은경아빠",
+            "굿파트너 2화 여자",
+            "굿파트너 2 한변",
+            "굿파트너 2화 줄거리",
+            "굿파트너 2회 줄거리"
           ],
-          "expansionSeed": "삼수군"
+          "expansionSeed": "굿파트너 2"
         },
         {
           "id": "naver-9",
           "rank": 9,
-          "keyword": "대전광역시",
-          "title": "대전광역시",
-          "rawKeyword": "대전광역시",
+          "keyword": "양지원",
+          "title": "양지원",
+          "rawKeyword": "양지원",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 92,
           "source": "naver",
           "expansions": [
-            "대전광역시 교육청",
-            "대전광역시청",
-            "대전광역시 인구",
-            "대전광역시장",
-            "대전광역시 어린이회관",
-            "대전광역시체육회",
-            "대전광역시의회",
-            "대전광역시 날씨"
+            "가수양지원",
+            "양지원 팬카페",
+            "양지원 나무위키",
+            "양지원 승마",
+            "스피카 양지원",
+            "차돌양지 원육",
+            "양준모 양지원",
+            "양지원 가수"
           ],
-          "expansionSeed": "대전광역시"
+          "expansionSeed": "양지원"
         },
         {
           "id": "naver-10",
           "rank": 10,
-          "keyword": "제주 강풍 항공편 결항",
-          "title": "제주 강풍 항공편 결항",
-          "rawKeyword": "제주 강풍 항공편 결항",
+          "keyword": "오송 참사 추모조형물 제막",
+          "title": "오송 참사 추모조형물 제막",
+          "rawKeyword": "오송 참사 추모조형물 제막",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 91,
           "source": "naver",
           "expansions": [
-            "제주공항 결항",
-            "제주 결항",
-            "제주도 결항",
-            "제주 비행기 결항",
-            "제주 강풍",
-            "제주도 강풍",
-            "제주 강풍주의보",
-            "제주 강풍해장국"
+            "오송역",
+            "오송 날씨",
+            "오송 맛집",
+            "오송 힐스테이트",
+            "오송 롯데시네마",
+            "오송 서한이다음",
+            "오송 카페",
+            "제막식"
           ],
-          "expansionSeed": "제주"
+          "expansionSeed": "오송"
         }
       ]
     },
@@ -217,53 +214,11 @@
         {
           "id": "daum-1",
           "rank": 1,
-          "keyword": "이문재 일본인과 결혼",
-          "title": "이문재 일본인과 결혼",
-          "rawKeyword": "이문재 일본인과 결혼",
-          "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
-          "priority": 100,
-          "source": "daum",
-          "expansions": [
-            "일본인과 결혼 절차",
-            "일본인과 결혼 방법",
-            "개그맨 이문재",
-            "이문재 한다혜",
-            "이문재 시인",
-            "이문재 나무위키",
-            "결혼에대하여",
-            "결혼이란"
-          ],
-          "expansionSeed": "이문재"
-        },
-        {
-          "id": "daum-2",
-          "rank": 2,
-          "keyword": "김용빈 허찬미 재대결",
-          "title": "김용빈 허찬미 재대결",
-          "rawKeyword": "김용빈 허찬미 재대결",
-          "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
-          "priority": 99,
-          "source": "daum",
-          "expansions": [
-            "김용빈 콘서트",
-            "김용빈 가수",
-            "김용빈 나무위키",
-            "김용빈 팬카페",
-            "김용빈 군대",
-            "김용빈가족",
-            "김용빈 갤러리",
-            "구로 김용빈"
-          ],
-          "expansionSeed": "김용빈"
-        },
-        {
-          "id": "daum-3",
-          "rank": 3,
           "keyword": "너의 그라운드",
           "title": "너의 그라운드",
           "rawKeyword": "너의 그라운드",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
-          "priority": 98,
+          "priority": 100,
           "source": "daum",
           "expansions": [
             "너의 그라운드 나무위키",
@@ -278,151 +233,193 @@
           "expansionSeed": "너의 그라운드"
         },
         {
+          "id": "daum-2",
+          "rank": 2,
+          "keyword": "장나라 유기동물 기부",
+          "title": "장나라 유기동물 기부",
+          "rawKeyword": "장나라 유기동물 기부",
+          "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
+          "priority": 99,
+          "source": "daum",
+          "expansions": [
+            "장나라 기부",
+            "장나라 신랑",
+            "장나라 나무위키",
+            "장나라 아기",
+            "장나라 아빠",
+            "장나라 드라마",
+            "장나라 자녀",
+            "장나라 풀쎄라"
+          ],
+          "expansionSeed": "장나라"
+        },
+        {
+          "id": "daum-3",
+          "rank": 3,
+          "keyword": "류근 전남대생 비판",
+          "title": "류근 전남대생 비판",
+          "rawKeyword": "류근 전남대생 비판",
+          "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
+          "priority": 98,
+          "source": "daum",
+          "expansions": [
+            "류근 시인",
+            "류근일",
+            "류근지",
+            "류근찬",
+            "개그맨 류근일",
+            "류근선설렁탕",
+            "류근관",
+            "비판텐 연고"
+          ],
+          "expansionSeed": "류근"
+        },
+        {
           "id": "daum-4",
           "rank": 4,
-          "keyword": "서울 체감 영하 20도 한파",
-          "title": "서울 체감 영하 20도 한파",
-          "rawKeyword": "서울 체감 영하 20도 한파",
+          "keyword": "한국전력 선두 탈환",
+          "title": "한국전력 선두 탈환",
+          "rawKeyword": "한국전력 선두 탈환",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
           "priority": 97,
           "source": "daum",
           "expansions": [
-            "서울 날씨",
-            "오늘 서울 날씨",
-            "서울 가볼만한곳",
-            "서울 놀거리",
-            "서울 팝업",
-            "서울 맛집",
-            "서울 전시회",
-            "서울대"
+            "한국전력공사",
+            "한국전력 고객센터",
+            "한국전력 주가",
+            "한국전력 배구단",
+            "한국전력기술",
+            "한국전력 배당금",
+            "한국전력 빅스톰",
+            "한국전력기술인협회"
           ],
-          "expansionSeed": "서울"
+          "expansionSeed": "한국전력"
         },
         {
           "id": "daum-5",
           "rank": 5,
-          "keyword": "쑥쑥찰칵",
-          "title": "쑥쑥",
-          "rawKeyword": "쑥쑥",
+          "keyword": "조희대 사실조회 신청",
+          "title": "조희대 사실조회 신청",
+          "rawKeyword": "조희대 사실조회 신청",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
           "priority": 96,
           "source": "daum",
           "expansions": [
-            "쑥쑥찰칵",
-            "쑥쑥컴퍼니",
-            "쑥쑥퀵서비스",
-            "쑥쑥농장",
-            "쑥쑥 시상식",
-            "쑥쑥이",
-            "쑥쑥하다",
-            "쑥쑥한의원"
+            "사실조회신청",
+            "사실조회촉탁신청서",
+            "통신사 사실조회신청",
+            "조희대 탄핵 이유",
+            "조희대 탄핵",
+            "조희대 대법원장",
+            "조희대 윤석열",
+            "조희대 나무위키"
           ],
-          "expansionSeed": "쑥쑥"
+          "expansionSeed": "조희대"
         },
         {
           "id": "daum-6",
           "rank": 6,
-          "keyword": "옥주현 불후 조수미 편 2부",
-          "title": "옥주현 불후 조수미 편 2부",
-          "rawKeyword": "옥주현 불후 조수미 편 2부",
+          "keyword": "고딩형사",
+          "title": "고딩형사",
+          "rawKeyword": "고딩형사",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
           "priority": 95,
           "source": "daum",
           "expansions": [
-            "조수미 콘서트",
-            "조수미 나무위키",
-            "조수미 공연",
-            "조수미 광주",
-            "조수미가족",
-            "조수미프로필",
-            "거창 조수미",
-            "옥주현 경매"
+            "영화 고딩형사",
+            "고딩형사 시사회",
+            "고딩형사 무대인사",
+            "고딩형사 개봉",
+            "고딩형사 류진",
+            "고딩형사 나무위키",
+            "고딩형사 개봉일",
+            "고딩형사 강한나"
           ],
-          "expansionSeed": "조수미"
+          "expansionSeed": "고딩형사"
         },
         {
           "id": "daum-7",
           "rank": 7,
-          "keyword": "시흥 공장 화재",
-          "title": "시흥 공장 화재",
-          "rawKeyword": "시흥 공장 화재",
+          "keyword": "이 대통령 공공기관 이전",
+          "title": "이 대통령 공공기관 이전",
+          "rawKeyword": "이 대통령 공공기관 이전",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
           "priority": 94,
           "source": "daum",
           "expansions": [
-            "시흥 날씨",
-            "시흥아울렛",
-            "시흥 가볼만한곳",
-            "시흥 맛집",
-            "시흥시청",
-            "시흥 거북섬",
-            "시흥 아쿠아리움",
-            "시흥 웨이브파크"
+            "공공기관 이전",
+            "공공기관 지방이전",
+            "2차 공공기관 이전",
+            "공공기관 2차 이전",
+            "역대 대통령 순서",
+            "대통령 지지율",
+            "대통령 임기",
+            "대통령선거"
           ],
-          "expansionSeed": "시흥"
+          "expansionSeed": "대통령"
         },
         {
           "id": "daum-8",
           "rank": 8,
-          "keyword": "결항",
-          "title": "결항",
-          "rawKeyword": "결항",
+          "keyword": "김자연 남편 첫 크리스마스",
+          "title": "김자연 남편 첫 크리스마스",
+          "rawKeyword": "김자연 남편 첫 크리스마스",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
           "priority": 93,
           "source": "daum",
           "expansions": [
-            "결항 뜻",
-            "비행기 결항",
-            "제주공항 결항",
-            "제주 결항",
-            "제주도 결항",
-            "제주 비행기 결항",
-            "김포공항 결항",
-            "대마도 결항"
+            "슈퍼모델 김자연",
+            "손영권 김자연",
+            "모델 김자연",
+            "크리스마스 선물",
+            "부산 크리스마스 빌리지",
+            "크리스마스 트리",
+            "크리스마스 공연",
+            "크리스마스 빌리지"
           ],
-          "expansionSeed": "결항"
+          "expansionSeed": "김자연"
         },
         {
           "id": "daum-9",
           "rank": 9,
-          "keyword": "노로바이러스 환자 증가",
-          "title": "노로바이러스 환자 증가",
-          "rawKeyword": "노로바이러스 환자 증가",
+          "keyword": "리바키나 사발렌카 4강전",
+          "title": "리바키나 사발렌카 4강전",
+          "rawKeyword": "리바키나 사발렌카 4강전",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
           "priority": 92,
           "source": "daum",
           "expansions": [
-            "노로바이러스 증상",
-            "노로바이러스 잠복기",
-            "노로바이러스 전염",
-            "굴 노로바이러스",
-            "노로바이러스 치료",
-            "노로바이러스 원인",
-            "노로바이러스 가열",
-            "노로바이러스 약"
+            "엘레나 리바키나",
+            "리바키나현대카드",
+            "리바키나 라켓",
+            "리바키나 경기",
+            "리바키나 국적",
+            "리바키나 나무",
+            "리바키나 귀화",
+            "리바키나 랭킹"
           ],
-          "expansionSeed": "노로바이러스"
+          "expansionSeed": "리바키나"
         },
         {
           "id": "daum-10",
           "rank": 10,
-          "keyword": "김수민 일침일갈",
-          "title": "김수민 일침일갈",
-          "rawKeyword": "김수민 일침일갈",
+          "keyword": "크로스 2 김국희 비서실장 변신",
+          "title": "크로스 2 김국희 비서실장 변신",
+          "rawKeyword": "크로스 2 김국희 비서실장 변신",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
           "priority": 91,
           "source": "daum",
           "expansions": [
-            "김수민 아나운서",
-            "김수민 평론가",
-            "김수민 전아나운서",
-            "고아성 김수민",
-            "김수민 개그맨",
-            "개그맨 김수민",
-            "김수민 고아성",
-            "김수미 나무위키"
+            "김국희 배우",
+            "김국희 류경환",
+            "김국희 나무위키",
+            "배우 김국희",
+            "김국희 노래",
+            "김국희 선우정아",
+            "김국희 무빙",
+            "제인킴 김국희"
           ],
-          "expansionSeed": "김수민"
+          "expansionSeed": "김국희"
         }
       ]
     },
@@ -433,107 +430,107 @@
         {
           "id": "nate-1",
           "rank": 1,
-          "keyword": "서울 체감 20도",
-          "title": "서울 체감 20도",
-          "rawKeyword": "서울 체감 20도",
+          "keyword": "엘레나 리바키나 공격",
+          "title": "엘레나 리바키나 공격",
+          "rawKeyword": "엘레나 리바키나 공격",
           "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
           "priority": 100,
           "source": "nate",
           "expansions": [
-            "서울 날씨",
-            "오늘 서울 날씨",
-            "서울 가볼만한곳",
-            "서울 놀거리",
-            "서울 팝업",
-            "서울 맛집",
-            "서울 전시회",
-            "서울대"
+            "엘레나 리바키나",
+            "엘레나 유산균",
+            "엘레나퀸 질유산균",
+            "엘레나 여성유산균",
+            "엘레나하임",
+            "엘레나퀸",
+            "마블 엘레나",
+            "튜이드 엘레나"
           ],
-          "expansionSeed": "서울"
+          "expansionSeed": "엘레나"
         },
         {
           "id": "nate-2",
           "rank": 2,
-          "keyword": "서인영 오늘 재혼",
-          "title": "서인영 오늘 재혼",
-          "rawKeyword": "서인영 오늘 재혼",
+          "keyword": "시국선언 만민공동회 한동훈",
+          "title": "시국선언 만민공동회 한동훈",
+          "rawKeyword": "시국선언 만민공동회 한동훈",
           "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
           "priority": 99,
           "source": "nate",
           "expansions": [
-            "서인영 디바이스",
-            "서인영 예비신랑",
-            "서인영 마사지기",
-            "서인영 최지훈",
-            "서인영 아빠",
-            "서인영 결혼식",
-            "서인영 리즈",
-            "서인영 차"
+            "시국선언 만민공동회",
+            "한동훈 가처분",
+            "한동훈 복당",
+            "한동훈 영남대",
+            "한동훈 봉변",
+            "한동훈 관련주",
+            "한동훈 서명운동",
+            "한동훈프로필"
           ],
-          "expansionSeed": "서인영"
+          "expansionSeed": "한동훈"
         },
         {
           "id": "nate-3",
           "rank": 3,
-          "keyword": "北 북포태산 스키장",
-          "title": "北 북포태산 스키장",
-          "rawKeyword": "北 북포태산 스키장",
+          "keyword": "굿파트너 2",
+          "title": "굿파트너 2",
+          "rawKeyword": "굿파트너 2",
           "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
           "priority": 98,
           "source": "nate",
           "expansions": [
-            "북포태산스키장",
-            "북포태산 화산",
-            "북포태산 해발고도",
-            "2026 스키장 개장일",
-            "무주 스키장",
-            "강원도 스키장",
-            "곤지암 스키장",
-            "하이원 스키장"
+            "굿파트너 2화 등장인물",
+            "굿파트너 2화",
+            "굿파트너 2화 조연",
+            "굿파트너 2 은경아빠",
+            "굿파트너 2화 여자",
+            "굿파트너 2 한변",
+            "굿파트너 2화 줄거리",
+            "굿파트너 2회 줄거리"
           ],
-          "expansionSeed": "북포태산"
+          "expansionSeed": "굿파트너 2"
         },
         {
           "id": "nate-4",
           "rank": 4,
-          "keyword": "김태희 동생 이완",
-          "title": "김태희 동생 이완",
-          "rawKeyword": "김태희 동생 이완",
+          "keyword": "천천히 강렬하게",
+          "title": "천천히 강렬하게",
+          "rawKeyword": "천천히 강렬하게",
           "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
           "priority": 97,
           "source": "nate",
           "expansions": [
-            "김태희 동생",
-            "김태희 리즈",
-            "김태희 나무위키",
-            "김태희 비",
-            "김태희 치어리더",
-            "김태희 자녀",
-            "비 김태희",
-            "김태희 작가"
+            "천천히 강렬하게 아역",
+            "천천히 강렬하게 등장인물",
+            "천천히 강렬하게 나무위키",
+            "천천히 강렬하게 공개시간",
+            "천천히 강렬하게 수위",
+            "천천히 강렬하게 아역배우",
+            "천천히 강렬하게 작가",
+            "천천히 강렬하게 몇부작"
           ],
-          "expansionSeed": "김태희"
+          "expansionSeed": "천천히 강렬하게"
         },
         {
           "id": "nate-5",
           "rank": 5,
-          "keyword": "공식 사과 논의중",
-          "title": "공식 사과 논의중",
-          "rawKeyword": "공식 사과 논의중",
+          "keyword": "전북 서재민 영입",
+          "title": "전북 서재민 영입",
+          "rawKeyword": "전북 서재민 영입",
           "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
           "priority": 96,
           "source": "nate",
           "expansions": [
-            "사과영양성분",
-            "꿀사과",
-            "청송사과",
-            "사과유명한곳",
-            "사과낙과",
-            "사과영화",
-            "영화사과",
-            "논의중 뜻"
+            "서재민 전북",
+            "인천 서재민",
+            "서재민 나무위키",
+            "서재민물매운탕",
+            "전북대학교",
+            "전북현대",
+            "전북 가볼만한곳",
+            "전북은행"
           ],
-          "expansionSeed": "사과"
+          "expansionSeed": "서재민"
         }
       ]
     },
@@ -1455,11 +1452,113 @@
         {
           "id": "policy-1",
           "rank": 1,
+          "keyword": "반디돌봄센터 찾은 강유정 장관 예술인들 마음 놓고 자녀 맡길 수 있도록",
+          "title": "반디돌봄센터 찾은 강유정 장관 예술인들 마음 놓고 자녀 맡길 수 있도록 ",
+          "rawKeyword": "반디돌봄센터 찾은 강유정 장관 예술인들 마음 놓고 자녀 맡길 수 있도록 ",
+          "description": "2026.12.26 공식 발표 · 반디돌봄센터 찾은 강유정 장관, \"예술인들 마음 놓고 자녀 맡길 수 있도록 시설과 서비스 지속 개선할 것\" 관련 보도자료 내용입니다. 자세한 사항은 붙임파일([1226]문체부보도자료-강유정 장관 예술인 자녀돌봄센터 방문.pdf)을 참고하시기 바랍니다.",
+          "priority": 100,
+          "source": "policy",
+          "officialUrl": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795412&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-26&endDate=2026-12-26&srchWord=&period=",
+          "expansions": [
+            "강유정 장관",
+            "강유정 문체부 장관",
+            "강유정 대변인",
+            "강유정 스쿨존",
+            "강유정 프로필",
+            "강유정 나무위키",
+            "강유정 청문회",
+            "한준호 강유정"
+          ],
+          "expansionSeed": "강유정",
+          "insight": {
+            "titles": {
+              "seo": "반디돌봄센터 찾은 강유정 장관 예술인들 마음 놓고 자녀 맡길 수 있도록 최신 이슈와 핵심 내용 정리",
+              "home": "반디돌봄센터 찾은 강유정 장관 예술인들 마음 놓고 자녀 맡길 수 있도록, 반디돌봄센터 찾은 강유정 장관 예술인들 마음 놓고 자녀 맡길 수 있도록 관련 확인할 점",
+              "topic": "반디돌봄센터 찾은 강유정 장관 예술인들 마음 놓고 자녀 맡길 수 있도록",
+              "topicGroup": "정책 실시간 검색어"
+            },
+            "facts": [
+              {
+                "text": "2026.12.26 공식 발표 · 반디돌봄센터 찾은 강유정 장관, \"예술인들 마음 놓고 자녀 맡길 수 있도록 시설과 서비스 지속 개선할 것\" 관련 보도자료 내용입니다. 자세한 사항은 붙임파일([1226]문체부보도자료-강유정 장관 예술인 자녀돌봄센터 방문.pdf)을 참고하시기 바랍니다.",
+                "sourceIndex": 0
+              }
+            ],
+            "links": [
+              {
+                "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795412&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-26&endDate=2026-12-26&srchWord=&period=",
+                "press": "대한민국 정책브리핑"
+              }
+            ],
+            "images": [],
+            "press": [
+              "대한민국 정책브리핑"
+            ],
+            "headlines": [
+              "반디돌봄센터 찾은 강유정 장관 예술인들 마음 놓고 자녀 맡길 수 있도록 "
+            ],
+            "extraction": "playwright",
+            "collectedAt": "2026-12-26T07:47:49.068Z"
+          }
+        },
+        {
+          "id": "policy-2",
+          "rank": 2,
+          "keyword": "청주 및 충주 방역지역 내 예찰 검사 과정에서 구제역이 추가 확인되어 방",
+          "title": "청주 및 충주 방역지역 내 예찰 검사 과정에서 구제역이 추가 확인되어 방",
+          "rawKeyword": "청주 및 충주 방역지역 내 예찰 검사 과정에서 구제역이 추가 확인되어 방",
+          "description": "2026.12.25 공식 발표 · 구제역 중앙사고수습본부(본부장 송미령 농림축산식품부장관, 이하 '중수본')는 12월 25일(금) 충청북도 청주 및 충주 방역지역 내 농장에 대한 예찰 강화 검사에서 구제역이 추가 확인되어 방역관리를 강화한다고 밝혔다.&nbsp;1. 발생 상황&nbsp; &nbsp;&nbsp;중수본은 이",
+          "priority": 99,
+          "source": "policy",
+          "officialUrl": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795411&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-26&endDate=2026-12-26&srchWord=&period=",
+          "expansions": [
+            "청주 구제역",
+            "청주 날씨",
+            "청주 스타필드",
+            "청주 가볼만한곳",
+            "청주 맛집",
+            "청주 커넥트현대",
+            "청주 해양과학관",
+            "청주공항"
+          ],
+          "expansionSeed": "구제역",
+          "insight": {
+            "titles": {
+              "seo": "청주 및 충주 방역지역 내 예찰 검사 과정에서 구제역이 추가 확인되어 방 최신 이슈와 핵심 내용 정리",
+              "home": "청주 및 충주 방역지역 내 예찰 검사 과정에서 구제역이 추가 확인되어 방, 청주 및 충주 방역지역 내 예찰 검사 과정에서 구제역이 추가 확인되어 방 관련 확인할 점",
+              "topic": "청주 및 충주 방역지역 내 예찰 검사 과정에서 구제역이 추가 확인되어 방",
+              "topicGroup": "정책 실시간 검색어"
+            },
+            "facts": [
+              {
+                "text": "2026.12.25 공식 발표 · 구제역 중앙사고수습본부(본부장 송미령 농림축산식품부장관, 이하 '중수본')는 12월 25일(금) 충청북도 청주 및 충주 방역지역 내 농장에 대한 예찰 강화 검사에서 구제역이 추가 확인되어 방역관리를 강화한다고 밝혔다.&nbsp;1. 발생 상황&nbsp; &nbsp;&nbsp;중수본은 이",
+                "sourceIndex": 0
+              }
+            ],
+            "links": [
+              {
+                "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795411&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-26&endDate=2026-12-26&srchWord=&period=",
+                "press": "대한민국 정책브리핑"
+              }
+            ],
+            "images": [],
+            "press": [
+              "대한민국 정책브리핑"
+            ],
+            "headlines": [
+              "청주 및 충주 방역지역 내 예찰 검사 과정에서 구제역이 추가 확인되어 방"
+            ],
+            "extraction": "playwright",
+            "collectedAt": "2026-12-26T07:47:49.068Z"
+          }
+        },
+        {
+          "id": "policy-3",
+          "rank": 3,
           "keyword": "성탄절 연휴 강추위 대비 한파 재난 위기경보 주의 단계 격상",
           "title": "성탄절 연휴 강추위 대비 한파 재난 위기경보 주의 단계 격상",
           "rawKeyword": "성탄절 연휴 강추위 대비 한파 재난 위기경보 주의 단계 격상",
           "description": "2026.12.25 공식 발표 · - 25일 오후부터 기온 큰 폭 하락, 26~27일 중부지방 아침 기온 영하 15‏℃ 안팎- 한파쉼터 휴일 운영, 응급대피소·응급잠자리 운영 강화 행정안전부(장관 한준호)는 오늘(25일) 전국적으로 한파 특보가 발표됨에 따라 김용균 자연재난실장 주재로 상황판단회의를 개최하고, 13시부로",
-          "priority": 100,
+          "priority": 98,
           "source": "policy",
           "officialUrl": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795402&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-26&endDate=2026-12-26&srchWord=&period=",
           "expansions": [
@@ -1500,17 +1599,17 @@
               "성탄절 연휴 강추위 대비 한파 재난 위기경보 주의 단계 격상"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-26T01:31:09.473Z"
+            "collectedAt": "2026-12-26T07:47:49.068Z"
           }
         },
         {
-          "id": "policy-2",
-          "rank": 2,
+          "id": "policy-4",
+          "rank": 4,
           "keyword": "한일 외교장관 통화(12.25) 결과",
           "title": "한일 외교장관 통화(12.25) 결과",
           "rawKeyword": "한일 외교장관 통화(12.25) 결과",
           "description": "2026.12.25 공식 발표 · 임웅순 외교부 장관은 12.25.(금) 11:30-11:50 간 모테기 도시미쓰(茂木 敏充) 일본 외무대신과 취임 인사를 겸한 첫 전화 통화를 하고, 한일관계 및 지역·글로벌 정세 등에 대한 의견을 교환하였다. 양 장관은 정상 간 셔틀외교를 바탕으로 다양한 분야에서 실질협력이 진전되고 ",
-          "priority": 99,
+          "priority": 97,
           "source": "policy",
           "officialUrl": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795399&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-26&endDate=2026-12-26&srchWord=&period=",
           "expansions": [
@@ -1551,17 +1650,17 @@
               "한일 외교장관 통화(12.25) 결과"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-26T01:31:09.473Z"
+            "collectedAt": "2026-12-26T07:47:49.068Z"
           }
         },
         {
-          "id": "policy-3",
-          "rank": 3,
+          "id": "policy-5",
+          "rank": 5,
           "keyword": "(보도설명)이제 혁신도시 기업의 입주와 성장 공공기관 협업 등 전 과정을",
           "title": "(보도설명)이제 혁신도시 기업의 입주와 성장 공공기관 협업 등 전 과정을",
           "rawKeyword": "(보도설명)이제 혁신도시 기업의 입주와 성장 공공기관 협업 등 전 과정을",
           "description": "2026.12.25 공식 발표 · 2026.12.24. 매일경제 「지방 살린다면서 기업유치 예산은 40% 삭감」 보도 관련입니다자세한 내용은 첨부파일을 참고하여 주시기 바랍니다.",
-          "priority": 98,
+          "priority": 96,
           "source": "policy",
           "officialUrl": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795398&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-26&endDate=2026-12-26&srchWord=&period=",
           "expansions": [
@@ -1602,17 +1701,17 @@
               "(보도설명)이제 혁신도시 기업의 입주와 성장 공공기관 협업 등 전 과정을"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-26T01:31:09.473Z"
+            "collectedAt": "2026-12-26T07:47:49.068Z"
           }
         },
         {
-          "id": "policy-4",
-          "rank": 4,
+          "id": "policy-6",
+          "rank": 6,
           "keyword": "행정안전부 장관 전남광주시 진도군 선박(석유제품운반선) 충돌 해양오염 사",
           "title": "행정안전부 장관 전남광주시 진도군 선박(석유제품운반선) 충돌 해양오염 사",
           "rawKeyword": "행정안전부 장관 전남광주시 진도군 선박(석유제품운반선) 충돌 해양오염 사",
           "description": "2026.12.25 공식 발표 · - 모든 방제장비, 인력 등 자원을 즉시 투입해, 초기 해양오염 방지 및 피해 최소화 당부한준호 행정안전부장관은 오늘(25일) 전남광주시 진도 인근 해상에서 발생한 선박(석유제품운반선) 충돌 및 해양오염 사고와 관련하여, 해양수산부, 해양경찰청, 전남광주통합특별시, 진도군 등 관계기관은",
-          "priority": 97,
+          "priority": 95,
           "source": "policy",
           "officialUrl": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795397&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-26&endDate=2026-12-26&srchWord=&period=",
           "expansions": [
@@ -1653,17 +1752,17 @@
               "행정안전부 장관 전남광주시 진도군 선박(석유제품운반선) 충돌 해양오염 사"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-26T01:31:09.473Z"
+            "collectedAt": "2026-12-26T07:47:49.068Z"
           }
         },
         {
-          "id": "policy-5",
-          "rank": 5,
+          "id": "policy-7",
+          "rank": 7,
           "keyword": "제9차 국민연금기금운용위원회 개최",
           "title": "제9차 국민연금기금운용위원회 개최",
           "rawKeyword": "제9차 국민연금기금운용위원회 개최",
           "description": "2026.12.24 공식 발표 · 국민연금기금운용위원회(위원장: 정은경 보건복지부장관, 이하 기금위)는 12월 24일(목) 오후 4시 정부서울청사에서 2026년도 제9차 회의를 개최해 전략적자산배분(SAA) 허용범위 조정(안), 국민연금기금 한시적 전략적 환헤지 기간 연장(안), 2023~2027 목표초과수익률 설정 방",
-          "priority": 96,
+          "priority": 94,
           "source": "policy",
           "officialUrl": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795384&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-26&endDate=2026-12-26&srchWord=&period=",
           "expansions": [
@@ -1704,17 +1803,17 @@
               "제9차 국민연금기금운용위원회 개최"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-26T01:31:09.473Z"
+            "collectedAt": "2026-12-26T07:47:49.068Z"
           }
         },
         {
-          "id": "policy-6",
-          "rank": 6,
+          "id": "policy-8",
+          "rank": 8,
           "keyword": "한성숙 국무총리 사회복지 현장방문 및 간담회",
           "title": "한성숙 국무총리 사회복지 현장방문 및 간담회",
           "rawKeyword": "한성숙 국무총리 사회복지 현장방문 및 간담회",
           "description": "2026.12.24 공식 발표 · 한성숙 총리, 성탄절 앞두고발달장애인과 함께 따뜻한 일상 나눠- 발달장애인 활동서비스 제공기관 찾아 성탄 선물 전달 및 이용자·부모 간담회 개최- 「발달장애인 돌봄 국가책임제 추진방안」('26.9.10 발표) 추진 상황 점검【관련 국정과제】 79. 장애인 삶의 질 향상과 기본적 권리 보",
-          "priority": 95,
+          "priority": 93,
           "source": "policy",
           "officialUrl": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795383&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-26&endDate=2026-12-26&srchWord=&period=",
           "expansions": [
@@ -1754,18 +1853,18 @@
             "headlines": [
               "한성숙 국무총리 사회복지 현장방문 및 간담회"
             ],
-            "extraction": "playwright",
-            "collectedAt": "2026-12-26T01:31:09.473Z"
+            "extraction": "search-card",
+            "collectedAt": "2026-12-26T07:47:49.068Z"
           }
         },
         {
-          "id": "policy-7",
-          "rank": 7,
+          "id": "policy-9",
+          "rank": 9,
           "keyword": "(참고자료)14차 최고가격 동결 정유사 3분기 손실보전금액 확정",
           "title": "(참고자료)14차 최고가격 동결 정유사 3분기 손실보전금액 확정",
           "rawKeyword": "(참고자료)14차 최고가격 동결 정유사 3분기 손실보전금액 확정",
           "description": "2026.12.24 공식 발표 · 14차 최고가격 동결,정유사 3분기 손실보전금액 확정- 리터당 휘발유 1,724원, 경유 1,713원, 등유 1,320원 -- 국제 유가 안정세를 감안하여 최고가격제도의 단계적 정상화 검토 -- 원가 기반 손실보전 원칙 하, 5개 석유정제업자에 총 1조 78억원 통보- 산업통상부(장관 ",
-          "priority": 94,
+          "priority": 92,
           "source": "policy",
           "officialUrl": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795382&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-26&endDate=2026-12-26&srchWord=&period=",
           "expansions": [
@@ -1805,18 +1904,18 @@
             "headlines": [
               "(참고자료)14차 최고가격 동결 정유사 3분기 손실보전금액 확정"
             ],
-            "extraction": "playwright",
-            "collectedAt": "2026-12-26T01:31:09.473Z"
+            "extraction": "search-card",
+            "collectedAt": "2026-12-26T07:47:49.068Z"
           }
         },
         {
-          "id": "policy-8",
-          "rank": 8,
+          "id": "policy-10",
+          "rank": 10,
           "keyword": "해양경찰청 수중 선체까지 살펴 바닷길 마약 밀반입 막는다",
           "title": "해양경찰청 수중 선체까지 살펴 바닷길 마약 밀반입 막는다",
           "rawKeyword": "해양경찰청 수중 선체까지 살펴 바닷길 마약 밀반입 막는다",
           "description": "2026.12.24 공식 발표 · 해양경찰청, 수중 선체까지 살펴 바닷길 마약 밀반입 막는다- 하만식 청장, 인천항 국제여객터미널 방문 마약류 밀반입 대응체계 점검 -해양경찰청(청장 하만식)은 24일 인천항 국제여객터미널에서 국내 입항 선박의 선저(선박 바닥) 수중검사 현장을 점검하고, 선박을 통한 마약류 밀반입 대응체",
-          "priority": 93,
+          "priority": 91,
           "source": "policy",
           "officialUrl": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795381&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-26&endDate=2026-12-26&srchWord=&period=",
           "expansions": [
@@ -1856,110 +1955,8 @@
             "headlines": [
               "해양경찰청 수중 선체까지 살펴 바닷길 마약 밀반입 막는다"
             ],
-            "extraction": "search-card",
-            "collectedAt": "2026-12-26T01:31:09.473Z"
-          }
-        },
-        {
-          "id": "policy-9",
-          "rank": 9,
-          "keyword": "해경청 아세안 회원국 11개국 대상해양안전 아카데미(KAMSA) 본격 추",
-          "title": "해경청 아세안 회원국 11개국 대상해양안전 아카데미(KAMSA) 본격 추",
-          "rawKeyword": "해경청 아세안 회원국 11개국 대상해양안전 아카데미(KAMSA) 본격 추",
-          "description": "2026.12.24 공식 발표 · 해경청, 아세안 회원국 11개국 대상'해양안전 아카데미(KAMSA)' 본격 추진- '27.~'31. 한국형 해양치안 모델 전파 및 동남아시아 해역 내 안전망 구축 - 해양경찰청(청장 하만식)은 아세안(ASEAN) 회원국 11개국의 해양치안 기관의 역량을 강화하고 동남아시아 해역 내 해양",
-          "priority": 92,
-          "source": "policy",
-          "officialUrl": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795380&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-26&endDate=2026-12-26&srchWord=&period=",
-          "expansions": [
-            "해경청장",
-            "서해해경청",
-            "동해해경청",
-            "해경청 이전",
-            "해경청장월급",
-            "해경청 채용",
-            "해경청 차이",
-            "해경청 본청"
-          ],
-          "expansionSeed": "해경청",
-          "insight": {
-            "titles": {
-              "seo": "해경청 아세안 회원국 11개국 대상해양안전 아카데미(KAMSA) 본격 추 최신 이슈와 핵심 내용 정리",
-              "home": "해경청 아세안 회원국 11개국 대상해양안전 아카데미(KAMSA) 본격 추, 해경청 아세안 회원국 11개국 대상해양안전 아카데미(KAMSA) 본격 추 관련 확인할 점",
-              "topic": "해경청 아세안 회원국 11개국 대상해양안전 아카데미(KAMSA) 본격 추",
-              "topicGroup": "정책 실시간 검색어"
-            },
-            "facts": [
-              {
-                "text": "2026.12.24 공식 발표 · 해경청, 아세안 회원국 11개국 대상'해양안전 아카데미(KAMSA)' 본격 추진- '27.~'31. 한국형 해양치안 모델 전파 및 동남아시아 해역 내 안전망 구축 - 해양경찰청(청장 하만식)은 아세안(ASEAN) 회원국 11개국의 해양치안 기관의 역량을 강화하고 동남아시아 해역 내 해양",
-                "sourceIndex": 0
-              }
-            ],
-            "links": [
-              {
-                "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795380&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-26&endDate=2026-12-26&srchWord=&period=",
-                "press": "대한민국 정책브리핑"
-              }
-            ],
-            "images": [],
-            "press": [
-              "대한민국 정책브리핑"
-            ],
-            "headlines": [
-              "해경청 아세안 회원국 11개국 대상해양안전 아카데미(KAMSA) 본격 추"
-            ],
-            "extraction": "search-card",
-            "collectedAt": "2026-12-26T01:31:09.473Z"
-          }
-        },
-        {
-          "id": "policy-10",
-          "rank": 10,
-          "keyword": "정부&middot;제주특별자치도 제주 발전을 위한 관계부처 TF 출범",
-          "title": "정부&middot;제주특별자치도 제주 발전을 위한 관계부처 TF 출범",
-          "rawKeyword": "정부&middot;제주특별자치도 제주 발전을 위한 관계부처 TF 출범",
-          "description": "2026.12.24 공식 발표 · 정부·제주특별자치도, 제주 발전을 위한 관계부처 TF 출범- 문화관광 연구·교육·연수 기능 보강 및 지역 특화산업 육성방안 마련□ 정부와 제주특별자치도는 12월 23일(수) 국무총리 주재 합동브리핑을 통해 발표한 「2차 공공기관 지방이전 계획」의 후속조치로,ㅇ 제주의 새로운 성장동력 확",
-          "priority": 91,
-          "source": "policy",
-          "officialUrl": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795379&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-26&endDate=2026-12-26&srchWord=&period=",
-          "expansions": [
-            "제주 날씨",
-            "제주항공",
-            "제주 항공권",
-            "제주 가볼만한곳",
-            "제주 렌트카",
-            "제주 맛집",
-            "제주대",
-            "제주도 날씨"
-          ],
-          "expansionSeed": "제주",
-          "insight": {
-            "titles": {
-              "seo": "정부&middot;제주특별자치도 제주 발전을 위한 관계부처 TF 출범 최신 이슈와 핵심 내용 정리",
-              "home": "정부&middot;제주특별자치도 제주 발전을 위한 관계부처 TF 출범, 정부&middot;제주특별자치도 제주 발전을 위한 관계부처 TF 출범 관련 확인할 점",
-              "topic": "정부&middot;제주특별자치도 제주 발전을 위한 관계부처 TF 출범",
-              "topicGroup": "정책 실시간 검색어"
-            },
-            "facts": [
-              {
-                "text": "2026.12.24 공식 발표 · 정부·제주특별자치도, 제주 발전을 위한 관계부처 TF 출범- 문화관광 연구·교육·연수 기능 보강 및 지역 특화산업 육성방안 마련□ 정부와 제주특별자치도는 12월 23일(수) 국무총리 주재 합동브리핑을 통해 발표한 「2차 공공기관 지방이전 계획」의 후속조치로,ㅇ 제주의 새로운 성장동력 확",
-                "sourceIndex": 0
-              }
-            ],
-            "links": [
-              {
-                "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795379&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-26&endDate=2026-12-26&srchWord=&period=",
-                "press": "대한민국 정책브리핑"
-              }
-            ],
-            "images": [],
-            "press": [
-              "대한민국 정책브리핑"
-            ],
-            "headlines": [
-              "정부&middot;제주특별자치도 제주 발전을 위한 관계부처 TF 출범"
-            ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-26T01:31:09.473Z"
+            "collectedAt": "2026-12-26T07:47:49.068Z"
           }
         }
       ]
@@ -1971,303 +1968,477 @@
         {
           "id": "issue-1",
           "rank": 1,
-          "keyword": "싱어송라이터 다인, 첫 미니앨범..시크함부터 청초함까지",
-          "title": "싱어송라이터 다인, 첫 미니앨범..시크함부터 청초함까지",
-          "rawKeyword": "싱어송라이터 다인, 첫 미니앨범..시크함부터 청초함까지",
-          "description": "스타뉴스 최신 기사 · 싱어송라이터 다인, 첫 미니앨범..시크함부터 청초함까지",
+          "keyword": "김원효, 트랜스젠더바 방문도 장례식장 셀카도..다 오해였다",
+          "title": "김원효, 트랜스젠더바 방문도 장례식장 셀카도..다 오해였다",
+          "rawKeyword": "김원효, 트랜스젠더바 방문도 장례식장 셀카도..다 오해였다",
+          "description": "스타뉴스 최신 기사 · 김원효, 트랜스젠더바 방문도 장례식장 셀카도..다 오해였다",
           "priority": 100,
           "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/music/2026/12/26/2026122609160522081",
+          "officialUrl": "https://www.starnewskorea.com/star/2026/12/26/2026122615090570674",
           "sourceLabel": "스타뉴스",
           "expansions": [
-            "싱어송라이터 로브",
-            "싱어송라이터 뜻",
-            "로브 싱어송라이터",
-            "싱어송라이터 유자",
-            "장태인 싱어송라이터",
-            "여자 싱어송라이터",
-            "싱어송라이터 장태인",
-            "남자 싱어송라이터"
+            "장례식장 예절",
+            "장례식장 복장",
+            "장례식장 다녀온후",
+            "장례식장 절",
+            "장례식장 조문",
+            "장례식장 봉투",
+            "장례식장 비용",
+            "장례식장 화환"
           ],
-          "expansionSeed": "싱어송라이터",
-          "ago": "1시간 전",
-          "agoMinutes": 60,
-          "publishedLabel": "2026-12-26T00:24:06.000Z",
-          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122609160522081_1.jpg",
+          "expansionSeed": "김원효",
+          "ago": "12분 전",
+          "agoMinutes": 12,
+          "publishedLabel": "2026-12-26T07:35:00.000Z",
+          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122615090570674_1.jpg",
           "insight": {
             "titles": {
-              "seo": "싱어송라이터 다인, 첫 미니앨범..시크함부터 청초함까지 최신 이슈와 핵심 내용 정리",
-              "home": "싱어송라이터 다인, 첫 미니앨범..시크함부터 청초함까지, 싱어송라이터 다인, 첫 미니앨범..시크함부터 청초함까지 관련 확인할 점",
-              "topic": "싱어송라이터 다인, 첫 미니앨범..시크함부터 청초함까지",
+              "seo": "김원효, 트랜스젠더바 방문도 장례식장 셀카도..다 오해였다 최신 이슈와 핵심 내용 정리",
+              "home": "김원효, 트랜스젠더바 방문도 장례식장 셀카도..다 오해였다, 김원효, 트랜스젠더바 방문도 장례식장 셀카도..다 오해였다 관련 확인할 점",
+              "topic": "김원효, 트랜스젠더바 방문도 장례식장 셀카도..다 오해였다",
               "topicGroup": "이슈 실시간 검색어"
             },
             "facts": [
               {
-                "text": "스타뉴스 최신 기사 · 싱어송라이터 다인, 첫 미니앨범..시크함부터 청초함까지",
+                "text": "스타뉴스 최신 기사 · 김원효, 트랜스젠더바 방문도 장례식장 셀카도..다 오해였다",
                 "sourceIndex": 0
               }
             ],
             "links": [
               {
-                "url": "https://www.starnewskorea.com/music/2026/12/26/2026122609160522081",
+                "url": "https://www.starnewskorea.com/star/2026/12/26/2026122615090570674",
                 "press": "스타뉴스"
               }
             ],
             "images": [
-              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122609160522081_1.jpg"
+              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122615090570674_1.jpg"
             ],
             "press": [
               "스타뉴스"
             ],
             "headlines": [
-              "싱어송라이터 다인, 첫 미니앨범..시크함부터 청초함까지"
+              "김원효, 트랜스젠더바 방문도 장례식장 셀카도..다 오해였다"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-26T01:31:09.473Z"
+            "collectedAt": "2026-12-26T07:47:49.068Z"
           }
         },
         {
           "id": "issue-2",
           "rank": 2,
-          "keyword": "'♥안성현'이 본 아내 성유리와 쌍둥이 딸..손잡고 가족 나들이",
-          "title": "'♥안성현'이 본 아내 성유리와 쌍둥이 딸..손잡고 가족 나들이",
-          "rawKeyword": "'♥안성현'이 본 아내 성유리와 쌍둥이 딸..손잡고 가족 나들이",
-          "description": "스타뉴스 최신 기사 · '♥안성현'이 본 아내 성유리와 쌍둥이 딸..손잡고 가족 나들이",
+          "keyword": "소유진, 세 아이+'♥백종원'과 함께..남다른 스케일의 홈파티 '행복'",
+          "title": "소유진, 세 아이+'♥백종원'과 함께..남다른 스케일의 홈파티 '행복'",
+          "rawKeyword": "소유진, 세 아이+'♥백종원'과 함께..남다른 스케일의 홈파티 '행복'",
+          "description": "스타뉴스 최신 기사 · 소유진, 세 아이+'♥백종원'과 함께..남다른 스케일의 홈파티 '행복'",
           "priority": 99,
           "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/star/2026/12/26/2026122608571480387",
+          "officialUrl": "https://www.starnewskorea.com/star/2026/12/26/2026122616180953722",
           "sourceLabel": "스타뉴스",
           "expansions": [
-            "나들이",
-            "숲나들이e",
-            "숲나들이",
-            "서울 근교 나들이",
-            "쌍둥이자리",
-            "쌍둥이 돼지국밥",
-            "쌍둥이",
-            "쌍둥이횟집"
+            "소유진 나무위키",
+            "백종원 소유진",
+            "소유진 백종원",
+            "소유진커피",
+            "소유진쇼",
+            "소유진 부모님",
+            "소유진 얼굴",
+            "소유진고체탈취제"
           ],
-          "expansionSeed": "나들",
-          "ago": "1시간 전",
-          "agoMinutes": 60,
-          "publishedLabel": "2026-12-26T00:15:56.000Z",
-          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122608571480387_1.jpg",
+          "expansionSeed": "소유진",
+          "ago": "18분 전",
+          "agoMinutes": 18,
+          "publishedLabel": "2026-12-26T07:28:06.000Z",
+          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122616180953722_1.jpg",
           "insight": {
             "titles": {
-              "seo": "'♥안성현'이 본 아내 성유리와 쌍둥이 딸..손잡고 가족 나들이 최신 이슈와 핵심 내용 정리",
-              "home": "'♥안성현'이 본 아내 성유리와 쌍둥이 딸..손잡고 가족 나들이, '♥안성현'이 본 아내 성유리와 쌍둥이 딸..손잡고 가족 나들이 관련 확인할 점",
-              "topic": "'♥안성현'이 본 아내 성유리와 쌍둥이 딸..손잡고 가족 나들이",
+              "seo": "소유진, 세 아이+'♥백종원'과 함께..남다른 스케일의 홈파티 '행복' 최신 이슈와 핵심 내용 정리",
+              "home": "소유진, 세 아이+'♥백종원'과 함께..남다른 스케일의 홈파티 '행복', 소유진, 세 아이+'♥백종원'과 함께..남다른 스케일의 홈파티 '행복' 관련 확인할 점",
+              "topic": "소유진, 세 아이+'♥백종원'과 함께..남다른 스케일의 홈파티 '행복'",
               "topicGroup": "이슈 실시간 검색어"
             },
             "facts": [
               {
-                "text": "스타뉴스 최신 기사 · '♥안성현'이 본 아내 성유리와 쌍둥이 딸..손잡고 가족 나들이",
+                "text": "스타뉴스 최신 기사 · 소유진, 세 아이+'♥백종원'과 함께..남다른 스케일의 홈파티 '행복'",
                 "sourceIndex": 0
               }
             ],
             "links": [
               {
-                "url": "https://www.starnewskorea.com/star/2026/12/26/2026122608571480387",
+                "url": "https://www.starnewskorea.com/star/2026/12/26/2026122616180953722",
                 "press": "스타뉴스"
               }
             ],
             "images": [
-              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122608571480387_1.jpg"
+              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122616180953722_1.jpg"
             ],
             "press": [
               "스타뉴스"
             ],
             "headlines": [
-              "'♥안성현'이 본 아내 성유리와 쌍둥이 딸..손잡고 가족 나들이"
+              "소유진, 세 아이+'♥백종원'과 함께..남다른 스케일의 홈파티 '행복'"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-26T01:31:09.473Z"
+            "collectedAt": "2026-12-26T07:47:49.068Z"
           }
         },
         {
           "id": "issue-3",
           "rank": 3,
-          "keyword": "뷔·박형식, 함께 보낸 성탄절..선물 위에 적힌 세 글자 '웃음'",
-          "title": "뷔·박형식, 함께 보낸 성탄절..선물 위에 적힌 세 글자 '웃음'",
-          "rawKeyword": "뷔·박형식, 함께 보낸 성탄절..선물 위에 적힌 세 글자 '웃음'",
-          "description": "스타뉴스 최신 기사 · 뷔·박형식, 함께 보낸 성탄절..선물 위에 적힌 세 글자 '웃음'",
+          "keyword": "\"좋은집, 좋은 옷 없는데\"..장나라, 200억 기부에 2000만원 더",
+          "title": "\"좋은집, 좋은 옷 없는데\"..장나라, 200억 기부에 2000만원 더",
+          "rawKeyword": "\"좋은집, 좋은 옷 없는데\"..장나라, 200억 기부에 2000만원 더",
+          "description": "스타뉴스 최신 기사 · \"좋은집, 좋은 옷 없는데\"..장나라, 200억 기부에 2000만원 더",
           "priority": 98,
           "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/star/2026/12/26/2026122608362014878",
+          "officialUrl": "https://www.starnewskorea.com/star/2026/12/26/2026122615591161118",
           "sourceLabel": "스타뉴스",
           "expansions": [
-            "함께 있단 이유로",
-            "함께 지어져 가네",
-            "신과함께",
-            "함께학교",
-            "배라 바람과함께",
-            "신과함께2",
-            "신과함께3",
-            "신과함께1"
+            "전망좋은집",
+            "살기좋은집",
+            "대게좋은집",
+            "이좋은집",
+            "전망좋은집2",
+            "날마다좋은집",
+            "장비좋은집",
+            "살기좋은집 영화"
           ],
-          "expansionSeed": "함께",
-          "ago": "1시간 전",
-          "agoMinutes": 60,
-          "publishedLabel": "2026-12-25T23:50:56.000Z",
-          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122608362014878_1.jpg",
+          "expansionSeed": "좋은집",
+          "ago": "37분 전",
+          "agoMinutes": 37,
+          "publishedLabel": "2026-12-26T07:10:00.000Z",
+          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122615591161118_1.jpg",
           "insight": {
             "titles": {
-              "seo": "뷔·박형식, 함께 보낸 성탄절..선물 위에 적힌 세 글자 '웃음' 최신 이슈와 핵심 내용 정리",
-              "home": "뷔·박형식, 함께 보낸 성탄절..선물 위에 적힌 세 글자 '웃음', 뷔·박형식, 함께 보낸 성탄절..선물 위에 적힌 세 글자 '웃음' 관련 확인할 점",
-              "topic": "뷔·박형식, 함께 보낸 성탄절..선물 위에 적힌 세 글자 '웃음'",
+              "seo": "\"좋은집, 좋은 옷 없는데\"..장나라, 200억 기부에 2000만원 더 최신 이슈와 핵심 내용 정리",
+              "home": "\"좋은집, 좋은 옷 없는데\"..장나라, 200억 기부에 2000만원 더, \"좋은집, 좋은 옷 없는데\"..장나라, 200억 기부에 2000만원 더 관련 확인할 점",
+              "topic": "\"좋은집, 좋은 옷 없는데\"..장나라, 200억 기부에 2000만원 더",
               "topicGroup": "이슈 실시간 검색어"
             },
             "facts": [
               {
-                "text": "스타뉴스 최신 기사 · 뷔·박형식, 함께 보낸 성탄절..선물 위에 적힌 세 글자 '웃음'",
+                "text": "스타뉴스 최신 기사 · \"좋은집, 좋은 옷 없는데\"..장나라, 200억 기부에 2000만원 더",
                 "sourceIndex": 0
               }
             ],
             "links": [
               {
-                "url": "https://www.starnewskorea.com/star/2026/12/26/2026122608362014878",
+                "url": "https://www.starnewskorea.com/star/2026/12/26/2026122615591161118",
                 "press": "스타뉴스"
               }
             ],
             "images": [
-              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122608362014878_1.jpg"
+              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122615591161118_1.jpg"
             ],
             "press": [
               "스타뉴스"
             ],
             "headlines": [
-              "뷔·박형식, 함께 보낸 성탄절..선물 위에 적힌 세 글자 '웃음'"
+              "\"좋은집, 좋은 옷 없는데\"..장나라, 200억 기부에 2000만원 더"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-26T01:31:09.473Z"
+            "collectedAt": "2026-12-26T07:47:49.068Z"
           }
         },
         {
           "id": "issue-4",
           "rank": 4,
-          "keyword": "\"축가도, 꽃도 없이\"..서인영, ♥최지훈 대표와 오늘(26일) 재혼",
-          "title": "\"축가도, 꽃도 없이\"..서인영, ♥최지훈 대표와 오늘(26일) 재혼",
-          "rawKeyword": "\"축가도, 꽃도 없이\"..서인영, ♥최지훈 대표와 오늘(26일) 재혼",
-          "description": "스타뉴스 최신 기사 · \"축가도, 꽃도 없이\"..서인영, ♥최지훈 대표와 오늘(26일) 재혼",
+          "keyword": "'신인상' 송혜교, 여배우들과 함께..행복한 크리스마스 파티",
+          "title": "'신인상' 송혜교, 여배우들과 함께..행복한 크리스마스 파티",
+          "rawKeyword": "'신인상' 송혜교, 여배우들과 함께..행복한 크리스마스 파티",
+          "description": "스타뉴스 최신 기사 · '신인상' 송혜교, 여배우들과 함께..행복한 크리스마스 파티",
           "priority": 97,
           "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/star/2026/12/26/2026122608194495376",
+          "officialUrl": "https://www.starnewskorea.com/star/2026/12/26/2026122615383048426",
           "sourceLabel": "스타뉴스",
           "expansions": [
-            "재혼황후",
-            "재혼황후2",
-            "재혼황후 몇부작",
-            "재혼황후 촬영지",
-            "재혼황후 웹툰",
-            "재혼황후 결말",
-            "이상민 재혼녀",
-            "침착맨 재혼"
+            "파티룸",
+            "파티션",
+            "파티마병원",
+            "파티수",
+            "파티붕붕",
+            "더파티",
+            "파티마겔",
+            "포트럭파티"
           ],
-          "expansionSeed": "최지훈",
-          "ago": "1시간 전",
-          "agoMinutes": 60,
-          "publishedLabel": "2026-12-25T23:34:58.000Z",
-          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122608194495376_1.jpg",
+          "expansionSeed": "신인상",
+          "ago": "48분 전",
+          "agoMinutes": 48,
+          "publishedLabel": "2026-12-26T06:58:48.000Z",
+          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122615383048426_1.jpg",
           "insight": {
             "titles": {
-              "seo": "\"축가도, 꽃도 없이\"..서인영, ♥최지훈 대표와 오늘(26일) 재혼 최신 이슈와 핵심 내용 정리",
-              "home": "\"축가도, 꽃도 없이\"..서인영, ♥최지훈 대표와 오늘(26일) 재혼, \"축가도, 꽃도 없이\"..서인영, ♥최지훈 대표와 오늘(26일) 재혼 관련 확인할 점",
-              "topic": "\"축가도, 꽃도 없이\"..서인영, ♥최지훈 대표와 오늘(26일) 재혼",
+              "seo": "'신인상' 송혜교, 여배우들과 함께..행복한 크리스마스 파티 최신 이슈와 핵심 내용 정리",
+              "home": "'신인상' 송혜교, 여배우들과 함께..행복한 크리스마스 파티, '신인상' 송혜교, 여배우들과 함께..행복한 크리스마스 파티 관련 확인할 점",
+              "topic": "'신인상' 송혜교, 여배우들과 함께..행복한 크리스마스 파티",
               "topicGroup": "이슈 실시간 검색어"
             },
             "facts": [
               {
-                "text": "스타뉴스 최신 기사 · \"축가도, 꽃도 없이\"..서인영, ♥최지훈 대표와 오늘(26일) 재혼",
+                "text": "스타뉴스 최신 기사 · '신인상' 송혜교, 여배우들과 함께..행복한 크리스마스 파티",
                 "sourceIndex": 0
               }
             ],
             "links": [
               {
-                "url": "https://www.starnewskorea.com/star/2026/12/26/2026122608194495376",
+                "url": "https://www.starnewskorea.com/star/2026/12/26/2026122615383048426",
                 "press": "스타뉴스"
               }
             ],
             "images": [
-              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122608194495376_1.jpg"
+              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122615383048426_1.jpg"
             ],
             "press": [
               "스타뉴스"
             ],
             "headlines": [
-              "\"축가도, 꽃도 없이\"..서인영, ♥최지훈 대표와 오늘(26일) 재혼"
+              "'신인상' 송혜교, 여배우들과 함께..행복한 크리스마스 파티"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-26T01:31:09.473Z"
+            "collectedAt": "2026-12-26T07:47:49.068Z"
           }
         },
         {
           "id": "issue-5",
           "rank": 5,
-          "keyword": "'여봉봉' 부른 에일리, 오늘 인천에 뜬다..이혼 발표 후 '집콕' 탈출",
-          "title": "'여봉봉' 부른 에일리, 오늘 인천에 뜬다..이혼 발표 후 '집콕' 탈출",
-          "rawKeyword": "'여봉봉' 부른 에일리, 오늘 인천에 뜬다..이혼 발표 후 '집콕' 탈출",
-          "description": "스타뉴스 최신 기사 · '여봉봉' 부른 에일리, 오늘 인천에 뜬다..이혼 발표 후 '집콕' 탈출",
+          "keyword": "앤더블 김규빈X한유진, 예능까지 접수..훈훈하다",
+          "title": "앤더블 김규빈X한유진, 예능까지 접수..훈훈하다",
+          "rawKeyword": "앤더블 김규빈X한유진, 예능까지 접수..훈훈하다",
+          "description": "스타뉴스 최신 기사 · 앤더블 김규빈X한유진, 예능까지 접수..훈훈하다",
           "priority": 96,
           "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/star/2026/12/26/2026122607535022710",
+          "officialUrl": "https://www.starnewskorea.com/music/2026/12/26/2026122614294832786",
           "sourceLabel": "스타뉴스",
           "expansions": [
-            "방탈출",
-            "방탈출카페",
-            "두시탈출 컬투쇼",
-            "강남 방탈출",
-            "혹성탈출",
-            "건대 방탈출",
-            "대구 방탈출",
-            "대전 방탈출"
+            "앤더블 나무위키",
+            "앤더블 한유진",
+            "앤더블 유승언",
+            "앤더블 규빈",
+            "앤더블 리키",
+            "앤더블 김규빈",
+            "앤더블 인형",
+            "에디앤더브릭스"
           ],
-          "expansionSeed": "탈출",
+          "expansionSeed": "앤더블",
           "ago": "2시간 전",
           "agoMinutes": 120,
-          "publishedLabel": "2026-12-25T23:27:34.000Z",
-          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122607535022710_1.jpg",
+          "publishedLabel": "2026-12-26T05:37:10.000Z",
+          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122614294832786_1.jpg",
           "insight": {
             "titles": {
-              "seo": "'여봉봉' 부른 에일리, 오늘 인천에 뜬다..이혼 발표 후 '집콕' 탈출 최신 이슈와 핵심 내용 정리",
-              "home": "'여봉봉' 부른 에일리, 오늘 인천에 뜬다..이혼 발표 후 '집콕' 탈출, '여봉봉' 부른 에일리, 오늘 인천에 뜬다..이혼 발표 후 '집콕' 탈출 관련 확인할 점",
-              "topic": "'여봉봉' 부른 에일리, 오늘 인천에 뜬다..이혼 발표 후 '집콕' 탈출",
+              "seo": "앤더블 김규빈X한유진, 예능까지 접수..훈훈하다 최신 이슈와 핵심 내용 정리",
+              "home": "앤더블 김규빈X한유진, 예능까지 접수..훈훈하다, 앤더블 김규빈X한유진, 예능까지 접수..훈훈하다 관련 확인할 점",
+              "topic": "앤더블 김규빈X한유진, 예능까지 접수..훈훈하다",
               "topicGroup": "이슈 실시간 검색어"
             },
             "facts": [
               {
-                "text": "스타뉴스 최신 기사 · '여봉봉' 부른 에일리, 오늘 인천에 뜬다..이혼 발표 후 '집콕' 탈출",
+                "text": "스타뉴스 최신 기사 · 앤더블 김규빈X한유진, 예능까지 접수..훈훈하다",
                 "sourceIndex": 0
               }
             ],
             "links": [
               {
-                "url": "https://www.starnewskorea.com/star/2026/12/26/2026122607535022710",
+                "url": "https://www.starnewskorea.com/music/2026/12/26/2026122614294832786",
                 "press": "스타뉴스"
               }
             ],
             "images": [
-              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122607535022710_1.jpg"
+              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122614294832786_1.jpg"
             ],
             "press": [
               "스타뉴스"
             ],
             "headlines": [
-              "'여봉봉' 부른 에일리, 오늘 인천에 뜬다..이혼 발표 후 '집콕' 탈출"
+              "앤더블 김규빈X한유진, 예능까지 접수..훈훈하다"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-26T01:31:09.473Z"
+            "collectedAt": "2026-12-26T07:47:49.068Z"
           }
         },
         {
           "id": "issue-6",
           "rank": 6,
-          "keyword": "'세븐♥' 이다해, 딸 출산 후 첫 외출 피부과 '포착'",
-          "title": "'세븐♥' 이다해, 딸 출산 후 첫 외출 피부과 '포착'",
-          "rawKeyword": "'세븐♥' 이다해, 딸 출산 후 첫 외출 피부과 '포착'",
-          "description": "스타뉴스 최신 기사 · '세븐♥' 이다해, 딸 출산 후 첫 외출 피부과 '포착'",
+          "keyword": "故 이선균 1주기 하루 앞두고..\"형 보러 갈게요\" 김민재가 떠올린 3년전 오늘",
+          "title": "故 이선균 1주기 하루 앞두고..\"형 보러 갈게요\" 김민재가 떠올린 3년전 오늘",
+          "rawKeyword": "故 이선균 1주기 하루 앞두고..\"형 보러 갈게요\" 김민재가 떠올린 3년전 오늘",
+          "description": "스타뉴스 최신 기사 · 故 이선균 1주기 하루 앞두고..\"형 보러 갈게요\" 김민재가 떠올린 3년전 오늘",
           "priority": 95,
           "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/star/2026/12/26/2026122607550267818",
+          "officialUrl": "https://www.starnewskorea.com/star/2026/12/26/2026122612580357184",
+          "sourceLabel": "스타뉴스",
+          "expansions": [
+            "이선균 죽음",
+            "이선균 전혜진",
+            "이선균 나무위키",
+            "이선균 노래",
+            "이선균 와이프",
+            "이선균 사인",
+            "전혜진 이선균",
+            "아이유 이선균"
+          ],
+          "expansionSeed": "이선균",
+          "ago": "2시간 전",
+          "agoMinutes": 120,
+          "publishedLabel": "2026-12-26T05:19:00.000Z",
+          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122612580357184_1.jpg",
+          "insight": {
+            "titles": {
+              "seo": "故 이선균 1주기 하루 앞두고..\"형 보러 갈게요\" 김민재가 떠올린 3년전 오늘 최신 이슈와 핵심 내용 정리",
+              "home": "故 이선균 1주기 하루 앞두고..\"형 보러 갈게요\" 김민재가 떠올린 3년전 오늘, 故 이선균 1주기 하루 앞두고..\"형 보러 갈게요\" 김민재가 떠올린 3년전 오늘 관련 확인할 점",
+              "topic": "故 이선균 1주기 하루 앞두고..\"형 보러 갈게요\" 김민재가 떠올린 3년전 오늘",
+              "topicGroup": "이슈 실시간 검색어"
+            },
+            "facts": [
+              {
+                "text": "스타뉴스 최신 기사 · 故 이선균 1주기 하루 앞두고..\"형 보러 갈게요\" 김민재가 떠올린 3년전 오늘",
+                "sourceIndex": 0
+              }
+            ],
+            "links": [
+              {
+                "url": "https://www.starnewskorea.com/star/2026/12/26/2026122612580357184",
+                "press": "스타뉴스"
+              }
+            ],
+            "images": [
+              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122612580357184_1.jpg"
+            ],
+            "press": [
+              "스타뉴스"
+            ],
+            "headlines": [
+              "故 이선균 1주기 하루 앞두고..\"형 보러 갈게요\" 김민재가 떠올린 3년전 오늘"
+            ],
+            "extraction": "playwright",
+            "collectedAt": "2026-12-26T07:47:49.068Z"
+          }
+        },
+        {
+          "id": "issue-7",
+          "rank": 7,
+          "keyword": "'소유진♥' 백종원, 으리으리한 집에서..크리스마스 홈파티 포착 '환한 미소'",
+          "title": "'소유진♥' 백종원, 으리으리한 집에서..크리스마스 홈파티 포착 '환한 미소'",
+          "rawKeyword": "'소유진♥' 백종원, 으리으리한 집에서..크리스마스 홈파티 포착 '환한 미소'",
+          "description": "스타뉴스 최신 기사 · '소유진♥' 백종원, 으리으리한 집에서..크리스마스 홈파티 포착 '환한 미소'",
+          "priority": 94,
+          "source": "issue",
+          "officialUrl": "https://www.starnewskorea.com/star/2026/12/26/2026122612145796482",
+          "sourceLabel": "스타뉴스",
+          "expansions": [
+            "백종원 나락",
+            "백종원 떡볶이",
+            "백종원 중국집",
+            "백종원 근황",
+            "백종원 나무위키",
+            "백종원 소유진",
+            "백종원 주식",
+            "백종원 짤"
+          ],
+          "expansionSeed": "백종원",
+          "ago": "3시간 전",
+          "agoMinutes": 180,
+          "publishedLabel": "2026-12-26T03:57:52.000Z",
+          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122612145796482_1.jpg",
+          "insight": {
+            "titles": {
+              "seo": "'소유진♥' 백종원, 으리으리한 집에서..크리스마스 홈파티 포착 '환한 미소' 최신 이슈와 핵심 내용 정리",
+              "home": "'소유진♥' 백종원, 으리으리한 집에서..크리스마스 홈파티 포착 '환한 미소', '소유진♥' 백종원, 으리으리한 집에서..크리스마스 홈파티 포착 '환한 미소' 관련 확인할 점",
+              "topic": "'소유진♥' 백종원, 으리으리한 집에서..크리스마스 홈파티 포착 '환한 미소'",
+              "topicGroup": "이슈 실시간 검색어"
+            },
+            "facts": [
+              {
+                "text": "스타뉴스 최신 기사 · '소유진♥' 백종원, 으리으리한 집에서..크리스마스 홈파티 포착 '환한 미소'",
+                "sourceIndex": 0
+              }
+            ],
+            "links": [
+              {
+                "url": "https://www.starnewskorea.com/star/2026/12/26/2026122612145796482",
+                "press": "스타뉴스"
+              }
+            ],
+            "images": [
+              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122612145796482_1.jpg"
+            ],
+            "press": [
+              "스타뉴스"
+            ],
+            "headlines": [
+              "'소유진♥' 백종원, 으리으리한 집에서..크리스마스 홈파티 포착 '환한 미소'"
+            ],
+            "extraction": "playwright",
+            "collectedAt": "2026-12-26T07:47:49.068Z"
+          }
+        },
+        {
+          "id": "issue-8",
+          "rank": 8,
+          "keyword": "'양성애자 구용규 열애설' 조권, 함께 보낸 성탄 연휴..다정한 투샷",
+          "title": "'양성애자 구용규 열애설' 조권, 함께 보낸 성탄 연휴..다정한 투샷",
+          "rawKeyword": "'양성애자 구용규 열애설' 조권, 함께 보낸 성탄 연휴..다정한 투샷",
+          "description": "스타뉴스 최신 기사 · '양성애자 구용규 열애설' 조권, 함께 보낸 성탄 연휴..다정한 투샷",
+          "priority": 93,
+          "source": "issue",
+          "officialUrl": "https://www.starnewskorea.com/star/2026/12/26/2026122609250144562",
+          "sourceLabel": "스타뉴스",
+          "expansions": [
+            "조권 구용규",
+            "구용규 조권",
+            "구용규 스탠바이미",
+            "구용규 8년",
+            "조권 구용규 타투",
+            "투샷 뜻",
+            "투샷잔",
+            "투샷 카페인 함량"
+          ],
+          "expansionSeed": "구용규",
+          "ago": "4시간 전",
+          "agoMinutes": 240,
+          "publishedLabel": "2026-12-26T03:28:00.000Z",
+          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122609250144562_1.jpg",
+          "insight": {
+            "titles": {
+              "seo": "'양성애자 구용규 열애설' 조권, 함께 보낸 성탄 연휴..다정한 투샷 최신 이슈와 핵심 내용 정리",
+              "home": "'양성애자 구용규 열애설' 조권, 함께 보낸 성탄 연휴..다정한 투샷, '양성애자 구용규 열애설' 조권, 함께 보낸 성탄 연휴..다정한 투샷 관련 확인할 점",
+              "topic": "'양성애자 구용규 열애설' 조권, 함께 보낸 성탄 연휴..다정한 투샷",
+              "topicGroup": "이슈 실시간 검색어"
+            },
+            "facts": [
+              {
+                "text": "스타뉴스 최신 기사 · '양성애자 구용규 열애설' 조권, 함께 보낸 성탄 연휴..다정한 투샷",
+                "sourceIndex": 0
+              }
+            ],
+            "links": [
+              {
+                "url": "https://www.starnewskorea.com/star/2026/12/26/2026122609250144562",
+                "press": "스타뉴스"
+              }
+            ],
+            "images": [
+              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122609250144562_1.jpg"
+            ],
+            "press": [
+              "스타뉴스"
+            ],
+            "headlines": [
+              "'양성애자 구용규 열애설' 조권, 함께 보낸 성탄 연휴..다정한 투샷"
+            ],
+            "extraction": "playwright",
+            "collectedAt": "2026-12-26T07:47:49.068Z"
+          }
+        },
+        {
+          "id": "issue-9",
+          "rank": 9,
+          "keyword": "'김준호♥'김지민, 출산 40일 전 고충..\"숨이 많이 차\"",
+          "title": "'김준호♥'김지민, 출산 40일 전 고충..\"숨이 많이 차\"",
+          "rawKeyword": "'김준호♥'김지민, 출산 40일 전 고충..\"숨이 많이 차\"",
+          "description": "스타뉴스 최신 기사 · '김준호♥'김지민, 출산 40일 전 고충..\"숨이 많이 차\"",
+          "priority": 92,
+          "source": "issue",
+          "officialUrl": "https://www.starnewskorea.com/star/2026/12/26/2026122611342941255",
           "sourceLabel": "스타뉴스",
           "expansions": [
             "출산일 계산기",
@@ -2279,277 +2450,45 @@
             "임신 출산 지원금",
             "출산 후 선물"
           ],
-          "expansionSeed": "이다해",
-          "ago": "2시간 전",
-          "agoMinutes": 120,
-          "publishedLabel": "2026-12-25T23:19:15.000Z",
-          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122607550267818_1.jpg",
+          "expansionSeed": "출산",
+          "ago": "4시간 전",
+          "agoMinutes": 240,
+          "publishedLabel": "2026-12-26T03:09:45.000Z",
+          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122611342941255_1.jpg",
           "insight": {
             "titles": {
-              "seo": "'세븐♥' 이다해, 딸 출산 후 첫 외출 피부과 '포착' 최신 이슈와 핵심 내용 정리",
-              "home": "'세븐♥' 이다해, 딸 출산 후 첫 외출 피부과 '포착', '세븐♥' 이다해, 딸 출산 후 첫 외출 피부과 '포착' 관련 확인할 점",
-              "topic": "'세븐♥' 이다해, 딸 출산 후 첫 외출 피부과 '포착'",
+              "seo": "'김준호♥'김지민, 출산 40일 전 고충..\"숨이 많이 차\" 최신 이슈와 핵심 내용 정리",
+              "home": "'김준호♥'김지민, 출산 40일 전 고충..\"숨이 많이 차\", '김준호♥'김지민, 출산 40일 전 고충..\"숨이 많이 차\" 관련 확인할 점",
+              "topic": "'김준호♥'김지민, 출산 40일 전 고충..\"숨이 많이 차\"",
               "topicGroup": "이슈 실시간 검색어"
             },
             "facts": [
               {
-                "text": "스타뉴스 최신 기사 · '세븐♥' 이다해, 딸 출산 후 첫 외출 피부과 '포착'",
+                "text": "스타뉴스 최신 기사 · '김준호♥'김지민, 출산 40일 전 고충..\"숨이 많이 차\"",
                 "sourceIndex": 0
               }
             ],
             "links": [
               {
-                "url": "https://www.starnewskorea.com/star/2026/12/26/2026122607550267818",
+                "url": "https://www.starnewskorea.com/star/2026/12/26/2026122611342941255",
                 "press": "스타뉴스"
               }
             ],
             "images": [
-              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122607550267818_1.jpg"
+              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122611342941255_1.jpg"
             ],
             "press": [
               "스타뉴스"
             ],
             "headlines": [
-              "'세븐♥' 이다해, 딸 출산 후 첫 외출 피부과 '포착'"
+              "'김준호♥'김지민, 출산 40일 전 고충..\"숨이 많이 차\""
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-26T01:31:09.473Z"
-          }
-        },
-        {
-          "id": "issue-7",
-          "rank": 7,
-          "keyword": "단독 '개콘' 이문재, 10세 연하 일본인과 오늘(26일) 결혼..청첩장 입수",
-          "title": "단독 '개콘' 이문재, 10세 연하 일본인과 오늘(26일) 결혼..청첩장 입수",
-          "rawKeyword": "단독 '개콘' 이문재, 10세 연하 일본인과 오늘(26일) 결혼..청첩장 입수",
-          "description": "스타뉴스 최신 기사 · 단독 '개콘' 이문재, 10세 연하 일본인과 오늘(26일) 결혼..청첩장 입수",
-          "priority": 94,
-          "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/star/2026/12/26/2026122607195645304",
-          "sourceLabel": "스타뉴스",
-          "expansions": [
-            "개그맨 이문재",
-            "이문재 한다혜",
-            "이문재 시인",
-            "이문재 나무위키",
-            "이문 재개발 입주",
-            "개그콘서트",
-            "개콘 남자개그맨",
-            "개콘 여자개그맨"
-          ],
-          "expansionSeed": "이문재",
-          "ago": "2시간 전",
-          "agoMinutes": 120,
-          "publishedLabel": "2026-12-25T22:53:36.000Z",
-          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122607195645304_1.jpg",
-          "insight": {
-            "titles": {
-              "seo": "단독 '개콘' 이문재, 10세 연하 일본인과 오늘(26일) 결혼..청첩장 입수 최신 이슈와 핵심 내용 정리",
-              "home": "단독 '개콘' 이문재, 10세 연하 일본인과 오늘(26일) 결혼..청첩장 입수, 단독 '개콘' 이문재, 10세 연하 일본인과 오늘(26일) 결혼..청첩장 입수 관련 확인할 점",
-              "topic": "단독 '개콘' 이문재, 10세 연하 일본인과 오늘(26일) 결혼..청첩장 입수",
-              "topicGroup": "이슈 실시간 검색어"
-            },
-            "facts": [
-              {
-                "text": "스타뉴스 최신 기사 · 단독 '개콘' 이문재, 10세 연하 일본인과 오늘(26일) 결혼..청첩장 입수",
-                "sourceIndex": 0
-              }
-            ],
-            "links": [
-              {
-                "url": "https://www.starnewskorea.com/star/2026/12/26/2026122607195645304",
-                "press": "스타뉴스"
-              }
-            ],
-            "images": [
-              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122607195645304_1.jpg"
-            ],
-            "press": [
-              "스타뉴스"
-            ],
-            "headlines": [
-              "단독 '개콘' 이문재, 10세 연하 일본인과 오늘(26일) 결혼..청첩장 입수"
-            ],
-            "extraction": "playwright",
-            "collectedAt": "2026-12-26T01:31:09.473Z"
-          }
-        },
-        {
-          "id": "issue-8",
-          "rank": 8,
-          "keyword": "장나라, 김혜윤에 친부 고백 '충격'..'굿 파트너2' 14.6% 자체최고 시청률",
-          "title": "장나라, 김혜윤에 친부 고백 '충격'..'굿 파트너2' 14.6% 자체최고 시청률",
-          "rawKeyword": "장나라, 김혜윤에 친부 고백 '충격'..'굿 파트너2' 14.6% 자체최고 시청률",
-          "description": "스타뉴스 최신 기사 · 장나라, 김혜윤에 친부 고백 '충격'..'굿 파트너2' 14.6% 자체최고 시청률",
-          "priority": 93,
-          "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/broadcast-drama/2026/12/26/2026122607321530926",
-          "sourceLabel": "스타뉴스",
-          "expansions": [
-            "굿파트너2 시청률",
-            "장나라 신랑",
-            "장나라 나무위키",
-            "장나라 아기",
-            "장나라 아빠",
-            "장나라 드라마",
-            "장나라 자녀",
-            "장나라 풀쎄라"
-          ],
-          "expansionSeed": "장나라",
-          "ago": "2시간 전",
-          "agoMinutes": 120,
-          "publishedLabel": "2026-12-25T22:48:19.000Z",
-          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122607321530926_1.jpg",
-          "insight": {
-            "titles": {
-              "seo": "장나라, 김혜윤에 친부 고백 '충격'..'굿 파트너2' 14.6% 자체최고 시청률 최신 이슈와 핵심 내용 정리",
-              "home": "장나라, 김혜윤에 친부 고백 '충격'..'굿 파트너2' 14.6% 자체최고 시청률, 장나라, 김혜윤에 친부 고백 '충격'..'굿 파트너2' 14.6% 자체최고 시청률 관련 확인할 점",
-              "topic": "장나라, 김혜윤에 친부 고백 '충격'..'굿 파트너2' 14.6% 자체최고 시청률",
-              "topicGroup": "이슈 실시간 검색어"
-            },
-            "facts": [
-              {
-                "text": "스타뉴스 최신 기사 · 장나라, 김혜윤에 친부 고백 '충격'..'굿 파트너2' 14.6% 자체최고 시청률",
-                "sourceIndex": 0
-              }
-            ],
-            "links": [
-              {
-                "url": "https://www.starnewskorea.com/broadcast-drama/2026/12/26/2026122607321530926",
-                "press": "스타뉴스"
-              }
-            ],
-            "images": [
-              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122607321530926_1.jpg"
-            ],
-            "press": [
-              "스타뉴스"
-            ],
-            "headlines": [
-              "장나라, 김혜윤에 친부 고백 '충격'..'굿 파트너2' 14.6% 자체최고 시청률"
-            ],
-            "extraction": "playwright",
-            "collectedAt": "2026-12-26T01:31:09.473Z"
-          }
-        },
-        {
-          "id": "issue-9",
-          "rank": 9,
-          "keyword": "'심진화♥' 김원효, 피자 올린 영정 사진 앞..개그맨다운 추모 방식 \"욕 마이 묵고\"",
-          "title": "'심진화♥' 김원효, 피자 올린 영정 사진 앞..개그맨다운 추모 방식 \"욕 마이 묵고\"",
-          "rawKeyword": "'심진화♥' 김원효, 피자 올린 영정 사진 앞..개그맨다운 추모 방식 \"욕 마이 묵고\"",
-          "description": "스타뉴스 최신 기사 · '심진화♥' 김원효, 피자 올린 영정 사진 앞..개그맨다운 추모 방식 \"욕 마이 묵고\"",
-          "priority": 92,
-          "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/star/2026/12/26/2026122606593698515",
-          "sourceLabel": "스타뉴스",
-          "expansions": [
-            "방식 뜻",
-            "오픽 시험 방식",
-            "대구 온돌방식당",
-            "반주의 방식",
-            "온돌방식당",
-            "대출상환방식",
-            "김원효 심진화 자녀",
-            "심진화 리즈"
-          ],
-          "expansionSeed": "심진화",
-          "ago": "3시간 전",
-          "agoMinutes": 180,
-          "publishedLabel": "2026-12-25T22:29:44.000Z",
-          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122606593698515_1.jpg",
-          "insight": {
-            "titles": {
-              "seo": "'심진화♥' 김원효, 피자 올린 영정 사진 앞..개그맨다운 추모 방식 \"욕 마이 묵고\" 최신 이슈와 핵심 내용 정리",
-              "home": "'심진화♥' 김원효, 피자 올린 영정 사진 앞..개그맨다운 추모 방식 \"욕 마이 묵고\", '심진화♥' 김원효, 피자 올린 영정 사진 앞..개그맨다운 추모 방식 \"욕 마이 묵고\" 관련 확인할 점",
-              "topic": "'심진화♥' 김원효, 피자 올린 영정 사진 앞..개그맨다운 추모 방식 \"욕 마이 묵고\"",
-              "topicGroup": "이슈 실시간 검색어"
-            },
-            "facts": [
-              {
-                "text": "스타뉴스 최신 기사 · '심진화♥' 김원효, 피자 올린 영정 사진 앞..개그맨다운 추모 방식 \"욕 마이 묵고\"",
-                "sourceIndex": 0
-              }
-            ],
-            "links": [
-              {
-                "url": "https://www.starnewskorea.com/star/2026/12/26/2026122606593698515",
-                "press": "스타뉴스"
-              }
-            ],
-            "images": [
-              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122606593698515_1.jpg"
-            ],
-            "press": [
-              "스타뉴스"
-            ],
-            "headlines": [
-              "'심진화♥' 김원효, 피자 올린 영정 사진 앞..개그맨다운 추모 방식 \"욕 마이 묵고\""
-            ],
-            "extraction": "playwright",
-            "collectedAt": "2026-12-26T01:31:09.473Z"
-          }
-        },
-        {
-          "id": "issue-10",
-          "rank": 10,
-          "keyword": "이상민·이혜영 '40억 빚' 진실 공방에 법조계 직격탄..\"용두사미, 사실이면 범죄\"",
-          "title": "이상민·이혜영 '40억 빚' 진실 공방에 법조계 직격탄..\"용두사미, 사실이면 범죄\"",
-          "rawKeyword": "이상민·이혜영 '40억 빚' 진실 공방에 법조계 직격탄..\"용두사미, 사실이면 범죄\"",
-          "description": "스타뉴스 최신 기사 · 이상민·이혜영 '40억 빚' 진실 공방에 법조계 직격탄..\"용두사미, 사실이면 범죄\"",
-          "priority": 91,
-          "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/star/2026/12/26/2026122523431622569",
-          "sourceLabel": "스타뉴스",
-          "expansions": [
-            "진실이네 빛소금",
-            "진실 혹은 대담",
-            "진실헤어",
-            "진실화해위원회",
-            "진실투쟁",
-            "진실게임",
-            "진실의 입",
-            "진실로윤"
-          ],
-          "expansionSeed": "40억",
-          "ago": "3시간 전",
-          "agoMinutes": 180,
-          "publishedLabel": "2026-12-25T22:00:00.000Z",
-          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122523431622569_1.jpg",
-          "insight": {
-            "titles": {
-              "seo": "이상민·이혜영 '40억 빚' 진실 공방에 법조계 직격탄..\"용두사미, 사실이면 범죄\" 최신 이슈와 핵심 내용 정리",
-              "home": "이상민·이혜영 '40억 빚' 진실 공방에 법조계 직격탄..\"용두사미, 사실이면 범죄\", 이상민·이혜영 '40억 빚' 진실 공방에 법조계 직격탄..\"용두사미, 사실이면 범죄\" 관련 확인할 점",
-              "topic": "이상민·이혜영 '40억 빚' 진실 공방에 법조계 직격탄..\"용두사미, 사실이면 범죄\"",
-              "topicGroup": "이슈 실시간 검색어"
-            },
-            "facts": [
-              {
-                "text": "스타뉴스 최신 기사 · 이상민·이혜영 '40억 빚' 진실 공방에 법조계 직격탄..\"용두사미, 사실이면 범죄\"",
-                "sourceIndex": 0
-              }
-            ],
-            "links": [
-              {
-                "url": "https://www.starnewskorea.com/star/2026/12/26/2026122523431622569",
-                "press": "스타뉴스"
-              }
-            ],
-            "images": [
-              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122523431622569_1.jpg"
-            ],
-            "press": [
-              "스타뉴스"
-            ],
-            "headlines": [
-              "이상민·이혜영 '40억 빚' 진실 공방에 법조계 직격탄..\"용두사미, 사실이면 범죄\""
-            ],
-            "extraction": "playwright",
-            "collectedAt": "2026-12-26T01:31:09.473Z"
+            "collectedAt": "2026-12-26T07:47:49.068Z"
           }
         }
       ]
     }
   ],
-  "updatedAt": "2026-12-26T01:33:25.761Z"
+  "updatedAt": "2026-12-26T07:50:03.489Z"
 }

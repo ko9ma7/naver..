@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-12-26T01:37:03.802Z",
-  "prevFetchedAt": "2026-12-25T21:23:11.702Z",
+  "fetchedAt": "2026-12-26T07:53:55.579Z",
+  "prevFetchedAt": "2026-12-26T01:37:03.802Z",
   "criteria": {
     "hidden": "3일 안 최신 · 조회 50+ · 답변 2개 이하 · 전문가답변 제외 · 지금 조회가 붙는 순(15분 스냅샷 비교, 3시간 정체 시 탈락)",
     "rising": "직전 스냅샷 대비 조회 +20 이상, 시간당 증가 순"
@@ -8,65 +8,65 @@
   "realtime": [
     {
       "rank": 1,
-      "title": "국민연금 임의가입, 최저금액 인상 후에도 여전히 매력적일까요?",
-      "link": "https://kin.naver.com/qna/detail.naver?d1id=6&dirId=6100402&docId=496456777",
-      "summary": "내년부터 국민연금 임의가입자의 최저 납부 금액이 인상된다고 들었습니다. 현재 10만원에서 더 오르게 되면, 여전히 노후 대비 수단으로 매력적인 선택일까요? 인상된 금액에 맞춰 납부할 만한 가치가 있는지, 혹은 다른 대안이 있을지 고민이 됩니다. 이미 가입하신 분들이나 변경된 금액에 대해 잘 아시는 분들의 의견이 궁금합니다.",
-      "views": 352,
-      "answers": 6,
-      "askedAt": "2026.12.24"
+      "title": "천천히 강렬하게 2부 결말, 민자와 동구의 미래는?",
+      "link": "https://kin.naver.com/qna/detail.naver?d1id=6&dirId=602060202&docId=496444695",
+      "summary": "요즘 &#39;천천히 강렬하게&#39; 드라마에 푹 빠져 사는데요, 특히 2부 결말 부분이 정말 인상 깊었어요. 민자와 동구, 그리고 민희까지 세 사람의 관계가 어떻게 발전할지 너무 궁금해요. 민자가 음반 사업에 뛰어들면서 겪는 어려움과 성공, 그리고 동구와의 관계 변화가 정말 현실감 있게 그려져서 몰입하게 되더라고요. 두 사람이 결국 어떤 선택을 하게 될...",
+      "views": 385,
+      "answers": 1,
+      "askedAt": "2026.12.23"
     },
     {
       "rank": 2,
+      "title": "강아지 우울증인가요",
+      "link": "https://kin.naver.com/qna/detail.naver?d1id=8&dirId=8050105&docId=496467652",
+      "summary": "안녕하세요 저희 강아지는 내년에 8살이 돼요 초반에는 집에서 뛰어놀기도 하고 놀아달라고 인형을 물고 오기도 하고 그랬었는데 7살이 되던 해부터 놀아달라는 횟수도 줄고 혼자 잠만 자거나 저를 쳐다보기만 했어요 밥도 잘 먹고 산책 가자고 하면 신나서 달려드는 건 똑같아요 몇개월전부터 부모님이 이번년도부터 일을 하게 돼서 같이 보내는 시간이 없어 놀라고 유치원도...",
+      "views": 372,
+      "answers": 9,
+      "askedAt": "2026.12.25"
+    },
+    {
+      "rank": 3,
+      "title": "일요일에 컴활 2급보는데 이기적 CBT 랑 비교하면 어느정도입니까?",
+      "link": "https://kin.naver.com/qna/detail.naver?d1id=1&dirId=1020204&docId=496477064",
+      "summary": "공부 안한 상태에서 이기적 CBT 컴퓨터 일반 95점 (8분) 엑셀 50점 (12분) 나옵니다. (2026-05-01 상시기출) 다른거도 평균은 막해도 60 이상은 나왔던거같은데.. 하루 이틀정도 책하고 CBT 풀면서 공부하면 합격할까요? 이기적 CBT가 더 쉽게 나오는거면 더 빡세게해보려합니다. 컴퓨터일반은 그렇게 걱정이 안되는데 엑셀부분이 과락날까봐 심...",
+      "views": 145,
+      "answers": 2,
+      "askedAt": "2026.12.26"
+    },
+    {
+      "rank": 4,
+      "title": "2027년에 해당하는 띠는 뭐예요?",
+      "link": "https://kin.naver.com/qna/detail.naver?d1id=3&dirId=31504&docId=496443857",
+      "summary": "2027년이 정미년이라고 들었는데, 정확히 어떤 띠가 해당되는지 궁금해요. 특히 삼재에 해당하는 띠가 있다고 해서, 혹시 제 주변 사람들이나 가족 중에 해당되는 사람이 있는지 알고 싶어요. 2027년에 어떤 띠가 삼재로 지정되었는지 자세히 알려주실 수 있나요?",
+      "views": 2392,
+      "answers": 30,
+      "askedAt": "2026.12.23"
+    },
+    {
+      "rank": 5,
       "title": "대전회생법원 면책 5년 후 다시 회생 신청시 금지명령",
       "link": "https://kin.naver.com/qna/detail.naver?d1id=4&dirId=40106&docId=496443312",
       "summary": "개인회생 면책 21.12.01 로 끝나서 면책 받은지 5년 지났습니다. 사정이 생겨서 다시 힘들어져서 회생을 신청하려고 하는데 금지명령 기각 나 올 가능성이 높다고 해서 질문드려요 ..! 서울,수원 회생법원은 나온다는 말이 많은데 대전 회생법원도 나올까요? 만약 안나오게 된다면 사건번호 나온 후에도 대출에 대해서도 납부를 지속적으로 해야하는지도 궁금합니다....",
-      "views": 734,
+      "views": 790,
       "answers": 21,
       "askedAt": "2026.12.23"
     },
     {
-      "rank": 3,
-      "title": "동지 팥죽 처음 끓여보는데, 새알심 반죽 어렵지 않나요?",
-      "link": "https://kin.naver.com/qna/detail.naver?d1id=7&dirId=71103&docId=496457536",
-      "summary": "동지 맞아 처음으로 집에서 팥죽을 끓여보려고 하는데요. 새알심 만들기가 제일 걱정돼요. 반죽이 손에 달라붙지는 않는지, 그리고 모양 예쁘게 만드는 꿀팁이 있는지 궁금해요. 또, 전기밥솥 대신 냄비로 삶으면 시간이 많이 차이날까요? 처음이라 실패할까봐 조금 긴장되는데, 혹시 주의해야 할 점 있으면 알려주세요!",
-      "views": 418,
-      "answers": 1,
-      "askedAt": "2026.12.24"
-    },
-    {
-      "rank": 4,
-      "title": "강아지 우울증인가요",
-      "link": "https://kin.naver.com/qna/detail.naver?d1id=8&dirId=8050105&docId=496467652",
-      "summary": "안녕하세요 저희 강아지는 내년에 8살이 돼요 초반에는 집에서 뛰어놀기도 하고 놀아달라고 인형을 물고 오기도 하고 그랬었는데 7살이 되던 해부터 놀아달라는 횟수도 줄고 혼자 잠만 자거나 저를 쳐다보기만 했어요 밥도 잘 먹고 산책 가자고 하면 신나서 달려드는 건 똑같아요 몇개월전부터 부모님이 이번년도부터 일을 하게 돼서 같이 보내는 시간이 없어 놀라고 유치원도...",
-      "views": 309,
-      "answers": 8,
-      "askedAt": "2026.12.25"
-    },
-    {
-      "rank": 5,
-      "title": "태블릿 갤럭시 탭 액정 깨짐",
-      "link": "https://kin.naver.com/qna/detail.naver?d1id=1&dirId=1010702&docId=496474549",
-      "summary": "s6 lite인데 떨어뜨려서 액정이 깨졌어요 많이 심각한가요... 화면은 나오는데 계속 써도 될까요? 수리하면 얼마 정도 나올까요 새로 사는게 나은가요?",
-      "views": 404,
-      "answers": 3,
-      "askedAt": "2026.12.25"
-    },
-    {
       "rank": 6,
-      "title": "어머니가 돌아가시는 꿈",
-      "link": "https://kin.naver.com/qna/detail.naver?d1id=3&dirId=31505&docId=496464512",
-      "summary": "오늘 새벽에 꿈을 꿨습니다 꿈속에서 어머니가 돌아가셨다고 한 소리를 듣고 울면서 뛰쳐갔는데 배경은 어머니 장례를 마치고 묘지로 가는 길에 비가와서 예전에 밭이었던 산쪽을 길 탄탄해지게 만드는 길을 엄청 크게 만든걸 보고 어제 전화를 실제로 못받았었는데 돌아가셨다는 사실이 너무 슬프고 전화 못 받은게 한이 생겨서 엄마 전화를 받을걸 하면서 엄마ㅠㅠ 하면서 실...",
-      "views": 450,
-      "answers": 20,
-      "askedAt": "2026.12.24"
+      "title": "영양사분들 질문 있어요!!!",
+      "link": "https://kin.naver.com/qna/detail.naver?d1id=7&dirId=711&docId=496476478",
+      "summary": "안뇽하세요! 이번년도에 식품영양학과에 붙게 된 고3 학생입니다 영양사를 꿈꾸고 있는데 한식 자격증이나 그 외 중국 일본 이런 자격증들이 있는게 좋을까요? 현직 영양사분들 계시면 알려주세요ㅜㅜ",
+      "views": 256,
+      "answers": 1,
+      "askedAt": "2026.12.26"
     },
     {
       "rank": 7,
-      "title": "대학 문서등록취소",
-      "link": "https://kin.naver.com/qna/detail.naver?d1id=11&dirId=110408&docId=496466393",
-      "summary": "오후 6시쯤에 2순위로 생각했던 대학 추합 연락이 와서 기존에 최초합 되었던 대학 문서등록한걸 포기하려고 해당 대학 홈페이지에 들어갔는데 문서등록 포기 신청란을 막아두고 포기신청을 못하게 해놨더라고요 그래서 대학 번호 4개 다 전화를 걸었는데 늦은 시간이 아님에도 네 번호 모두 전화를 받지 않았고 한시간 정도 계속 전화를 걸어서 겨우 한분께 연락이 닿았어요...",
-      "views": 620,
-      "answers": 2,
+      "title": "(새도약기금)지역농협이 채권을 안 넘기는데 어떻해야 하나요?",
+      "link": "https://kin.naver.com/qna/detail.naver?d1id=4&dirId=408&docId=496474408",
+      "summary": "정부에서 추진하는 새도약기금이 채권매입이 이루어지고 지금 한참 소각 작업이 이루어지고 있어 관련 글들이 많이 올라오네요, 하지만 저의 지역농협이 가지고 있는 채권은 아직도 감감 무소식이니 뭔 일인지 모르겠네요, 저는 2010년 A 지역농협으로부터 신용대출 3,400원 정도 받았는데 일부 상환하고 , 경제 사정이 어려워서 1,300만 원을 2015년 부터 1...",
+      "views": 186,
+      "answers": 3,
       "askedAt": "2026.12.25"
     },
     {
@@ -74,273 +74,329 @@
       "title": "아이폰 카톡알림이 안떠요",
       "link": "https://kin.naver.com/qna/detail.naver?d1id=1&dirId=1060801&docId=496403362",
       "summary": "건든거 아무것도없는데 어제부터 알림이 뜨질않아요 카톡에 들어가야만 채팅온게 뜨더라구요 설정이랑 톡 알림에도 알림허용 돼 있구요 집중모드나 방해금지도 이상없고 카톡 업뎃도 된 상태입니다 다른알림은 뜨는데 카톡만 이래요 혹시 아시는분 제발 ㅠ",
-      "views": 2024,
-      "answers": 11,
+      "views": 2129,
+      "answers": 12,
       "askedAt": "2026.12.19"
     },
     {
       "rank": 9,
-      "title": "I5 14400f가5060ti에",
-      "link": "https://kin.naver.com/qna/detail.naver?d1id=7&dirId=70601&docId=496470629",
-      "summary": "그렇게안좋나요?",
-      "views": 258,
-      "answers": 1,
-      "askedAt": "2026.12.25"
+      "title": "아이폰, 인스타 보안경고",
+      "link": "https://kin.naver.com/qna/detail.naver?d1id=1&dirId=10704&docId=496408167",
+      "summary": "인스타 들어가니까 갑자기 “보안 경고: iPhone을 업데이트 하세요.” ’회원님이 사용 중인 아이폰 소프트웨어 보안문제를 악용하는 해커가 확인되었습니다. ……‘ 이런 식으로 떴거든요. 혹시 얼마나 심각해야 이 문구가 뜨는 건가요? 걍 소프트웨어 업데이트 하란 소리인가요? 인스타는 이미 이중 해놔서 인스타에서 뜬 건 아닌 것 같고 그냥 인스타 접속 타이밍에...",
+      "views": 2612,
+      "answers": 8,
+      "askedAt": "2026.12.20"
     },
     {
       "rank": 10,
-      "title": "대학고민 입니다",
-      "link": "https://kin.naver.com/qna/detail.naver?d1id=7&dirId=71105&docId=496475989",
-      "summary": "강원대 강릉 식품영양학과랑 용인대 식품조리학과 중 고민입니다. 어느 쪽이 더 좋은 선택일꺼요? 집은 인천입니다",
-      "views": 138,
-      "answers": 1,
-      "askedAt": "2026.12.26"
+      "title": "어벤져스 둠스데이 인피니티 비전",
+      "link": "https://kin.naver.com/qna/detail.naver?d1id=3&dirId=3021101&docId=496462450",
+      "summary": "어벤져스 둠스데이 인피니티 비전과 일반관의 차이가 쿠키 말고 내용에도 차이가 있나요?? 일반관 보고 나서 TV 에서 광고를 봤는데 못본 내용이 있는 거 같아서요",
+      "views": 672,
+      "answers": 5,
+      "askedAt": "2026.12.24"
     },
     {
       "rank": 11,
-      "title": "직장에서 알게된 못생긴 언니가 싫어요",
-      "link": "https://kin.naver.com/qna/detail.naver?d1id=6&dirId=61303&docId=496474547",
-      "summary": "처음엔 안그랬는데 2주차까진 버텼을꺼애요 아 그언니는 사람을 만나면 2주가는 사람이구나 이렇게 생각.. 근데 얼굴보면 아프고 쉰내나고 싫어졌어요 이거 제가 변한걸까요?",
-      "views": 110,
-      "answers": 3,
-      "askedAt": "2026.12.25"
+      "title": "연말정산 환급액 미리보기, 놓쳤다면 어떻게 해야 하나요?",
+      "link": "https://kin.naver.com/qna/detail.naver?d1id=4&dirId=40309&docId=496430783",
+      "summary": "연말정산 미리보기 기간을 놓쳤는데, 이제 와서 예상 환급액을 확인할 방법이 없을까요? 주변에서 홈택스 모의계산 서비스를 이용하면 된다고 하던데, 정말 이걸로도 충분히 예상 환급액을 확인할 수 있는지 궁금합니다. 만약 그렇다면 필요한 정보들을 어떻게 입력해야 하고, 얼마나 정확할지 사용자분들의 경험이 듣고 싶습니다.",
+      "views": 2066,
+      "answers": 17,
+      "askedAt": "2026.12.22"
     },
     {
       "rank": 12,
       "title": "마켓컬리 친구동반지원하는법 급해요너무급해요",
       "link": "https://kin.naver.com/qna/detail.naver?d1id=4&dirId=40611&docId=496474973",
       "summary": "제가 저포함 친구세명이서 마켓컬리 뛰려고 하는데 동반으로 지원하는법을 알고싶어요 아무도 알려주지않아 답답해요 ㅜㅠㅜㅜㅜㅜ 꼭 같이 일하고싶은데 방법이없을까요",
-      "views": 136,
+      "views": 174,
       "answers": 2,
       "askedAt": "2026.12.25"
     },
     {
       "rank": 13,
-      "title": "아이폰, 인스타 보안경고",
-      "link": "https://kin.naver.com/qna/detail.naver?d1id=1&dirId=10704&docId=496408167",
-      "summary": "인스타 들어가니까 갑자기 “보안 경고: iPhone을 업데이트 하세요.” ’회원님이 사용 중인 아이폰 소프트웨어 보안문제를 악용하는 해커가 확인되었습니다. ……‘ 이런 식으로 떴거든요. 혹시 얼마나 심각해야 이 문구가 뜨는 건가요? 걍 소프트웨어 업데이트 하란 소리인가요? 인스타는 이미 이중 해놔서 인스타에서 뜬 건 아닌 것 같고 그냥 인스타 접속 타이밍에...",
-      "views": 2552,
-      "answers": 8,
-      "askedAt": "2026.12.20"
-    },
-    {
-      "rank": 14,
-      "title": "2027년에 해당하는 띠는 뭐예요?",
-      "link": "https://kin.naver.com/qna/detail.naver?d1id=3&dirId=31504&docId=496443857",
-      "summary": "2027년이 정미년이라고 들었는데, 정확히 어떤 띠가 해당되는지 궁금해요. 특히 삼재에 해당하는 띠가 있다고 해서, 혹시 제 주변 사람들이나 가족 중에 해당되는 사람이 있는지 알고 싶어요. 2027년에 어떤 띠가 삼재로 지정되었는지 자세히 알려주실 수 있나요?",
-      "views": 2280,
-      "answers": 29,
-      "askedAt": "2026.12.23"
-    },
-    {
-      "rank": 15,
       "title": "나혼렙 카드 비교좀 부탁드립니다~",
       "link": "https://kin.naver.com/qna/detail.naver?d1id=3&dirId=31503&docId=496476976",
       "summary": "둘중 어느카드가 비싼가요ㅠㅠ 고수분들 도와주세요~~",
-      "views": 179,
+      "views": 240,
       "answers": 1,
       "askedAt": "2026.12.26"
     },
     {
-      "rank": 16,
-      "title": "유임의 경우 실업급여에 영향을 미치지 않나요?",
-      "link": "https://kin.naver.com/qna/detail.naver?d1id=6&dirId=60805&docId=496475475",
-      "summary": "저의 계약기간은 1년입니다. a부서에서 8개월 근무후, 유임으로 b부서에서 4개월 근무한경우, 실업급여를 받는것에 문제가 없는가요? 최초의 계약기간은 2026년 1월 15일~2027년 1월 14일입니다. 계약서는 두개가 나오는데 a부서에서 2026년 1월 15일~9월 1일 b부서에서 2026년 9월 2일~2027년 1월 14일 입니다.",
-      "views": 130,
-      "answers": 4,
+      "rank": 14,
+      "title": "전남대 일반전형 1차 충원합격 후 미등록 시 지역인재 충원합격 가능한가요?",
+      "link": "https://kin.naver.com/qna/detail.naver?d1id=11&dirId=110408&docId=496474762",
+      "summary": "전남대학교 수시에서 동일한 학과에 일반전형과 지역인재전형으로 중복 지원했습니다. 일반전형에서는 1차 충원합격을 했지만, 문서등록 기간을 놓쳐 등록하지 못했고 현재 합격 취소된 상태입니다. 지역인재전형에서는 예비 23번을 받았는데, 1차 충원 발표에서는 예비번호가 아닌 불합격으로 표시되었습니다. 궁금한 점은 다음과 같습니다. 1. 일반전형에서 1차 충원합격한...",
+      "views": 171,
+      "answers": 2,
       "askedAt": "2026.12.25"
     },
     {
+      "rank": 15,
+      "title": "다이어트 정체기 질문",
+      "link": "https://kin.naver.com/qna/detail.naver?d1id=7&dirId=71102&docId=496465286",
+      "summary": "다이어트약을 먹으며 유산소 운동, 식단과 병행하여 100키로 임박했던 9월부터 현재 81키로까지 감량했습니다 하지만 11월 중순부터 아무리 식단을 해도 운동을 해도 약을 먹어도 계속 81키로 유지중이네요... 줄어봤자 80입니다 ㅠㅠ 뚫는 법 없을까요?? ㅠㅠㅠ 약에 내성이 생긴걸까요..? 수도권에 상경하게 되면서 기존에 처방받던 병원이 아닌 다른병원에서 ...",
+      "views": 429,
+      "answers": 6,
+      "askedAt": "2026.12.24"
+    },
+    {
+      "rank": 16,
+      "title": "국민연금 임의가입, 최저금액 인상 후에도 여전히 매력적일까요?",
+      "link": "https://kin.naver.com/qna/detail.naver?d1id=6&dirId=6100402&docId=496456777",
+      "summary": "내년부터 국민연금 임의가입자의 최저 납부 금액이 인상된다고 들었습니다. 현재 10만원에서 더 오르게 되면, 여전히 노후 대비 수단으로 매력적인 선택일까요? 인상된 금액에 맞춰 납부할 만한 가치가 있는지, 혹은 다른 대안이 있을지 고민이 됩니다. 이미 가입하신 분들이나 변경된 금액에 대해 잘 아시는 분들의 의견이 궁금합니다.",
+      "views": 423,
+      "answers": 8,
+      "askedAt": "2026.12.24"
+    },
+    {
       "rank": 17,
-      "title": "다이어트 빠른 효과 보는 법",
-      "link": "https://kin.naver.com/qna/detail.naver?d1id=5&dirId=50502&docId=496473770",
-      "summary": "162에 58키로 인데 2개월 사이에 10키로 정도가 찐거라…저는 살은 굶으면 잘 빠지는 편인데 밥 먹고 운동 하면 잘 안빠지는 편이라서..최대한 적게 먹으 면서 운동하려고 하는데 어떻게 계획을 세워야 할까요 2개월 안에 8키로 빼려구요",
-      "views": 207,
-      "answers": 5,
+      "title": "대학 문서등록취소",
+      "link": "https://kin.naver.com/qna/detail.naver?d1id=11&dirId=110408&docId=496466393",
+      "summary": "오후 6시쯤에 2순위로 생각했던 대학 추합 연락이 와서 기존에 최초합 되었던 대학 문서등록한걸 포기하려고 해당 대학 홈페이지에 들어갔는데 문서등록 포기 신청란을 막아두고 포기신청을 못하게 해놨더라고요 그래서 대학 번호 4개 다 전화를 걸었는데 늦은 시간이 아님에도 네 번호 모두 전화를 받지 않았고 한시간 정도 계속 전화를 걸어서 겨우 한분께 연락이 닿았어요...",
+      "views": 787,
+      "answers": 2,
       "askedAt": "2026.12.25"
     },
     {
       "rank": 18,
-      "title": "전남대 일반전형 1차 충원합격 후 미등록 시 지역인재 충원합격 가능한가요?",
-      "link": "https://kin.naver.com/qna/detail.naver?d1id=11&dirId=110408&docId=496474762",
-      "summary": "전남대학교 수시에서 동일한 학과에 일반전형과 지역인재전형으로 중복 지원했습니다. 일반전형에서는 1차 충원합격을 했지만, 문서등록 기간을 놓쳐 등록하지 못했고 현재 합격 취소된 상태입니다. 지역인재전형에서는 예비 23번을 받았는데, 1차 충원 발표에서는 예비번호가 아닌 불합격으로 표시되었습니다. 궁금한 점은 다음과 같습니다. 1. 일반전형에서 1차 충원합격한...",
-      "views": 112,
-      "answers": 2,
-      "askedAt": "2026.12.25"
-    },
-    {
-      "rank": 19,
-      "title": "영양사분들 질문 있어요!!!",
-      "link": "https://kin.naver.com/qna/detail.naver?d1id=7&dirId=711&docId=496476478",
-      "summary": "안뇽하세요! 이번년도에 식품영양학과에 붙게 된 고3 학생입니다 영양사를 꿈꾸고 있는데 한식 자격증이나 그 외 중국 일본 이런 자격증들이 있는게 좋을까요? 현직 영양사분들 계시면 알려주세요ㅜㅜ",
-      "views": 142,
+      "title": "대학고민 입니다",
+      "link": "https://kin.naver.com/qna/detail.naver?d1id=7&dirId=71105&docId=496475989",
+      "summary": "강원대 강릉 식품영양학과랑 용인대 식품조리학과 중 고민입니다. 어느 쪽이 더 좋은 선택일꺼요? 집은 인천입니다",
+      "views": 272,
       "answers": 1,
       "askedAt": "2026.12.26"
     },
     {
-      "rank": 20,
-      "title": "파기환송 재판",
-      "link": "https://kin.naver.com/qna/detail.naver?d1id=6&dirId=60211&docId=496417458",
-      "summary": "이재명 파기환송 재판 25년 5월1일날 파기환송이 됐는데 그럼 고등법원에서 며칠안에 재판을 해야 하는 법은 없는건가요? 재판을 일찍 했으면 대통령이 못 될수도 있던건가요? 자세히 좀 알려 주세요",
-      "views": 1315,
-      "answers": 7,
-      "askedAt": "2026.12.21"
-    },
-    {
-      "rank": 21,
-      "title": "천천히 강렬하게 2부 결말, 민자와 동구의 미래는?",
-      "link": "https://kin.naver.com/qna/detail.naver?d1id=6&dirId=602060202&docId=496444695",
-      "summary": "요즘 &#39;천천히 강렬하게&#39; 드라마에 푹 빠져 사는데요, 특히 2부 결말 부분이 정말 인상 깊었어요. 민자와 동구, 그리고 민희까지 세 사람의 관계가 어떻게 발전할지 너무 궁금해요. 민자가 음반 사업에 뛰어들면서 겪는 어려움과 성공, 그리고 동구와의 관계 변화가 정말 현실감 있게 그려져서 몰입하게 되더라고요. 두 사람이 결국 어떤 선택을 하게 될...",
-      "views": 299,
-      "answers": 1,
-      "askedAt": "2026.12.23"
-    },
-    {
-      "rank": 22,
-      "title": "재수 독재",
-      "link": "https://kin.naver.com/qna/detail.naver?d1id=7&dirId=70601&docId=496471575",
-      "summary": "러셀 단과랑 잇올 스파르타 중에 뭘 더 추천하시나요? 콘텐츠랑 시설,급식이 어떤지도 궁금합니다",
-      "views": 228,
-      "answers": 1,
-      "askedAt": "2026.12.25"
-    },
-    {
-      "rank": 23,
-      "title": "카드 연체",
-      "link": "https://kin.naver.com/qna/detail.naver?d1id=4&dirId=40106&docId=496474780",
-      "summary": "2년전에 퇴사하고 알바만 겨우겨우하다가 결국 알바도 못하고 안구해져서 지금 대출받아 돌려막다가 결국 감당이 안돼서 카드를 연체했습니다 하나는 연체한지 10일됐고 하나는 7일정도된거같아요 문제는 연체되니까 집 찾아오고 전화하고 난리가 났는데 저도 일을 구하면 제가 쓴 돈이니 갚을 의향이 있다고 전달 드려도 작은 돈도 아니고 썼으면 갚으라고만 하셔서 지금 결국...",
-      "views": 111,
-      "answers": 8,
-      "askedAt": "2026.12.25"
-    },
-    {
-      "rank": 24,
-      "title": "전북대. 추합될수 있는지 봐주세요",
-      "link": "https://kin.naver.com/qna/detail.naver?d1id=7&dirId=71105&docId=496472616",
-      "summary": "전북대 농생과학계열 일반교과입니다 예비137번이었고 1차 추합하고는71번입니다 작년141명 모집에135 제작년은141명에 162까지 돌았습니다 올해는149명 뽑아요 될수 있을까요?",
-      "views": 205,
-      "answers": 1,
-      "askedAt": "2026.12.25"
-    },
-    {
-      "rank": 25,
+      "rank": 19,
       "title": "짝사랑포기해야할까요",
       "link": "https://kin.naver.com/qna/detail.naver?d1id=8&dirId=80101&docId=496466517",
       "summary": "몇개월전 썸남한테 고백 후 차이고 차단당한뒤 서로 연락을 안했어요. 근데 썸남이 잘지내냐고 톡이왔더라고여 바로 답장하지는 않고 한 1주일 쯤 있다가 답장했는데 이전일은 다잊었으니 친구로 지내자 가끔 생각나면 연락해라 만나서 밥이나 먹자고 해서 저도 그러자했고 한달지나고 그말이 생각나서 한번 만나자고 연락했는데 하루종일 읽지도 않고 답장도 없어요.. 이럴거면...",
-      "views": 334,
+      "views": 384,
       "answers": 9,
       "askedAt": "2026.12.25"
     },
     {
-      "rank": 26,
-      "title": "(새도약기금)지역농협이 채권을 안 넘기는데 어떻해야 하나요?",
-      "link": "https://kin.naver.com/qna/detail.naver?d1id=4&dirId=408&docId=496474408",
-      "summary": "정부에서 추진하는 새도약기금이 채권매입이 이루어지고 지금 한참 소각 작업이 이루어지고 있어 관련 글들이 많이 올라오네요, 하지만 저의 지역농협이 가지고 있는 채권은 아직도 감감 무소식이니 뭔 일인지 모르겠네요, 저는 2010년 A 지역농협으로부터 신용대출 3,400원 정도 받았는데 일부 상환하고 , 경제 사정이 어려워서 1,300만 원을 2015년 부터 1...",
-      "views": 120,
+      "rank": 20,
+      "title": "유임의 경우 실업급여에 영향을 미치지 않나요?",
+      "link": "https://kin.naver.com/qna/detail.naver?d1id=6&dirId=60805&docId=496475475",
+      "summary": "저의 계약기간은 1년입니다. a부서에서 8개월 근무후, 유임으로 b부서에서 4개월 근무한경우, 실업급여를 받는것에 문제가 없는가요? 최초의 계약기간은 2026년 1월 15일~2027년 1월 14일입니다. 계약서는 두개가 나오는데 a부서에서 2026년 1월 15일~9월 1일 b부서에서 2026년 9월 2일~2027년 1월 14일 입니다.",
+      "views": 250,
+      "answers": 5,
+      "askedAt": "2026.12.25"
+    },
+    {
+      "rank": 21,
+      "title": "재수 독재",
+      "link": "https://kin.naver.com/qna/detail.naver?d1id=7&dirId=70601&docId=496471575",
+      "summary": "러셀 단과랑 잇올 스파르타 중에 뭘 더 추천하시나요? 콘텐츠랑 시설,급식이 어떤지도 궁금합니다",
+      "views": 280,
+      "answers": 1,
+      "askedAt": "2026.12.25"
+    },
+    {
+      "rank": 22,
+      "title": "직장에서 알게된 못생긴 언니가 싫어요",
+      "link": "https://kin.naver.com/qna/detail.naver?d1id=6&dirId=61303&docId=496474547",
+      "summary": "처음엔 안그랬는데 2주차까진 버텼을꺼애요 아 그언니는 사람을 만나면 2주가는 사람이구나 이렇게 생각.. 근데 얼굴보면 아프고 쉰내나고 싫어졌어요 이거 제가 변한걸까요?",
+      "views": 171,
+      "answers": 3,
+      "askedAt": "2026.12.25"
+    },
+    {
+      "rank": 23,
+      "title": "I5 14400f가5060ti에",
+      "link": "https://kin.naver.com/qna/detail.naver?d1id=7&dirId=70601&docId=496470629",
+      "summary": "그렇게안좋나요?",
+      "views": 299,
       "answers": 2,
       "askedAt": "2026.12.25"
     },
     {
-      "rank": 27,
-      "title": "상속분을 아내에게 증여",
-      "link": "https://kin.naver.com/qna/detail.naver?d1id=4&dirId=40303&docId=496464780",
-      "summary": "저는 코로나 때 작은 상업을 하다 금융권에 몇 억원에 달 하는 빚이 생겼습니다. 지금까지 갚지 못 하고 있는 실정이고 얼마전에야 겨우 새출발기금을 신청 했습니다. 개인회생이 안되는 이유는 부모님들의 재산이 공동지분이 되어있었는데 어머니가 먼저 돌아가시면서 저는 법원상속포기를 신청한 바 있어, 개인회생은 안된다는 전문가의 말을 들었습니다. 서울이나 부산은 이...",
-      "views": 425,
-      "answers": 7,
+      "rank": 24,
+      "title": "태블릿 갤럭시 탭 액정 깨짐",
+      "link": "https://kin.naver.com/qna/detail.naver?d1id=1&dirId=1010702&docId=496474549",
+      "summary": "s6 lite인데 떨어뜨려서 액정이 깨졌어요 많이 심각한가요... 화면은 나오는데 계속 써도 될까요? 수리하면 얼마 정도 나올까요 새로 사는게 나은가요?",
+      "views": 445,
+      "answers": 6,
+      "askedAt": "2026.12.25"
+    },
+    {
+      "rank": 25,
+      "title": "어머니가 돌아가시는 꿈",
+      "link": "https://kin.naver.com/qna/detail.naver?d1id=3&dirId=31505&docId=496464512",
+      "summary": "오늘 새벽에 꿈을 꿨습니다 꿈속에서 어머니가 돌아가셨다고 한 소리를 듣고 울면서 뛰쳐갔는데 배경은 어머니 장례를 마치고 묘지로 가는 길에 비가와서 예전에 밭이었던 산쪽을 길 탄탄해지게 만드는 길을 엄청 크게 만든걸 보고 어제 전화를 실제로 못받았었는데 돌아가셨다는 사실이 너무 슬프고 전화 못 받은게 한이 생겨서 엄마 전화를 받을걸 하면서 엄마ㅠㅠ 하면서 실...",
+      "views": 512,
+      "answers": 21,
       "askedAt": "2026.12.24"
     },
     {
-      "rank": 28,
-      "title": "20대 후반 남친 생일선물 추천해주세요",
-      "link": "https://kin.naver.com/qna/detail.naver?d1id=8&dirId=80101&docId=496454753",
-      "summary": "팔찌, 에어팟, 지갑, 시계, 애플워치, 립밤, 향수, 보조배터리 등 웬만 한 건 다 있구요 뭐 업그레이드 시켜줄 필요도없이 다 상태가 좋아서…. 뭘 선물해줄지 모르겠네요. 더위를 타서 목도리는 안하고 왁싱도 주기적으로 받고있습니다.. 진짜 웬만한 건 다 있는데 뭘 선물해줘야할까요?? 일단 케이크랑 손편지는 기본으로 주려고 합니다",
-      "views": 671,
-      "answers": 15,
-      "askedAt": "2026.12.24"
-    },
-    {
-      "rank": 29,
+      "rank": 26,
       "title": "나혼자산다 bgm",
       "link": "https://kin.naver.com/qna/detail.naver?d1id=3&dirId=3021102&docId=496456264",
       "summary": "나혼자산다 678회 에서 김민 이 처음에 형님 가게에 들어갈때 나온 붐뱁 스타일 노래 제목이 뭔가요?",
-      "views": 132,
+      "views": 188,
       "answers": 1,
       "askedAt": "2026.12.24"
     },
     {
-      "rank": 30,
-      "title": "다이어트 정체기 질문",
-      "link": "https://kin.naver.com/qna/detail.naver?d1id=7&dirId=71102&docId=496465286",
-      "summary": "다이어트약을 먹으며 유산소 운동, 식단과 병행하여 100키로 임박했던 9월부터 현재 81키로까지 감량했습니다 하지만 11월 중순부터 아무리 식단을 해도 운동을 해도 약을 먹어도 계속 81키로 유지중이네요... 줄어봤자 80입니다 ㅠㅠ 뚫는 법 없을까요?? ㅠㅠㅠ 약에 내성이 생긴걸까요..? 수도권에 상경하게 되면서 기존에 처방받던 병원이 아닌 다른병원에서 ...",
-      "views": 375,
+      "rank": 27,
+      "title": "다이어트 빠른 효과 보는 법",
+      "link": "https://kin.naver.com/qna/detail.naver?d1id=5&dirId=50502&docId=496473770",
+      "summary": "162에 58키로 인데 2개월 사이에 10키로 정도가 찐거라…저는 살은 굶으면 잘 빠지는 편인데 밥 먹고 운동 하면 잘 안빠지는 편이라서..최대한 적게 먹으 면서 운동하려고 하는데 어떻게 계획을 세워야 할까요 2개월 안에 8키로 빼려구요",
+      "views": 335,
       "answers": 6,
+      "askedAt": "2026.12.25"
+    },
+    {
+      "rank": 28,
+      "title": "파기환송 재판",
+      "link": "https://kin.naver.com/qna/detail.naver?d1id=6&dirId=60211&docId=496417458",
+      "summary": "이재명 파기환송 재판 25년 5월1일날 파기환송이 됐는데 그럼 고등법원에서 며칠안에 재판을 해야 하는 법은 없는건가요? 재판을 일찍 했으면 대통령이 못 될수도 있던건가요? 자세히 좀 알려 주세요",
+      "views": 1401,
+      "answers": 8,
+      "askedAt": "2026.12.21"
+    },
+    {
+      "rank": 29,
+      "title": "전북대. 추합될수 있는지 봐주세요",
+      "link": "https://kin.naver.com/qna/detail.naver?d1id=7&dirId=71105&docId=496472616",
+      "summary": "전북대 농생과학계열 일반교과입니다 예비137번이었고 1차 추합하고는71번입니다 작년141명 모집에135 제작년은141명에 162까지 돌았습니다 올해는149명 뽑아요 될수 있을까요?",
+      "views": 326,
+      "answers": 1,
+      "askedAt": "2026.12.25"
+    },
+    {
+      "rank": 30,
+      "title": "20대 후반 남친 생일선물 추천해주세요",
+      "link": "https://kin.naver.com/qna/detail.naver?d1id=8&dirId=80101&docId=496454753",
+      "summary": "팔찌, 에어팟, 지갑, 시계, 애플워치, 립밤, 향수, 보조배터리 등 웬만 한 건 다 있구요 뭐 업그레이드 시켜줄 필요도없이 다 상태가 좋아서…. 뭘 선물해줄지 모르겠네요. 더위를 타서 목도리는 안하고 왁싱도 주기적으로 받고있습니다.. 진짜 웬만한 건 다 있는데 뭘 선물해줘야할까요?? 일단 케이크랑 손편지는 기본으로 주려고 합니다",
+      "views": 711,
+      "answers": 15,
       "askedAt": "2026.12.24"
     }
   ],
   "rising": [
     {
-      "title": "2027년에 해당하는 띠는 뭐예요?",
-      "link": "https://kin.naver.com/qna/detail.naver?d1id=3&dirId=31504&docId=496443857",
-      "views": 2280,
-      "answers": 29,
-      "viewsDelta": 88,
+      "title": "대학 문서등록취소",
+      "link": "https://kin.naver.com/qna/detail.naver?d1id=11&dirId=110408&docId=496466393",
+      "views": 787,
+      "answers": 2,
+      "viewsDelta": 167,
+      "perHour": 27
+    },
+    {
+      "title": "대학고민 입니다",
+      "link": "https://kin.naver.com/qna/detail.naver?d1id=7&dirId=71105&docId=496475989",
+      "views": 272,
+      "answers": 1,
+      "viewsDelta": 134,
       "perHour": 21
     },
     {
-      "title": "대학 문서등록취소",
-      "link": "https://kin.naver.com/qna/detail.naver?d1id=11&dirId=110408&docId=496466393",
-      "views": 620,
-      "answers": 2,
-      "viewsDelta": 68,
-      "perHour": 16
+      "title": "다이어트 빠른 효과 보는 법",
+      "link": "https://kin.naver.com/qna/detail.naver?d1id=5&dirId=50502&docId=496473770",
+      "views": 335,
+      "answers": 6,
+      "viewsDelta": 128,
+      "perHour": 20
+    },
+    {
+      "title": "유임의 경우 실업급여에 영향을 미치지 않나요?",
+      "link": "https://kin.naver.com/qna/detail.naver?d1id=6&dirId=60805&docId=496475475",
+      "views": 250,
+      "answers": 5,
+      "viewsDelta": 120,
+      "perHour": 19
+    },
+    {
+      "title": "전북대. 추합될수 있는지 봐주세요",
+      "link": "https://kin.naver.com/qna/detail.naver?d1id=7&dirId=71105&docId=496472616",
+      "views": 326,
+      "answers": 1,
+      "viewsDelta": 121,
+      "perHour": 19
+    },
+    {
+      "title": "2027년에 해당하는 띠는 뭐예요?",
+      "link": "https://kin.naver.com/qna/detail.naver?d1id=3&dirId=31504&docId=496443857",
+      "views": 2392,
+      "answers": 30,
+      "viewsDelta": 112,
+      "perHour": 18
+    },
+    {
+      "title": "영양사분들 질문 있어요!!!",
+      "link": "https://kin.naver.com/qna/detail.naver?d1id=7&dirId=711&docId=496476478",
+      "views": 256,
+      "answers": 1,
+      "viewsDelta": 114,
+      "perHour": 18
+    },
+    {
+      "title": "아이폰 카톡알림이 안떠요",
+      "link": "https://kin.naver.com/qna/detail.naver?d1id=1&dirId=1060801&docId=496403362",
+      "views": 2129,
+      "answers": 12,
+      "viewsDelta": 105,
+      "perHour": 17
+    },
+    {
+      "title": "천천히 강렬하게 2부 결말, 민자와 동구의 미래는?",
+      "link": "https://kin.naver.com/qna/detail.naver?d1id=6&dirId=602060202&docId=496444695",
+      "views": 385,
+      "answers": 1,
+      "viewsDelta": 86,
+      "perHour": 14
     },
     {
       "title": "파기환송 재판",
       "link": "https://kin.naver.com/qna/detail.naver?d1id=6&dirId=60211&docId=496417458",
-      "views": 1315,
-      "answers": 7,
-      "viewsDelta": 52,
-      "perHour": 12
+      "views": 1401,
+      "answers": 8,
+      "viewsDelta": 86,
+      "perHour": 14
     },
     {
-      "title": "20대 후반 남친 생일선물 추천해주세요",
-      "link": "https://kin.naver.com/qna/detail.naver?d1id=8&dirId=80101&docId=496454753",
-      "views": 671,
-      "answers": 15,
-      "viewsDelta": 51,
-      "perHour": 12
+      "title": "(새도약기금)지역농협이 채권을 안 넘기는데 어떻해야 하나요?",
+      "link": "https://kin.naver.com/qna/detail.naver?d1id=4&dirId=408&docId=496474408",
+      "views": 186,
+      "answers": 3,
+      "viewsDelta": 66,
+      "perHour": 11
     },
     {
       "title": "국민연금 임의가입, 최저금액 인상 후에도 여전히 매력적일까요?",
       "link": "https://kin.naver.com/qna/detail.naver?d1id=6&dirId=6100402&docId=496456777",
-      "views": 352,
-      "answers": 6,
-      "viewsDelta": 37,
-      "perHour": 9
-    },
-    {
-      "title": "다이어트 정체기 질문",
-      "link": "https://kin.naver.com/qna/detail.naver?d1id=7&dirId=71102&docId=496465286",
-      "views": 375,
-      "answers": 6,
-      "viewsDelta": 35,
-      "perHour": 8
+      "views": 423,
+      "answers": 8,
+      "viewsDelta": 71,
+      "perHour": 11
     },
     {
       "title": "강아지 우울증인가요",
       "link": "https://kin.naver.com/qna/detail.naver?d1id=8&dirId=8050105&docId=496467652",
-      "views": 309,
-      "answers": 8,
-      "viewsDelta": 30,
-      "perHour": 7
+      "views": 372,
+      "answers": 9,
+      "viewsDelta": 63,
+      "perHour": 10
     },
     {
-      "title": "동지 팥죽 처음 끓여보는데, 새알심 반죽 어렵지 않나요?",
-      "link": "https://kin.naver.com/qna/detail.naver?d1id=7&dirId=71103&docId=496457536",
-      "views": 418,
+      "title": "아이폰, 인스타 보안경고",
+      "link": "https://kin.naver.com/qna/detail.naver?d1id=1&dirId=10704&docId=496408167",
+      "views": 2612,
+      "answers": 8,
+      "viewsDelta": 60,
+      "perHour": 10
+    },
+    {
+      "title": "나혼렙 카드 비교좀 부탁드립니다~",
+      "link": "https://kin.naver.com/qna/detail.naver?d1id=3&dirId=31503&docId=496476976",
+      "views": 240,
       "answers": 1,
-      "viewsDelta": 27,
-      "perHour": 6
+      "viewsDelta": 61,
+      "perHour": 10
     }
   ],
   "hidden": [
@@ -353,6 +409,17 @@
       "askedAtVerified": true,
       "views": 157,
       "viewsDelta": 17,
+      "staleRuns": 0
+    },
+    {
+      "title": "원룸 자취방 창문 실리콘 곰팡이",
+      "link": "https://kin.naver.com/qna/detail.naver?dirId=81003&docId=496463501&answerNo=1&qb=7J6F7KO87LKt7IaM",
+      "answers": 2,
+      "summary": "&quot;창문 실리콘 곰팡이는 입주 전부터 있던 것이고 임차인이 청소하기로 함&quot; 정도요. 법무부 표준계약서에는 입주 전 수리를 적는 칸도 따로 있어요. 짐 넣기 전에 사진을 찍어...",
+      "askedAt": "2026.12.24",
+      "askedAtVerified": true,
+      "views": 140,
+      "viewsDelta": 15,
       "staleRuns": 0
     },
     {
@@ -455,14 +522,14 @@
       "staleRuns": 0
     },
     {
-      "title": "자금조달계획서 지분 상세",
-      "link": "https://kin.naver.com/qna/detail.naver?dirId=60212&docId=496472166&answerNo=2&qb=7Kad7Jes7IS4",
+      "title": "아파트 옥상 소음",
+      "link": "https://kin.naver.com/qna/detail.naver?dirId=80902&docId=496468971&answerNo=2&qb=7Li16rCE7IaM7J2M",
       "answers": 2,
-      "summary": "이미 8700만원에 대해 증여세 신고까지 마치신 상태니까 신고 내역과 자금조달계획서 내용을 일치시키는 게 나중에 소명 요청 들어왔을 때 안전합니다. 공동명의로 매매...",
+      "summary": "관리사무소 점검 이후에도 밤낮으로 소음이 이어진다면 공동주택 층간소음 이웃사이센터나 지자체 환경민원 부서를 통해 소음 측정과 개선 조치를 안내받으세요....",
       "askedAt": "2026.12.25",
       "askedAtVerified": true,
-      "views": 94,
-      "viewsDelta": 8,
+      "views": 79,
+      "viewsDelta": 9,
       "staleRuns": 0
     },
     {
@@ -510,6 +577,17 @@
       "staleRuns": 0
     },
     {
+      "title": "자금조달계획서에 증여금 입력에대해",
+      "link": "https://kin.naver.com/qna/detail.naver?dirId=60212&docId=496471294&answerNo=2&qb=7Kad7Jes7IS4",
+      "answers": 2,
+      "summary": "정리해 증여세 신고까지 마치셨다면 이번 매수 대금으로 새로 들어오는 돈은... 2) 증빙은 이렇게 보관하세요 - 증여세 신고서(홈택스 신고 내역), 차용증, 전세계약서, 전세금...",
+      "askedAt": "2026.12.25",
+      "askedAtVerified": true,
+      "views": 78,
+      "viewsDelta": 5,
+      "staleRuns": 0
+    },
+    {
       "title": "보험궁금합니다",
       "link": "https://kin.naver.com/qna/detail.naver?dirId=709&docId=496460944&answerNo=2&qb=7Iuk67mE67O07ZeY",
       "answers": 2,
@@ -532,6 +610,17 @@
       "staleRuns": 0
     },
     {
+      "title": "자금조달계획서 지분 상세",
+      "link": "https://kin.naver.com/qna/detail.naver?dirId=60212&docId=496472166&answerNo=2&qb=7Kad7Jes7IS4",
+      "answers": 2,
+      "summary": "이미 8700만원에 대해 증여세 신고까지 마치신 상태니까 신고 내역과 자금조달계획서 내용을 일치시키는 게 나중에 소명 요청 들어왔을 때 안전합니다. 공동명의로 매매...",
+      "askedAt": "2026.12.25",
+      "askedAtVerified": true,
+      "views": 98,
+      "viewsDelta": 4,
+      "staleRuns": 0
+    },
+    {
       "title": "미디장비 싸게 파는곳 추천",
       "link": "https://kin.naver.com/qna/detail.naver?dirId=3021402&docId=496454548&answerNo=2&qb=SVNB",
       "answers": 2,
@@ -540,6 +629,39 @@
       "askedAtVerified": true,
       "views": 75,
       "viewsDelta": 4,
+      "staleRuns": 0
+    },
+    {
+      "title": "네이버에 중국애들 분탕질 심각하네요",
+      "link": "https://kin.naver.com/qna/detail.naver?dirId=61303&docId=496469022&answerNo=1&qb=64+E67Cw",
+      "answers": 1,
+      "summary": "게시물이나 댓글 우측 상단의 신고 버튼을 눌러 '스팸 홍보/도배글' 또는 '부적절한 내용' 등의 사유로 접수하시면, 해당 플랫폼 운영 정책에 따라 검토 및 조치가 이루어집니다....",
+      "askedAt": "2026.12.25",
+      "askedAtVerified": true,
+      "views": 69,
+      "viewsDelta": 4,
+      "staleRuns": 0
+    },
+    {
+      "title": "층간소음 우퍼스피커",
+      "link": "https://kin.naver.com/qna/detail.naver?dirId=50701&docId=496455892&answerNo=1&qb=7Li16rCE7IaM7J2M",
+      "answers": 1,
+      "summary": "질문 카테고리(쇼핑)를 잘못 잡아서 답변을 못받는 것입니다.여기는 쇼핑에 대해 답변을 받는 곳입니다. 그래서 질문을 작성할 때 추천 카테고리를 한번 확인하셔야 합니다....",
+      "askedAt": "2026.12.24",
+      "askedAtVerified": true,
+      "views": 112,
+      "viewsDelta": 3,
+      "staleRuns": 0
+    },
+    {
+      "title": "이거 노란색 오염은 뭔가요",
+      "link": "https://kin.naver.com/qna/detail.naver?dirId=80801&docId=496460118&answerNo=2&qb=7J6F7KO87LKt7IaM",
+      "answers": 2,
+      "summary": "어제 입주하신 새 아파트라면, 직접 닦기 전에 관리사무소에 먼저 말씀하시는 게 좋아요. 입주 초기 하자는 기간이 조금 지나도 접수해서 보수받을 수 있고, 직접 닦다가 생긴...",
+      "askedAt": "2026.12.24",
+      "askedAtVerified": true,
+      "views": 80,
+      "viewsDelta": 3,
       "staleRuns": 0
     },
     {
@@ -565,13 +687,13 @@
       "staleRuns": 0
     },
     {
-      "title": "원룸 자취방 창문 실리콘 곰팡이",
-      "link": "https://kin.naver.com/qna/detail.naver?dirId=81003&docId=496463501&answerNo=2&qb=7JuU7IS4",
+      "title": "자동차 판금, 교환 견적",
+      "link": "https://kin.naver.com/qna/detail.naver?dirId=401030202&docId=496478977&answerNo=2&qb=67aA6rCA7IS4",
       "answers": 2,
-      "summary": "직접 닦겠다고 계약 자리에서 먼저 말씀하시면 크게 문제 될 일은 없어요. 창문 실리콘 곰팡이는 5% 락스 1,000ppm 희석액(물 1L에 20mL)을 천에 묻혀 10~15분 두었다가...",
-      "askedAt": "2026.12.24",
+      "summary": "결론: 소음이 있으면 판금보다 탈거점검 후 교환 여부를 정해야 하며, 미수선은 부가세 제외 금액으로 협의됩니다. ■ 확인할 것 정비업체 견적서와 상대보험사 승인...",
+      "askedAt": "2026.12.26",
       "askedAtVerified": true,
-      "views": 125,
+      "views": 113,
       "viewsDelta": null,
       "staleRuns": 0
     },
@@ -587,13 +709,24 @@
       "staleRuns": 0
     },
     {
-      "title": "층간소음 우퍼스피커",
-      "link": "https://kin.naver.com/qna/detail.naver?dirId=50701&docId=496455892&answerNo=1&qb=7Li16rCE7IaM7J2M",
-      "answers": 1,
-      "summary": "질문 카테고리(쇼핑)를 잘못 잡아서 답변을 못받는 것입니다.여기는 쇼핑에 대해 답변을 받는 곳입니다. 그래서 질문을 작성할 때 추천 카테고리를 한번 확인하셔야 합니다....",
+      "title": "에어컨 베란다 거치대 사진인데 괜찮나요?",
+      "link": "https://kin.naver.com/qna/detail.naver?dirId=50104&docId=496465499&answerNo=2&qb=67Kg656A64uk",
+      "answers": 2,
+      "summary": "렌센스입니다. 실외기 거치대 보강은 설치 기사님께 미리 말씀하시면 되고, 호스밴드를 몇 개 더 다는 식으로 직접 정하기보다 기사님이 현장에서 하중과 고정 상태를 보고...",
       "askedAt": "2026.12.24",
       "askedAtVerified": true,
-      "views": 109,
+      "views": 104,
+      "viewsDelta": null,
+      "staleRuns": 0
+    },
+    {
+      "title": "신구대학교 or 인덕대학교",
+      "link": "https://kin.naver.com/qna/detail.naver?dirId=11050405&docId=496467327&answerNo=1&qb=66as66qo642466eB",
+      "answers": 1,
+      "summary": "중앙도서관 등 리모델링된 시설은 깔끔한 편인데 학교 주변 놀거리나 식당은 다소 아쉽다는 평이 많습니다. 기독교 재단이라 1학년 채플이 필수인 점도 미리 알고 가시는 게...",
+      "askedAt": "2026.12.25",
+      "askedAtVerified": true,
+      "views": 101,
       "viewsDelta": null,
       "staleRuns": 0
     },
@@ -605,6 +738,17 @@
       "askedAt": "2026.12.24",
       "askedAtVerified": true,
       "views": 100,
+      "viewsDelta": null,
+      "staleRuns": 0
+    },
+    {
+      "title": "바퀴벌레 때문에",
+      "link": "https://kin.naver.com/qna/detail.naver?dirId=80901&docId=496464028&answerNo=2&qb=7Iux7YGs64yA",
+      "answers": 2,
+      "summary": "바퀴벌레 셀프 퇴치 후기 영상 ( 유튜브 영상 참고해보세요 ) (1) 성수기(5~9월) 은신처( 싱크대 내부와 하단, 부엌, 화장실, 보일러실, 신발장 등) 바퀴벌레 독먹이를 조금씩...",
+      "askedAt": "2026.12.24",
+      "askedAtVerified": true,
+      "views": 98,
       "viewsDelta": null,
       "staleRuns": 0
     },
@@ -627,6 +771,17 @@
       "askedAt": "2026.12.25",
       "askedAtVerified": true,
       "views": 96,
+      "viewsDelta": null,
+      "staleRuns": 0
+    },
+    {
+      "title": "사전자산심사 부적격",
+      "link": "https://kin.naver.com/qna/detail.naver?dirId=4010501&docId=496471792&answerNo=2&qb=7KCE7IS4",
+      "answers": 2,
+      "summary": "네이버 지식in에서 열심히 활동하는『행복주는 대출상담사』입니다. &lt;&lt;소중한 정보를 모두 읽어보고 정확하고 솔직한 답변드립니다&gt;&gt; 1.기금e든든 홈페이지 또는...",
+      "askedAt": "2026.12.25",
+      "askedAtVerified": true,
+      "views": 95,
       "viewsDelta": null,
       "staleRuns": 0
     },
@@ -708,6 +863,17 @@
       "staleRuns": 0
     },
     {
+      "title": "가족한테 벗어나는 법",
+      "link": "https://kin.naver.com/qna/detail.naver?dirId=307&docId=496476852&answerNo=2&qb=7KCE7J6F7Iug6rOg",
+      "answers": 2,
+      "summary": "보증금이 6천만 원을 넘거나 월세가 30만 원을 넘는 계약은 30일 안에 임대차 신고도 해야 하는데, 전입신고 때 임대차계약서를 함께 내면 이 신고와 확정일자 신청을 따로 하지...",
+      "askedAt": "2026.12.26",
+      "askedAtVerified": true,
+      "views": 85,
+      "viewsDelta": null,
+      "staleRuns": 0
+    },
+    {
       "title": "변기 물통에 물이 아주 천천히 차오르는 문제",
       "link": "https://kin.naver.com/qna/detail.naver?dirId=80901&docId=496468784&answerNo=2&qb=7J6F7KO87LKt7IaM",
       "answers": 2,
@@ -741,6 +907,17 @@
       "staleRuns": 0
     },
     {
+      "title": "목원대 vs 전주대",
+      "link": "https://kin.naver.com/qna/detail.naver?dirId=110408&docId=496463940&answerNo=1&qb=66as66qo642466eB",
+      "answers": 1,
+      "summary": "최근 교내 건물 리모델링과 학생 편의시설 확충이 꾸준히 이루어져 캠퍼스 내부 시설에 대한 재학생 만족도가 괜찮은 편이며, 전주 시내권 접근성도 무난합니다. 목원대: 가장 큰...",
+      "askedAt": "2026.12.24",
+      "askedAtVerified": true,
+      "views": 82,
+      "viewsDelta": null,
+      "staleRuns": 0
+    },
+    {
       "title": "일본 EJU 수험생 고민",
       "link": "https://kin.naver.com/qna/detail.naver?dirId=110602&docId=496460704&answerNo=2&qb=7KCB6riI",
       "answers": 2,
@@ -759,6 +936,17 @@
       "askedAt": "2026.12.24",
       "askedAtVerified": true,
       "views": 81,
+      "viewsDelta": null,
+      "staleRuns": 0
+    },
+    {
+      "title": "갤럭시m20......... 소프트웨어 업데이트 ..",
+      "link": "https://kin.naver.com/qna/detail.naver?dirId=1070402&docId=496478372&answerNo=2&qb=6rOE7KKM7J207LK0",
+      "answers": 2,
+      "summary": "전화나 인터넷은 계속 쓸 수 있지만, 계좌이체는 지원 중인 다른 폰으로 옮기는 편이 안전합니다. 1. '최신 소프트웨어입니다': 최신 보안 상태라는 뜻이 아니라 M20용으로 더...",
+      "askedAt": "2026.12.26",
+      "askedAtVerified": true,
+      "views": 80,
       "viewsDelta": null,
       "staleRuns": 0
     },
@@ -818,10 +1006,10 @@
       "staleRuns": 0
     },
     {
-      "title": "이거 노란색 오염은 뭔가요",
-      "link": "https://kin.naver.com/qna/detail.naver?dirId=80801&docId=496460118&answerNo=2&qb=7J6F7KO87LKt7IaM",
+      "title": "중국에서 전기장판?",
+      "link": "https://kin.naver.com/qna/detail.naver?dirId=9020102&docId=496458413&answerNo=2&qb=7J6l7YyQ",
       "answers": 2,
-      "summary": "어제 입주하신 새 아파트라면, 직접 닦기 전에 관리사무소에 먼저 말씀하시는 게 좋아요. 입주 초기 하자는 기간이 조금 지나도 접수해서 보수받을 수 있고, 직접 닦다가 생긴...",
+      "summary": "그런데 한국에서 쓰는 220V 60Hz 전용 전기장판은 중국에 가져가시는 걸 권하지... 단순 열선만 있는 기기가 아니라 온도조절기(마이컴·전자식 컨트롤러)가 들어간 전기장판은...",
       "askedAt": "2026.12.24",
       "askedAtVerified": true,
       "views": 77,
@@ -869,138 +1057,6 @@
       "askedAt": "2026.12.25",
       "askedAtVerified": true,
       "views": 74,
-      "viewsDelta": null,
-      "staleRuns": 0
-    },
-    {
-      "title": "자금조달계획서에 증여금 입력에대해",
-      "link": "https://kin.naver.com/qna/detail.naver?dirId=60212&docId=496471294&answerNo=2&qb=7Kad7Jes7IS4",
-      "answers": 2,
-      "summary": "정리해 증여세 신고까지 마치셨다면 이번 매수 대금으로 새로 들어오는 돈은... 2) 증빙은 이렇게 보관하세요 - 증여세 신고서(홈택스 신고 내역), 차용증, 전세계약서, 전세금...",
-      "askedAt": "2026.12.25",
-      "askedAtVerified": true,
-      "views": 73,
-      "viewsDelta": null,
-      "staleRuns": 0
-    },
-    {
-      "title": "양도세,증여세,취득세 최소화하는 방안 요청 ....",
-      "link": "https://kin.naver.com/qna/detail.naver?dirId=40306&docId=496475890&answerNo=2&qb=6rOE7KKM7J207LK0",
-      "answers": 2,
-      "summary": "오빠 계좌로 받아 오빠가 쓴 기록을 남겨야 합니다. A안으로 정산하신다면 분담금·재산세 영수증, 보증금 정산 내역, 남매 정산 합의서, 이체 기록을 함께 보관하시기...",
-      "askedAt": "2026.12.26",
-      "askedAtVerified": true,
-      "views": 73,
-      "viewsDelta": null,
-      "staleRuns": 0
-    },
-    {
-      "title": "아파트 원인불명 소음",
-      "link": "https://kin.naver.com/qna/detail.naver?dirId=80902&docId=496462807&answerNo=2&qb=64iE7IiY",
-      "answers": 2,
-      "summary": "공용 배관이나 천장 설비는 임의로 분해하면 누수나 파손 위험이 있으므로 확인된 발생 위치와 녹음 자료를 토대로 관리사무소나 설비 전문가에게 점검을 맡기세요....",
-      "askedAt": "2026.12.24",
-      "askedAtVerified": true,
-      "views": 71,
-      "viewsDelta": null,
-      "staleRuns": 0
-    },
-    {
-      "title": "건강보험료 부모님 퇴사사실",
-      "link": "https://kin.naver.com/qna/detail.naver?dirId=6100401&docId=496476551&answerNo=2&qb=7KCE7J6F7Iug6rOg",
-      "answers": 2,
-      "summary": "1. 세대주가 납부하는 건보료가 변동되는지? &gt;&gt; 세대원으로 님께서 등록한다면 변동될 가능성이 아주 조금 발생할수 있습니다 (간혹 변동이 없기도 함) 2. 세대주가 세대원의 자격...",
-      "askedAt": "2026.12.26",
-      "askedAtVerified": true,
-      "views": 71,
-      "viewsDelta": null,
-      "staleRuns": 0
-    },
-    {
-      "title": "아파트 옥상 소음",
-      "link": "https://kin.naver.com/qna/detail.naver?dirId=80902&docId=496468971&answerNo=2&qb=7Li16rCE7IaM7J2M",
-      "answers": 2,
-      "summary": "관리사무소 점검 이후에도 밤낮으로 소음이 이어진다면 공동주택 층간소음 이웃사이센터나 지자체 환경민원 부서를 통해 소음 측정과 개선 조치를 안내받으세요....",
-      "askedAt": "2026.12.25",
-      "askedAtVerified": true,
-      "views": 70,
-      "viewsDelta": null,
-      "staleRuns": 0
-    },
-    {
-      "title": "물이 새고 있는 콘크리트를 막을 수 있는 방....",
-      "link": "https://kin.naver.com/qna/detail.naver?dirId=80902&docId=496471396&answerNo=1&qb=64iE7IiY",
-      "answers": 1,
-      "summary": "가능하면 물을 조금씩 구역별로 흘려 누수 반응을 비교하되, 아래층 누수가 커지면 바로... 누수가 계속되거나 균열이 넓고 깊다면 방수 업체나 건축 전문가에게 위쪽 배수와 구조...",
-      "askedAt": "2026.12.25",
-      "askedAtVerified": true,
-      "views": 69,
-      "viewsDelta": null,
-      "staleRuns": 0
-    },
-    {
-      "title": "디딤돌대출 신혼부부+생애첫주택 신청하려고....",
-      "link": "https://kin.naver.com/qna/detail.naver?dirId=60202&docId=496476080&answerNo=1&qb=7KCE7IS4",
-      "answers": 1,
-      "summary": "디딤돌대출 세대주 요건 관련해서 말씀드릴게요. 세대주 요건은 &quot;신청인 또는 배우자 중 1명이 세대주이면 충족&quot;하는 걸로 알고 있어요. 남자분이 현재 세대주이시니 이 부분은...",
-      "askedAt": "2026.12.26",
-      "askedAtVerified": true,
-      "views": 69,
-      "viewsDelta": null,
-      "staleRuns": 0
-    },
-    {
-      "title": "성인피시방 알바하면",
-      "link": "https://kin.naver.com/qna/detail.naver?dirId=602&docId=496465281&answerNo=1&qb=7ZmY7KCE",
-      "answers": 1,
-      "summary": "정상 등록된 업소에서 단순 매장 관리만 한다면 합법입니다 다만 실제 성인pc방의 대다수처럼 게임 점수 환전,환전 알선이나 불법 사행성 게임 제공이 이루어 지는 경우...",
-      "askedAt": "2026.12.24",
-      "askedAtVerified": true,
-      "views": 67,
-      "viewsDelta": null,
-      "staleRuns": 0
-    },
-    {
-      "title": "신생아특례대환대출 실거주의무 질문",
-      "link": "https://kin.naver.com/qna/detail.naver?dirId=4010506&docId=496473649&answerNo=2&qb=6riI66as",
-      "answers": 2,
-      "summary": "낮은 특례금리를 유지하고 싶으시다면 임대차계약을 체결하기 전에 대출받은 은행에 정확한 실거주 의무 종료일과 임대 시 대출 유지 가능 여부를 확인해 보시는 것이...",
-      "askedAt": "2026.12.25",
-      "askedAtVerified": true,
-      "views": 67,
-      "viewsDelta": null,
-      "staleRuns": 0
-    },
-    {
-      "title": "차상위 질문",
-      "link": "https://kin.naver.com/qna/detail.naver?dirId=6100101&docId=496477259&answerNo=1&qb=67O07Kad6riI",
-      "answers": 1,
-      "summary": "전액지원되요 보증금 재산에 포함되나 소득인정액 반영되지 않아요 답변에 도움이 되었으면 좋겟습니다 추가로 궁금하신점이 있으시다면 문의해주세영 만족스런 답변이...",
-      "askedAt": "2026.12.26",
-      "askedAtVerified": true,
-      "views": 66,
-      "viewsDelta": null,
-      "staleRuns": 0
-    },
-    {
-      "title": "실물 달러가 있는데요 한국돈으로 바꾸려고 ....",
-      "link": "https://kin.naver.com/qna/detail.naver?dirId=401&docId=496465128&answerNo=2&qb=7ZmY7KCE",
-      "answers": 2,
-      "summary": "때 환전수수료율을 비교한 다음, 각 은행의 적용 환율과 고객우대 조건, 환전이벤트를 확인해 결정하시는 게... 환율에서 환전수수료율만큼 차감된 환율이 적용됩니다. 외화를...",
-      "askedAt": "2026.12.24",
-      "askedAtVerified": true,
-      "views": 65,
-      "viewsDelta": null,
-      "staleRuns": 0
-    },
-    {
-      "title": "네이버에 중국애들 분탕질 심각하네요",
-      "link": "https://kin.naver.com/qna/detail.naver?dirId=61303&docId=496469022&answerNo=1&qb=64+E67Cw",
-      "answers": 1,
-      "summary": "게시물이나 댓글 우측 상단의 신고 버튼을 눌러 '스팸 홍보/도배글' 또는 '부적절한 내용' 등의 사유로 접수하시면, 해당 플랫폼 운영 정책에 따라 검토 및 조치가 이루어집니다....",
-      "askedAt": "2026.12.25",
-      "askedAtVerified": true,
-      "views": 65,
       "viewsDelta": null,
       "staleRuns": 0
     }
