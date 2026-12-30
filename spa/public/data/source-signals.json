@@ -8,210 +8,212 @@
         {
           "id": "naver-1",
           "rank": 1,
-          "keyword": "대학생들과 장동혁 대표",
-          "title": "대학생들과 장동혁 대표",
-          "rawKeyword": "대학생들과 장동혁 대표",
+          "keyword": "이정현 검찰총장 후보자 공소취소 판단",
+          "title": "이정현 검찰총장 후보자 공소취소 판단",
+          "rawKeyword": "이정현 검찰총장 후보자 공소취소 판단",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 100,
           "source": "naver",
           "expansions": [
-            "장동혁프로필",
-            "장동혁 임기",
-            "장동혁 한동훈",
-            "장동혁학력",
-            "한동훈 장동혁",
-            "장동혁고향",
-            "대표기도문",
-            "국가대표"
+            "이정현 검찰총장",
+            "이정현 배우",
+            "이정현 가수",
+            "농구 이정현",
+            "이정현 나무위키",
+            "이정현 국회의원",
+            "이정현 와",
+            "이정현 농구"
           ],
-          "expansionSeed": "장동혁"
+          "expansionSeed": "이정현"
         },
         {
           "id": "naver-2",
           "rank": 2,
-          "keyword": "홈플러스 김병주 불기소",
-          "title": "홈플러스 김병주 불기소",
-          "rawKeyword": "홈플러스 김병주 불기소",
+          "keyword": "티빙 연계정보 유출 과태료",
+          "title": "티빙 연계정보 유출 과태료",
+          "rawKeyword": "티빙 연계정보 유출 과태료",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 99,
           "source": "naver",
           "expansions": [
-            "김병주의원",
-            "홈플러스 익스프레스",
-            "홈플러스 인수",
-            "홈플러스 폐점",
-            "홈플러스 휴무일",
-            "홈플러스 문화센터",
-            "홈플러스 회생",
-            "홈플러스 영업"
+            "티빙 요금제",
+            "티빙 무료",
+            "티빙 보상 이용권",
+            "티빙 이용권",
+            "티빙 추천",
+            "티빙 드라마",
+            "티빙 할인",
+            "티빙 소송"
           ],
-          "expansionSeed": "김병주"
+          "expansionSeed": "티빙"
         },
         {
           "id": "naver-3",
           "rank": 3,
-          "keyword": "미국 쿠바 공습 유엔",
-          "title": "미국 쿠바 공습 유엔",
-          "rawKeyword": "미국 쿠바 공습 유엔",
+          "keyword": "이태석 1년 만에 K리그 복귀",
+          "title": "이태석 1년 만에 K리그 복귀",
+          "rawKeyword": "이태석 1년 만에 K리그 복귀",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 98,
           "source": "naver",
           "expansions": [
-            "미국 쿠바",
-            "쿠바 미국",
-            "미국 쿠바 전쟁",
-            "미국 환율",
-            "미국증시",
-            "미국시간",
-            "미국구글",
-            "미국 이란 전쟁"
+            "이태석 신부",
+            "이태석 신부님",
+            "이태석신부기념관",
+            "이태석 수원",
+            "이태석 나무위키",
+            "이태석 축구",
+            "이태석 수원삼성",
+            "이태석재단"
           ],
-          "expansionSeed": "미국"
+          "expansionSeed": "이태석"
         },
         {
           "id": "naver-4",
           "rank": 4,
-          "keyword": "주택 신속공급 점검회의",
-          "title": "주택 신속공급 점검회의",
-          "rawKeyword": "주택 신속공급 점검회의",
+          "keyword": "울산 현대모비스 대 대구 한국가스공사",
+          "title": "울산 현대모비스 대 대구 한국가스공사",
+          "rawKeyword": "울산 현대모비스 대 대구 한국가스공사",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 97,
           "source": "naver",
           "expansions": [
-            "주택담보대출",
-            "주택연금",
-            "주택청약",
-            "주택관리사",
-            "주택관리사협회",
-            "생애첫주택 대출",
-            "SH 주택공사",
-            "행복주택"
+            "대구한국가스공사",
+            "울산현대모비스",
+            "울산 날씨",
+            "울산 가볼만한곳",
+            "울산 맛집",
+            "울산hd",
+            "울산 CGV",
+            "울산 간월재"
           ],
-          "expansionSeed": "주택"
+          "expansionSeed": "울산"
         },
         {
           "id": "naver-5",
           "rank": 5,
-          "keyword": "첸 계약 종료",
-          "title": "첸 계약 종료",
-          "rawKeyword": "첸 계약 종료",
+          "keyword": "고딩형사 윤경호 전국 만남",
+          "title": "고딩형사 윤경호 전국 만남",
+          "rawKeyword": "고딩형사 윤경호 전국 만남",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 96,
           "source": "naver",
           "expansions": [
-            "롤 시즌종료일",
-            "아이폰 강제종료",
-            "주식종료일",
-            "토익 종료시간",
-            "컴퓨터 강제종료",
-            "컴퓨터 예약종료",
-            "방영종료드라마",
-            "노트북 강제종료"
+            "배우 윤경호",
+            "윤경호 나무위키",
+            "윤경호 와이프",
+            "윤경호 김혜윤",
+            "윤경호 대상",
+            "윤경호 영화",
+            "핑계고 윤경호",
+            "영화 고딩형사"
           ],
-          "expansionSeed": "종료"
+          "expansionSeed": "윤경호"
         },
         {
           "id": "naver-6",
           "rank": 6,
-          "keyword": "교수신문",
-          "title": "교수신문",
-          "rawKeyword": "교수신문",
+          "keyword": "정점식 일몰법 비판",
+          "title": "정점식 일몰법 비판",
+          "rawKeyword": "정점식 일몰법 비판",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 95,
           "source": "naver",
           "expansions": [
-            "교수신문 사자성어",
-            "교수신문격언",
-            "교수신문 무심지적뜻",
-            "교수신문 발행인",
-            "교수신문 나무위키",
-            "교수신문 발행일"
+            "비판텐 연고",
+            "비판텐",
+            "비판텐 효능",
+            "비판 뜻",
+            "비판톨",
+            "비판텐 연고 가격",
+            "비판적",
+            "일몰법안 뜻"
           ],
-          "expansionSeed": "교수신문"
+          "expansionSeed": "정점식"
         },
         {
           "id": "naver-7",
           "rank": 7,
-          "keyword": "엑소 수호",
-          "title": "엑소",
-          "rawKeyword": "엑소",
+          "keyword": "트럼프 쿠바 이란드론 첩보",
+          "title": "트럼프 쿠바 이란드론 첩보",
+          "rawKeyword": "트럼프 쿠바 이란드론 첩보",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 94,
           "source": "naver",
           "expansions": [
-            "엑소 나무위키",
-            "엑소 수호",
-            "엑소 카이",
-            "엑소 세훈",
-            "엑소 디오",
-            "엑소 백현",
-            "엑소 찬열",
-            "엑소 첸"
+            "트럼프 쿠바",
+            "트럼프 임기",
+            "트럼프 나무위키",
+            "트럼프 탄핵",
+            "트럼프 이재명",
+            "트럼프 이란",
+            "트럼프카드",
+            "트럼프 김정은"
           ],
-          "expansionSeed": "엑소"
+          "expansionSeed": "트럼프"
         },
         {
           "id": "naver-8",
           "rank": 8,
-          "keyword": "도수치료 급여 기준 완화",
-          "title": "도수치료 급여 기준 완화",
-          "rawKeyword": "도수치료 급여 기준 완화",
+          "keyword": "김의겸 민주당 조치 소추단 사임",
+          "title": "김의겸 민주당 조치 소추단 사임",
+          "rawKeyword": "김의겸 민주당 조치 소추단 사임",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 93,
           "source": "naver",
           "expansions": [
-            "도수치료금액",
-            "도수치료실비",
-            "울산도수치료",
-            "도수치료효과",
-            "도수치료병원",
-            "천안도수치료",
-            "전주도수치료",
-            "완화 뜻"
+            "민주당 지지율",
+            "더불어민주당",
+            "민주당 국회의원",
+            "민주당 당대표",
+            "민주당 탄핵",
+            "민주당 탈당",
+            "민주당 최고위원",
+            "좌파 민주당"
           ],
-          "expansionSeed": "도수치료"
+          "expansionSeed": "민주당"
         },
         {
           "id": "naver-9",
           "rank": 9,
-          "keyword": "루비오 카스트로 통화",
-          "title": "루비오 카스트로 통화",
-          "rawKeyword": "루비오 카스트로 통화",
+          "keyword": "김태희",
+          "title": "김태희",
+          "rawKeyword": "김태희",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 92,
           "source": "naver",
           "expansions": [
-            "루비오 국무장관",
-            "마코 루비오",
-            "마크 루비오",
-            "마르코 루비오",
-            "통화중대기",
-            "통화 자동녹음",
-            "통화 스크리닝",
-            "통화 뜻"
+            "김태희 리즈",
+            "김태희 나무위키",
+            "김태희 비",
+            "김태희 동생",
+            "김태희 치어리더",
+            "김태희 자녀",
+            "비 김태희",
+            "김태희 작가"
           ],
-          "expansionSeed": "루비오"
+          "expansionSeed": "김태희"
         },
         {
           "id": "naver-10",
           "rank": 10,
-          "keyword": "이랜드 일본인 감독 선임",
-          "title": "이랜드 일본인 감독 선임",
-          "rawKeyword": "이랜드 일본인 감독 선임",
+          "keyword": "올해 코스피 5 177 마감 상승률 22.9%",
+          "title": "올해 코스피 5 177 마감 상승률 22.9%",
+          "rawKeyword": "올해 코스피 5 177 마감 상승률 22.9%",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 91,
           "source": "naver",
           "expansions": [
-            "이랜드몰",
-            "이랜드 상품권",
-            "서울이랜드fc",
-            "이랜드 peer",
-            "이랜드리테일",
-            "이랜드이츠",
-            "이랜드피어",
-            "이랜드크루즈"
+            "올해 무슨해",
+            "올해 띠",
+            "올해 무슨띠",
+            "올해 삼재띠",
+            "올해년도",
+            "올해의 사자성어",
+            "올해 주식 폐장일",
+            "올해 영화"
           ],
-          "expansionSeed": "이랜드"
+          "expansionSeed": "올해"
         }
       ]
     },
@@ -222,198 +224,212 @@
         {
           "id": "daum-1",
           "rank": 1,
-          "keyword": "이란 파병연장안 가결 비판",
-          "title": "이란 파병연장안 가결 비판",
-          "rawKeyword": "이란 파병연장안 가결 비판",
+          "keyword": "김재명 별세",
+          "title": "김재명 별세",
+          "rawKeyword": "김재명 별세",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
           "priority": 100,
           "source": "daum",
           "expansions": [
-            "미국 이란 전쟁",
-            "미국 이란 종전",
-            "이란 전쟁",
-            "이란 환율",
-            "이란 미국",
-            "미국 이란",
-            "트럼프 이란",
-            "이란적"
+            "동서식품 김재명",
+            "맥심 김재명",
+            "김재명 회장",
+            "김재명 맥심",
+            "동서 김재명",
+            "이병철 김재명",
+            "김재명내과의원",
+            "김재명내과"
           ],
-          "expansionSeed": "이란"
+          "expansionSeed": "김재명"
         },
         {
           "id": "daum-2",
           "rank": 2,
-          "keyword": "뉴욕증시 하락",
-          "title": "뉴욕증시 하락",
-          "rawKeyword": "뉴욕증시 하락",
+          "keyword": "SBS 연예대상",
+          "title": "SBS 연예대상",
+          "rawKeyword": "SBS 연예대상",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
           "priority": 99,
           "source": "daum",
           "expansions": [
-            "뉴욕 증시 하락 이유"
+            "sbs 연예대상",
+            "2026 sbs 연예대상 후보",
+            "2026 sbs 연예대상",
+            "sbs 연예대상 후보",
+            "2025 sbs 연예대상",
+            "sbs 연예대상 방청",
+            "sbs 연예대상 대상",
+            "sbs 연예대상 리센느"
           ],
-          "expansionSeed": "뉴욕증시 하락"
+          "expansionSeed": "SBS 연예대상"
         },
         {
           "id": "daum-3",
           "rank": 3,
-          "keyword": "미국 쿠바 공습",
-          "title": "미국 쿠바 공습",
-          "rawKeyword": "미국 쿠바 공습",
+          "keyword": "효녀 구복이",
+          "title": "효녀 구복이",
+          "rawKeyword": "효녀 구복이",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
           "priority": 98,
           "source": "daum",
           "expansions": [
-            "미국 쿠바 공습 이유"
+            "효녀 구복이 등장인물",
+            "효녀 구복이 나무위키",
+            "효녀 구복이 드라마",
+            "효녀 구복이 ost",
+            "효녀구복이 배우",
+            "효녀구복이 몇부작",
+            "효녀구복이 후속",
+            "효녀구복이 방영일"
           ],
-          "expansionSeed": "미국 쿠바 공습"
+          "expansionSeed": "효녀 구복이"
         },
         {
           "id": "daum-4",
           "rank": 4,
-          "keyword": "조희대 탄핵심판",
-          "title": "조희대 탄핵심판",
-          "rawKeyword": "조희대 탄핵심판",
+          "keyword": "박건우 4년 60억 계약",
+          "title": "박건우 4년 60억 계약",
+          "rawKeyword": "박건우 4년 60억 계약",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
           "priority": 97,
           "source": "daum",
           "expansions": [
-            "조희대 탄핵심판",
-            "조희대 탄핵 이유",
-            "조희대 탄핵",
-            "조희대 대법원장",
-            "조희대 탄핵 반대",
-            "조희대 나무위키",
-            "조희대 윤석열",
-            "조희대 탄핵 가결"
+            "박건우 fa",
+            "박건우 나무위키",
+            "nc 박건우",
+            "박건우 트레이드",
+            "박건우 삼성",
+            "4년분급제",
+            "4년제대학갤",
+            "4년제 대학"
           ],
-          "expansionSeed": "조희대"
+          "expansionSeed": "박건우"
         },
         {
           "id": "daum-5",
           "rank": 5,
-          "keyword": "정미년",
-          "title": "정미년",
-          "rawKeyword": "정미년",
+          "keyword": "MBC 연기대상",
+          "title": "MBC 연기대상",
+          "rawKeyword": "MBC 연기대상",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
           "priority": 96,
           "source": "daum",
           "expansions": [
-            "2027 정미년",
-            "정미년 띠",
-            "정미년 뜻",
-            "정미년 한자",
-            "정미년 운세",
-            "2027년 정미년",
-            "정미년 양띠",
-            "정미년 경금"
+            "mbc 연기대상",
+            "2026 mbc 연기대상 후보",
+            "2026 mbc 연기대상",
+            "mbc 연기대상 후보",
+            "mbc 연기대상 방청",
+            "2025 mbc 연기대상",
+            "2024 mbc 연기대상",
+            "2023 mbc 연기대상"
           ],
-          "expansionSeed": "정미년"
+          "expansionSeed": "MBC 연기대상"
         },
         {
           "id": "daum-6",
           "rank": 6,
-          "keyword": "구글 제미나이 코드 유출",
-          "title": "구글 제미나이 코드 유출",
-          "rawKeyword": "구글 제미나이 코드 유출",
+          "keyword": "강명구 국회의원",
+          "title": "강명구 국회의원",
+          "rawKeyword": "강명구 국회의원",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
           "priority": 95,
           "source": "daum",
           "expansions": [
-            "구글 제미나이",
-            "구글usa",
-            "구글 주가",
-            "구글 번역기",
-            "구글 영국",
-            "구글지도",
-            "구글맵",
-            "구글 클래스룸"
+            "강명구의원",
+            "국회의원 선거",
+            "국회의원 월급",
+            "국회의원 25시",
+            "다음 국회의원 선거일",
+            "국회의원 임기",
+            "국회의원 의석수",
+            "국회의원 연금"
           ],
-          "expansionSeed": "구글"
+          "expansionSeed": "강명구"
         },
         {
           "id": "daum-7",
           "rank": 7,
-          "keyword": "한서희 하이 코리아 출연",
-          "title": "한서희 하이 코리아 출연",
-          "rawKeyword": "한서희 하이 코리아 출연",
+          "keyword": "이수정 교수",
+          "title": "이수정 교수",
+          "rawKeyword": "이수정 교수",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
           "priority": 94,
           "source": "daum",
           "expansions": [
-            "하이코리아",
-            "넷플릭스 한서희",
-            "한서희 나무위키",
-            "한서희 정다은",
-            "한서희 블로그",
-            "탑 한서희",
-            "한서희 인스타",
-            "한서희 넷플릭스"
+            "이수정 교수",
+            "이수정 쇼호스트",
+            "이수정 배우",
+            "쇼호스트 이수정",
+            "이수정국어학원",
+            "이수정헤어",
+            "이수정국어",
+            "정일영 교수"
           ],
-          "expansionSeed": "한서희"
+          "expansionSeed": "이수정"
         },
         {
           "id": "daum-8",
           "rank": 8,
-          "keyword": "서인영 재혼식 사진 공개",
-          "title": "서인영 재혼식 사진 공개",
-          "rawKeyword": "서인영 재혼식 사진 공개",
+          "keyword": "BNK 김소니아 복귀",
+          "title": "BNK 김소니아 복귀",
+          "rawKeyword": "BNK 김소니아 복귀",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
           "priority": 93,
           "source": "daum",
           "expansions": [
-            "서인영 재혼식",
-            "서인영 예비신랑",
-            "서인영 결혼식",
-            "서인영 디바이스",
-            "서인영 최지훈",
-            "서인영 마사지기",
-            "서인영 리즈",
-            "서인영 아빠"
+            "김소니아 복귀",
+            "BNK 썸",
+            "BNK금융지주",
+            "김소니아 부상",
+            "김소니아 이승준",
+            "bnk썸 김소니아",
+            "김소니아 국적",
+            "bnk저축은행"
           ],
-          "expansionSeed": "서인영"
+          "expansionSeed": "BNK"
         },
         {
           "id": "daum-9",
           "rank": 9,
-          "keyword": "김연경 MBC 연예대상 수상",
-          "title": "김연경 MBC 연예대상 수상",
-          "rawKeyword": "김연경 MBC 연예대상 수상",
+          "keyword": "김의겸 탄핵소추단 사임",
+          "title": "김의겸 탄핵소추단 사임",
+          "rawKeyword": "김의겸 탄핵소추단 사임",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
           "priority": 92,
           "source": "daum",
           "expansions": [
-            "신인감독 김연경2",
-            "신인감독 김연경",
-            "김연경 나무위키",
-            "김연경 연봉",
-            "김연경 포지션",
-            "신인감독 김연경 ott",
-            "김연경 mbti",
-            "김연경 배구"
+            "사임 뜻",
+            "사임쌓임",
+            "박진영 사임",
+            "사임당",
+            "탄핵소추단뜻",
+            "국회 탄핵소추단",
+            "탄핵소추단장",
+            "민주당 탄핵소추단"
           ],
-          "expansionSeed": "김연경"
+          "expansionSeed": "사임"
         },
         {
           "id": "daum-10",
           "rank": 10,
-          "keyword": "이다영 배구선수",
-          "title": "이다영 배구선수",
-          "rawKeyword": "이다영 배구선수",
+          "keyword": "12월 31일 증시 휴장",
+          "title": "12월 31일 증시 휴장",
+          "rawKeyword": "12월 31일 증시 휴장",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
           "priority": 91,
           "source": "daum",
           "expansions": [
-            "배구선수 이다영",
-            "배구 이다영",
-            "이다영 이재영",
-            "이다영 배구",
-            "이다영 인스타",
-            "이다영 김연경",
-            "이재영 이다영",
-            "배구선수 황연주"
+            "12월31일 휴장",
+            "증시 휴장일",
+            "미국증시 휴장일",
+            "12월 31일 행사",
+            "12월 31일 날씨",
+            "12월 31일 공휴일",
+            "12월 31일",
+            "12월 31일 콘서트"
           ],
-          "expansionSeed": "이다영"
+          "expansionSeed": "12월"
         }
       ]
     },
@@ -424,107 +440,107 @@
         {
           "id": "nate-1",
           "rank": 1,
-          "keyword": "김병주 회장 불기소",
-          "title": "김병주 회장 불기소",
-          "rawKeyword": "김병주 회장 불기소",
+          "keyword": "싱글맘 조민아 양육비",
+          "title": "싱글맘 조민아 양육비",
+          "rawKeyword": "싱글맘 조민아 양육비",
           "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
           "priority": 100,
           "source": "nate",
           "expansions": [
-            "김병주의원",
-            "불기소 뜻",
-            "불기소처분",
-            "불기소이유서",
-            "불기소 의견 송치",
-            "공소청 불기소",
-            "불기소 항고",
-            "불기소 처분 뜻"
+            "쥬얼리 조민아",
+            "조민아 베이커리",
+            "서인영 조민아",
+            "조민아 기자",
+            "2026 양육비 산정표",
+            "양육비이행관리원",
+            "양육비 기준",
+            "양육비 미지급"
           ],
-          "expansionSeed": "김병주"
+          "expansionSeed": "조민아"
         },
         {
           "id": "nate-2",
           "rank": 2,
-          "keyword": "첸 엑소 멤버",
-          "title": "첸 엑소 멤버",
-          "rawKeyword": "첸 엑소 멤버",
+          "keyword": "과태료 1125만원",
+          "title": "과태료 1125만원",
+          "rawKeyword": "과태료 1125만원",
           "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
           "priority": 99,
           "source": "nate",
           "expansions": [
-            "엑소 나무위키",
-            "엑소 수호",
-            "엑소 카이",
-            "엑소 세훈",
-            "엑소 디오",
-            "엑소 백현",
-            "엑소 찬열",
-            "엑소 첸"
+            "차량 과태료 조회",
+            "과태료 범칙금 차이",
+            "과태료 납부",
+            "과태료조회",
+            "과속 과태료 조회",
+            "신호위반과태료",
+            "속도위반 과태료",
+            "자동차과태료조회"
           ],
-          "expansionSeed": "엑소"
+          "expansionSeed": "과태료"
         },
         {
           "id": "nate-3",
           "rank": 3,
-          "keyword": "이종석 전 헌재소장",
-          "title": "이종석 전 헌재소장",
-          "rawKeyword": "이종석 전 헌재소장",
+          "keyword": "직원들 옥상 망치로",
+          "title": "직원들 옥상 망치로",
+          "rawKeyword": "직원들 옥상 망치로",
           "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
           "priority": 98,
           "source": "nate",
           "expansions": [
-            "이종석 헌재소장",
-            "이종석 전 헌재소장",
-            "이종석 아이유",
-            "이종석 나무위키",
-            "이종석 변호사",
-            "배우 이종석",
-            "이종석 드라마",
-            "아이유 이종석"
+            "아시아나 직원들",
+            "직원들간식",
+            "직원들 영어로",
+            "직원들 밥",
+            "직원들밥상",
+            "직원들께연말인사",
+            "직원들의 사기 뜻",
+            "직원들호출"
           ],
-          "expansionSeed": "이종석"
+          "expansionSeed": "직원들"
         },
         {
           "id": "nate-4",
           "rank": 4,
-          "keyword": "국회 조희대 탄핵소추위원단",
-          "title": "국회 조희대 탄핵소추위원단",
-          "rawKeyword": "국회 조희대 탄핵소추위원단",
+          "keyword": "이번엔 음주운전 강화",
+          "title": "이번엔 음주운전 강화",
+          "rawKeyword": "이번엔 음주운전 강화",
           "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
           "priority": 97,
           "source": "nate",
           "expansions": [
-            "조희대 탄핵 이유",
-            "조희대 탄핵",
-            "조희대 대법원장",
-            "조희대 탄핵 반대",
-            "조희대 나무위키",
-            "조희대 윤석열",
-            "조희대 탄핵 가결",
-            "조희대 임기"
+            "이번엔 다르다",
+            "이번엔 뜻",
+            "이번엔 영어로",
+            "이번엔 잘 되겠지",
+            "이번엔 다르다 책",
+            "이번엔 부산",
+            "강화 날씨",
+            "강화 가볼만한곳"
           ],
-          "expansionSeed": "조희대"
+          "expansionSeed": "이번엔"
         },
         {
           "id": "nate-5",
           "rank": 5,
-          "keyword": "LG전자 AI 전시",
-          "title": "LG전자 AI 전시",
-          "rawKeyword": "LG전자 AI 전시",
+          "keyword": "건보료 체납 예정",
+          "title": "건보료 체납 예정",
+          "rawKeyword": "건보료 체납 예정",
           "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
           "priority": 96,
           "source": "nate",
           "expansions": [
-            "AI 안경",
-            "서울 전시회",
-            "전시 뜻",
-            "전시회",
-            "서도호 전시",
-            "서도호 전시 예매",
-            "샤갈 전시회",
-            "서울 전시"
+            "건보료 인상",
+            "건보료 계산",
+            "건보료 조회",
+            "건보료 기준",
+            "지역가입자 건보료",
+            "건보료 폭탄",
+            "건보료 미납",
+            "건보료 환급"
           ],
-          "expansionSeed": "AI"
+          "expansionSeed": "건보료"
         }
       ]
     },
@@ -1446,40 +1462,40 @@
         {
           "id": "policy-1",
           "rank": 1,
-          "keyword": "축산물 현장 부담은 낮추고 안전기준은 높인다",
-          "title": "축산물 현장 부담은 낮추고 안전기준은 높인다",
-          "rawKeyword": "축산물 현장 부담은 낮추고 안전기준은 높인다",
-          "description": "2026.12.30 공식 발표 · 축산물 현장 부담은 낮추고, 안전기준은 높인다",
+          "keyword": "한-UAE 외교장관 통화(12.30.) 결과",
+          "title": "한-UAE 외교장관 통화(12.30.) 결과",
+          "rawKeyword": "한-UAE 외교장관 통화(12.30.) 결과",
+          "description": "2026.12.30 공식 발표 · 임웅순 외교장관은 UAE측 요청에 따라 12.30.(수) 압둘라 빈 자이드 알 나흐얀(H.H. Sheikh Abdullah bin Zayed Al Nahyan) UAE 부총리 겸 외교장관과 취임 후 전화 통화를 갖고, ▴양국 관계, ▴고위급 교류 등에 대해 의견을 교환하였다. 양 장관은",
           "priority": 100,
           "source": "policy",
-          "officialUrl": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795909&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-30&endDate=2026-12-30&srchWord=&period=",
+          "officialUrl": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796126&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-30&endDate=2026-12-30&srchWord=&period=",
           "expansions": [
-            "축산물품질평가원",
-            "축산물이력제",
-            "축산물위생교육",
-            "구미 홍천축산물",
-            "선부축산물센터",
-            "고잔축산물센터",
-            "낙원축산물짜글이",
-            "우천축산물"
+            "외교장관 후보",
+            "외교장관 교체",
+            "외교장관 공관",
+            "외교장관 영어로",
+            "외교장관 취임식 언제",
+            "프랑스 외교장관",
+            "결과 영어로",
+            "재수전쟁 결과"
           ],
-          "expansionSeed": "축산물",
+          "expansionSeed": "외교장관",
           "insight": {
             "titles": {
-              "seo": "축산물 현장 부담은 낮추고 안전기준은 높인다 최신 이슈와 핵심 내용 정리",
-              "home": "축산물 현장 부담은 낮추고 안전기준은 높인다, 축산물 현장 부담은 낮추고 안전기준은 높인다 관련 확인할 점",
-              "topic": "축산물 현장 부담은 낮추고 안전기준은 높인다",
+              "seo": "한-UAE 외교장관 통화(12.30.) 결과 최신 이슈와 핵심 내용 정리",
+              "home": "한-UAE 외교장관 통화(12.30.) 결과, 한-UAE 외교장관 통화(12.30.) 결과 관련 확인할 점",
+              "topic": "한-UAE 외교장관 통화(12.30.) 결과",
               "topicGroup": "정책 실시간 검색어"
             },
             "facts": [
               {
-                "text": "2026.12.30 공식 발표 · 축산물 현장 부담은 낮추고, 안전기준은 높인다",
+                "text": "2026.12.30 공식 발표 · 임웅순 외교장관은 UAE측 요청에 따라 12.30.(수) 압둘라 빈 자이드 알 나흐얀(H.H. Sheikh Abdullah bin Zayed Al Nahyan) UAE 부총리 겸 외교장관과 취임 후 전화 통화를 갖고, ▴양국 관계, ▴고위급 교류 등에 대해 의견을 교환하였다. 양 장관은",
                 "sourceIndex": 0
               }
             ],
             "links": [
               {
-                "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795909&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-30&endDate=2026-12-30&srchWord=&period=",
+                "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796126&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-30&endDate=2026-12-30&srchWord=&period=",
                 "press": "대한민국 정책브리핑"
               }
             ],
@@ -1488,49 +1504,49 @@
               "대한민국 정책브리핑"
             ],
             "headlines": [
-              "축산물 현장 부담은 낮추고 안전기준은 높인다"
+              "한-UAE 외교장관 통화(12.30.) 결과"
             ],
-            "extraction": "search-card",
-            "collectedAt": "2026-12-30T03:19:17.877Z"
+            "extraction": "playwright",
+            "collectedAt": "2026-12-30T11:09:00.420Z"
           }
         },
         {
           "id": "policy-2",
           "rank": 2,
-          "keyword": "식약처 인체적용제품 위해성평가의 이해를 위한 통합 용어집 발간",
-          "title": "식약처 인체적용제품 위해성평가의 이해를 위한 통합 용어집 발간",
-          "rawKeyword": "식약처 인체적용제품 위해성평가의 이해를 위한 통합 용어집 발간",
-          "description": "2026.12.30 공식 발표 · [보도참고] 식약처, 인체적용제품 위해성평가의 이해를 위한 통합 용어집 발간",
+          "keyword": "한성숙 국무총리 연말 군부대 방문",
+          "title": "한성숙 국무총리 연말 군부대 방문",
+          "rawKeyword": "한성숙 국무총리 연말 군부대 방문",
+          "description": "2026.12.30 공식 발표 · \"국민의 평온한 일상은 장병들의 헌신과 희생 덕분\"한 총리, 2027년 새해 앞두고 국군장병에 감사 인사- 한 총리, 서부전선 최전방 책임지는 해병대 2사단 '돌곶이소초' 방문- 대비태세 점검 및 장병 격려, 합당한 보상체계 마련과 복무여건 개선 강조□ 한성숙 국무총리는 12월 30일(",
           "priority": 99,
           "source": "policy",
-          "officialUrl": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795908&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-30&endDate=2026-12-30&srchWord=&period=",
+          "officialUrl": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796108&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-30&endDate=2026-12-30&srchWord=&period=",
           "expansions": [
-            "식약처 채용",
-            "식약처 신고",
-            "식약처장",
-            "식약처 위치",
-            "렌시스 식약처",
-            "발간 뜻",
-            "발간물",
-            "발간사 뜻"
+            "한성숙 국무총리",
+            "방문택배 신청",
+            "방문 손잡이",
+            "방문교체",
+            "방문 틈새막이",
+            "방문 시트지",
+            "방문 스토퍼",
+            "방문 방음"
           ],
-          "expansionSeed": "식약처",
+          "expansionSeed": "한성숙",
           "insight": {
             "titles": {
-              "seo": "식약처 인체적용제품 위해성평가의 이해를 위한 통합 용어집 발간 최신 이슈와 핵심 내용 정리",
-              "home": "식약처 인체적용제품 위해성평가의 이해를 위한 통합 용어집 발간, 식약처 인체적용제품 위해성평가의 이해를 위한 통합 용어집 발간 관련 확인할 점",
-              "topic": "식약처 인체적용제품 위해성평가의 이해를 위한 통합 용어집 발간",
+              "seo": "한성숙 국무총리 연말 군부대 방문 최신 이슈와 핵심 내용 정리",
+              "home": "한성숙 국무총리 연말 군부대 방문, 한성숙 국무총리 연말 군부대 방문 관련 확인할 점",
+              "topic": "한성숙 국무총리 연말 군부대 방문",
               "topicGroup": "정책 실시간 검색어"
             },
             "facts": [
               {
-                "text": "2026.12.30 공식 발표 · [보도참고] 식약처, 인체적용제품 위해성평가의 이해를 위한 통합 용어집 발간",
+                "text": "2026.12.30 공식 발표 · \"국민의 평온한 일상은 장병들의 헌신과 희생 덕분\"한 총리, 2027년 새해 앞두고 국군장병에 감사 인사- 한 총리, 서부전선 최전방 책임지는 해병대 2사단 '돌곶이소초' 방문- 대비태세 점검 및 장병 격려, 합당한 보상체계 마련과 복무여건 개선 강조□ 한성숙 국무총리는 12월 30일(",
                 "sourceIndex": 0
               }
             ],
             "links": [
               {
-                "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795908&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-30&endDate=2026-12-30&srchWord=&period=",
+                "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796108&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-30&endDate=2026-12-30&srchWord=&period=",
                 "press": "대한민국 정책브리핑"
               }
             ],
@@ -1539,49 +1555,49 @@
               "대한민국 정책브리핑"
             ],
             "headlines": [
-              "식약처 인체적용제품 위해성평가의 이해를 위한 통합 용어집 발간"
+              "한성숙 국무총리 연말 군부대 방문"
             ],
-            "extraction": "search-card",
-            "collectedAt": "2026-12-30T03:19:17.877Z"
+            "extraction": "playwright",
+            "collectedAt": "2026-12-30T11:09:00.420Z"
           }
         },
         {
           "id": "policy-3",
           "rank": 3,
-          "keyword": "소방 안전 관리부터 시설 점검 보고까지 소방서 방문없이 이제 정부24에서",
-          "title": "소방 안전 관리부터 시설 점검 보고까지 소방서 방문없이 이제 정부24에서",
-          "rawKeyword": "소방 안전 관리부터 시설 점검 보고까지 소방서 방문없이 이제 정부24에서",
-          "description": "2026.12.30 공식 발표 · 소방 안전 관리부터 시설 점검 보고까지소방서 방문없이, 이제 정부24에서 해결- 행안부·소방청 협업으로 소방민원센터 18종 연계, 소방민원 이용 편의 향상- 소방안전관리자 선임·착공신고 등 연간 13만여 건, 소방서 방문 없이 처리- 향후 '정부24 인공지능(AI) 국민비서' 활용하여 ",
+          "keyword": "한-이집트 외교장관 통화(12.30.) 결과",
+          "title": "한-이집트 외교장관 통화(12.30.) 결과",
+          "rawKeyword": "한-이집트 외교장관 통화(12.30.) 결과",
+          "description": "2026.12.30 공식 발표 · 임웅순 외교부 장관은 이집트측 요청에 따라 12.30.(수) 오후 바드르 압델라티(Badr Abdelatty) 이집트 외교·국제협력·재외국민부 장관과 취임 인사를 겸한 첫 전화 통화를 갖고, 한-이집트 관계 및 정상회담 후속조치, 최근 중동정세 등에 대해 논의하였다. 양 장관은 금년 한",
           "priority": 98,
           "source": "policy",
-          "officialUrl": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795907&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-30&endDate=2026-12-30&srchWord=&period=",
+          "officialUrl": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796107&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-30&endDate=2026-12-30&srchWord=&period=",
           "expansions": [
-            "소방안전관리자",
-            "한국소방안전원",
-            "소방시설관리사",
-            "소방안전24",
-            "소방공무원",
-            "소방 계급표",
-            "소방설비기사",
-            "소방갤"
+            "외교장관 후보",
+            "외교장관 교체",
+            "외교장관 공관",
+            "외교장관 영어로",
+            "외교장관 취임식 언제",
+            "프랑스 외교장관",
+            "결과 영어로",
+            "재수전쟁 결과"
           ],
-          "expansionSeed": "소방",
+          "expansionSeed": "외교장관",
           "insight": {
             "titles": {
-              "seo": "소방 안전 관리부터 시설 점검 보고까지 소방서 방문없이 이제 정부24에서 최신 이슈와 핵심 내용 정리",
-              "home": "소방 안전 관리부터 시설 점검 보고까지 소방서 방문없이 이제 정부24에서, 소방 안전 관리부터 시설 점검 보고까지 소방서 방문없이 이제 정부24에서 관련 확인할 점",
-              "topic": "소방 안전 관리부터 시설 점검 보고까지 소방서 방문없이 이제 정부24에서",
+              "seo": "한-이집트 외교장관 통화(12.30.) 결과 최신 이슈와 핵심 내용 정리",
+              "home": "한-이집트 외교장관 통화(12.30.) 결과, 한-이집트 외교장관 통화(12.30.) 결과 관련 확인할 점",
+              "topic": "한-이집트 외교장관 통화(12.30.) 결과",
               "topicGroup": "정책 실시간 검색어"
             },
             "facts": [
               {
-                "text": "2026.12.30 공식 발표 · 소방 안전 관리부터 시설 점검 보고까지소방서 방문없이, 이제 정부24에서 해결- 행안부·소방청 협업으로 소방민원센터 18종 연계, 소방민원 이용 편의 향상- 소방안전관리자 선임·착공신고 등 연간 13만여 건, 소방서 방문 없이 처리- 향후 '정부24 인공지능(AI) 국민비서' 활용하여 ",
+                "text": "2026.12.30 공식 발표 · 임웅순 외교부 장관은 이집트측 요청에 따라 12.30.(수) 오후 바드르 압델라티(Badr Abdelatty) 이집트 외교·국제협력·재외국민부 장관과 취임 인사를 겸한 첫 전화 통화를 갖고, 한-이집트 관계 및 정상회담 후속조치, 최근 중동정세 등에 대해 논의하였다. 양 장관은 금년 한",
                 "sourceIndex": 0
               }
             ],
             "links": [
               {
-                "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795907&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-30&endDate=2026-12-30&srchWord=&period=",
+                "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796107&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-30&endDate=2026-12-30&srchWord=&period=",
                 "press": "대한민국 정책브리핑"
               }
             ],
@@ -1590,49 +1606,49 @@
               "대한민국 정책브리핑"
             ],
             "headlines": [
-              "소방 안전 관리부터 시설 점검 보고까지 소방서 방문없이 이제 정부24에서"
+              "한-이집트 외교장관 통화(12.30.) 결과"
             ],
-            "extraction": "search-card",
-            "collectedAt": "2026-12-30T03:19:17.877Z"
+            "extraction": "playwright",
+            "collectedAt": "2026-12-30T11:09:00.420Z"
           }
         },
         {
           "id": "policy-4",
           "rank": 4,
-          "keyword": "2027년 노인 의료급여 수급권자 건강검진 확대로 건강보험 가입자와 동일",
-          "title": "2027년 노인 의료급여 수급권자 건강검진 확대로 건강보험 가입자와 동일",
-          "rawKeyword": "2027년 노인 의료급여 수급권자 건강검진 확대로 건강보험 가입자와 동일",
-          "description": "2026.12.30 공식 발표 · 2027년 노인 의료급여 수급권자 건강검진 확대로 건강보험 가입자와 동일 혜택- 1월 1일부터 66세 이상 의료급여 수급권자 누구나 건강검진 시, 흉부방사선·소변·혈액·혈압·구강검진 항목 추가 - 보건복지부(장관 정은경)는 2027년 1월 1일(금)부터 66세 이상 의료급여 수급권자에 ",
+          "keyword": "홍지선 장관 취임 100일 현장 행보 2027년은 국민이 변화를 체감하는",
+          "title": "홍지선 장관 취임 100일 현장 행보 2027년은 국민이 변화를 체감하는",
+          "rawKeyword": "홍지선 장관 취임 100일 현장 행보 2027년은 국민이 변화를 체감하는",
+          "description": "2026.12.30 공식 발표 · [장관동정] 홍지선 장관, 취임 100일 현장 행보… \"2027년은 국민이 변화를 체감하는 해로\" 관련 보도자료 내용입니다. 자세한 내용은 첨부파일을 참고하시기 바랍니다.",
           "priority": 97,
           "source": "policy",
-          "officialUrl": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795906&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-30&endDate=2026-12-30&srchWord=&period=",
+          "officialUrl": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796106&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-30&endDate=2026-12-30&srchWord=&period=",
           "expansions": [
-            "2027년 무슨해",
-            "2027년 띠",
-            "2027년 달력",
-            "2027년 최저시급",
-            "2027년 삼재띠",
-            "2027년 운세",
-            "2027년 해",
-            "2027년 공휴일"
+            "체감하는뜻",
+            "행안부장관",
+            "법무부장관",
+            "장관 연금",
+            "장관 뜻",
+            "국방부장관",
+            "행정안전부 장관",
+            "교육부장관"
           ],
-          "expansionSeed": "2027년",
+          "expansionSeed": "체감하",
           "insight": {
             "titles": {
-              "seo": "2027년 노인 의료급여 수급권자 건강검진 확대로 건강보험 가입자와 동일 최신 이슈와 핵심 내용 정리",
-              "home": "2027년 노인 의료급여 수급권자 건강검진 확대로 건강보험 가입자와 동일, 2027년 노인 의료급여 수급권자 건강검진 확대로 건강보험 가입자와 동일 관련 확인할 점",
-              "topic": "2027년 노인 의료급여 수급권자 건강검진 확대로 건강보험 가입자와 동일",
+              "seo": "홍지선 장관 취임 100일 현장 행보 2027년은 국민이 변화를 체감하는 최신 이슈와 핵심 내용 정리",
+              "home": "홍지선 장관 취임 100일 현장 행보 2027년은 국민이 변화를 체감하는, 홍지선 장관 취임 100일 현장 행보 2027년은 국민이 변화를 체감하는 관련 확인할 점",
+              "topic": "홍지선 장관 취임 100일 현장 행보 2027년은 국민이 변화를 체감하는",
               "topicGroup": "정책 실시간 검색어"
             },
             "facts": [
               {
-                "text": "2026.12.30 공식 발표 · 2027년 노인 의료급여 수급권자 건강검진 확대로 건강보험 가입자와 동일 혜택- 1월 1일부터 66세 이상 의료급여 수급권자 누구나 건강검진 시, 흉부방사선·소변·혈액·혈압·구강검진 항목 추가 - 보건복지부(장관 정은경)는 2027년 1월 1일(금)부터 66세 이상 의료급여 수급권자에 ",
+                "text": "2026.12.30 공식 발표 · [장관동정] 홍지선 장관, 취임 100일 현장 행보… \"2027년은 국민이 변화를 체감하는 해로\" 관련 보도자료 내용입니다. 자세한 내용은 첨부파일을 참고하시기 바랍니다.",
                 "sourceIndex": 0
               }
             ],
             "links": [
               {
-                "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795906&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-30&endDate=2026-12-30&srchWord=&period=",
+                "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796106&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-30&endDate=2026-12-30&srchWord=&period=",
                 "press": "대한민국 정책브리핑"
               }
             ],
@@ -1641,49 +1657,49 @@
               "대한민국 정책브리핑"
             ],
             "headlines": [
-              "2027년 노인 의료급여 수급권자 건강검진 확대로 건강보험 가입자와 동일"
+              "홍지선 장관 취임 100일 현장 행보 2027년은 국민이 변화를 체감하는"
             ],
-            "extraction": "search-card",
-            "collectedAt": "2026-12-30T03:19:17.877Z"
+            "extraction": "playwright",
+            "collectedAt": "2026-12-30T11:09:00.420Z"
           }
         },
         {
           "id": "policy-5",
           "rank": 5,
-          "keyword": "받아 쓰던 지구 자전 정보 이제 직접 만든다",
-          "title": "받아 쓰던 지구 자전 정보 이제 직접 만든다",
-          "rawKeyword": "받아 쓰던 지구 자전 정보 이제 직접 만든다",
-          "description": "2026.12.30 공식 발표 · 받아 쓰던 지구 자전 정보, 이제 직접 만든다 관련 보도자료 내용입니다. 자세한 내용은 첨부파일을 참고하시기 바랍니다.",
+          "keyword": "연계정보 안전조치 의무 위반 ㈜티빙에 과태료 부과",
+          "title": "연계정보 안전조치 의무 위반 ㈜티빙에 과태료 부과",
+          "rawKeyword": "연계정보 안전조치 의무 위반 ㈜티빙에 과태료 부과",
+          "description": "2026.12.30 공식 발표 · '연계정보 안전조치 의무 위반' ㈜티빙에 과태료 부과- 내부규정&middot;대응계획 미수립 등 안전조치 의무 미준수…\"이용자 보호 강화 방침\" - 방송미디어통신위원회(위원장 김종철)는 30일 전체회의를 개최하고 「정보통신망 이용촉진 및 정보보호 등에 관한 법률」 제23조의6 제2항에 ",
           "priority": 96,
           "source": "policy",
-          "officialUrl": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795905&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-30&endDate=2026-12-30&srchWord=&period=",
+          "officialUrl": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796104&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-30&endDate=2026-12-30&srchWord=&period=",
           "expansions": [
-            "받아들이다",
-            "받아쓰기",
-            "1학년 받아쓰기",
-            "받아드리다",
-            "받아들여",
-            "받아드려",
-            "새해 복 많이 받아",
-            "직접 뜻"
+            "연계정보 ci",
+            "연계정보(CI)",
+            "연계정보 ci뜻",
+            "연계정보 암호화",
+            "연계정보 ci해결방법",
+            "CI 연계정보 정의",
+            "부과 뜻",
+            "네이버웹툰 안전조치"
           ],
-          "expansionSeed": "받아",
+          "expansionSeed": "연계정보",
           "insight": {
             "titles": {
-              "seo": "받아 쓰던 지구 자전 정보 이제 직접 만든다 최신 이슈와 핵심 내용 정리",
-              "home": "받아 쓰던 지구 자전 정보 이제 직접 만든다, 받아 쓰던 지구 자전 정보 이제 직접 만든다 관련 확인할 점",
-              "topic": "받아 쓰던 지구 자전 정보 이제 직접 만든다",
+              "seo": "연계정보 안전조치 의무 위반 ㈜티빙에 과태료 부과 최신 이슈와 핵심 내용 정리",
+              "home": "연계정보 안전조치 의무 위반 ㈜티빙에 과태료 부과, 연계정보 안전조치 의무 위반 ㈜티빙에 과태료 부과 관련 확인할 점",
+              "topic": "연계정보 안전조치 의무 위반 ㈜티빙에 과태료 부과",
               "topicGroup": "정책 실시간 검색어"
             },
             "facts": [
               {
-                "text": "2026.12.30 공식 발표 · 받아 쓰던 지구 자전 정보, 이제 직접 만든다 관련 보도자료 내용입니다. 자세한 내용은 첨부파일을 참고하시기 바랍니다.",
+                "text": "2026.12.30 공식 발표 · '연계정보 안전조치 의무 위반' ㈜티빙에 과태료 부과- 내부규정&middot;대응계획 미수립 등 안전조치 의무 미준수…\"이용자 보호 강화 방침\" - 방송미디어통신위원회(위원장 김종철)는 30일 전체회의를 개최하고 「정보통신망 이용촉진 및 정보보호 등에 관한 법률」 제23조의6 제2항에 ",
                 "sourceIndex": 0
               }
             ],
             "links": [
               {
-                "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795905&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-30&endDate=2026-12-30&srchWord=&period=",
+                "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796104&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-30&endDate=2026-12-30&srchWord=&period=",
                 "press": "대한민국 정책브리핑"
               }
             ],
@@ -1692,49 +1708,49 @@
               "대한민국 정책브리핑"
             ],
             "headlines": [
-              "받아 쓰던 지구 자전 정보 이제 직접 만든다"
+              "연계정보 안전조치 의무 위반 ㈜티빙에 과태료 부과"
             ],
-            "extraction": "search-card",
-            "collectedAt": "2026-12-30T03:19:17.877Z"
+            "extraction": "playwright",
+            "collectedAt": "2026-12-30T11:09:00.420Z"
           }
         },
         {
           "id": "policy-6",
           "rank": 6,
-          "keyword": "인공지능 전문가 등 민간경력자 206명 합격",
-          "title": "인공지능 전문가 등 민간경력자 206명 합격",
-          "rawKeyword": "인공지능 전문가 등 민간경력자 206명 합격",
-          "description": "2026.12.29 공식 발표 · 인공지능, 산업안전 보건관리 등 다양한 현장경험과 전문성을 갖춘 인재를 선발하는 국가공무원 민간경력자 일괄채용시험에 206명이 최종 합격했다. 인사혁신처(처장 최동석)는 '2026년도 국가공무원 5·7급 민간경력자 일괄채용시험' 합격자 206명을 국가공무원채용시스템(gongmuwon.g",
+          "keyword": "2026년 제62차 위원회 결과",
+          "title": "2026년 제62차 위원회 결과",
+          "rawKeyword": "2026년 제62차 위원회 결과",
+          "description": "2026.12.30 공식 발표 · 2026년 제62차 위원회 결과[의결 안건]가. 연계정보 안전조치 위반사업자에 대한 행정처분에 관한 건 o (주)티빙은 연계정보가 유출되지 않도록 안전조치 의무사항을 이행해야 함에도 이를 이행하지 않은 것이 확인돼 과태료 부과 및 시정조치를 의결했습니다. o 방미통위는 연계정보 유출로 ",
           "priority": 95,
           "source": "policy",
-          "officialUrl": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795873&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-30&endDate=2026-12-30&srchWord=&period=",
+          "officialUrl": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796102&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-30&endDate=2026-12-30&srchWord=&period=",
           "expansions": [
-            "인공지능 뜻",
-            "인공지능 수학",
-            "인공지능학과",
-            "인공지능 ai",
-            "서울로봇인공지능관",
-            "광운인공지능고",
-            "연세대 인공지능학과",
-            "서울인공지능고"
+            "2026년 띠",
+            "2026년 무슨해",
+            "2026년 삼재띠",
+            "2026년 최저시급",
+            "2026년 달력",
+            "2026년 해",
+            "2026년 동지 날짜",
+            "2026년 병오년"
           ],
-          "expansionSeed": "인공지능",
+          "expansionSeed": "2026년",
           "insight": {
             "titles": {
-              "seo": "인공지능 전문가 등 민간경력자 206명 합격 최신 이슈와 핵심 내용 정리",
-              "home": "인공지능 전문가 등 민간경력자 206명 합격, 인공지능 전문가 등 민간경력자 206명 합격 관련 확인할 점",
-              "topic": "인공지능 전문가 등 민간경력자 206명 합격",
+              "seo": "2026년 제62차 위원회 결과 최신 이슈와 핵심 내용 정리",
+              "home": "2026년 제62차 위원회 결과, 2026년 제62차 위원회 결과 관련 확인할 점",
+              "topic": "2026년 제62차 위원회 결과",
               "topicGroup": "정책 실시간 검색어"
             },
             "facts": [
               {
-                "text": "2026.12.29 공식 발표 · 인공지능, 산업안전 보건관리 등 다양한 현장경험과 전문성을 갖춘 인재를 선발하는 국가공무원 민간경력자 일괄채용시험에 206명이 최종 합격했다. 인사혁신처(처장 최동석)는 '2026년도 국가공무원 5·7급 민간경력자 일괄채용시험' 합격자 206명을 국가공무원채용시스템(gongmuwon.g",
+                "text": "2026.12.30 공식 발표 · 2026년 제62차 위원회 결과[의결 안건]가. 연계정보 안전조치 위반사업자에 대한 행정처분에 관한 건 o (주)티빙은 연계정보가 유출되지 않도록 안전조치 의무사항을 이행해야 함에도 이를 이행하지 않은 것이 확인돼 과태료 부과 및 시정조치를 의결했습니다. o 방미통위는 연계정보 유출로 ",
                 "sourceIndex": 0
               }
             ],
             "links": [
               {
-                "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795873&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-30&endDate=2026-12-30&srchWord=&period=",
+                "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796102&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-30&endDate=2026-12-30&srchWord=&period=",
                 "press": "대한민국 정책브리핑"
               }
             ],
@@ -1743,49 +1759,49 @@
               "대한민국 정책브리핑"
             ],
             "headlines": [
-              "인공지능 전문가 등 민간경력자 206명 합격"
+              "2026년 제62차 위원회 결과"
             ],
-            "extraction": "search-card",
-            "collectedAt": "2026-12-30T03:19:17.877Z"
+            "extraction": "playwright",
+            "collectedAt": "2026-12-30T11:09:00.420Z"
           }
         },
         {
           "id": "policy-7",
           "rank": 7,
-          "keyword": "새만금 제2산단 인허가 절차 본격화",
-          "title": "새만금 제2산단 인허가 절차 본격화",
-          "rawKeyword": "새만금 제2산단 인허가 절차 본격화",
-          "description": "2026.12.29 공식 발표 · □ 새만금개발청(청장 문성요, 이하 '새만금청')과 새만금개발공사(사장 나경균, 이하 '새만금공사')는 12월 29일 새만금 제2산업단지 통합개발계획 승인 신청을 계기로 인허가 절차를 본격 추진한다고 밝혔다. ㅇ새만금공사는 지난해 3월 새만금 제2산단에 대한 사업시행자로 지정된 이후 산",
+          "keyword": "법무부 출입국&middot;이민행정 홈페이지 재구축 추진",
+          "title": "법무부 출입국&middot;이민행정 홈페이지 재구축 추진",
+          "rawKeyword": "법무부 출입국&middot;이민행정 홈페이지 재구축 추진",
+          "description": "2026.12.30 공식 발표 · 법무부, 출입국·이민행정 홈페이지 재구축 추진- 보안을 최우선으로 설계, 이용자 편의와 행정 효율화도 함께 달성 법무부(장관 이용철)는 최근 출입국·이민행정 홈페이지에 대한 사이버 공격으로 개인정보 유출이 발생함에 따라, 유사 사고의 재발을 방지하고 국민과 관광객기업인 등 외국인이 안",
           "priority": 94,
           "source": "policy",
-          "officialUrl": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795871&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-30&endDate=2026-12-30&srchWord=&period=",
+          "officialUrl": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796101&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-30&endDate=2026-12-30&srchWord=&period=",
           "expansions": [
-            "새만금방조제",
-            "군산 새만금",
-            "새만금 현대차",
-            "새만금개발공사",
-            "국립새만금수목원",
-            "새만금 뜻",
-            "새만금콜",
-            "군산새만금마라톤"
+            "법무부 홈페이지",
+            "법무부온라인민원",
+            "법무부장관",
+            "법무부 접견예약",
+            "법무부 교정본부",
+            "법무부 채용",
+            "법무부 이전",
+            "온라인법무부"
           ],
-          "expansionSeed": "새만금",
+          "expansionSeed": "법무부",
           "insight": {
             "titles": {
-              "seo": "새만금 제2산단 인허가 절차 본격화 최신 이슈와 핵심 내용 정리",
-              "home": "새만금 제2산단 인허가 절차 본격화, 새만금 제2산단 인허가 절차 본격화 관련 확인할 점",
-              "topic": "새만금 제2산단 인허가 절차 본격화",
+              "seo": "법무부 출입국&middot;이민행정 홈페이지 재구축 추진 최신 이슈와 핵심 내용 정리",
+              "home": "법무부 출입국&middot;이민행정 홈페이지 재구축 추진, 법무부 출입국&middot;이민행정 홈페이지 재구축 추진 관련 확인할 점",
+              "topic": "법무부 출입국&middot;이민행정 홈페이지 재구축 추진",
               "topicGroup": "정책 실시간 검색어"
             },
             "facts": [
               {
-                "text": "2026.12.29 공식 발표 · □ 새만금개발청(청장 문성요, 이하 '새만금청')과 새만금개발공사(사장 나경균, 이하 '새만금공사')는 12월 29일 새만금 제2산업단지 통합개발계획 승인 신청을 계기로 인허가 절차를 본격 추진한다고 밝혔다. ㅇ새만금공사는 지난해 3월 새만금 제2산단에 대한 사업시행자로 지정된 이후 산",
+                "text": "2026.12.30 공식 발표 · 법무부, 출입국·이민행정 홈페이지 재구축 추진- 보안을 최우선으로 설계, 이용자 편의와 행정 효율화도 함께 달성 법무부(장관 이용철)는 최근 출입국·이민행정 홈페이지에 대한 사이버 공격으로 개인정보 유출이 발생함에 따라, 유사 사고의 재발을 방지하고 국민과 관광객기업인 등 외국인이 안",
                 "sourceIndex": 0
               }
             ],
             "links": [
               {
-                "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795871&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-30&endDate=2026-12-30&srchWord=&period=",
+                "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796101&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-30&endDate=2026-12-30&srchWord=&period=",
                 "press": "대한민국 정책브리핑"
               }
             ],
@@ -1794,49 +1810,49 @@
               "대한민국 정책브리핑"
             ],
             "headlines": [
-              "새만금 제2산단 인허가 절차 본격화"
+              "법무부 출입국&middot;이민행정 홈페이지 재구축 추진"
             ],
             "extraction": "search-card",
-            "collectedAt": "2026-12-30T03:19:17.877Z"
+            "collectedAt": "2026-12-30T11:09:00.420Z"
           }
         },
         {
           "id": "policy-8",
           "rank": 8,
-          "keyword": "농촌창업 네트워크 성과공유회 개최 네트워크 출범 후 9개월 동안의 결실",
-          "title": "농촌창업 네트워크 성과공유회 개최 네트워크 출범 후 9개월 동안의 결실",
-          "rawKeyword": "농촌창업 네트워크 성과공유회 개최 네트워크 출범 후 9개월 동안의 결실",
-          "description": "2026.12.29 공식 발표 · &nbsp;&nbsp;농림축산식품부(장관 송미령, 이하 '농식품부')는 12월 29일 서울 과학기술컨벤션센터에서「2026년 농촌창업 네트워크 성과공유회」를 개최한다고 밝혔다.&nbsp;&nbsp;&nbsp;농식품부는 지난 3월 18일 농촌 창업가들이 서로 소통하고 정보를 나누며, 자발적",
+          "keyword": "27년 고용허가제 외국인력 7.5만명 도입",
+          "title": "27년 고용허가제 외국인력 7.5만명 도입",
+          "rawKeyword": "27년 고용허가제 외국인력 7.5만명 도입",
+          "description": "2026.12.30 공식 발표 · - 외국인력정책위원회, 2027년 외국인력(E-9) 도입·운용 계획안 의결 -- 석재채취업에도 외국인 고용 허용 -정부는 12.30.(수) 외국인력정책위원회(위원장: 임기근 국무조정실장)를 개최하고, 내년도 고용허가제(체류자격 E-9) 외국인력 쿼터 등 2027년 외국인력(E-9) 도입",
           "priority": 93,
           "source": "policy",
-          "officialUrl": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795870&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-30&endDate=2026-12-30&srchWord=&period=",
+          "officialUrl": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796100&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-30&endDate=2026-12-30&srchWord=&period=",
           "expansions": [
-            "네트워크 관리사 2급",
-            "네트워크 뜻",
-            "카툰네트워크",
-            "샌드박스 네트워크",
-            "픽셀네트워크",
-            "카툰네트워크 편성표",
-            "비글구조네트워크",
-            "네트워크연결"
+            "27년 띠",
+            "27년 무슨해",
+            "27년 달력",
+            "27년 최저시급",
+            "27년 삼재띠",
+            "27년 설날",
+            "27년도 띠",
+            "27년 1월 달력"
           ],
-          "expansionSeed": "농촌창업",
+          "expansionSeed": "27년",
           "insight": {
             "titles": {
-              "seo": "농촌창업 네트워크 성과공유회 개최 네트워크 출범 후 9개월 동안의 결실 최신 이슈와 핵심 내용 정리",
-              "home": "농촌창업 네트워크 성과공유회 개최 네트워크 출범 후 9개월 동안의 결실, 농촌창업 네트워크 성과공유회 개최 네트워크 출범 후 9개월 동안의 결실 관련 확인할 점",
-              "topic": "농촌창업 네트워크 성과공유회 개최 네트워크 출범 후 9개월 동안의 결실",
+              "seo": "27년 고용허가제 외국인력 7.5만명 도입 최신 이슈와 핵심 내용 정리",
+              "home": "27년 고용허가제 외국인력 7.5만명 도입, 27년 고용허가제 외국인력 7.5만명 도입 관련 확인할 점",
+              "topic": "27년 고용허가제 외국인력 7.5만명 도입",
               "topicGroup": "정책 실시간 검색어"
             },
             "facts": [
               {
-                "text": "2026.12.29 공식 발표 · &nbsp;&nbsp;농림축산식품부(장관 송미령, 이하 '농식품부')는 12월 29일 서울 과학기술컨벤션센터에서「2026년 농촌창업 네트워크 성과공유회」를 개최한다고 밝혔다.&nbsp;&nbsp;&nbsp;농식품부는 지난 3월 18일 농촌 창업가들이 서로 소통하고 정보를 나누며, 자발적",
+                "text": "2026.12.30 공식 발표 · - 외국인력정책위원회, 2027년 외국인력(E-9) 도입·운용 계획안 의결 -- 석재채취업에도 외국인 고용 허용 -정부는 12.30.(수) 외국인력정책위원회(위원장: 임기근 국무조정실장)를 개최하고, 내년도 고용허가제(체류자격 E-9) 외국인력 쿼터 등 2027년 외국인력(E-9) 도입",
                 "sourceIndex": 0
               }
             ],
             "links": [
               {
-                "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795870&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-30&endDate=2026-12-30&srchWord=&period=",
+                "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796100&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-30&endDate=2026-12-30&srchWord=&period=",
                 "press": "대한민국 정책브리핑"
               }
             ],
@@ -1845,49 +1861,49 @@
               "대한민국 정책브리핑"
             ],
             "headlines": [
-              "농촌창업 네트워크 성과공유회 개최 네트워크 출범 후 9개월 동안의 결실"
+              "27년 고용허가제 외국인력 7.5만명 도입"
             ],
-            "extraction": "search-card",
-            "collectedAt": "2026-12-30T03:19:17.877Z"
+            "extraction": "playwright",
+            "collectedAt": "2026-12-30T11:09:00.420Z"
           }
         },
         {
           "id": "policy-9",
           "rank": 9,
-          "keyword": "산림청 서천 지진 발생지역 926개소 전수점검 완료&middot;&mid",
-          "title": "산림청 서천 지진 발생지역 926개소 전수점검 완료&middot;&mid",
-          "rawKeyword": "산림청 서천 지진 발생지역 926개소 전수점검 완료&middot;&mid",
-          "description": "2026.12.29 공식 발표 · 산림청, 서천 지진 발생지역 926개소 전수점검 완료···\"이상 없음\" 확인- 균열·지표면 변위·계측시설 이상 등 특이사항 미확인 - 산림청(청장 박은식)은 지난 22일 발생한 충청남도 서천군 지진에 따른 산사태 등 2차 산림재난을 예방하기 위해 진앙지 반경 30km 이내 산사태취약지역",
+          "keyword": "종합병원&middot;의원 심층진료 중환자실 재활치료 등 환자에게 필요한",
+          "title": "종합병원&middot;의원 심층진료 중환자실 재활치료 등 환자에게 필요한",
+          "rawKeyword": "종합병원&middot;의원 심층진료 중환자실 재활치료 등 환자에게 필요한",
+          "description": "2026.12.30 공식 발표 · 종합병원·의원 심층진료, 중환자실 재활치료 등 환자에게 필요한 의료서비스 강화 추진- 충분히 듣고 설명하는 심층진료, 종합병원·의원까지 확대 -- 중환자실 치료 환자에 대한 재활치료 시범사업 추진 -- 한의사의 어르신 건강관리 시범사업 추진 -- 간병 부담 덜도록 간호간병통합서비스 확대",
           "priority": 92,
           "source": "policy",
-          "officialUrl": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795869&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-30&endDate=2026-12-30&srchWord=&period=",
+          "officialUrl": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796098&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-30&endDate=2026-12-30&srchWord=&period=",
           "expansions": [
-            "서천 지진",
-            "충남 서천 지진",
-            "산림청 채용",
-            "산림청 공무원",
-            "산림청 100대명산",
-            "산림청장",
-            "산림청 산불진화대",
-            "남부지방산림청"
+            "심층진료비",
+            "심층진료 뜻",
+            "심층진료수가비용",
+            "심층진료 비용",
+            "심층진료 비용급여",
+            "심층진료만족도",
+            "심층진료 몇분",
+            "수학이 필요한 순간"
           ],
-          "expansionSeed": "산림청",
+          "expansionSeed": "심층진료",
           "insight": {
             "titles": {
-              "seo": "산림청 서천 지진 발생지역 926개소 전수점검 완료&middot;&mid 최신 이슈와 핵심 내용 정리",
-              "home": "산림청 서천 지진 발생지역 926개소 전수점검 완료&middot;&mid, 산림청 서천 지진 발생지역 926개소 전수점검 완료&middot;&mid 관련 확인할 점",
-              "topic": "산림청 서천 지진 발생지역 926개소 전수점검 완료&middot;&mid",
+              "seo": "종합병원&middot;의원 심층진료 중환자실 재활치료 등 환자에게 필요한 최신 이슈와 핵심 내용 정리",
+              "home": "종합병원&middot;의원 심층진료 중환자실 재활치료 등 환자에게 필요한, 종합병원&middot;의원 심층진료 중환자실 재활치료 등 환자에게 필요한 관련 확인할 점",
+              "topic": "종합병원&middot;의원 심층진료 중환자실 재활치료 등 환자에게 필요한",
               "topicGroup": "정책 실시간 검색어"
             },
             "facts": [
               {
-                "text": "2026.12.29 공식 발표 · 산림청, 서천 지진 발생지역 926개소 전수점검 완료···\"이상 없음\" 확인- 균열·지표면 변위·계측시설 이상 등 특이사항 미확인 - 산림청(청장 박은식)은 지난 22일 발생한 충청남도 서천군 지진에 따른 산사태 등 2차 산림재난을 예방하기 위해 진앙지 반경 30km 이내 산사태취약지역",
+                "text": "2026.12.30 공식 발표 · 종합병원·의원 심층진료, 중환자실 재활치료 등 환자에게 필요한 의료서비스 강화 추진- 충분히 듣고 설명하는 심층진료, 종합병원·의원까지 확대 -- 중환자실 치료 환자에 대한 재활치료 시범사업 추진 -- 한의사의 어르신 건강관리 시범사업 추진 -- 간병 부담 덜도록 간호간병통합서비스 확대",
                 "sourceIndex": 0
               }
             ],
             "links": [
               {
-                "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795869&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-30&endDate=2026-12-30&srchWord=&period=",
+                "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796098&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-30&endDate=2026-12-30&srchWord=&period=",
                 "press": "대한민국 정책브리핑"
               }
             ],
@@ -1896,49 +1912,49 @@
               "대한민국 정책브리핑"
             ],
             "headlines": [
-              "산림청 서천 지진 발생지역 926개소 전수점검 완료&middot;&mid"
+              "종합병원&middot;의원 심층진료 중환자실 재활치료 등 환자에게 필요한"
             ],
-            "extraction": "search-card",
-            "collectedAt": "2026-12-30T03:19:17.877Z"
+            "extraction": "playwright",
+            "collectedAt": "2026-12-30T11:09:00.420Z"
           }
         },
         {
           "id": "policy-10",
           "rank": 10,
-          "keyword": "12&middot;29 여객기참사 중간보고서 공개",
-          "title": "12&middot;29 여객기참사 중간보고서 공개",
-          "rawKeyword": "12&middot;29 여객기참사 중간보고서 공개",
-          "description": "2026.12.29 공식 발표 · 12.29 여객기참사 중간보고서 공개- 둔덕·조류 등 연구용역 결과와 사고 원인 분석은 최종보고서에 반영 예정□ 항공·철도사고조사위원회(이하 '위원회')는 2024년 12월 29일 무안국제공항에서 발생한 제주항공 2216편 사고와 관련하여, 사고조사 진행 상황과 조사 과정에서 제기된 안",
+          "keyword": "여름철 재난과 추석 연휴에도국민 곁을 지킨 유공자 포상",
+          "title": "여름철 재난과 추석 연휴에도국민 곁을 지킨 유공자 포상",
+          "rawKeyword": "여름철 재난과 추석 연휴에도국민 곁을 지킨 유공자 포상",
+          "description": "2026.12.30 공식 발표 · - 재난안전관리본부장, 풍수해 인명피해 96% 감소, 재해복구사업 준공률 10년 내 최고(93.7%) 등 성과 낸 유공자 격려- 재난대응 유공자 등 355점 포상, 우수 지방정부에 특교세 50억 원 지원 행정안전부(장관 한준호)는 12월 30일(수) 15시, 정부서울청사 별관 대강당에서",
           "priority": 91,
           "source": "policy",
-          "officialUrl": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795867&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-30&endDate=2026-12-30&srchWord=&period=",
+          "officialUrl": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796096&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-30&endDate=2026-12-30&srchWord=&period=",
           "expansions": [
-            "여객기참사 2주기",
-            "1229 여객기 참사",
-            "제주항공 여객기 참사",
-            "12.29 여객기 참사",
-            "무안 여객기 참사",
-            "여객기 참사 추모",
-            "여객기 참사 유가족",
-            "여객기 참사 1주기"
+            "여름철새",
+            "여름철 대삼각형",
+            "여름철 별자리",
+            "여름철 공기압",
+            "여름철 실내온도",
+            "여름철 습도",
+            "여름철 과일",
+            "여름철 적정온도"
           ],
-          "expansionSeed": "여객기참사",
+          "expansionSeed": "여름철",
           "insight": {
             "titles": {
-              "seo": "12&middot;29 여객기참사 중간보고서 공개 최신 이슈와 핵심 내용 정리",
-              "home": "12&middot;29 여객기참사 중간보고서 공개, 12&middot;29 여객기참사 중간보고서 공개 관련 확인할 점",
-              "topic": "12&middot;29 여객기참사 중간보고서 공개",
+              "seo": "여름철 재난과 추석 연휴에도국민 곁을 지킨 유공자 포상 최신 이슈와 핵심 내용 정리",
+              "home": "여름철 재난과 추석 연휴에도국민 곁을 지킨 유공자 포상, 여름철 재난과 추석 연휴에도국민 곁을 지킨 유공자 포상 관련 확인할 점",
+              "topic": "여름철 재난과 추석 연휴에도국민 곁을 지킨 유공자 포상",
               "topicGroup": "정책 실시간 검색어"
             },
             "facts": [
               {
-                "text": "2026.12.29 공식 발표 · 12.29 여객기참사 중간보고서 공개- 둔덕·조류 등 연구용역 결과와 사고 원인 분석은 최종보고서에 반영 예정□ 항공·철도사고조사위원회(이하 '위원회')는 2024년 12월 29일 무안국제공항에서 발생한 제주항공 2216편 사고와 관련하여, 사고조사 진행 상황과 조사 과정에서 제기된 안",
+                "text": "2026.12.30 공식 발표 · - 재난안전관리본부장, 풍수해 인명피해 96% 감소, 재해복구사업 준공률 10년 내 최고(93.7%) 등 성과 낸 유공자 격려- 재난대응 유공자 등 355점 포상, 우수 지방정부에 특교세 50억 원 지원 행정안전부(장관 한준호)는 12월 30일(수) 15시, 정부서울청사 별관 대강당에서",
                 "sourceIndex": 0
               }
             ],
             "links": [
               {
-                "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795867&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-30&endDate=2026-12-30&srchWord=&period=",
+                "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796096&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-30&endDate=2026-12-30&srchWord=&period=",
                 "press": "대한민국 정책브리핑"
               }
             ],
@@ -1947,10 +1963,10 @@
               "대한민국 정책브리핑"
             ],
             "headlines": [
-              "12&middot;29 여객기참사 중간보고서 공개"
+              "여름철 재난과 추석 연휴에도국민 곁을 지킨 유공자 포상"
             ],
-            "extraction": "search-card",
-            "collectedAt": "2026-12-30T03:19:17.877Z"
+            "extraction": "playwright",
+            "collectedAt": "2026-12-30T11:09:00.420Z"
           }
         }
       ]
@@ -1962,585 +1978,585 @@
         {
           "id": "issue-1",
           "rank": 1,
-          "keyword": "김민이 오마주한 최민수의 '묵언 수상소감'..똑같네, 그런데 실제 시상식 아니었다",
-          "title": "김민이 오마주한 최민수의 '묵언 수상소감'..똑같네, 그런데 실제 시상식 아니었다",
-          "rawKeyword": "김민이 오마주한 최민수의 '묵언 수상소감'..똑같네, 그런데 실제 시상식 아니었다",
-          "description": "스타뉴스 최신 기사 · 김민이 오마주한 최민수의 '묵언 수상소감'..똑같네, 그런데 실제 시상식 아니었다",
+          "keyword": "'51만 구독' 원민커플, 활동 멈춘다..\"잠시 쉬어가야 할때\"",
+          "title": "'51만 구독' 원민커플, 활동 멈춘다..\"잠시 쉬어가야 할때\"",
+          "rawKeyword": "'51만 구독' 원민커플, 활동 멈춘다..\"잠시 쉬어가야 할때\"",
+          "description": "스타뉴스 최신 기사 · '51만 구독' 원민커플, 활동 멈춘다..\"잠시 쉬어가야 할때\"",
           "priority": 100,
           "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/star/2026/12/30/2026123011070564371",
+          "officialUrl": "https://www.starnewskorea.com/star/2026/12/30/2026123019553798422",
           "sourceLabel": "스타뉴스",
           "expansions": [
-            "2026 시상식",
-            "연말 시상식",
-            "시상식 일정",
-            "2026 연말시상식",
-            "핑계고 시상식",
-            "숲 시상식",
-            "tvn 시상식",
-            "뜬뜬 시상식"
+            "51만엔",
+            "51만동",
+            "파카 51 만년필",
+            "51만달러",
+            "51만 루피아",
+            "51만 제곱미터",
+            "51만동 얼마",
+            "51만엔 한국돈"
           ],
-          "expansionSeed": "최민수",
-          "ago": "6분 전",
-          "agoMinutes": 6,
-          "publishedLabel": "2026-12-30T03:11:17.000Z",
-          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026123011070564371_1.jpg",
+          "expansionSeed": "51만",
+          "ago": "4분 전",
+          "agoMinutes": 4,
+          "publishedLabel": "2026-12-30T11:02:54.000Z",
+          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026123019553798422_1.jpg",
           "insight": {
             "titles": {
-              "seo": "김민이 오마주한 최민수의 '묵언 수상소감'..똑같네, 그런데 실제 시상식 아니었다 최신 이슈와 핵심 내용 정리",
-              "home": "김민이 오마주한 최민수의 '묵언 수상소감'..똑같네, 그런데 실제 시상식 아니었다, 김민이 오마주한 최민수의 '묵언 수상소감'..똑같네, 그런데 실제 시상식 아니었다 관련 확인할 점",
-              "topic": "김민이 오마주한 최민수의 '묵언 수상소감'..똑같네, 그런데 실제 시상식 아니었다",
+              "seo": "'51만 구독' 원민커플, 활동 멈춘다..\"잠시 쉬어가야 할때\" 최신 이슈와 핵심 내용 정리",
+              "home": "'51만 구독' 원민커플, 활동 멈춘다..\"잠시 쉬어가야 할때\", '51만 구독' 원민커플, 활동 멈춘다..\"잠시 쉬어가야 할때\" 관련 확인할 점",
+              "topic": "'51만 구독' 원민커플, 활동 멈춘다..\"잠시 쉬어가야 할때\"",
               "topicGroup": "이슈 실시간 검색어"
             },
             "facts": [
               {
-                "text": "스타뉴스 최신 기사 · 김민이 오마주한 최민수의 '묵언 수상소감'..똑같네, 그런데 실제 시상식 아니었다",
+                "text": "스타뉴스 최신 기사 · '51만 구독' 원민커플, 활동 멈춘다..\"잠시 쉬어가야 할때\"",
                 "sourceIndex": 0
               }
             ],
             "links": [
               {
-                "url": "https://www.starnewskorea.com/star/2026/12/30/2026123011070564371",
+                "url": "https://www.starnewskorea.com/star/2026/12/30/2026123019553798422",
                 "press": "스타뉴스"
               }
             ],
             "images": [
-              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026123011070564371_1.jpg"
+              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026123019553798422_1.jpg"
             ],
             "press": [
               "스타뉴스"
             ],
             "headlines": [
-              "김민이 오마주한 최민수의 '묵언 수상소감'..똑같네, 그런데 실제 시상식 아니었다"
+              "'51만 구독' 원민커플, 활동 멈춘다..\"잠시 쉬어가야 할때\""
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-30T03:19:17.877Z"
+            "collectedAt": "2026-12-30T11:09:00.420Z"
           }
         },
         {
           "id": "issue-2",
           "rank": 2,
-          "keyword": "'성매매 벌금형' 지나 \"꺼져 줄게 잘 살아\"..16년 만에 다시 불러본 데뷔곡",
-          "title": "'성매매 벌금형' 지나 \"꺼져 줄게 잘 살아\"..16년 만에 다시 불러본 데뷔곡",
-          "rawKeyword": "'성매매 벌금형' 지나 \"꺼져 줄게 잘 살아\"..16년 만에 다시 불러본 데뷔곡",
-          "description": "스타뉴스 최신 기사 · '성매매 벌금형' 지나 \"꺼져 줄게 잘 살아\"..16년 만에 다시 불러본 데뷔곡",
+          "keyword": "'송종국과 이혼' 박연수, 홀로 키운 지아·지욱 이렇게 컸다..행복한 일상",
+          "title": "'송종국과 이혼' 박연수, 홀로 키운 지아·지욱 이렇게 컸다..행복한 일상",
+          "rawKeyword": "'송종국과 이혼' 박연수, 홀로 키운 지아·지욱 이렇게 컸다..행복한 일상",
+          "description": "스타뉴스 최신 기사 · '송종국과 이혼' 박연수, 홀로 키운 지아·지욱 이렇게 컸다..행복한 일상",
           "priority": 99,
           "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/star/2026/12/30/2026123011405876090",
+          "officialUrl": "https://www.starnewskorea.com/star/2026/12/30/2026123019325826027",
           "sourceLabel": "스타뉴스",
           "expansions": [
-            "빅뱅 데뷔곡",
-            "아이유 데뷔곡",
-            "트와이스 데뷔곡",
-            "리센느 데뷔곡",
-            "샤이니 데뷔곡",
-            "에스파 데뷔곡",
-            "아일릿 데뷔곡",
-            "성시경 데뷔곡"
+            "왜이렇게",
+            "재난 대비 이렇게!",
+            "이렇게나",
+            "이렇게 좋은날",
+            "벌써 이렇게",
+            "이렇게나마",
+            "내가 이렇게 아픈데",
+            "이렇게까지"
           ],
-          "expansionSeed": "성매매",
-          "ago": "19분 전",
-          "agoMinutes": 19,
-          "publishedLabel": "2026-12-30T02:58:26.000Z",
-          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026123011405876090_1.jpg",
+          "expansionSeed": "박연수",
+          "ago": "14분 전",
+          "agoMinutes": 14,
+          "publishedLabel": "2026-12-30T10:53:09.000Z",
+          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026123019325826027_1.jpg",
           "insight": {
             "titles": {
-              "seo": "'성매매 벌금형' 지나 \"꺼져 줄게 잘 살아\"..16년 만에 다시 불러본 데뷔곡 최신 이슈와 핵심 내용 정리",
-              "home": "'성매매 벌금형' 지나 \"꺼져 줄게 잘 살아\"..16년 만에 다시 불러본 데뷔곡, '성매매 벌금형' 지나 \"꺼져 줄게 잘 살아\"..16년 만에 다시 불러본 데뷔곡 관련 확인할 점",
-              "topic": "'성매매 벌금형' 지나 \"꺼져 줄게 잘 살아\"..16년 만에 다시 불러본 데뷔곡",
+              "seo": "'송종국과 이혼' 박연수, 홀로 키운 지아·지욱 이렇게 컸다..행복한 일상 최신 이슈와 핵심 내용 정리",
+              "home": "'송종국과 이혼' 박연수, 홀로 키운 지아·지욱 이렇게 컸다..행복한 일상, '송종국과 이혼' 박연수, 홀로 키운 지아·지욱 이렇게 컸다..행복한 일상 관련 확인할 점",
+              "topic": "'송종국과 이혼' 박연수, 홀로 키운 지아·지욱 이렇게 컸다..행복한 일상",
               "topicGroup": "이슈 실시간 검색어"
             },
             "facts": [
               {
-                "text": "스타뉴스 최신 기사 · '성매매 벌금형' 지나 \"꺼져 줄게 잘 살아\"..16년 만에 다시 불러본 데뷔곡",
+                "text": "스타뉴스 최신 기사 · '송종국과 이혼' 박연수, 홀로 키운 지아·지욱 이렇게 컸다..행복한 일상",
                 "sourceIndex": 0
               }
             ],
             "links": [
               {
-                "url": "https://www.starnewskorea.com/star/2026/12/30/2026123011405876090",
+                "url": "https://www.starnewskorea.com/star/2026/12/30/2026123019325826027",
                 "press": "스타뉴스"
               }
             ],
             "images": [
-              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026123011405876090_1.jpg"
+              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026123019325826027_1.jpg"
             ],
             "press": [
               "스타뉴스"
             ],
             "headlines": [
-              "'성매매 벌금형' 지나 \"꺼져 줄게 잘 살아\"..16년 만에 다시 불러본 데뷔곡"
+              "'송종국과 이혼' 박연수, 홀로 키운 지아·지욱 이렇게 컸다..행복한 일상"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-30T03:19:17.877Z"
+            "collectedAt": "2026-12-30T11:09:00.420Z"
           }
         },
         {
           "id": "issue-3",
           "rank": 3,
-          "keyword": "'돌싱N모솔2' 현커 전멸..3기 모솔들, 내년 1월 초스피드 등판",
-          "title": "'돌싱N모솔2' 현커 전멸..3기 모솔들, 내년 1월 초스피드 등판",
-          "rawKeyword": "'돌싱N모솔2' 현커 전멸..3기 모솔들, 내년 1월 초스피드 등판",
-          "description": "스타뉴스 최신 기사 · '돌싱N모솔2' 현커 전멸..3기 모솔들, 내년 1월 초스피드 등판",
+          "keyword": "\"비, 공연 취소해라\"..'집단 학살 정권과 연관' 논란 속..미얀마 공연 설까",
+          "title": "\"비, 공연 취소해라\"..'집단 학살 정권과 연관' 논란 속..미얀마 공연 설까",
+          "rawKeyword": "\"비, 공연 취소해라\"..'집단 학살 정권과 연관' 논란 속..미얀마 공연 설까",
+          "description": "스타뉴스 최신 기사 · \"비, 공연 취소해라\"..'집단 학살 정권과 연관' 논란 속..미얀마 공연 설까",
           "priority": 98,
           "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/broadcast-show/2026/12/30/2026123011424468421",
+          "officialUrl": "https://www.starnewskorea.com/star/2026/12/30/2026123018461539050",
           "sourceLabel": "스타뉴스",
           "expansions": [
-            "돌싱n모솔 2기 현커",
-            "돌싱n모솔2 현커",
-            "등판 뜻",
-            "등판 문신",
-            "본인등판",
-            "청춘등판",
-            "이레즈미 등판",
-            "등판 이레즈미"
+            "서울 공연",
+            "공연 일정",
+            "크리스마스 공연",
+            "공연 예매",
+            "부산 공연",
+            "대구 공연",
+            "내한공연",
+            "캣츠 내한공연"
           ],
-          "expansionSeed": "돌싱N모솔2",
-          "ago": "19분 전",
-          "agoMinutes": 19,
-          "publishedLabel": "2026-12-30T02:58:22.000Z",
-          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026123011424468421_1.jpg",
+          "expansionSeed": "공연",
+          "ago": "32분 전",
+          "agoMinutes": 32,
+          "publishedLabel": "2026-12-30T10:35:04.000Z",
+          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026123018461539050_1.jpg",
           "insight": {
             "titles": {
-              "seo": "'돌싱N모솔2' 현커 전멸..3기 모솔들, 내년 1월 초스피드 등판 최신 이슈와 핵심 내용 정리",
-              "home": "'돌싱N모솔2' 현커 전멸..3기 모솔들, 내년 1월 초스피드 등판, '돌싱N모솔2' 현커 전멸..3기 모솔들, 내년 1월 초스피드 등판 관련 확인할 점",
-              "topic": "'돌싱N모솔2' 현커 전멸..3기 모솔들, 내년 1월 초스피드 등판",
+              "seo": "\"비, 공연 취소해라\"..'집단 학살 정권과 연관' 논란 속..미얀마 공연 설까 최신 이슈와 핵심 내용 정리",
+              "home": "\"비, 공연 취소해라\"..'집단 학살 정권과 연관' 논란 속..미얀마 공연 설까, \"비, 공연 취소해라\"..'집단 학살 정권과 연관' 논란 속..미얀마 공연 설까 관련 확인할 점",
+              "topic": "\"비, 공연 취소해라\"..'집단 학살 정권과 연관' 논란 속..미얀마 공연 설까",
               "topicGroup": "이슈 실시간 검색어"
             },
             "facts": [
               {
-                "text": "스타뉴스 최신 기사 · '돌싱N모솔2' 현커 전멸..3기 모솔들, 내년 1월 초스피드 등판",
+                "text": "스타뉴스 최신 기사 · \"비, 공연 취소해라\"..'집단 학살 정권과 연관' 논란 속..미얀마 공연 설까",
                 "sourceIndex": 0
               }
             ],
             "links": [
               {
-                "url": "https://www.starnewskorea.com/broadcast-show/2026/12/30/2026123011424468421",
+                "url": "https://www.starnewskorea.com/star/2026/12/30/2026123018461539050",
                 "press": "스타뉴스"
               }
             ],
             "images": [
-              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026123011424468421_1.jpg"
+              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026123018461539050_1.jpg"
             ],
             "press": [
               "스타뉴스"
             ],
             "headlines": [
-              "'돌싱N모솔2' 현커 전멸..3기 모솔들, 내년 1월 초스피드 등판"
+              "\"비, 공연 취소해라\"..'집단 학살 정권과 연관' 논란 속..미얀마 공연 설까"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-30T03:19:17.877Z"
+            "collectedAt": "2026-12-30T11:09:00.420Z"
           }
         },
         {
           "id": "issue-4",
           "rank": 4,
-          "keyword": "방탄소년단, 13년의 내공은 다르다..완전체로 세계 정상 탈환",
-          "title": "방탄소년단, 13년의 내공은 다르다..완전체로 세계 정상 탈환",
-          "rawKeyword": "방탄소년단, 13년의 내공은 다르다..완전체로 세계 정상 탈환",
-          "description": "스타뉴스 최신 기사 · 방탄소년단, 13년의 내공은 다르다..완전체로 세계 정상 탈환",
+          "keyword": "'이병헌♥' 이민정, 딸 서이 놀이기구 발버둥+오열에 영어 사과..\"죄송\"",
+          "title": "'이병헌♥' 이민정, 딸 서이 놀이기구 발버둥+오열에 영어 사과..\"죄송\"",
+          "rawKeyword": "'이병헌♥' 이민정, 딸 서이 놀이기구 발버둥+오열에 영어 사과..\"죄송\"",
+          "description": "스타뉴스 최신 기사 · '이병헌♥' 이민정, 딸 서이 놀이기구 발버둥+오열에 영어 사과..\"죄송\"",
           "priority": 97,
           "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/music/2026/12/30/2026123011313550385",
+          "officialUrl": "https://www.starnewskorea.com/star/2026/12/30/2026123017341638352",
           "sourceLabel": "스타뉴스",
           "expansions": [
-            "탈환 뜻",
-            "탈환의로제",
-            "탈환하다 뜻",
-            "탈환하다",
-            "탈환의뜻",
-            "탈환 반대말",
-            "탈환전 뜻",
-            "탈환 한자"
+            "영어공부혼자하기",
+            "영어해석기",
+            "영어문장",
+            "영어발음",
+            "이병헌 영화",
+            "이병헌 나무위키",
+            "이병헌 이민정",
+            "이병헌 감독"
           ],
-          "expansionSeed": "방탄소년단",
-          "ago": "21분 전",
-          "agoMinutes": 21,
-          "publishedLabel": "2026-12-30T02:56:16.000Z",
-          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026123011313550385_1.jpg",
+          "expansionSeed": "이병헌",
+          "ago": "34분 전",
+          "agoMinutes": 34,
+          "publishedLabel": "2026-12-30T10:33:00.000Z",
+          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026123017341638352_1.jpg",
           "insight": {
             "titles": {
-              "seo": "방탄소년단, 13년의 내공은 다르다..완전체로 세계 정상 탈환 최신 이슈와 핵심 내용 정리",
-              "home": "방탄소년단, 13년의 내공은 다르다..완전체로 세계 정상 탈환, 방탄소년단, 13년의 내공은 다르다..완전체로 세계 정상 탈환 관련 확인할 점",
-              "topic": "방탄소년단, 13년의 내공은 다르다..완전체로 세계 정상 탈환",
+              "seo": "'이병헌♥' 이민정, 딸 서이 놀이기구 발버둥+오열에 영어 사과..\"죄송\" 최신 이슈와 핵심 내용 정리",
+              "home": "'이병헌♥' 이민정, 딸 서이 놀이기구 발버둥+오열에 영어 사과..\"죄송\", '이병헌♥' 이민정, 딸 서이 놀이기구 발버둥+오열에 영어 사과..\"죄송\" 관련 확인할 점",
+              "topic": "'이병헌♥' 이민정, 딸 서이 놀이기구 발버둥+오열에 영어 사과..\"죄송\"",
               "topicGroup": "이슈 실시간 검색어"
             },
             "facts": [
               {
-                "text": "스타뉴스 최신 기사 · 방탄소년단, 13년의 내공은 다르다..완전체로 세계 정상 탈환",
+                "text": "스타뉴스 최신 기사 · '이병헌♥' 이민정, 딸 서이 놀이기구 발버둥+오열에 영어 사과..\"죄송\"",
                 "sourceIndex": 0
               }
             ],
             "links": [
               {
-                "url": "https://www.starnewskorea.com/music/2026/12/30/2026123011313550385",
+                "url": "https://www.starnewskorea.com/star/2026/12/30/2026123017341638352",
                 "press": "스타뉴스"
               }
             ],
             "images": [
-              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026123011313550385_1.jpg"
+              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026123017341638352_1.jpg"
             ],
             "press": [
               "스타뉴스"
             ],
             "headlines": [
-              "방탄소년단, 13년의 내공은 다르다..완전체로 세계 정상 탈환"
+              "'이병헌♥' 이민정, 딸 서이 놀이기구 발버둥+오열에 영어 사과..\"죄송\""
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-30T03:19:17.877Z"
+            "collectedAt": "2026-12-30T11:09:00.420Z"
           }
         },
         {
           "id": "issue-5",
           "rank": 5,
-          "keyword": "장도연, '개그 빼고 미모로 대상'",
-          "title": "장도연, '개그 빼고 미모로 대상'",
-          "rawKeyword": "장도연, '개그 빼고 미모로 대상'",
-          "description": "스타뉴스 최신 기사 · 장도연, '개그 빼고 미모로 대상'",
+          "keyword": "'치과의사♥' 이윤지, 훌쩍 자란 딸 미모에 울컥..\"나는 못 한다\"",
+          "title": "'치과의사♥' 이윤지, 훌쩍 자란 딸 미모에 울컥..\"나는 못 한다\"",
+          "rawKeyword": "'치과의사♥' 이윤지, 훌쩍 자란 딸 미모에 울컥..\"나는 못 한다\"",
+          "description": "스타뉴스 최신 기사 · '치과의사♥' 이윤지, 훌쩍 자란 딸 미모에 울컥..\"나는 못 한다\"",
           "priority": 96,
           "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/broadcast-show/2026/12/30/2026123011514471851",
+          "officialUrl": "https://www.starnewskorea.com/star/2026/12/30/2026123019102364365",
           "sourceLabel": "스타뉴스",
           "expansions": [
-            "장도연 나무위키",
-            "장도연 공유",
-            "공유 장도연",
-            "장도연 핸드크림",
-            "장도연 살롱드립",
-            "장도연 데뷔초",
-            "장도연 윤곽",
-            "허경환 장도연"
+            "이윤지 아나운서",
+            "이윤지 배우",
+            "이윤진",
+            "이윤진산부인과",
+            "이윤진중국어",
+            "이범수 이윤진",
+            "이윤진 이범수",
+            "배우 이윤지"
           ],
-          "expansionSeed": "장도연",
-          "ago": "23분 전",
-          "agoMinutes": 23,
-          "publishedLabel": "2026-12-30T02:53:33.000Z",
-          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026123011514471851_1.jpg",
+          "expansionSeed": "이윤지",
+          "ago": "36분 전",
+          "agoMinutes": 36,
+          "publishedLabel": "2026-12-30T10:31:08.000Z",
+          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026123019102364365_1.jpg",
           "insight": {
             "titles": {
-              "seo": "장도연, '개그 빼고 미모로 대상' 최신 이슈와 핵심 내용 정리",
-              "home": "장도연, '개그 빼고 미모로 대상', 장도연, '개그 빼고 미모로 대상' 관련 확인할 점",
-              "topic": "장도연, '개그 빼고 미모로 대상'",
+              "seo": "'치과의사♥' 이윤지, 훌쩍 자란 딸 미모에 울컥..\"나는 못 한다\" 최신 이슈와 핵심 내용 정리",
+              "home": "'치과의사♥' 이윤지, 훌쩍 자란 딸 미모에 울컥..\"나는 못 한다\", '치과의사♥' 이윤지, 훌쩍 자란 딸 미모에 울컥..\"나는 못 한다\" 관련 확인할 점",
+              "topic": "'치과의사♥' 이윤지, 훌쩍 자란 딸 미모에 울컥..\"나는 못 한다\"",
               "topicGroup": "이슈 실시간 검색어"
             },
             "facts": [
               {
-                "text": "스타뉴스 최신 기사 · 장도연, '개그 빼고 미모로 대상'",
+                "text": "스타뉴스 최신 기사 · '치과의사♥' 이윤지, 훌쩍 자란 딸 미모에 울컥..\"나는 못 한다\"",
                 "sourceIndex": 0
               }
             ],
             "links": [
               {
-                "url": "https://www.starnewskorea.com/broadcast-show/2026/12/30/2026123011514471851",
+                "url": "https://www.starnewskorea.com/star/2026/12/30/2026123019102364365",
                 "press": "스타뉴스"
               }
             ],
             "images": [
-              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026123011514471851_1.jpg"
+              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026123019102364365_1.jpg"
             ],
             "press": [
               "스타뉴스"
             ],
             "headlines": [
-              "장도연, '개그 빼고 미모로 대상'"
+              "'치과의사♥' 이윤지, 훌쩍 자란 딸 미모에 울컥..\"나는 못 한다\""
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-30T03:19:17.877Z"
+            "collectedAt": "2026-12-30T11:09:00.420Z"
           }
         },
         {
           "id": "issue-6",
           "rank": 6,
-          "keyword": "리센느 미나미, MBC 연예대상 첫 외국인 MC! 팀은 여자 신인상",
-          "title": "리센느 미나미, MBC 연예대상 첫 외국인 MC! 팀은 여자 신인상",
-          "rawKeyword": "리센느 미나미, MBC 연예대상 첫 외국인 MC! 팀은 여자 신인상",
-          "description": "스타뉴스 최신 기사 · 리센느 미나미, MBC 연예대상 첫 외국인 MC! 팀은 여자 신인상",
+          "keyword": "'51세' 하리수, 성전환 수술 후 40kg 초중반대까지 빠졌다..\"내 인생 레전드 몸매\"",
+          "title": "'51세' 하리수, 성전환 수술 후 40kg 초중반대까지 빠졌다..\"내 인생 레전드 몸매\"",
+          "rawKeyword": "'51세' 하리수, 성전환 수술 후 40kg 초중반대까지 빠졌다..\"내 인생 레전드 몸매\"",
+          "description": "스타뉴스 최신 기사 · '51세' 하리수, 성전환 수술 후 40kg 초중반대까지 빠졌다..\"내 인생 레전드 몸매\"",
           "priority": 95,
           "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/broadcast-show/2026/12/30/2026123011441286522",
+          "officialUrl": "https://www.starnewskorea.com/star/2026/12/30/2026123018455088148",
           "sourceLabel": "스타뉴스",
           "expansions": [
-            "kbs 연예대상 신인상",
-            "mbc 연예대상 신인상",
-            "김민 신인상",
-            "danal 신인상",
-            "kbs 신인상",
-            "송혜교 신인상",
-            "쿨투라 신인상",
-            "유재석 신인상"
+            "풍자 성전환",
+            "전청조 성전환",
+            "풍자 성전환 전",
+            "태국 성전환",
+            "성전환 여배우",
+            "성전환증",
+            "오딧세이 성전환",
+            "성전환 배우"
           ],
-          "expansionSeed": "신인상",
-          "ago": "31분 전",
-          "agoMinutes": 31,
-          "publishedLabel": "2026-12-30T02:45:34.000Z",
-          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026123011441286522_1.jpg",
+          "expansionSeed": "하리수",
+          "ago": "58분 전",
+          "agoMinutes": 58,
+          "publishedLabel": "2026-12-30T10:09:17.000Z",
+          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026123018455088148_1.jpg",
           "insight": {
             "titles": {
-              "seo": "리센느 미나미, MBC 연예대상 첫 외국인 MC! 팀은 여자 신인상 최신 이슈와 핵심 내용 정리",
-              "home": "리센느 미나미, MBC 연예대상 첫 외국인 MC! 팀은 여자 신인상, 리센느 미나미, MBC 연예대상 첫 외국인 MC! 팀은 여자 신인상 관련 확인할 점",
-              "topic": "리센느 미나미, MBC 연예대상 첫 외국인 MC! 팀은 여자 신인상",
+              "seo": "'51세' 하리수, 성전환 수술 후 40kg 초중반대까지 빠졌다..\"내 인생 레전드 몸매\" 최신 이슈와 핵심 내용 정리",
+              "home": "'51세' 하리수, 성전환 수술 후 40kg 초중반대까지 빠졌다..\"내 인생 레전드 몸매\", '51세' 하리수, 성전환 수술 후 40kg 초중반대까지 빠졌다..\"내 인생 레전드 몸매\" 관련 확인할 점",
+              "topic": "'51세' 하리수, 성전환 수술 후 40kg 초중반대까지 빠졌다..\"내 인생 레전드 몸매\"",
               "topicGroup": "이슈 실시간 검색어"
             },
             "facts": [
               {
-                "text": "스타뉴스 최신 기사 · 리센느 미나미, MBC 연예대상 첫 외국인 MC! 팀은 여자 신인상",
+                "text": "스타뉴스 최신 기사 · '51세' 하리수, 성전환 수술 후 40kg 초중반대까지 빠졌다..\"내 인생 레전드 몸매\"",
                 "sourceIndex": 0
               }
             ],
             "links": [
               {
-                "url": "https://www.starnewskorea.com/broadcast-show/2026/12/30/2026123011441286522",
+                "url": "https://www.starnewskorea.com/star/2026/12/30/2026123018455088148",
                 "press": "스타뉴스"
               }
             ],
             "images": [
-              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026123011441286522_1.jpg"
+              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026123018455088148_1.jpg"
             ],
             "press": [
               "스타뉴스"
             ],
             "headlines": [
-              "리센느 미나미, MBC 연예대상 첫 외국인 MC! 팀은 여자 신인상"
+              "'51세' 하리수, 성전환 수술 후 40kg 초중반대까지 빠졌다..\"내 인생 레전드 몸매\""
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-30T03:19:17.877Z"
+            "collectedAt": "2026-12-30T11:09:00.420Z"
           }
         },
         {
           "id": "issue-7",
           "rank": 7,
-          "keyword": "김구라, 생방송 시상식서 '자진 하차' 신정환 언급..\"처음 같이 했던\"",
-          "title": "김구라, 생방송 시상식서 '자진 하차' 신정환 언급..\"처음 같이 했던\"",
-          "rawKeyword": "김구라, 생방송 시상식서 '자진 하차' 신정환 언급..\"처음 같이 했던\"",
-          "description": "스타뉴스 최신 기사 · 김구라, 생방송 시상식서 '자진 하차' 신정환 언급..\"처음 같이 했던\"",
+          "keyword": "윤미라, 20년 만에 만난 이승기에 솔직 발언 \"이젠 그냥 아저씨 됐더라\"",
+          "title": "윤미라, 20년 만에 만난 이승기에 솔직 발언 \"이젠 그냥 아저씨 됐더라\"",
+          "rawKeyword": "윤미라, 20년 만에 만난 이승기에 솔직 발언 \"이젠 그냥 아저씨 됐더라\"",
+          "description": "스타뉴스 최신 기사 · 윤미라, 20년 만에 만난 이승기에 솔직 발언 \"이젠 그냥 아저씨 됐더라\"",
           "priority": 94,
           "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/broadcast-show/2026/12/30/2026123011105649104",
+          "officialUrl": "https://www.starnewskorea.com/star/2026/12/30/2026123018285075543",
           "sourceLabel": "스타뉴스",
           "expansions": [
-            "신정환 닭갈비",
-            "신정환 뎅기열",
-            "신정환 나무위키",
-            "투어스 신정환",
-            "탁재훈 신정환",
-            "신정환 생일",
-            "계탉닭 신정환",
-            "룰라 신정환"
+            "윤미라 화장품",
+            "윤미라 리즈",
+            "윤미란",
+            "윤미라 세럼",
+            "배우윤미라",
+            "윤미락",
+            "윤미라조식부페",
+            "윤미라팩트가격"
           ],
-          "expansionSeed": "김구라",
-          "ago": "35분 전",
-          "agoMinutes": 35,
-          "publishedLabel": "2026-12-30T02:42:12.000Z",
-          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026123011105649104_1.jpg",
+          "expansionSeed": "윤미라",
+          "ago": "1시간 전",
+          "agoMinutes": 60,
+          "publishedLabel": "2026-12-30T09:45:19.000Z",
+          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026123018285075543_1.jpg",
           "insight": {
             "titles": {
-              "seo": "김구라, 생방송 시상식서 '자진 하차' 신정환 언급..\"처음 같이 했던\" 최신 이슈와 핵심 내용 정리",
-              "home": "김구라, 생방송 시상식서 '자진 하차' 신정환 언급..\"처음 같이 했던\", 김구라, 생방송 시상식서 '자진 하차' 신정환 언급..\"처음 같이 했던\" 관련 확인할 점",
-              "topic": "김구라, 생방송 시상식서 '자진 하차' 신정환 언급..\"처음 같이 했던\"",
+              "seo": "윤미라, 20년 만에 만난 이승기에 솔직 발언 \"이젠 그냥 아저씨 됐더라\" 최신 이슈와 핵심 내용 정리",
+              "home": "윤미라, 20년 만에 만난 이승기에 솔직 발언 \"이젠 그냥 아저씨 됐더라\", 윤미라, 20년 만에 만난 이승기에 솔직 발언 \"이젠 그냥 아저씨 됐더라\" 관련 확인할 점",
+              "topic": "윤미라, 20년 만에 만난 이승기에 솔직 발언 \"이젠 그냥 아저씨 됐더라\"",
               "topicGroup": "이슈 실시간 검색어"
             },
             "facts": [
               {
-                "text": "스타뉴스 최신 기사 · 김구라, 생방송 시상식서 '자진 하차' 신정환 언급..\"처음 같이 했던\"",
+                "text": "스타뉴스 최신 기사 · 윤미라, 20년 만에 만난 이승기에 솔직 발언 \"이젠 그냥 아저씨 됐더라\"",
                 "sourceIndex": 0
               }
             ],
             "links": [
               {
-                "url": "https://www.starnewskorea.com/broadcast-show/2026/12/30/2026123011105649104",
+                "url": "https://www.starnewskorea.com/star/2026/12/30/2026123018285075543",
                 "press": "스타뉴스"
               }
             ],
             "images": [
-              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026123011105649104_1.jpg"
+              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026123018285075543_1.jpg"
             ],
             "press": [
               "스타뉴스"
             ],
             "headlines": [
-              "김구라, 생방송 시상식서 '자진 하차' 신정환 언급..\"처음 같이 했던\""
+              "윤미라, 20년 만에 만난 이승기에 솔직 발언 \"이젠 그냥 아저씨 됐더라\""
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-30T03:19:17.877Z"
+            "collectedAt": "2026-12-30T11:09:00.420Z"
           }
         },
         {
           "id": "issue-8",
           "rank": 8,
-          "keyword": "'지금은 유리시대' 소녀시대 유리 '나 혼자 산다'로 베스트 엔터테이너상",
-          "title": "'지금은 유리시대' 소녀시대 유리 '나 혼자 산다'로 베스트 엔터테이너상",
-          "rawKeyword": "'지금은 유리시대' 소녀시대 유리 '나 혼자 산다'로 베스트 엔터테이너상",
-          "description": "스타뉴스 최신 기사 · '지금은 유리시대' 소녀시대 유리 '나 혼자 산다'로 베스트 엔터테이너상",
+          "keyword": "세븐♥이다해, 쌍꺼풀 진한 인형같은 딸 안고..\"장군감\"",
+          "title": "세븐♥이다해, 쌍꺼풀 진한 인형같은 딸 안고..\"장군감\"",
+          "rawKeyword": "세븐♥이다해, 쌍꺼풀 진한 인형같은 딸 안고..\"장군감\"",
+          "description": "스타뉴스 최신 기사 · 세븐♥이다해, 쌍꺼풀 진한 인형같은 딸 안고..\"장군감\"",
           "priority": 93,
           "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/broadcast-show/2026/12/30/2026123011352020012",
+          "officialUrl": "https://www.starnewskorea.com/star/2026/12/30/2026123018221911029",
           "sourceLabel": "스타뉴스",
           "expansions": [
-            "엔터테이너상뜻",
-            "지금 우리 학교는",
-            "지금 날씨",
-            "지금 거신 전화는",
-            "지금시간",
-            "지금얼마",
-            "지금위치",
-            "지금배달"
+            "쌍꺼풀만들기",
+            "쌍꺼풀수술",
+            "쌍꺼풀테이프추천",
+            "쌍꺼풀종류",
+            "연예인쌍꺼풀",
+            "속쌍꺼풀",
+            "광주쌍꺼풀",
+            "인형같은"
           ],
-          "expansionSeed": "지금",
-          "ago": "40분 전",
-          "agoMinutes": 40,
-          "publishedLabel": "2026-12-30T02:36:53.000Z",
-          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026123011352020012_1.jpg",
+          "expansionSeed": "쌍꺼풀",
+          "ago": "1시간 전",
+          "agoMinutes": 60,
+          "publishedLabel": "2026-12-30T09:40:54.000Z",
+          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026123018221911029_1.jpg",
           "insight": {
             "titles": {
-              "seo": "'지금은 유리시대' 소녀시대 유리 '나 혼자 산다'로 베스트 엔터테이너상 최신 이슈와 핵심 내용 정리",
-              "home": "'지금은 유리시대' 소녀시대 유리 '나 혼자 산다'로 베스트 엔터테이너상, '지금은 유리시대' 소녀시대 유리 '나 혼자 산다'로 베스트 엔터테이너상 관련 확인할 점",
-              "topic": "'지금은 유리시대' 소녀시대 유리 '나 혼자 산다'로 베스트 엔터테이너상",
+              "seo": "세븐♥이다해, 쌍꺼풀 진한 인형같은 딸 안고..\"장군감\" 최신 이슈와 핵심 내용 정리",
+              "home": "세븐♥이다해, 쌍꺼풀 진한 인형같은 딸 안고..\"장군감\", 세븐♥이다해, 쌍꺼풀 진한 인형같은 딸 안고..\"장군감\" 관련 확인할 점",
+              "topic": "세븐♥이다해, 쌍꺼풀 진한 인형같은 딸 안고..\"장군감\"",
               "topicGroup": "이슈 실시간 검색어"
             },
             "facts": [
               {
-                "text": "스타뉴스 최신 기사 · '지금은 유리시대' 소녀시대 유리 '나 혼자 산다'로 베스트 엔터테이너상",
+                "text": "스타뉴스 최신 기사 · 세븐♥이다해, 쌍꺼풀 진한 인형같은 딸 안고..\"장군감\"",
                 "sourceIndex": 0
               }
             ],
             "links": [
               {
-                "url": "https://www.starnewskorea.com/broadcast-show/2026/12/30/2026123011352020012",
+                "url": "https://www.starnewskorea.com/star/2026/12/30/2026123018221911029",
                 "press": "스타뉴스"
               }
             ],
             "images": [
-              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026123011352020012_1.jpg"
+              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026123018221911029_1.jpg"
             ],
             "press": [
               "스타뉴스"
             ],
             "headlines": [
-              "'지금은 유리시대' 소녀시대 유리 '나 혼자 산다'로 베스트 엔터테이너상"
+              "세븐♥이다해, 쌍꺼풀 진한 인형같은 딸 안고..\"장군감\""
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-30T03:19:17.877Z"
+            "collectedAt": "2026-12-30T11:09:00.420Z"
           }
         },
         {
           "id": "issue-9",
           "rank": 9,
-          "keyword": "아낌없이 망가진 '1박 2일', 시청률·화제성 다 잡았다..올 한해도 빛난 장수 예능의 저력",
-          "title": "아낌없이 망가진 '1박 2일', 시청률·화제성 다 잡았다..올 한해도 빛난 장수 예능의 저력",
-          "rawKeyword": "아낌없이 망가진 '1박 2일', 시청률·화제성 다 잡았다..올 한해도 빛난 장수 예능의 저력",
-          "description": "스타뉴스 최신 기사 · 아낌없이 망가진 '1박 2일', 시청률·화제성 다 잡았다..올 한해도 빛난 장수 예능의 저력",
+          "keyword": "'배우 지망생' 정웅인 첫째 딸, 데뷔해도 되겠어..아이돌 비주얼로 변신",
+          "title": "'배우 지망생' 정웅인 첫째 딸, 데뷔해도 되겠어..아이돌 비주얼로 변신",
+          "rawKeyword": "'배우 지망생' 정웅인 첫째 딸, 데뷔해도 되겠어..아이돌 비주얼로 변신",
+          "description": "스타뉴스 최신 기사 · '배우 지망생' 정웅인 첫째 딸, 데뷔해도 되겠어..아이돌 비주얼로 변신",
           "priority": 92,
           "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/broadcast-show/2026/12/30/2026123011135480632",
+          "officialUrl": "https://www.starnewskorea.com/star/2026/12/30/2026123018154233816",
           "sourceLabel": "스타뉴스",
           "expansions": [
-            "아낌없이 주는 나무",
-            "아낌없이",
-            "아낌없이주는김밥",
-            "아낌없이 주는",
-            "아낌없이 사랑해",
-            "아낌없이 주련다",
-            "저력 뜻",
-            "저력피싱"
+            "정웅인 정소윤",
+            "정웅인 정세윤",
+            "정웅인 나무위키",
+            "정웅인 정다윤",
+            "문무 정웅인",
+            "정웅인 이지인",
+            "변신 영화",
+            "변신 카프카"
           ],
-          "expansionSeed": "아낌없",
-          "ago": "44분 전",
-          "agoMinutes": 44,
-          "publishedLabel": "2026-12-30T02:32:57.000Z",
-          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026123011135480632_1.jpg",
+          "expansionSeed": "정웅인",
+          "ago": "1시간 전",
+          "agoMinutes": 60,
+          "publishedLabel": "2026-12-30T09:28:18.000Z",
+          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026123018154233816_1.jpg",
           "insight": {
             "titles": {
-              "seo": "아낌없이 망가진 '1박 2일', 시청률·화제성 다 잡았다..올 한해도 빛난 장수 예능의 저력 최신 이슈와 핵심 내용 정리",
-              "home": "아낌없이 망가진 '1박 2일', 시청률·화제성 다 잡았다..올 한해도 빛난 장수 예능의 저력, 아낌없이 망가진 '1박 2일', 시청률·화제성 다 잡았다..올 한해도 빛난 장수 예능의 저력 관련 확인할 점",
-              "topic": "아낌없이 망가진 '1박 2일', 시청률·화제성 다 잡았다..올 한해도 빛난 장수 예능의 저력",
+              "seo": "'배우 지망생' 정웅인 첫째 딸, 데뷔해도 되겠어..아이돌 비주얼로 변신 최신 이슈와 핵심 내용 정리",
+              "home": "'배우 지망생' 정웅인 첫째 딸, 데뷔해도 되겠어..아이돌 비주얼로 변신, '배우 지망생' 정웅인 첫째 딸, 데뷔해도 되겠어..아이돌 비주얼로 변신 관련 확인할 점",
+              "topic": "'배우 지망생' 정웅인 첫째 딸, 데뷔해도 되겠어..아이돌 비주얼로 변신",
               "topicGroup": "이슈 실시간 검색어"
             },
             "facts": [
               {
-                "text": "스타뉴스 최신 기사 · 아낌없이 망가진 '1박 2일', 시청률·화제성 다 잡았다..올 한해도 빛난 장수 예능의 저력",
+                "text": "스타뉴스 최신 기사 · '배우 지망생' 정웅인 첫째 딸, 데뷔해도 되겠어..아이돌 비주얼로 변신",
                 "sourceIndex": 0
               }
             ],
             "links": [
               {
-                "url": "https://www.starnewskorea.com/broadcast-show/2026/12/30/2026123011135480632",
+                "url": "https://www.starnewskorea.com/star/2026/12/30/2026123018154233816",
                 "press": "스타뉴스"
               }
             ],
             "images": [
-              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026123011135480632_1.jpg"
+              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026123018154233816_1.jpg"
             ],
             "press": [
               "스타뉴스"
             ],
             "headlines": [
-              "아낌없이 망가진 '1박 2일', 시청률·화제성 다 잡았다..올 한해도 빛난 장수 예능의 저력"
+              "'배우 지망생' 정웅인 첫째 딸, 데뷔해도 되겠어..아이돌 비주얼로 변신"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-30T03:19:17.877Z"
+            "collectedAt": "2026-12-30T11:09:00.420Z"
           }
         },
         {
           "id": "issue-10",
           "rank": 10,
-          "keyword": "원더독스와 레드카펫 밟은 김연경, MBC 연예대상까지 품었다",
-          "title": "원더독스와 레드카펫 밟은 김연경, MBC 연예대상까지 품었다",
-          "rawKeyword": "원더독스와 레드카펫 밟은 김연경, MBC 연예대상까지 품었다",
-          "description": "스타뉴스 최신 기사 · 원더독스와 레드카펫 밟은 김연경, MBC 연예대상까지 품었다",
+          "keyword": "그림이 된 송혜교..눈물 흘리는 민자, 안쓰러운 마음",
+          "title": "그림이 된 송혜교..눈물 흘리는 민자, 안쓰러운 마음",
+          "rawKeyword": "그림이 된 송혜교..눈물 흘리는 민자, 안쓰러운 마음",
+          "description": "스타뉴스 최신 기사 · 그림이 된 송혜교..눈물 흘리는 민자, 안쓰러운 마음",
           "priority": 91,
           "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/broadcast-show/2026/12/30/2026123011284461222",
+          "officialUrl": "https://www.starnewskorea.com/star/2026/12/30/2026123018022380847",
           "sourceLabel": "스타뉴스",
           "expansions": [
-            "원더독스와 수퍼스 승자",
-            "원더독스와현대결말",
-            "원더독스와수피아승자",
-            "원더독스와 숲 경기 결말",
-            "원더독스와슈퍼스결말",
-            "원더독스와 현대건설",
-            "원더독스와 흥국생명",
-            "원더독스와현대결과"
+            "마음의소리",
+            "마음ai",
+            "원영스님의 마음 Talk",
+            "팬마음",
+            "마음 4233",
+            "4233마음센터",
+            "마음샌드",
+            "마음의 숲"
           ],
-          "expansionSeed": "김연경",
-          "ago": "47분 전",
-          "agoMinutes": 47,
-          "publishedLabel": "2026-12-30T02:30:16.000Z",
-          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026123011284461222_1.jpg",
+          "expansionSeed": "그림",
+          "ago": "1시간 전",
+          "agoMinutes": 60,
+          "publishedLabel": "2026-12-30T09:20:25.000Z",
+          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026123018022380847_1.jpg",
           "insight": {
             "titles": {
-              "seo": "원더독스와 레드카펫 밟은 김연경, MBC 연예대상까지 품었다 최신 이슈와 핵심 내용 정리",
-              "home": "원더독스와 레드카펫 밟은 김연경, MBC 연예대상까지 품었다, 원더독스와 레드카펫 밟은 김연경, MBC 연예대상까지 품었다 관련 확인할 점",
-              "topic": "원더독스와 레드카펫 밟은 김연경, MBC 연예대상까지 품었다",
+              "seo": "그림이 된 송혜교..눈물 흘리는 민자, 안쓰러운 마음 최신 이슈와 핵심 내용 정리",
+              "home": "그림이 된 송혜교..눈물 흘리는 민자, 안쓰러운 마음, 그림이 된 송혜교..눈물 흘리는 민자, 안쓰러운 마음 관련 확인할 점",
+              "topic": "그림이 된 송혜교..눈물 흘리는 민자, 안쓰러운 마음",
               "topicGroup": "이슈 실시간 검색어"
             },
             "facts": [
               {
-                "text": "스타뉴스 최신 기사 · 원더독스와 레드카펫 밟은 김연경, MBC 연예대상까지 품었다",
+                "text": "스타뉴스 최신 기사 · 그림이 된 송혜교..눈물 흘리는 민자, 안쓰러운 마음",
                 "sourceIndex": 0
               }
             ],
             "links": [
               {
-                "url": "https://www.starnewskorea.com/broadcast-show/2026/12/30/2026123011284461222",
+                "url": "https://www.starnewskorea.com/star/2026/12/30/2026123018022380847",
                 "press": "스타뉴스"
               }
             ],
             "images": [
-              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026123011284461222_1.jpg"
+              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026123018022380847_1.jpg"
             ],
             "press": [
               "스타뉴스"
             ],
             "headlines": [
-              "원더독스와 레드카펫 밟은 김연경, MBC 연예대상까지 품었다"
+              "그림이 된 송혜교..눈물 흘리는 민자, 안쓰러운 마음"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-30T03:19:17.877Z"
+            "collectedAt": "2026-12-30T11:09:00.420Z"
           }
         }
       ]
     }
   ],
-  "updatedAt": "2026-12-30T03:22:04.865Z"
+  "updatedAt": "2026-12-30T11:11:17.239Z"
 }
