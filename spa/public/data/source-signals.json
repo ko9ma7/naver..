@@ -8,53 +8,95 @@
         {
           "id": "naver-1",
           "rank": 1,
-          "keyword": "여야 일몰법 5건 처리 합의",
-          "title": "여야 일몰법 5건 처리 합의",
-          "rawKeyword": "여야 일몰법 5건 처리 합의",
+          "keyword": "이재명 대통령 신년사",
+          "title": "이재명 대통령 신년사",
+          "rawKeyword": "이재명 대통령 신년사",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 100,
           "source": "naver",
           "expansions": [
-            "일몰법안 처리",
-            "일몰법 처리",
-            "여야 뜻",
-            "음식물처리기",
-            "정보처리기사",
-            "산재처리방법",
-            "정보처리기능사",
-            "공상처리"
+            "이재명 대통령",
+            "이재명 대통령 임기",
+            "이재명 지지율",
+            "이재명 탄핵",
+            "이재명 임기",
+            "이재명 탄핵 집회",
+            "이재명 재판",
+            "이재명 계엄"
           ],
-          "expansionSeed": "여야"
+          "expansionSeed": "이재명"
         },
         {
           "id": "naver-2",
           "rank": 2,
-          "keyword": "2026 KBS 연기대상 레드카펫 참석",
-          "title": "2026 KBS 연기대상 레드카펫 참석",
-          "rawKeyword": "2026 KBS 연기대상 레드카펫 참석",
+          "keyword": "2027년 정미년 새해 모두 잘 될 거",
+          "title": "2027년 정미년 새해 모두 잘 될 거",
+          "rawKeyword": "2027년 정미년 새해 모두 잘 될 거",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 99,
           "source": "naver",
           "expansions": [
-            "2026년 띠",
-            "2026 가요대전",
-            "2026 최저시급",
-            "2026 연말시상식",
-            "2026 가요대축제",
-            "2026년 달력",
-            "2026 가요대제전",
-            "2026 mbc 연예대상"
+            "2027년 정미년",
+            "2027 정미년",
+            "정미년 뜻",
+            "정미년 띠",
+            "정미년 한자",
+            "정미년 운세",
+            "정미년 양띠",
+            "정미년 경금"
           ],
-          "expansionSeed": "2026"
+          "expansionSeed": "정미년"
         },
         {
           "id": "naver-3",
           "rank": 3,
+          "keyword": "김준수 KBS연기대상 특별한 인연",
+          "title": "김준수 KBS연기대상 특별한 인연",
+          "rawKeyword": "김준수 KBS연기대상 특별한 인연",
+          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
+          "priority": 98,
+          "source": "naver",
+          "expansions": [
+            "김준수 국악인",
+            "김준수 갤러리",
+            "김준수 콘서트",
+            "김준수 나무위키",
+            "김준수 뮤지컬",
+            "국악인 김준수",
+            "김준수 갤",
+            "소리꾼 김준수"
+          ],
+          "expansionSeed": "김준수"
+        },
+        {
+          "id": "naver-4",
+          "rank": 4,
+          "keyword": "부실 보안 은폐 선관위 직원 2명 기각",
+          "title": "부실 보안 은폐 선관위 직원 2명 기각",
+          "rawKeyword": "부실 보안 은폐 선관위 직원 2명 기각",
+          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
+          "priority": 97,
+          "source": "naver",
+          "expansions": [
+            "부실감자",
+            "부실대학",
+            "기각 뜻",
+            "각하 기각 차이",
+            "기각 반대말",
+            "탄핵 기각",
+            "탄핵기각뜻",
+            "기각 각하"
+          ],
+          "expansionSeed": "부실"
+        },
+        {
+          "id": "naver-5",
+          "rank": 5,
           "keyword": "트럼프 이란 공격 재개 검토",
           "title": "트럼프 이란 공격 재개 검토",
           "rawKeyword": "트럼프 이란 공격 재개 검토",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 98,
+          "priority": 96,
           "source": "naver",
           "expansions": [
             "트럼프 이란",
@@ -69,146 +111,109 @@
           "expansionSeed": "트럼프"
         },
         {
-          "id": "naver-4",
-          "rank": 4,
-          "keyword": "캄보디아 구금 경주시 공무원 석방",
-          "title": "캄보디아 구금 경주시 공무원 석방",
-          "rawKeyword": "캄보디아 구금 경주시 공무원 석방",
-          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 97,
-          "source": "naver",
-          "expansions": [
-            "캄보디아 구금",
-            "공무원 구금",
-            "캄보디아 납치",
-            "캄보디아 여행",
-            "캄보디아 환율",
-            "캄보디아 시간",
-            "캄보디아 날씨",
-            "캄보디아 수도"
-          ],
-          "expansionSeed": "캄보디아"
-        },
-        {
-          "id": "naver-5",
-          "rank": 5,
-          "keyword": "소지섭 감사 눈물",
-          "title": "소지섭 감사 눈물",
-          "rawKeyword": "소지섭 감사 눈물",
-          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 96,
-          "source": "naver",
-          "expansions": [
-            "소지섭 조은정",
-            "소지섭 드라마",
-            "소지섭 나무위키",
-            "소지섭 와이프",
-            "소지섭 영화",
-            "소지섭 김부장",
-            "소지섭 리즈",
-            "소지섭 광고"
-          ],
-          "expansionSeed": "소지섭"
-        },
-        {
           "id": "naver-6",
           "rank": 6,
-          "keyword": "송중기",
-          "title": "송중기",
-          "rawKeyword": "송중기",
+          "keyword": "황연주 꽃사슴 눈물",
+          "title": "황연주 꽃사슴 눈물",
+          "rawKeyword": "황연주 꽃사슴 눈물",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 95,
           "source": "naver",
           "expansions": [
-            "송중기 재이혼",
-            "송중기 송혜교",
-            "송중기 케이티",
-            "송중기 나무위키",
-            "송중기 와이프",
-            "송중기 근황",
-            "송중기 드라마",
-            "송혜교 송중기"
+            "배구선수 황연주",
+            "황연주 은퇴식",
+            "황연주 가족",
+            "황연주 인스타",
+            "황연주 프로필",
+            "배구 황연주",
+            "황연주 해설",
+            "황연주 연봉"
           ],
-          "expansionSeed": "송중기"
+          "expansionSeed": "황연주"
         },
         {
           "id": "naver-7",
           "rank": 7,
-          "keyword": "시진핑 신년사",
-          "title": "시진핑 신년사",
-          "rawKeyword": "시진핑 신년사",
+          "keyword": "넥슨 홈페이지",
+          "title": "넥슨",
+          "rawKeyword": "넥슨",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 94,
           "source": "naver",
           "expansions": [
-            "신년사주",
-            "안민석 신년사",
-            "네이버 신년사주",
-            "정용진 신년사",
-            "2027년 신년사",
-            "신년사 뜻",
-            "시진핑 나무위키",
-            "시진핑 중국집"
+            "넥슨 홈페이지",
+            "넥슨 김정주",
+            "넥슨 서든어택",
+            "넥슨 주가",
+            "넥슨게임즈",
+            "넥슨 오버워치",
+            "넥슨 otp",
+            "넥슨 채용"
           ],
-          "expansionSeed": "신년사"
+          "expansionSeed": "넥슨"
         },
         {
           "id": "naver-8",
           "rank": 8,
-          "keyword": "레오 장추안 31점 현대캐피탈 2위 도약",
-          "title": "레오 장추안 31점 현대캐피탈 2위 도약",
-          "rawKeyword": "레오 장추안 31점 현대캐피탈 2위 도약",
+          "keyword": "미스터 트롯4",
+          "title": "미스터 트롯4",
+          "rawKeyword": "미스터 트롯4",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 93,
           "source": "naver",
           "expansions": [
-            "현대캐피탈 장추안",
-            "장추안배구 국적",
-            "장추안연봉",
-            "배구 장추안",
-            "장추안어느나라",
-            "장추안 배구 나무",
-            "레오 배구선수",
-            "레오파트너스"
+            "미스터트롯4",
+            "미스터 트롯40방영일자",
+            "미스터 트롯4운영시간",
+            "미스터트롯4 재방송",
+            "미스터트롯4 참가자명단",
+            "미스터트롯4 ott",
+            "미스터트롯4방송날짜",
+            "미스터트롯4 심사위원"
           ],
-          "expansionSeed": "장추안"
+          "expansionSeed": "미스터 트롯4"
         },
         {
           "id": "naver-9",
           "rank": 9,
-          "keyword": "남궁민",
-          "title": "남궁민",
-          "rawKeyword": "남궁민",
+          "keyword": "장동혁 대법원장 시위",
+          "title": "장동혁 대법원장 시위",
+          "rawKeyword": "장동혁 대법원장 시위",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 92,
           "source": "naver",
           "expansions": [
-            "남궁민 드라마",
-            "남궁민 와이프",
-            "남궁민 나무위키",
-            "남궁민 벌크업",
-            "남궁민 진아름",
-            "남궁민 안은진",
-            "남궁민수",
-            "남궁민 성"
+            "장동혁프로필",
+            "장동혁 임기",
+            "장동혁 한동훈",
+            "장동혁학력",
+            "한동훈 장동혁",
+            "장동혁고향",
+            "대학생 시위",
+            "광화문 시위"
           ],
-          "expansionSeed": "남궁민"
+          "expansionSeed": "장동혁"
         },
         {
           "id": "naver-10",
           "rank": 10,
-          "keyword": "박철민",
-          "title": "박철민",
-          "rawKeyword": "박철민",
+          "keyword": "주가지수",
+          "title": "주가",
+          "rawKeyword": "주가",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 91,
           "source": "naver",
           "expansions": [
-            "박철민 배우",
-            "제천 박철민내과",
-            "박철민 변호사"
+            "삼성전자 주가",
+            "주가지수",
+            "하이닉스 주가",
+            "SK하이닉스 주가",
+            "현대차 주가",
+            "엔비디아 주가",
+            "안랩 주가",
+            "주간날씨"
           ],
-          "expansionSeed": "박철민"
+          "expansionSeed": "주가"
         }
       ]
     },
@@ -219,32 +224,95 @@
         {
           "id": "daum-1",
           "rank": 1,
-          "keyword": "한혜진 신점 결혼운",
-          "title": "한혜진 신점 결혼운",
-          "rawKeyword": "한혜진 신점 결혼운",
+          "keyword": "배경훈 부총리 프론티어 AI",
+          "title": "배경훈 부총리 프론티어 AI",
+          "rawKeyword": "배경훈 부총리 프론티어 AI",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
           "priority": 100,
           "source": "daum",
           "expansions": [
-            "한혜진 가수",
-            "한혜진 기성용",
-            "한혜진 형부",
-            "한혜진 옷",
-            "한혜진 나무위키",
-            "기성용 한혜진",
-            "한혜진 모델",
-            "모델 한혜진"
+            "AI 안경",
+            "대한민국 부총리",
+            "경제부총리",
+            "교육부총리",
+            "구윤철 부총리",
+            "역대 경제부총리",
+            "전 경제부총리",
+            "과기부총리"
           ],
-          "expansionSeed": "한혜진"
+          "expansionSeed": "AI"
         },
         {
           "id": "daum-2",
           "rank": 2,
+          "keyword": "정관장 대승",
+          "title": "정관장 대승",
+          "rawKeyword": "정관장 대승",
+          "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
+          "priority": 99,
+          "source": "daum",
+          "expansions": [
+            "정관장 배구단",
+            "정관장 에브리타임",
+            "정관장 홍삼",
+            "정관장 농구",
+            "정관장 활기력",
+            "정관장 홍삼정",
+            "정관장 화애락",
+            "정관장몰"
+          ],
+          "expansionSeed": "정관장"
+        },
+        {
+          "id": "daum-3",
+          "rank": 3,
+          "keyword": "김민석 민생 최우선 정치",
+          "title": "김민석 민생 최우선 정치",
+          "rawKeyword": "김민석 민생 최우선 정치",
+          "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
+          "priority": 98,
+          "source": "daum",
+          "expansions": [
+            "김민석 국무총리",
+            "멜로망스 김민석",
+            "김민석 동생",
+            "김민석 사퇴",
+            "김민석 가수",
+            "김민석 징계",
+            "김민석 배우",
+            "김민석 태극기"
+          ],
+          "expansionSeed": "김민석"
+        },
+        {
+          "id": "daum-4",
+          "rank": 4,
+          "keyword": "소연 이상미 합동무대",
+          "title": "소연 이상미 합동무대",
+          "rawKeyword": "소연 이상미 합동무대",
+          "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
+          "priority": 97,
+          "source": "daum",
+          "expansions": [
+            "티아라 소연",
+            "소연 퇴사할게여",
+            "아이들 소연",
+            "소연옥",
+            "소연 나무위키",
+            "소연재",
+            "청주 소연재",
+            "소연김밥"
+          ],
+          "expansionSeed": "이상미"
+        },
+        {
+          "id": "daum-5",
+          "rank": 5,
           "keyword": "임지연 허남준 베스트 커플상",
           "title": "임지연 허남준 베스트 커플상",
           "rawKeyword": "임지연 허남준 베스트 커플상",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
-          "priority": 99,
+          "priority": 96,
           "source": "daum",
           "expansions": [
             "임지연 허남준",
@@ -259,165 +327,109 @@
           "expansionSeed": "임지연"
         },
         {
-          "id": "daum-3",
-          "rank": 3,
-          "keyword": "박기웅 우수상",
-          "title": "박기웅 우수상",
-          "rawKeyword": "박기웅 우수상",
-          "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
-          "priority": 98,
-          "source": "daum",
-          "expansions": [
-            "교과우수상",
-            "교과우수상 기준",
-            "mbc 연예대상 우수상",
-            "연예대상 우수상",
-            "핑계고 우수상",
-            "중학교 교과우수상",
-            "우수사원",
-            "우수사원둥둥언"
-          ],
-          "expansionSeed": "우수상"
-        },
-        {
-          "id": "daum-4",
-          "rank": 4,
-          "keyword": "김혜은 조연상 수상",
-          "title": "김혜은 조연상 수상",
-          "rawKeyword": "김혜은 조연상 수상",
-          "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
-          "priority": 97,
-          "source": "daum",
-          "expansions": [
-            "남우조연상",
-            "구교환 남우조연상",
-            "여우조연상",
-            "청룡 여우조연상",
-            "호프 남우조연상",
-            "김혜은",
-            "수상한 pt샵",
-            "수상한 파트너"
-          ],
-          "expansionSeed": "조연상"
-        },
-        {
-          "id": "daum-5",
-          "rank": 5,
-          "keyword": "경주시 공무원 석방",
-          "title": "경주시 공무원 석방",
-          "rawKeyword": "경주시 공무원 석방",
-          "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
-          "priority": 96,
-          "source": "daum",
-          "expansions": [
-            "경주시 공무원",
-            "경주시청",
-            "경주시 인구",
-            "경주시 캄보디아",
-            "경주시 날씨",
-            "석방 뜻",
-            "윤석열석방",
-            "공무원되는법"
-          ],
-          "expansionSeed": "경주시"
-        },
-        {
           "id": "daum-6",
           "rank": 6,
-          "keyword": "베일리 유타 재즈 뉴욕 닉스 경기",
-          "title": "베일리 유타 재즈 뉴욕 닉스 경기",
-          "rawKeyword": "베일리 유타 재즈 뉴욕 닉스 경기",
+          "keyword": "김지원 배우",
+          "title": "김지원 배우",
+          "rawKeyword": "김지원 배우",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
           "priority": 95,
           "source": "daum",
           "expansions": [
-            "반포 원베일리",
-            "베일리 어게인",
-            "원베일리",
-            "래미안 원베일리",
-            "베일리검사",
-            "베일리스",
-            "베일리수",
-            "아델라베일리"
+            "김지원 배우",
+            "김지원 나무위키",
+            "김지원 패딩",
+            "김지원 닥터x",
+            "김지원 단발",
+            "김지원 드라마",
+            "김수현 김지원",
+            "박서준 김지원"
           ],
-          "expansionSeed": "베일리"
+          "expansionSeed": "김지원"
         },
         {
           "id": "daum-7",
           "rank": 7,
-          "keyword": "일몰 법이란",
-          "title": "일몰 법이란",
-          "rawKeyword": "일몰 법이란",
+          "keyword": "장나라 지승현 희생 감사",
+          "title": "장나라 지승현 희생 감사",
+          "rawKeyword": "장나라 지승현 희생 감사",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
           "priority": 94,
           "source": "daum",
           "expansions": [
-            "일몰법이란"
+            "장나라 신랑",
+            "장나라 나무위키",
+            "장나라 아기",
+            "장나라 아빠",
+            "장나라 드라마",
+            "장나라 자녀",
+            "장나라 기부",
+            "장나라 풀쎄라"
           ],
-          "expansionSeed": "일몰 법이란"
+          "expansionSeed": "장나라"
         },
         {
           "id": "daum-8",
           "rank": 8,
-          "keyword": "이혼숙려캠프",
-          "title": "이혼숙려캠프",
-          "rawKeyword": "이혼숙려캠프",
+          "keyword": "이민호 시상자",
+          "title": "이민호 시상자",
+          "rawKeyword": "이민호 시상자",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
           "priority": 93,
           "source": "daum",
           "expansions": [
-            "이혼숙려캠프 자살",
-            "이혼숙려캠프 재방송",
-            "이혼숙려캠프 출연료",
-            "이혼숙려캠프 26기",
-            "이혼숙려캠프 갤",
-            "이혼숙려캠프 출연진",
-            "이혼숙려캠프 규칙",
-            "이혼숙려캠프 개늑시"
+            "이민호 송혜교",
+            "이민호 나무위키",
+            "이민호 드라마",
+            "이민호 수지",
+            "이민호갤러리",
+            "수지 이민호",
+            "연우 이민호",
+            "송혜교 이민호"
           ],
-          "expansionSeed": "이혼숙려캠프"
+          "expansionSeed": "이민호"
         },
         {
           "id": "daum-9",
           "rank": 9,
-          "keyword": "이동근 결승 3점포",
-          "title": "이동근 결승 3점포",
-          "rawKeyword": "이동근 결승 3점포",
+          "keyword": "KBS 연기대상",
+          "title": "KBS 연기대상",
+          "rawKeyword": "KBS 연기대상",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
           "priority": 92,
           "source": "daum",
           "expansions": [
-            "이동근 농구",
-            "이동근 아나운서",
-            "kt 이동근",
-            "이동근 나무위키",
-            "농구 이동근",
-            "이동근선산곱창",
-            "이동근선산뒷고기",
-            "이동근치과의원"
+            "kbs 연기대상",
+            "2026 kbs 연기대상 후보",
+            "2026 kbs 연기대상",
+            "kbs 연기대상 후보",
+            "kbs 연기대상 방청",
+            "2025 kbs 연기대상",
+            "2026년 kbs 연기대상",
+            "2026 kbs 연기대상 방청"
           ],
-          "expansionSeed": "이동근"
+          "expansionSeed": "KBS 연기대상"
         },
         {
           "id": "daum-10",
           "rank": 10,
-          "keyword": "일출시간",
-          "title": "일출시간",
-          "rawKeyword": "일출시간",
+          "keyword": "각성 오예주 이준혁 신경전",
+          "title": "각성 오예주 이준혁 신경전",
+          "rawKeyword": "각성 오예주 이준혁 신경전",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
           "priority": 91,
           "source": "daum",
           "expansions": [
-            "1월1일 일출시간",
-            "부산 일출시간",
-            "오늘 일출시간",
-            "새해 일출 시간",
-            "대구 일출시간",
-            "강릉 일출시간",
-            "속초 일출시간",
-            "정동진 일출시간"
+            "이준혁 각성",
+            "배우 오예주",
+            "오예주 나무위키",
+            "이준혁 배우",
+            "이준혁 나무위키",
+            "이준혁 드라마",
+            "배우 이준혁",
+            "이준혁 공승연"
           ],
-          "expansionSeed": "일출시간"
+          "expansionSeed": "오예주"
         }
       ]
     },
@@ -428,107 +440,107 @@
         {
           "id": "nate-1",
           "rank": 1,
-          "keyword": "회군 조성현 대령에",
-          "title": "회군 조성현 대령에",
-          "rawKeyword": "회군 조성현 대령에",
+          "keyword": "황연주 꽃사슴",
+          "title": "황연주 꽃사슴",
+          "rawKeyword": "황연주 꽃사슴",
           "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
           "priority": 100,
           "source": "nate",
           "expansions": [
-            "조성현 대령",
-            "조성현가정의학과",
-            "조성현내과",
-            "조성현피부과",
-            "위화도 회군",
-            "검단 회군",
-            "강화도 회군",
-            "회군 뜻"
+            "배구선수 황연주",
+            "황연주 은퇴식",
+            "황연주 가족",
+            "황연주 인스타",
+            "황연주 프로필",
+            "배구 황연주",
+            "황연주 해설",
+            "황연주 연봉"
           ],
-          "expansionSeed": "조성현"
+          "expansionSeed": "황연주"
         },
         {
           "id": "nate-2",
           "rank": 2,
-          "keyword": "이상민 40억 빚",
-          "title": "이상민 40억 빚",
-          "rawKeyword": "이상민 40억 빚",
+          "keyword": "리센느",
+          "title": "리센느",
+          "rawKeyword": "리센느",
           "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
           "priority": 99,
           "source": "nate",
           "expansions": [
-            "이상민 40억",
-            "이상민 와이프",
-            "이상민 이혜영 빚",
-            "이상민 농구선수",
-            "이상민 나무위키",
-            "이상민 장관",
-            "이상민 가수",
-            "이상민 빚"
+            "리센느 원이",
+            "리센느 빵",
+            "리센느 나무위키",
+            "리센느 제나",
+            "리센느 리브",
+            "리센느 메이",
+            "리센느 미나미",
+            "리센느 콘서트"
           ],
-          "expansionSeed": "이상민"
+          "expansionSeed": "리센느"
         },
         {
           "id": "nate-3",
           "rank": 3,
-          "keyword": "휘발유 최고가격 해제",
-          "title": "휘발유 최고가격 해제",
-          "rawKeyword": "휘발유 최고가격 해제",
+          "keyword": "김혜윤",
+          "title": "김혜윤",
+          "rawKeyword": "김혜윤",
           "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
           "priority": 98,
           "source": "nate",
           "expansions": [
-            "휘발유 최고가격제",
-            "휘발유가격",
-            "휘발유 최저가",
-            "휘발유가격비교",
-            "고급휘발유",
-            "가솔린 휘발유",
-            "무연 휘발유",
-            "불스원샷 휘발유"
+            "김혜윤 나무위키",
+            "김혜윤 황민현",
+            "김혜윤 변우석",
+            "굿파트너2 김혜윤",
+            "김혜윤더쿠",
+            "김혜윤 프로필",
+            "김혜윤 갤",
+            "김혜윤 떡볶이"
           ],
-          "expansionSeed": "휘발유"
+          "expansionSeed": "김혜윤"
         },
         {
           "id": "nate-4",
           "rank": 4,
-          "keyword": "SBS 연기대상 참석한",
-          "title": "SBS 연기대상 참석한",
-          "rawKeyword": "SBS 연기대상 참석한",
+          "keyword": "레드카펫 참석",
+          "title": "레드카펫 참석",
+          "rawKeyword": "레드카펫 참석",
           "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
           "priority": 97,
           "source": "nate",
           "expansions": [
-            "sbs 연기대상",
-            "SBS 8 뉴스",
-            "참석한든안하든",
-            "mbc 연기대상",
-            "kbs 연기대상",
-            "2026 연기대상",
-            "2026 sbs 연기대상 후보",
-            "2026 mbc 연기대상 후보"
+            "레드카펫 짤",
+            "레드카펫 영화",
+            "더레드카펫",
+            "가요대전 레드카펫",
+            "mbc 연예대상 레드카펫",
+            "mbc 연기대상 레드카펫",
+            "sbs 연예대상 레드카펫",
+            "이효리의 레드카펫"
           ],
-          "expansionSeed": "SBS"
+          "expansionSeed": "레드카펫"
         },
         {
           "id": "nate-5",
           "rank": 5,
-          "keyword": "민주당 2차 총궐기",
-          "title": "민주당 2차 총궐기",
-          "rawKeyword": "민주당 2차 총궐기",
+          "keyword": "부실 선관위 2명",
+          "title": "부실 선관위 2명",
+          "rawKeyword": "부실 선관위 2명",
           "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
           "priority": 96,
           "source": "nate",
           "expansions": [
-            "민주당 지지율",
-            "더불어민주당",
-            "민주당 국회의원",
-            "민주당 당대표",
-            "민주당 탄핵",
-            "민주당 탈당",
-            "민주당 최고위원",
-            "좌파 민주당"
+            "부실감자",
+            "부실대학",
+            "2명 일본어",
+            "민화투 2명 룰",
+            "버스 2명 환승",
+            "하이디라오 2명",
+            "고스톱 2명",
+            "선관위 특검"
           ],
-          "expansionSeed": "민주당"
+          "expansionSeed": "부실"
         }
       ]
     },
@@ -1456,7 +1468,7 @@
           "description": "2026.12.31 공식 발표 · - 현장을 직접 방문해 보신각 타종 행사 인파 안전대책 점검 - 국민 안전을 최우선으로 관계기관 간 협력과 철저한 안전관리 당부 행정안전부(한준호 장관) 김광용 재난안전관리본부장은 12월 31일(목) '제야의 종' 타종 행사가 열리는 서울 보신각을 찾아 서울시·경찰·소방·서울교통공사 등",
           "priority": 100,
           "source": "policy",
-          "officialUrl": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796282&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-31&endDate=2026-12-31&srchWord=&period=",
+          "officialUrl": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796282&pageIndex=1&repCodeType=&repCode=&startDate=2026-01-01&endDate=2027-01-01&srchWord=&period=",
           "expansions": [
             "보신각 타종행사",
             "보신각 제야의 종",
@@ -1483,7 +1495,7 @@
             ],
             "links": [
               {
-                "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796282&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-31&endDate=2026-12-31&srchWord=&period=",
+                "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796282&pageIndex=1&repCodeType=&repCode=&startDate=2026-01-01&endDate=2027-01-01&srchWord=&period=",
                 "press": "대한민국 정책브리핑"
               }
             ],
@@ -1495,7 +1507,7 @@
               "재난안전관리본부장 보신각 타종행사 현장 점검 인파&middot;한파 대비"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-31T13:31:56.649Z"
+            "collectedAt": "2026-12-31T20:42:09.453Z"
           }
         },
         {
@@ -1507,7 +1519,7 @@
           "description": "2026.12.31 공식 발표 · 휘발유 최고가격, 2027년 1월 1일부로 해제- 15차 석유 최고가격 발표, 휘발유는 해제, 경유·등유는 동결 -- 현 상황 유지시, 휘발유 공급가 하락 전망 - 산업통상부(장관 김정관, 이하 산업부)는 오늘 제15차 석유 최고가격을 발표하며 2027년 1월 1일(금) 00시부터 휘발",
           "priority": 99,
           "source": "policy",
-          "officialUrl": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796280&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-31&endDate=2026-12-31&srchWord=&period=",
+          "officialUrl": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796280&pageIndex=1&repCodeType=&repCode=&startDate=2026-01-01&endDate=2027-01-01&srchWord=&period=",
           "expansions": [
             "최고가격제",
             "석유 최고가격제",
@@ -1534,7 +1546,7 @@
             ],
             "links": [
               {
-                "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796280&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-31&endDate=2026-12-31&srchWord=&period=",
+                "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796280&pageIndex=1&repCodeType=&repCode=&startDate=2026-01-01&endDate=2027-01-01&srchWord=&period=",
                 "press": "대한민국 정책브리핑"
               }
             ],
@@ -1546,7 +1558,7 @@
               "(참고자료)휘발유 최고가격 2027년 1월 1일부로 해제"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-31T13:31:56.649Z"
+            "collectedAt": "2026-12-31T20:42:09.453Z"
           }
         },
         {
@@ -1558,7 +1570,7 @@
           "description": "2026.12.31 공식 발표 · \"서민의 삶에 온기를 더하는 따뜻한 금융을 만들어 갈 것\"- 한 총리, '사람 살리는 금융' 릴레이 캠페인 동참 -- 내년 저금리 자금공급 확대, 이자부담 경감, 과감한 채무조정으로 새출발 지원- 불법사금융 근절을 위해 국무조정실 중심 범정부 합동으로 강력 대응【관련 국정과제】 59. ",
           "priority": 98,
           "source": "policy",
-          "officialUrl": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796279&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-31&endDate=2026-12-31&srchWord=&period=",
+          "officialUrl": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796279&pageIndex=1&repCodeType=&repCode=&startDate=2026-01-01&endDate=2027-01-01&srchWord=&period=",
           "expansions": [
             "한성숙 국무총리",
             "동참 뜻",
@@ -1585,7 +1597,7 @@
             ],
             "links": [
               {
-                "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796279&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-31&endDate=2026-12-31&srchWord=&period=",
+                "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796279&pageIndex=1&repCodeType=&repCode=&startDate=2026-01-01&endDate=2027-01-01&srchWord=&period=",
                 "press": "대한민국 정책브리핑"
               }
             ],
@@ -1597,7 +1609,7 @@
               "한성숙 국무총리 사람 살리는 금융 릴레이 캠페인 동참"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-31T13:31:56.649Z"
+            "collectedAt": "2026-12-31T20:42:09.453Z"
           }
         },
         {
@@ -1609,7 +1621,7 @@
           "description": "2026.12.31 공식 발표 · 첨단 GPU 약 3천장, 산·학·연 과제 공모 개시 관련 보도자료 내용입니다. 자세한 내용은 첨부파일을 참고하시기 바랍니다.※ 대용량 첨부파일은 바로보기가 지원되지 않으니, 첨부파일명을 클릭하여 확인하시기 바랍니다.",
           "priority": 97,
           "source": "policy",
-          "officialUrl": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796278&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-31&endDate=2026-12-31&srchWord=&period=",
+          "officialUrl": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796278&pageIndex=1&repCodeType=&repCode=&startDate=2026-01-01&endDate=2027-01-01&srchWord=&period=",
           "expansions": [
             "첨단 맛집",
             "첨단 cgv",
@@ -1636,7 +1648,7 @@
             ],
             "links": [
               {
-                "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796278&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-31&endDate=2026-12-31&srchWord=&period=",
+                "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796278&pageIndex=1&repCodeType=&repCode=&startDate=2026-01-01&endDate=2027-01-01&srchWord=&period=",
                 "press": "대한민국 정책브리핑"
               }
             ],
@@ -1648,7 +1660,7 @@
               "첨단 GPU 약 3천장 산&middot;학&middot;연 과제 공모 개"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-31T13:31:56.649Z"
+            "collectedAt": "2026-12-31T20:42:09.453Z"
           }
         },
         {
@@ -1660,7 +1672,7 @@
           "description": "2026.12.31 공식 발표 · 경찰청장, 서울 보신각 '제야의 종' 타종행사 인파 안전관리 현장점검 관련 보도자료 내용입니다.자세한 내용은 첨부파일을 참고하시기 바랍니다.",
           "priority": 96,
           "source": "policy",
-          "officialUrl": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796277&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-31&endDate=2026-12-31&srchWord=&period=",
+          "officialUrl": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796277&pageIndex=1&repCodeType=&repCode=&startDate=2026-01-01&endDate=2027-01-01&srchWord=&period=",
           "expansions": [
             "서울경찰청장",
             "김종철 경찰청장",
@@ -1687,7 +1699,7 @@
             ],
             "links": [
               {
-                "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796277&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-31&endDate=2026-12-31&srchWord=&period=",
+                "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796277&pageIndex=1&repCodeType=&repCode=&startDate=2026-01-01&endDate=2027-01-01&srchWord=&period=",
                 "press": "대한민국 정책브리핑"
               }
             ],
@@ -1699,7 +1711,7 @@
               "경찰청장 서울 보신각 제야의 종 타종행사 인파 안전관리 현장점검"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-31T13:31:56.649Z"
+            "collectedAt": "2026-12-31T20:42:09.453Z"
           }
         },
         {
@@ -1711,7 +1723,7 @@
           "description": "2026.12.31 공식 발표 · &nbsp;&nbsp;농림축산식품부(장관 송미령, 이하 '농식품부')는 12월 30일(수) 정부세종청사에서 농림축산검역본부, 시&middot;도 담당자, 대한수의사회, 한국소비자원, 동물자유연대 등이 참석한 가운데 「제1차 동물의료 육성&middot;발전 종합계획(2026-2030)」 ",
           "priority": 95,
           "source": "policy",
-          "officialUrl": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796270&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-31&endDate=2026-12-31&srchWord=&period=",
+          "officialUrl": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796270&pageIndex=1&repCodeType=&repCode=&startDate=2026-01-01&endDate=2027-01-01&srchWord=&period=",
           "expansions": [
             "일산동물의료원",
             "품동물의료센터",
@@ -1738,7 +1750,7 @@
             ],
             "links": [
               {
-                "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796270&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-31&endDate=2026-12-31&srchWord=&period=",
+                "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796270&pageIndex=1&repCodeType=&repCode=&startDate=2026-01-01&endDate=2027-01-01&srchWord=&period=",
                 "press": "대한민국 정책브리핑"
               }
             ],
@@ -1750,7 +1762,7 @@
               "동물의료 육성&middot;발전 종합계획 시행"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-31T13:31:56.649Z"
+            "collectedAt": "2026-12-31T20:42:09.453Z"
           }
         },
         {
@@ -1762,7 +1774,7 @@
           "description": "2026.12.31 공식 발표 · 산업부장관, 알래스카 신임 주지사와 한-알래스카 협력방안 논의 산업통상부 김정관 장관은 12.31(목) 한국을 방문한 조나단 크레이스-톰킨스(Jonathan Kreiss-Tomkins) 美 알래스카 신임 주지사*를 면담하고, 알래스카 LNG 사업을 비롯한 韓-알래스카 협력 방안에 대해 ",
           "priority": 94,
           "source": "policy",
-          "officialUrl": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796274&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-31&endDate=2026-12-31&srchWord=&period=",
+          "officialUrl": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796274&pageIndex=1&repCodeType=&repCode=&startDate=2026-01-01&endDate=2027-01-01&srchWord=&period=",
           "expansions": [
             "산업부장관",
             "산업부동산",
@@ -1789,7 +1801,7 @@
             ],
             "links": [
               {
-                "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796274&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-31&endDate=2026-12-31&srchWord=&period=",
+                "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796274&pageIndex=1&repCodeType=&repCode=&startDate=2026-01-01&endDate=2027-01-01&srchWord=&period=",
                 "press": "대한민국 정책브리핑"
               }
             ],
@@ -1801,7 +1813,7 @@
               "산업부 장관 알래스카 신임 주지사와 한-알래스카 협력방안 논의"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-31T13:31:56.649Z"
+            "collectedAt": "2026-12-31T20:42:09.453Z"
           }
         },
         {
@@ -1813,7 +1825,7 @@
           "description": "2026.12.31 공식 발표 · 농림축산식품부(장관 송미령, 이하 '농식품부')는 12월 31일(목) 오후, 농업재해대책상황실에서 김영수 농촌소득에너지정책관 주재로 농촌진흥청과 9개 시도가 참석한 가운데 한파 및 강설에 따른 재해대비 상황점검 회의를 개최하였다.&nbsp;이번 회의는 새해 연휴동안 전국에 비 또는 눈이",
           "priority": 93,
           "source": "policy",
-          "officialUrl": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796269&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-31&endDate=2026-12-31&srchWord=&period=",
+          "officialUrl": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796269&pageIndex=1&repCodeType=&repCode=&startDate=2026-01-01&endDate=2027-01-01&srchWord=&period=",
           "expansions": [
             "농식품부 장관",
             "농식품부 인사",
@@ -1840,7 +1852,7 @@
             ],
             "links": [
               {
-                "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796269&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-31&endDate=2026-12-31&srchWord=&period=",
+                "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796269&pageIndex=1&repCodeType=&repCode=&startDate=2026-01-01&endDate=2027-01-01&srchWord=&period=",
                 "press": "대한민국 정책브리핑"
               }
             ],
@@ -1852,7 +1864,7 @@
               "농식품부 한파 및 강설 대비 상황 점검 회의 개최"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-31T13:31:56.649Z"
+            "collectedAt": "2026-12-31T20:42:09.453Z"
           }
         },
         {
@@ -1864,7 +1876,7 @@
           "description": "2026.12.31 공식 발표 · &nbsp;&nbsp;&nbsp;송미령 농림축산식품부 장관은 12월 31일(목) 오후, 산하 공공기관 임원들과 함께 충북 충주시 소재 공군 제19전투비행단을 방문해 국토방위에 헌신하는 장병들을 격려하고 위문금품을 전달하였다.&nbsp;&nbsp;&nbsp;이번 방문은 영하권의 추운 날씨",
           "priority": 92,
           "source": "policy",
-          "officialUrl": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796268&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-31&endDate=2026-12-31&srchWord=&period=",
+          "officialUrl": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796268&pageIndex=1&repCodeType=&repCode=&startDate=2026-01-01&endDate=2027-01-01&srchWord=&period=",
           "expansions": [
             "농식품부 장관",
             "격려 뜻",
@@ -1891,7 +1903,7 @@
             ],
             "links": [
               {
-                "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796268&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-31&endDate=2026-12-31&srchWord=&period=",
+                "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796268&pageIndex=1&repCodeType=&repCode=&startDate=2026-01-01&endDate=2027-01-01&srchWord=&period=",
                 "press": "대한민국 정책브리핑"
               }
             ],
@@ -1903,7 +1915,7 @@
               "송미령 농식품부 장관 공군 제19전투비행단 방문해 장병 노고 격려"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-31T13:31:56.649Z"
+            "collectedAt": "2026-12-31T20:42:09.453Z"
           }
         },
         {
@@ -1915,7 +1927,7 @@
           "description": "2026.12.31 공식 발표 · - 제주 해역 방제현황 확인 및 관계기관 대응체계 점검행정안전부(장관 한준호) 김광용 재난안전관리본부장은 12월 31일(목) 제주 구좌읍 해안을 찾아 기름 유출사고 현장과 방제 상황을 긴급 점검했다. 이번 점검은 지난 12월 25일 전남광주 진도군 인근 해상에서 유조선 충돌사고로 유출된",
           "priority": 91,
           "source": "policy",
-          "officialUrl": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796265&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-31&endDate=2026-12-31&srchWord=&period=",
+          "officialUrl": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796265&pageIndex=1&repCodeType=&repCode=&startDate=2026-01-01&endDate=2027-01-01&srchWord=&period=",
           "expansions": [
             "제주 cctv 실시간",
             "제주 해양오염",
@@ -1942,7 +1954,7 @@
             ],
             "links": [
               {
-                "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796265&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-31&endDate=2026-12-31&srchWord=&period=",
+                "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796265&pageIndex=1&repCodeType=&repCode=&startDate=2026-01-01&endDate=2027-01-01&srchWord=&period=",
                 "press": "대한민국 정책브리핑"
               }
             ],
@@ -1954,7 +1966,7 @@
               "재난안전관리본부장 제주 해양오염 방제현장 긴급 점검 실시"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-31T13:31:56.649Z"
+            "collectedAt": "2026-12-31T20:42:09.453Z"
           }
         }
       ]
@@ -1966,585 +1978,583 @@
         {
           "id": "issue-1",
           "rank": 1,
-          "keyword": "김지원, '울컥'..'닥터X', 베스트 팀워크상까지 '벌써 4관왕'",
-          "title": "김지원, '울컥'..'닥터X', 베스트 팀워크상까지 '벌써 4관왕'",
-          "rawKeyword": "김지원, '울컥'..'닥터X', 베스트 팀워크상까지 '벌써 4관왕'",
-          "description": "스타뉴스 최신 기사 · 김지원, '울컥'..'닥터X', 베스트 팀워크상까지 '벌써 4관왕'",
+          "keyword": "에일리·최시훈 '파경'에 입 연 현직 변호사..\"아파트 앞 동 시어머니? 절대 안 돼\"",
+          "title": "에일리·최시훈 '파경'에 입 연 현직 변호사..\"아파트 앞 동 시어머니? 절대 안 돼\"",
+          "rawKeyword": "에일리·최시훈 '파경'에 입 연 현직 변호사..\"아파트 앞 동 시어머니? 절대 안 돼\"",
+          "description": "스타뉴스 최신 기사 · 에일리·최시훈 '파경'에 입 연 현직 변호사..\"아파트 앞 동 시어머니? 절대 안 돼\"",
           "priority": 100,
           "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/star/2026/12/31/2026123121503784620",
+          "officialUrl": "https://www.starnewskorea.com/star/2027/01/01/2027010100404580913",
           "sourceLabel": "스타뉴스",
           "expansions": [
-            "베스트슬립",
-            "베스트셀러",
-            "베스트펜",
-            "베스트셀러 순위",
-            "일간베스트",
-            "베스트내과",
-            "베스트이비인후과",
-            "베스트스노우"
+            "현직경찰",
+            "공돌이현직자",
+            "공무원 현직 미니",
+            "현직자",
+            "현직전입일",
+            "현직갤",
+            "현직대통령꿈",
+            "현직전입일 이란"
           ],
-          "expansionSeed": "김지원",
-          "ago": "16분 전",
-          "agoMinutes": 16,
-          "publishedLabel": "2026-12-31T13:13:36.000Z",
-          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026123121503784620_1.jpg",
+          "expansionSeed": "현직",
+          "ago": "40분 전",
+          "agoMinutes": 40,
+          "publishedLabel": "2026-12-31T20:00:00.000Z",
+          "image": "https://image.starnewskorea.com/i/11-160/21/2027/01/2027010100404580913_1.jpg",
           "insight": {
             "titles": {
-              "seo": "김지원, '울컥'..'닥터X', 베스트 팀워크상까지 '벌써 4관왕' 최신 이슈와 핵심 내용 정리",
-              "home": "김지원, '울컥'..'닥터X', 베스트 팀워크상까지 '벌써 4관왕', 김지원, '울컥'..'닥터X', 베스트 팀워크상까지 '벌써 4관왕' 관련 확인할 점",
-              "topic": "김지원, '울컥'..'닥터X', 베스트 팀워크상까지 '벌써 4관왕'",
+              "seo": "에일리·최시훈 '파경'에 입 연 현직 변호사..\"아파트 앞 동 시어머니? 절대 안 돼\" 최신 이슈와 핵심 내용 정리",
+              "home": "에일리·최시훈 '파경'에 입 연 현직 변호사..\"아파트 앞 동 시어머니? 절대 안 돼\", 에일리·최시훈 '파경'에 입 연 현직 변호사..\"아파트 앞 동 시어머니? 절대 안 돼\" 관련 확인할 점",
+              "topic": "에일리·최시훈 '파경'에 입 연 현직 변호사..\"아파트 앞 동 시어머니? 절대 안 돼\"",
               "topicGroup": "이슈 실시간 검색어"
             },
             "facts": [
               {
-                "text": "스타뉴스 최신 기사 · 김지원, '울컥'..'닥터X', 베스트 팀워크상까지 '벌써 4관왕'",
+                "text": "스타뉴스 최신 기사 · 에일리·최시훈 '파경'에 입 연 현직 변호사..\"아파트 앞 동 시어머니? 절대 안 돼\"",
                 "sourceIndex": 0
               }
             ],
             "links": [
               {
-                "url": "https://www.starnewskorea.com/star/2026/12/31/2026123121503784620",
+                "url": "https://www.starnewskorea.com/star/2027/01/01/2027010100404580913",
                 "press": "스타뉴스"
               }
             ],
             "images": [
-              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026123121503784620_1.jpg"
+              "https://image.starnewskorea.com/i/11-160/21/2027/01/2027010100404580913_1.jpg"
             ],
             "press": [
               "스타뉴스"
             ],
             "headlines": [
-              "김지원, '울컥'..'닥터X', 베스트 팀워크상까지 '벌써 4관왕'"
+              "에일리·최시훈 '파경'에 입 연 현직 변호사..\"아파트 앞 동 시어머니? 절대 안 돼\""
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-31T13:31:56.649Z"
+            "collectedAt": "2026-12-31T20:42:09.453Z"
           }
         },
         {
           "id": "issue-2",
           "rank": 2,
-          "keyword": "조연상 이어 우수상도 '또' 4명 공동수상..박기웅·이현욱·안희연·진세연 영예",
-          "title": "조연상 이어 우수상도 '또' 4명 공동수상..박기웅·이현욱·안희연·진세연 영예",
-          "rawKeyword": "조연상 이어 우수상도 '또' 4명 공동수상..박기웅·이현욱·안희연·진세연 영예",
-          "description": "스타뉴스 최신 기사 · 조연상 이어 우수상도 '또' 4명 공동수상..박기웅·이현욱·안희연·진세연 영예",
+          "keyword": "결혼·2세에 연예대상 2관왕까지..허경환, 기세 몰아 아이돌 데뷔?",
+          "title": "결혼·2세에 연예대상 2관왕까지..허경환, 기세 몰아 아이돌 데뷔?",
+          "rawKeyword": "결혼·2세에 연예대상 2관왕까지..허경환, 기세 몰아 아이돌 데뷔?",
+          "description": "스타뉴스 최신 기사 · 결혼·2세에 연예대상 2관왕까지..허경환, 기세 몰아 아이돌 데뷔?",
           "priority": 99,
           "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/star/2026/12/31/2026123122045459926",
+          "officialUrl": "https://www.starnewskorea.com/star/2027/01/01/2027010100104745942",
           "sourceLabel": "스타뉴스",
           "expansions": [
-            "남우조연상",
-            "구교환 남우조연상",
-            "여우조연상",
-            "청룡 여우조연상",
-            "호프 남우조연상",
-            "영예 뜻",
-            "영예롭다",
-            "영예당"
+            "mbc 연예대상",
+            "kbs 연예대상",
+            "sbs 연예대상",
+            "2026 연예대상",
+            "2026 mbc 연예대상 후보",
+            "2026 kbs 연예대상 후보",
+            "연예대상 후보",
+            "연예대상 일정"
           ],
-          "expansionSeed": "조연상",
-          "ago": "17분 전",
-          "agoMinutes": 17,
-          "publishedLabel": "2026-12-31T13:13:04.000Z",
-          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026123122045459926_1.jpg",
+          "expansionSeed": "연예대상",
+          "ago": "40분 전",
+          "agoMinutes": 40,
+          "publishedLabel": "2026-12-31T20:00:00.000Z",
+          "image": "https://image.starnewskorea.com/i/11-160/21/2027/01/2027010100104745942_1.jpg",
           "insight": {
             "titles": {
-              "seo": "조연상 이어 우수상도 '또' 4명 공동수상..박기웅·이현욱·안희연·진세연 영예 최신 이슈와 핵심 내용 정리",
-              "home": "조연상 이어 우수상도 '또' 4명 공동수상..박기웅·이현욱·안희연·진세연 영예, 조연상 이어 우수상도 '또' 4명 공동수상..박기웅·이현욱·안희연·진세연 영예 관련 확인할 점",
-              "topic": "조연상 이어 우수상도 '또' 4명 공동수상..박기웅·이현욱·안희연·진세연 영예",
+              "seo": "결혼·2세에 연예대상 2관왕까지..허경환, 기세 몰아 아이돌 데뷔? 최신 이슈와 핵심 내용 정리",
+              "home": "결혼·2세에 연예대상 2관왕까지..허경환, 기세 몰아 아이돌 데뷔?, 결혼·2세에 연예대상 2관왕까지..허경환, 기세 몰아 아이돌 데뷔? 관련 확인할 점",
+              "topic": "결혼·2세에 연예대상 2관왕까지..허경환, 기세 몰아 아이돌 데뷔?",
               "topicGroup": "이슈 실시간 검색어"
             },
             "facts": [
               {
-                "text": "스타뉴스 최신 기사 · 조연상 이어 우수상도 '또' 4명 공동수상..박기웅·이현욱·안희연·진세연 영예",
+                "text": "스타뉴스 최신 기사 · 결혼·2세에 연예대상 2관왕까지..허경환, 기세 몰아 아이돌 데뷔?",
                 "sourceIndex": 0
               }
             ],
             "links": [
               {
-                "url": "https://www.starnewskorea.com/star/2026/12/31/2026123122045459926",
+                "url": "https://www.starnewskorea.com/star/2027/01/01/2027010100104745942",
                 "press": "스타뉴스"
               }
             ],
             "images": [
-              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026123122045459926_1.jpg"
+              "https://image.starnewskorea.com/i/11-160/21/2027/01/2027010100104745942_1.jpg"
             ],
             "press": [
               "스타뉴스"
             ],
             "headlines": [
-              "조연상 이어 우수상도 '또' 4명 공동수상..박기웅·이현욱·안희연·진세연 영예"
+              "결혼·2세에 연예대상 2관왕까지..허경환, 기세 몰아 아이돌 데뷔?"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-31T13:31:56.649Z"
+            "collectedAt": "2026-12-31T20:42:09.453Z"
           }
         },
         {
           "id": "issue-3",
           "rank": 3,
-          "keyword": "'부친상' 박기웅, 우수상 받고 父 떠올리며 울컥..\"세상 무너졌었다\"",
-          "title": "'부친상' 박기웅, 우수상 받고 父 떠올리며 울컥..\"세상 무너졌었다\"",
-          "rawKeyword": "'부친상' 박기웅, 우수상 받고 父 떠올리며 울컥..\"세상 무너졌었다\"",
-          "description": "스타뉴스 최신 기사 · '부친상' 박기웅, 우수상 받고 父 떠올리며 울컥..\"세상 무너졌었다\"",
+          "keyword": "'김부장' 소지섭, 30년만 돌고 돌아 첫 대상 \"마지막 기회, 정말 받고 싶었다\"",
+          "title": "'김부장' 소지섭, 30년만 돌고 돌아 첫 대상 \"마지막 기회, 정말 받고 싶었다\"",
+          "rawKeyword": "'김부장' 소지섭, 30년만 돌고 돌아 첫 대상 \"마지막 기회, 정말 받고 싶었다\"",
+          "description": "스타뉴스 최신 기사 · '김부장' 소지섭, 30년만 돌고 돌아 첫 대상 \"마지막 기회, 정말 받고 싶었다\"",
           "priority": 98,
           "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/star/2026/12/31/2026123121112113566",
+          "officialUrl": "https://www.starnewskorea.com/star/2027/01/01/2027010100384085742",
           "sourceLabel": "스타뉴스",
           "expansions": [
-            "교과우수상",
-            "교과우수상 기준",
-            "mbc 연예대상 우수상",
-            "연예대상 우수상",
-            "핑계고 우수상",
-            "중학교 교과우수상",
-            "우수사원",
-            "우수사원둥둥언"
+            "정말 영어로",
+            "정말싫다추위",
+            "정말로",
+            "당근정말시러",
+            "가세요 정말",
+            "정말싫다 핫팩",
+            "김부장 등장인물",
+            "김부장 드라마"
           ],
-          "expansionSeed": "우수상",
-          "ago": "25분 전",
-          "agoMinutes": 25,
-          "publishedLabel": "2026-12-31T13:04:46.000Z",
-          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026123121112113566_1.jpg",
+          "expansionSeed": "김부장",
+          "ago": "4시간 전",
+          "agoMinutes": 240,
+          "publishedLabel": "2026-12-31T16:02:16.000Z",
+          "image": "https://image.starnewskorea.com/i/11-160/21/2027/01/2027010100384085742_1.jpg",
           "insight": {
             "titles": {
-              "seo": "'부친상' 박기웅, 우수상 받고 父 떠올리며 울컥..\"세상 무너졌었다\" 최신 이슈와 핵심 내용 정리",
-              "home": "'부친상' 박기웅, 우수상 받고 父 떠올리며 울컥..\"세상 무너졌었다\", '부친상' 박기웅, 우수상 받고 父 떠올리며 울컥..\"세상 무너졌었다\" 관련 확인할 점",
-              "topic": "'부친상' 박기웅, 우수상 받고 父 떠올리며 울컥..\"세상 무너졌었다\"",
+              "seo": "'김부장' 소지섭, 30년만 돌고 돌아 첫 대상 \"마지막 기회, 정말 받고 싶었다\" 최신 이슈와 핵심 내용 정리",
+              "home": "'김부장' 소지섭, 30년만 돌고 돌아 첫 대상 \"마지막 기회, 정말 받고 싶었다\", '김부장' 소지섭, 30년만 돌고 돌아 첫 대상 \"마지막 기회, 정말 받고 싶었다\" 관련 확인할 점",
+              "topic": "'김부장' 소지섭, 30년만 돌고 돌아 첫 대상 \"마지막 기회, 정말 받고 싶었다\"",
               "topicGroup": "이슈 실시간 검색어"
             },
             "facts": [
               {
-                "text": "스타뉴스 최신 기사 · '부친상' 박기웅, 우수상 받고 父 떠올리며 울컥..\"세상 무너졌었다\"",
+                "text": "스타뉴스 최신 기사 · '김부장' 소지섭, 30년만 돌고 돌아 첫 대상 \"마지막 기회, 정말 받고 싶었다\"",
                 "sourceIndex": 0
               }
             ],
             "links": [
               {
-                "url": "https://www.starnewskorea.com/star/2026/12/31/2026123121112113566",
+                "url": "https://www.starnewskorea.com/star/2027/01/01/2027010100384085742",
                 "press": "스타뉴스"
               }
             ],
             "images": [
-              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026123121112113566_1.jpg"
+              "https://image.starnewskorea.com/i/11-160/21/2027/01/2027010100384085742_1.jpg"
             ],
             "press": [
               "스타뉴스"
             ],
             "headlines": [
-              "'부친상' 박기웅, 우수상 받고 父 떠올리며 울컥..\"세상 무너졌었다\""
+              "'김부장' 소지섭, 30년만 돌고 돌아 첫 대상 \"마지막 기회, 정말 받고 싶었다\""
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-31T13:31:56.649Z"
+            "collectedAt": "2026-12-31T20:42:09.453Z"
           }
         },
         {
           "id": "issue-4",
           "rank": 4,
-          "keyword": "'멋진 신세계', 베스트 커플상..\"나의 세계, 허남준\" 임지연 심쿵 소감",
-          "title": "'멋진 신세계', 베스트 커플상..\"나의 세계, 허남준\" 임지연 심쿵 소감",
-          "rawKeyword": "'멋진 신세계', 베스트 커플상..\"나의 세계, 허남준\" 임지연 심쿵 소감",
-          "description": "스타뉴스 최신 기사 · '멋진 신세계', 베스트 커플상..\"나의 세계, 허남준\" 임지연 심쿵 소감",
+          "keyword": "'김부장' 소지섭, 'SBS 연기대상' 첫 대상",
+          "title": "'김부장' 소지섭, 'SBS 연기대상' 첫 대상",
+          "rawKeyword": "'김부장' 소지섭, 'SBS 연기대상' 첫 대상",
+          "description": "스타뉴스 최신 기사 · '김부장' 소지섭, 'SBS 연기대상' 첫 대상",
           "priority": 97,
           "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/star/2026/12/31/2026123121501981056",
+          "officialUrl": "https://www.starnewskorea.com/star/2027/01/01/2027010100373389119",
           "sourceLabel": "스타뉴스",
           "expansions": [
-            "임지연 허남준",
-            "임지연 이도현",
-            "임지연 나무위키",
-            "임지연 드라마",
-            "임지연 다이어트",
-            "이도현 임지연",
-            "배우 임지연",
-            "송승헌 임지연"
+            "연예대상",
+            "대상포진",
+            "대상포진증상",
+            "mbc 연예대상",
+            "sbs 연예대상",
+            "연기대상",
+            "대상웰라이프",
+            "kbs 연예대상"
           ],
-          "expansionSeed": "신세계",
-          "ago": "26분 전",
-          "agoMinutes": 26,
-          "publishedLabel": "2026-12-31T13:03:55.000Z",
-          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026123121501981056_1.jpg",
+          "expansionSeed": "김부장",
+          "ago": "4시간 전",
+          "agoMinutes": 240,
+          "publishedLabel": "2026-12-31T15:47:08.000Z",
+          "image": "https://image.starnewskorea.com/i/11-160/21/2027/01/2027010100373389119_1.jpg",
           "insight": {
             "titles": {
-              "seo": "'멋진 신세계', 베스트 커플상..\"나의 세계, 허남준\" 임지연 심쿵 소감 최신 이슈와 핵심 내용 정리",
-              "home": "'멋진 신세계', 베스트 커플상..\"나의 세계, 허남준\" 임지연 심쿵 소감, '멋진 신세계', 베스트 커플상..\"나의 세계, 허남준\" 임지연 심쿵 소감 관련 확인할 점",
-              "topic": "'멋진 신세계', 베스트 커플상..\"나의 세계, 허남준\" 임지연 심쿵 소감",
+              "seo": "'김부장' 소지섭, 'SBS 연기대상' 첫 대상 최신 이슈와 핵심 내용 정리",
+              "home": "'김부장' 소지섭, 'SBS 연기대상' 첫 대상, '김부장' 소지섭, 'SBS 연기대상' 첫 대상 관련 확인할 점",
+              "topic": "'김부장' 소지섭, 'SBS 연기대상' 첫 대상",
               "topicGroup": "이슈 실시간 검색어"
             },
             "facts": [
               {
-                "text": "스타뉴스 최신 기사 · '멋진 신세계', 베스트 커플상..\"나의 세계, 허남준\" 임지연 심쿵 소감",
+                "text": "스타뉴스 최신 기사 · '김부장' 소지섭, 'SBS 연기대상' 첫 대상",
                 "sourceIndex": 0
               }
             ],
             "links": [
               {
-                "url": "https://www.starnewskorea.com/star/2026/12/31/2026123121501981056",
+                "url": "https://www.starnewskorea.com/star/2027/01/01/2027010100373389119",
                 "press": "스타뉴스"
               }
             ],
             "images": [
-              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026123121501981056_1.jpg"
+              "https://image.starnewskorea.com/i/11-160/21/2027/01/2027010100373389119_1.jpg"
             ],
             "press": [
               "스타뉴스"
             ],
             "headlines": [
-              "'멋진 신세계', 베스트 커플상..\"나의 세계, 허남준\" 임지연 심쿵 소감"
+              "'김부장' 소지섭, 'SBS 연기대상' 첫 대상"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-31T13:31:56.649Z"
+            "collectedAt": "2026-12-31T20:42:09.453Z"
           }
         },
         {
           "id": "issue-5",
           "rank": 5,
-          "keyword": "상 다 줄 결심..'조연상' 수상자만 6명, 원현준·김혜은·이세희·조복래·이진희·김영민",
-          "title": "상 다 줄 결심..'조연상' 수상자만 6명, 원현준·김혜은·이세희·조복래·이진희·김영민",
-          "rawKeyword": "상 다 줄 결심..'조연상' 수상자만 6명, 원현준·김혜은·이세희·조복래·이진희·김영민",
-          "description": "스타뉴스 최신 기사 · 상 다 줄 결심..'조연상' 수상자만 6명, 원현준·김혜은·이세희·조복래·이진희·김영민",
+          "keyword": "'굿파트너2' 장나라, 최우수연기상..'하차' 남지현에 수상 영광 돌렸다",
+          "title": "'굿파트너2' 장나라, 최우수연기상..'하차' 남지현에 수상 영광 돌렸다",
+          "rawKeyword": "'굿파트너2' 장나라, 최우수연기상..'하차' 남지현에 수상 영광 돌렸다",
+          "description": "스타뉴스 최신 기사 · '굿파트너2' 장나라, 최우수연기상..'하차' 남지현에 수상 영광 돌렸다",
           "priority": 96,
           "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/star/2026/12/31/2026123120474967031",
+          "officialUrl": "https://www.starnewskorea.com/star/2027/01/01/2027010100015729330",
           "sourceLabel": "스타뉴스",
           "expansions": [
-            "gta6 명상",
-            "어벤져스 6명",
-            "하이디라오 6명",
-            "6명 방탈출",
-            "6명 포즈",
-            "카카오 벤티 6명",
-            "6명 게임",
-            "6명 보드게임"
+            "장나라 신랑",
+            "장나라 나무위키",
+            "장나라 아기",
+            "장나라 아빠",
+            "장나라 드라마",
+            "장나라 자녀",
+            "장나라 기부",
+            "장나라 풀쎄라"
           ],
-          "expansionSeed": "6명",
-          "ago": "40분 전",
-          "agoMinutes": 40,
-          "publishedLabel": "2026-12-31T12:50:11.000Z",
-          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026123120474967031_1.jpg",
+          "expansionSeed": "장나라",
+          "ago": "5시간 전",
+          "agoMinutes": 300,
+          "publishedLabel": "2026-12-31T15:35:29.000Z",
+          "image": "https://image.starnewskorea.com/i/11-160/21/2027/01/2027010100015729330_1.jpg",
           "insight": {
             "titles": {
-              "seo": "상 다 줄 결심..'조연상' 수상자만 6명, 원현준·김혜은·이세희·조복래·이진희·김영민 최신 이슈와 핵심 내용 정리",
-              "home": "상 다 줄 결심..'조연상' 수상자만 6명, 원현준·김혜은·이세희·조복래·이진희·김영민, 상 다 줄 결심..'조연상' 수상자만 6명, 원현준·김혜은·이세희·조복래·이진희·김영민 관련 확인할 점",
-              "topic": "상 다 줄 결심..'조연상' 수상자만 6명, 원현준·김혜은·이세희·조복래·이진희·김영민",
+              "seo": "'굿파트너2' 장나라, 최우수연기상..'하차' 남지현에 수상 영광 돌렸다 최신 이슈와 핵심 내용 정리",
+              "home": "'굿파트너2' 장나라, 최우수연기상..'하차' 남지현에 수상 영광 돌렸다, '굿파트너2' 장나라, 최우수연기상..'하차' 남지현에 수상 영광 돌렸다 관련 확인할 점",
+              "topic": "'굿파트너2' 장나라, 최우수연기상..'하차' 남지현에 수상 영광 돌렸다",
               "topicGroup": "이슈 실시간 검색어"
             },
             "facts": [
               {
-                "text": "스타뉴스 최신 기사 · 상 다 줄 결심..'조연상' 수상자만 6명, 원현준·김혜은·이세희·조복래·이진희·김영민",
+                "text": "스타뉴스 최신 기사 · '굿파트너2' 장나라, 최우수연기상..'하차' 남지현에 수상 영광 돌렸다",
                 "sourceIndex": 0
               }
             ],
             "links": [
               {
-                "url": "https://www.starnewskorea.com/star/2026/12/31/2026123120474967031",
+                "url": "https://www.starnewskorea.com/star/2027/01/01/2027010100015729330",
                 "press": "스타뉴스"
               }
             ],
             "images": [
-              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026123120474967031_1.jpg"
+              "https://image.starnewskorea.com/i/11-160/21/2027/01/2027010100015729330_1.jpg"
             ],
             "press": [
               "스타뉴스"
             ],
             "headlines": [
-              "상 다 줄 결심..'조연상' 수상자만 6명, 원현준·김혜은·이세희·조복래·이진희·김영민"
+              "'굿파트너2' 장나라, 최우수연기상..'하차' 남지현에 수상 영광 돌렸다"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-31T13:31:56.649Z"
+            "collectedAt": "2026-12-31T20:42:09.453Z"
           }
         },
         {
           "id": "issue-6",
           "rank": 6,
-          "keyword": "조연상 트로피만 4개..김형묵·최원영·박유나·이상희 공동 수상",
-          "title": "조연상 트로피만 4개..김형묵·최원영·박유나·이상희 공동 수상",
-          "rawKeyword": "조연상 트로피만 4개..김형묵·최원영·박유나·이상희 공동 수상",
-          "description": "스타뉴스 최신 기사 · 조연상 트로피만 4개..김형묵·최원영·박유나·이상희 공동 수상",
+          "keyword": "임지연♥허남준, 따뜻 포옹..'베커'상 이어 '최우수연기상' 2관왕 쾌거",
+          "title": "임지연♥허남준, 따뜻 포옹..'베커'상 이어 '최우수연기상' 2관왕 쾌거",
+          "rawKeyword": "임지연♥허남준, 따뜻 포옹..'베커'상 이어 '최우수연기상' 2관왕 쾌거",
+          "description": "스타뉴스 최신 기사 · 임지연♥허남준, 따뜻 포옹..'베커'상 이어 '최우수연기상' 2관왕 쾌거",
           "priority": 95,
           "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/star/2026/12/31/2026123121110878757",
+          "officialUrl": "https://www.starnewskorea.com/star/2027/01/01/2027010100013490132",
           "sourceLabel": "스타뉴스",
           "expansions": [
-            "남우조연상",
-            "구교환 남우조연상",
-            "여우조연상",
-            "청룡 여우조연상",
-            "호프 남우조연상",
-            "수상한 pt샵",
-            "수상한 파트너",
-            "수상 뜻"
+            "따뜻 따듯",
+            "따뜻하다",
+            "따뜻한밥상",
+            "따뜻한",
+            "따듯 따뜻",
+            "따뜻하게",
+            "북극곰 따뜻한",
+            "따뜻한 차"
           ],
-          "expansionSeed": "조연상",
-          "ago": "51분 전",
-          "agoMinutes": 51,
-          "publishedLabel": "2026-12-31T12:39:25.000Z",
-          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026123121110878757_1.jpg",
+          "expansionSeed": "따뜻",
+          "ago": "5시간 전",
+          "agoMinutes": 300,
+          "publishedLabel": "2026-12-31T15:23:14.000Z",
+          "image": "https://image.starnewskorea.com/i/11-160/21/2027/01/2027010100013490132_1.jpg",
           "insight": {
             "titles": {
-              "seo": "조연상 트로피만 4개..김형묵·최원영·박유나·이상희 공동 수상 최신 이슈와 핵심 내용 정리",
-              "home": "조연상 트로피만 4개..김형묵·최원영·박유나·이상희 공동 수상, 조연상 트로피만 4개..김형묵·최원영·박유나·이상희 공동 수상 관련 확인할 점",
-              "topic": "조연상 트로피만 4개..김형묵·최원영·박유나·이상희 공동 수상",
+              "seo": "임지연♥허남준, 따뜻 포옹..'베커'상 이어 '최우수연기상' 2관왕 쾌거 최신 이슈와 핵심 내용 정리",
+              "home": "임지연♥허남준, 따뜻 포옹..'베커'상 이어 '최우수연기상' 2관왕 쾌거, 임지연♥허남준, 따뜻 포옹..'베커'상 이어 '최우수연기상' 2관왕 쾌거 관련 확인할 점",
+              "topic": "임지연♥허남준, 따뜻 포옹..'베커'상 이어 '최우수연기상' 2관왕 쾌거",
               "topicGroup": "이슈 실시간 검색어"
             },
             "facts": [
               {
-                "text": "스타뉴스 최신 기사 · 조연상 트로피만 4개..김형묵·최원영·박유나·이상희 공동 수상",
+                "text": "스타뉴스 최신 기사 · 임지연♥허남준, 따뜻 포옹..'베커'상 이어 '최우수연기상' 2관왕 쾌거",
                 "sourceIndex": 0
               }
             ],
             "links": [
               {
-                "url": "https://www.starnewskorea.com/star/2026/12/31/2026123121110878757",
+                "url": "https://www.starnewskorea.com/star/2027/01/01/2027010100013490132",
                 "press": "스타뉴스"
               }
             ],
             "images": [
-              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026123121110878757_1.jpg"
+              "https://image.starnewskorea.com/i/11-160/21/2027/01/2027010100013490132_1.jpg"
             ],
             "press": [
               "스타뉴스"
             ],
             "headlines": [
-              "조연상 트로피만 4개..김형묵·최원영·박유나·이상희 공동 수상"
+              "임지연♥허남준, 따뜻 포옹..'베커'상 이어 '최우수연기상' 2관왕 쾌거"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-31T13:31:56.649Z"
+            "collectedAt": "2026-12-31T20:42:09.453Z"
           }
         },
         {
           "id": "issue-7",
           "rank": 7,
-          "keyword": "\"트레일런 재능 있다\" 한지현, 덕유산 10KM 완주 1시간 33분",
-          "title": "\"트레일런 재능 있다\" 한지현, 덕유산 10KM 완주 1시간 33분",
-          "rawKeyword": "\"트레일런 재능 있다\" 한지현, 덕유산 10KM 완주 1시간 33분",
-          "description": "스타뉴스 최신 기사 · \"트레일런 재능 있다\" 한지현, 덕유산 10KM 완주 1시간 33분",
+          "keyword": "'현역은 현역이다' 곽태공, 첫 삼인전서 비현역 리킴팍 패밀리 꺾었다",
+          "title": "'현역은 현역이다' 곽태공, 첫 삼인전서 비현역 리킴팍 패밀리 꺾었다",
+          "rawKeyword": "'현역은 현역이다' 곽태공, 첫 삼인전서 비현역 리킴팍 패밀리 꺾었다",
+          "description": "스타뉴스 최신 기사 · '현역은 현역이다' 곽태공, 첫 삼인전서 비현역 리킴팍 패밀리 꺾었다",
           "priority": 94,
           "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/broadcast-show/2026/12/31/2026123120361638254",
+          "officialUrl": "https://www.starnewskorea.com/broadcast-show/2027/01/01/2026123120390469453",
           "sourceLabel": "스타뉴스",
           "expansions": [
-            "33분식",
-            "배우 한지현",
-            "한지현 나무위키",
-            "무쇠소녀단 한지현",
-            "한지현 쌍둥이",
-            "한지현 배우",
-            "무쇠소년단 한지현",
-            "한지현 프로필"
+            "패밀리맨",
+            "패밀리침대",
+            "패밀리 레스토랑",
+            "광주 패밀리랜드",
+            "패밀리세일",
+            "패밀리링크",
+            "후르츠패밀리",
+            "듀오링고 패밀리"
           ],
-          "expansionSeed": "한지현",
-          "ago": "57분 전",
-          "agoMinutes": 57,
-          "publishedLabel": "2026-12-31T12:33:24.000Z",
-          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026123120361638254_1.jpg",
+          "expansionSeed": "곽태공",
+          "ago": "5시간 전",
+          "agoMinutes": 300,
+          "publishedLabel": "2026-12-31T15:07:47.000Z",
+          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026123120390469453_1.jpg",
           "insight": {
             "titles": {
-              "seo": "\"트레일런 재능 있다\" 한지현, 덕유산 10KM 완주 1시간 33분 최신 이슈와 핵심 내용 정리",
-              "home": "\"트레일런 재능 있다\" 한지현, 덕유산 10KM 완주 1시간 33분, \"트레일런 재능 있다\" 한지현, 덕유산 10KM 완주 1시간 33분 관련 확인할 점",
-              "topic": "\"트레일런 재능 있다\" 한지현, 덕유산 10KM 완주 1시간 33분",
+              "seo": "'현역은 현역이다' 곽태공, 첫 삼인전서 비현역 리킴팍 패밀리 꺾었다 최신 이슈와 핵심 내용 정리",
+              "home": "'현역은 현역이다' 곽태공, 첫 삼인전서 비현역 리킴팍 패밀리 꺾었다, '현역은 현역이다' 곽태공, 첫 삼인전서 비현역 리킴팍 패밀리 꺾었다 관련 확인할 점",
+              "topic": "'현역은 현역이다' 곽태공, 첫 삼인전서 비현역 리킴팍 패밀리 꺾었다",
               "topicGroup": "이슈 실시간 검색어"
             },
             "facts": [
               {
-                "text": "스타뉴스 최신 기사 · \"트레일런 재능 있다\" 한지현, 덕유산 10KM 완주 1시간 33분",
+                "text": "스타뉴스 최신 기사 · '현역은 현역이다' 곽태공, 첫 삼인전서 비현역 리킴팍 패밀리 꺾었다",
                 "sourceIndex": 0
               }
             ],
             "links": [
               {
-                "url": "https://www.starnewskorea.com/broadcast-show/2026/12/31/2026123120361638254",
+                "url": "https://www.starnewskorea.com/broadcast-show/2027/01/01/2026123120390469453",
                 "press": "스타뉴스"
               }
             ],
             "images": [
-              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026123120361638254_1.jpg"
+              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026123120390469453_1.jpg"
             ],
             "press": [
               "스타뉴스"
             ],
             "headlines": [
-              "\"트레일런 재능 있다\" 한지현, 덕유산 10KM 완주 1시간 33분"
+              "'현역은 현역이다' 곽태공, 첫 삼인전서 비현역 리킴팍 패밀리 꺾었다"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-31T13:31:56.649Z"
+            "collectedAt": "2026-12-31T20:42:09.453Z"
           }
         },
         {
           "id": "issue-8",
           "rank": 8,
-          "keyword": "\"사실 아팠었다, '아빠' 소지섭 감사\"..'김부장' 서수민, 눈물의 신인상",
-          "title": "\"사실 아팠었다, '아빠' 소지섭 감사\"..'김부장' 서수민, 눈물의 신인상",
-          "rawKeyword": "\"사실 아팠었다, '아빠' 소지섭 감사\"..'김부장' 서수민, 눈물의 신인상",
-          "description": "스타뉴스 최신 기사 · \"사실 아팠었다, '아빠' 소지섭 감사\"..'김부장' 서수민, 눈물의 신인상",
+          "keyword": "상 퍼주려다 사상 초유 '단일 후보'..정은채 \"뭐가 됐든 감사\" 최우수연기상 수상",
+          "title": "상 퍼주려다 사상 초유 '단일 후보'..정은채 \"뭐가 됐든 감사\" 최우수연기상 수상",
+          "rawKeyword": "상 퍼주려다 사상 초유 '단일 후보'..정은채 \"뭐가 됐든 감사\" 최우수연기상 수상",
+          "description": "스타뉴스 최신 기사 · 상 퍼주려다 사상 초유 '단일 후보'..정은채 \"뭐가 됐든 감사\" 최우수연기상 수상",
           "priority": 93,
           "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/star/2026/12/31/2026123120454518169",
+          "officialUrl": "https://www.starnewskorea.com/star/2027/01/01/2026123123281015257",
           "sourceLabel": "스타뉴스",
           "expansions": [
-            "kbs 연예대상 신인상",
-            "김민 신인상",
-            "유재석 신인상",
-            "mbc 연예대상 신인상",
-            "danal 신인상",
-            "리센느 신인상",
-            "kbs 신인상",
-            "sbs 연예대상 신인상"
+            "사상터미널",
+            "사상 맛집",
+            "부산 사상 맛집",
+            "사상 1-1",
+            "사상 뜻",
+            "사상6",
+            "사상최강",
+            "사상 메가박스"
           ],
-          "expansionSeed": "서수민",
-          "ago": "1시간 전",
-          "agoMinutes": 60,
-          "publishedLabel": "2026-12-31T12:23:36.000Z",
-          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026123120454518169_1.jpg",
+          "expansionSeed": "사상",
+          "ago": "5시간 전",
+          "agoMinutes": 300,
+          "publishedLabel": "2026-12-31T15:01:17.000Z",
+          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026123123281015257_1.jpg",
           "insight": {
             "titles": {
-              "seo": "\"사실 아팠었다, '아빠' 소지섭 감사\"..'김부장' 서수민, 눈물의 신인상 최신 이슈와 핵심 내용 정리",
-              "home": "\"사실 아팠었다, '아빠' 소지섭 감사\"..'김부장' 서수민, 눈물의 신인상, \"사실 아팠었다, '아빠' 소지섭 감사\"..'김부장' 서수민, 눈물의 신인상 관련 확인할 점",
-              "topic": "\"사실 아팠었다, '아빠' 소지섭 감사\"..'김부장' 서수민, 눈물의 신인상",
+              "seo": "상 퍼주려다 사상 초유 '단일 후보'..정은채 \"뭐가 됐든 감사\" 최우수연기상 수상 최신 이슈와 핵심 내용 정리",
+              "home": "상 퍼주려다 사상 초유 '단일 후보'..정은채 \"뭐가 됐든 감사\" 최우수연기상 수상, 상 퍼주려다 사상 초유 '단일 후보'..정은채 \"뭐가 됐든 감사\" 최우수연기상 수상 관련 확인할 점",
+              "topic": "상 퍼주려다 사상 초유 '단일 후보'..정은채 \"뭐가 됐든 감사\" 최우수연기상 수상",
               "topicGroup": "이슈 실시간 검색어"
             },
             "facts": [
               {
-                "text": "스타뉴스 최신 기사 · \"사실 아팠었다, '아빠' 소지섭 감사\"..'김부장' 서수민, 눈물의 신인상",
+                "text": "스타뉴스 최신 기사 · 상 퍼주려다 사상 초유 '단일 후보'..정은채 \"뭐가 됐든 감사\" 최우수연기상 수상",
                 "sourceIndex": 0
               }
             ],
             "links": [
               {
-                "url": "https://www.starnewskorea.com/star/2026/12/31/2026123120454518169",
+                "url": "https://www.starnewskorea.com/star/2027/01/01/2026123123281015257",
                 "press": "스타뉴스"
               }
             ],
             "images": [
-              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026123120454518169_1.jpg"
+              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026123123281015257_1.jpg"
             ],
             "press": [
               "스타뉴스"
             ],
             "headlines": [
-              "\"사실 아팠었다, '아빠' 소지섭 감사\"..'김부장' 서수민, 눈물의 신인상"
+              "상 퍼주려다 사상 초유 '단일 후보'..정은채 \"뭐가 됐든 감사\" 최우수연기상 수상"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-31T13:31:56.649Z"
+            "collectedAt": "2026-12-31T20:42:09.453Z"
           }
         },
         {
           "id": "issue-9",
           "rank": 9,
-          "keyword": "하니는 객석에, 前남친 김준수는 무대에..결별 10년 만의 동반 참석",
-          "title": "하니는 객석에, 前남친 김준수는 무대에..결별 10년 만의 동반 참석",
-          "rawKeyword": "하니는 객석에, 前남친 김준수는 무대에..결별 10년 만의 동반 참석",
-          "description": "스타뉴스 최신 기사 · 하니는 객석에, 前남친 김준수는 무대에..결별 10년 만의 동반 참석",
+          "keyword": "'재벌X형사2' 안보현, '김부장' 소지섭 제치고 최우수연기상",
+          "title": "'재벌X형사2' 안보현, '김부장' 소지섭 제치고 최우수연기상",
+          "rawKeyword": "'재벌X형사2' 안보현, '김부장' 소지섭 제치고 최우수연기상",
+          "description": "스타뉴스 최신 기사 · '재벌X형사2' 안보현, '김부장' 소지섭 제치고 최우수연기상",
           "priority": 92,
           "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/star/2026/12/31/2026123120482862104",
+          "officialUrl": "https://www.starnewskorea.com/star/2026/12/31/2026123123275784500",
           "sourceLabel": "스타뉴스",
           "expansions": [
-            "참석 뜻",
-            "참석률",
-            "참석율",
-            "참석 반대말",
-            "참석여부",
-            "참석하다",
-            "참석하다 영어로",
-            "프로참석러"
+            "안보현 나무위키",
+            "안보현 지수",
+            "안보현 드라마",
+            "안보현 이주빈",
+            "안보현 사극",
+            "안보현 프로필",
+            "이주빈 안보현",
+            "곽튜브 안보현"
           ],
-          "expansionSeed": "김준수",
-          "ago": "1시간 전",
-          "agoMinutes": 60,
-          "publishedLabel": "2026-12-31T12:11:04.000Z",
-          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026123120482862104_1.jpg",
+          "expansionSeed": "안보현",
+          "ago": "2026.12.31 ・ 23:56",
+          "publishedLabel": "2026-12-31T14:56:41.000Z",
+          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026123123275784500_1.jpg",
           "insight": {
             "titles": {
-              "seo": "하니는 객석에, 前남친 김준수는 무대에..결별 10년 만의 동반 참석 최신 이슈와 핵심 내용 정리",
-              "home": "하니는 객석에, 前남친 김준수는 무대에..결별 10년 만의 동반 참석, 하니는 객석에, 前남친 김준수는 무대에..결별 10년 만의 동반 참석 관련 확인할 점",
-              "topic": "하니는 객석에, 前남친 김준수는 무대에..결별 10년 만의 동반 참석",
+              "seo": "'재벌X형사2' 안보현, '김부장' 소지섭 제치고 최우수연기상 최신 이슈와 핵심 내용 정리",
+              "home": "'재벌X형사2' 안보현, '김부장' 소지섭 제치고 최우수연기상, '재벌X형사2' 안보현, '김부장' 소지섭 제치고 최우수연기상 관련 확인할 점",
+              "topic": "'재벌X형사2' 안보현, '김부장' 소지섭 제치고 최우수연기상",
               "topicGroup": "이슈 실시간 검색어"
             },
             "facts": [
               {
-                "text": "스타뉴스 최신 기사 · 하니는 객석에, 前남친 김준수는 무대에..결별 10년 만의 동반 참석",
+                "text": "스타뉴스 최신 기사 · '재벌X형사2' 안보현, '김부장' 소지섭 제치고 최우수연기상",
                 "sourceIndex": 0
               }
             ],
             "links": [
               {
-                "url": "https://www.starnewskorea.com/star/2026/12/31/2026123120482862104",
+                "url": "https://www.starnewskorea.com/star/2026/12/31/2026123123275784500",
                 "press": "스타뉴스"
               }
             ],
             "images": [
-              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026123120482862104_1.jpg"
+              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026123123275784500_1.jpg"
             ],
             "press": [
               "스타뉴스"
             ],
             "headlines": [
-              "하니는 객석에, 前남친 김준수는 무대에..결별 10년 만의 동반 참석"
+              "'재벌X형사2' 안보현, '김부장' 소지섭 제치고 최우수연기상"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-31T13:31:56.649Z"
+            "collectedAt": "2026-12-31T20:42:09.453Z"
           }
         },
         {
           "id": "issue-10",
           "rank": 10,
-          "keyword": "\"허벅지야 밥 먹자\"..설인아·한지현, 덕유산 10KM 트레일런 도전",
-          "title": "\"허벅지야 밥 먹자\"..설인아·한지현, 덕유산 10KM 트레일런 도전",
-          "rawKeyword": "\"허벅지야 밥 먹자\"..설인아·한지현, 덕유산 10KM 트레일런 도전",
-          "description": "스타뉴스 최신 기사 · \"허벅지야 밥 먹자\"..설인아·한지현, 덕유산 10KM 트레일런 도전",
+          "keyword": "결국 대상도 두 명..남궁민·장혁 공동 대상, 서강준·남지현 3관왕",
+          "title": "결국 대상도 두 명..남궁민·장혁 공동 대상, 서강준·남지현 3관왕",
+          "rawKeyword": "결국 대상도 두 명..남궁민·장혁 공동 대상, 서강준·남지현 3관왕",
+          "description": "스타뉴스 최신 기사 · 결국 대상도 두 명..남궁민·장혁 공동 대상, 서강준·남지현 3관왕",
           "priority": 91,
           "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/broadcast-show/2026/12/31/2026123120355490479",
+          "officialUrl": "https://www.starnewskorea.com/star/2026/12/31/2026123122581571422",
           "sourceLabel": "스타뉴스",
           "expansions": [
-            "도전만화",
-            "무한도전",
-            "멸귀수도전",
-            "무한도전 짤",
-            "무한도전 카메라",
-            "무모한도전",
-            "무한도전 런",
-            "베스트도전"
+            "결국돼지",
+            "결국 영어로",
+            "결국 뜻",
+            "광화문 결국돼지",
+            "결국 지디",
+            "결국 가사",
+            "공부가 결국 너를",
+            "지디 결국"
           ],
-          "expansionSeed": "허벅지야",
-          "ago": "1시간 전",
-          "agoMinutes": 60,
-          "publishedLabel": "2026-12-31T12:07:32.000Z",
-          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026123120355490479_1.jpg",
+          "expansionSeed": "결국",
+          "ago": "2026.12.31 ・ 23:30",
+          "publishedLabel": "2026-12-31T14:30:00.000Z",
+          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026123122581571422_1.jpg",
           "insight": {
             "titles": {
-              "seo": "\"허벅지야 밥 먹자\"..설인아·한지현, 덕유산 10KM 트레일런 도전 최신 이슈와 핵심 내용 정리",
-              "home": "\"허벅지야 밥 먹자\"..설인아·한지현, 덕유산 10KM 트레일런 도전, \"허벅지야 밥 먹자\"..설인아·한지현, 덕유산 10KM 트레일런 도전 관련 확인할 점",
-              "topic": "\"허벅지야 밥 먹자\"..설인아·한지현, 덕유산 10KM 트레일런 도전",
+              "seo": "결국 대상도 두 명..남궁민·장혁 공동 대상, 서강준·남지현 3관왕 최신 이슈와 핵심 내용 정리",
+              "home": "결국 대상도 두 명..남궁민·장혁 공동 대상, 서강준·남지현 3관왕, 결국 대상도 두 명..남궁민·장혁 공동 대상, 서강준·남지현 3관왕 관련 확인할 점",
+              "topic": "결국 대상도 두 명..남궁민·장혁 공동 대상, 서강준·남지현 3관왕",
               "topicGroup": "이슈 실시간 검색어"
             },
             "facts": [
               {
-                "text": "스타뉴스 최신 기사 · \"허벅지야 밥 먹자\"..설인아·한지현, 덕유산 10KM 트레일런 도전",
+                "text": "스타뉴스 최신 기사 · 결국 대상도 두 명..남궁민·장혁 공동 대상, 서강준·남지현 3관왕",
                 "sourceIndex": 0
               }
             ],
             "links": [
               {
-                "url": "https://www.starnewskorea.com/broadcast-show/2026/12/31/2026123120355490479",
+                "url": "https://www.starnewskorea.com/star/2026/12/31/2026123122581571422",
                 "press": "스타뉴스"
               }
             ],
             "images": [
-              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026123120355490479_1.jpg"
+              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026123122581571422_1.jpg"
             ],
             "press": [
               "스타뉴스"
             ],
             "headlines": [
-              "\"허벅지야 밥 먹자\"..설인아·한지현, 덕유산 10KM 트레일런 도전"
+              "결국 대상도 두 명..남궁민·장혁 공동 대상, 서강준·남지현 3관왕"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-31T13:31:56.649Z"
+            "collectedAt": "2026-12-31T20:42:09.453Z"
           }
         }
       ]
     }
   ],
-  "updatedAt": "2026-12-31T13:34:07.318Z"
+  "updatedAt": "2026-12-31T20:44:22.378Z"
 }
